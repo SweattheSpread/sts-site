@@ -1,5 +1,5 @@
 {
- "updated": "Nov 28, 2026, 3:59 PM PT",
+ "updated": "Nov 28, 2026, 4:02 PM PT",
  "record": {
   "w": 301,
   "l": 305,
@@ -127,122 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1094,
-   "league": "NCAAF",
-   "type": "Team Total",
-   "matchup": "Purdue Boilermakers @ Indiana Hoosiers",
-   "pick": "Indiana Hoosiers team total Over 37.5",
-   "odds": -120,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-28T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Indiana Hoosiers",
-      "ou": "O",
-      "line": 37.5,
-      "label": "Indiana Hoosiers O 37.5",
-      "path": "football/college-football",
-      "event": "401858538",
-      "date": "20261128",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/28 - 7:00 PM EST",
-       "start": "2026-11-29T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Purdue Boilermakers",
-         "short": "Boilermakers",
-         "abbr": "PUR",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Indiana Hoosiers",
-         "short": "Hoosiers",
-         "abbr": "IU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAF",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1095,
-   "league": "NCAAF",
-   "type": "Spread",
-   "matchup": "Purdue Boilermakers @ Indiana Hoosiers",
-   "pick": "Indiana Hoosiers 1st half -13.5",
-   "odds": -112,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-11-28T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Indiana Hoosiers",
-      "line": -13.5,
-      "scope": "1H",
-      "label": "Indiana Hoosiers -13.5",
-      "path": "football/college-football",
-      "event": "401858538",
-      "date": "20261128",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/28 - 7:00 PM EST",
-       "start": "2026-11-29T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Purdue Boilermakers",
-         "short": "Boilermakers",
-         "abbr": "PUR",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Indiana Hoosiers",
-         "short": "Hoosiers",
-         "abbr": "IU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAF",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1092,
    "league": "NHL",
@@ -1831,6 +1715,122 @@
    }
   },
   {
+   "n": 1094,
+   "league": "NCAAF",
+   "type": "Team Total",
+   "matchup": "Purdue Boilermakers @ Indiana Hoosiers",
+   "pick": "Indiana Hoosiers team total Over 37.5",
+   "odds": -120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-28T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Indiana Hoosiers",
+      "ou": "O",
+      "line": 37.5,
+      "label": "Indiana Hoosiers O 37.5",
+      "path": "football/college-football",
+      "event": "401858538",
+      "date": "20261128",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/28 - 7:00 PM EST",
+       "start": "2026-11-29T00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Purdue Boilermakers",
+         "short": "Boilermakers",
+         "abbr": "PUR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Indiana Hoosiers",
+         "short": "Hoosiers",
+         "abbr": "IU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAF",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1095,
+   "league": "NCAAF",
+   "type": "Spread",
+   "matchup": "Purdue Boilermakers @ Indiana Hoosiers",
+   "pick": "Indiana Hoosiers 1st half -13.5",
+   "odds": -112,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-11-28T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Indiana Hoosiers",
+      "line": -13.5,
+      "scope": "1H",
+      "label": "Indiana Hoosiers -13.5",
+      "path": "football/college-football",
+      "event": "401858538",
+      "date": "20261128",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/28 - 7:00 PM EST",
+       "start": "2026-11-29T00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Purdue Boilermakers",
+         "short": "Boilermakers",
+         "abbr": "PUR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Indiana Hoosiers",
+         "short": "Hoosiers",
+         "abbr": "IU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAF",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1096,
    "league": "NCAAF",
    "type": "Parlay",
@@ -2019,10 +2019,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:45 - 3rd",
+       "detail": "1:31 - 3rd",
        "start": "2026-11-28T20:30Z",
        "period": 3,
-       "clock": "3:45",
+       "clock": "1:31",
        "teams": [
         {
          "name": "Tulane Green Wave",
@@ -2094,7 +2094,7 @@
          "name": "USC Trojans",
          "short": "Trojans",
          "abbr": "USC",
-         "score": 34,
+         "score": 35,
          "ha": "away",
          "winner": null,
          "linescores": [
