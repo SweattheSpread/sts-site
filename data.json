@@ -1,5 +1,5 @@
 {
- "updated": "Nov 28, 2026, 4:11 PM PT",
+ "updated": "Nov 28, 2026, 4:27 PM PT",
  "record": {
   "w": 301,
   "l": 305,
@@ -1961,29 +1961,33 @@
       "date": "20261128",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "11/28 - 6:00 PM EST",
+       "state": "in",
+       "detail": "8:01 - 1st",
        "start": "2026-11-28T23:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "8:01",
        "teams": [
         {
          "name": "South Alabama Jaguars",
          "short": "Jaguars",
          "abbr": "USA",
-         "score": 0,
+         "score": 21,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "South Dakota State Jackrabbits",
          "short": "Jackrabbits",
          "abbr": "SDST",
-         "score": 0,
+         "score": 19,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -2019,10 +2023,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:00 - 4th",
+       "detail": "9:52 - 4th",
        "start": "2026-11-28T20:30Z",
        "period": 4,
-       "clock": "15:00",
+       "clock": "9:52",
        "teams": [
         {
          "name": "Tulane Green Wave",
@@ -2087,19 +2091,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:53 - 4th",
+       "detail": "10:11 - 4th",
        "start": "2026-11-28T20:30Z",
        "period": 4,
-       "clock": "14:53",
+       "clock": "10:11",
        "teams": [
         {
          "name": "USC Trojans",
          "short": "Trojans",
          "abbr": "USC",
-         "score": 35,
+         "score": 42,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -2113,6 +2118,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
