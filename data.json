@@ -1,5 +1,5 @@
 {
- "updated": "Nov 28, 2026, 4:27 PM PT",
+ "updated": "Nov 28, 2026, 4:33 PM PT",
  "record": {
   "w": 301,
   "l": 305,
@@ -127,64 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1093,
-   "league": "NCAAF",
-   "type": "Over/Under",
-   "matchup": "Pittsburgh Panthers @ California Golden Bears",
-   "pick": "Over 46",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-28T16:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 46.0,
-      "label": "O 46.0",
-      "path": "football/college-football",
-      "event": "401858315",
-      "date": "20261128",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/28 - 7:30 PM EST",
-       "start": "2026-11-29T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Pittsburgh Panthers",
-         "short": "Panthers",
-         "abbr": "PITT",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "California Golden Bears",
-         "short": "Golden Bears",
-         "abbr": "CAL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAF",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1102,
    "league": "NBA",
@@ -1436,6 +1378,64 @@
    }
   },
   {
+   "n": 1093,
+   "league": "NCAAF",
+   "type": "Over/Under",
+   "matchup": "Pittsburgh Panthers @ California Golden Bears",
+   "pick": "Over 46",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-28T16:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 46.0,
+      "label": "O 46.0",
+      "path": "football/college-football",
+      "event": "401858315",
+      "date": "20261128",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/28 - 7:30 PM EST",
+       "start": "2026-11-29T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Pittsburgh Panthers",
+         "short": "Panthers",
+         "abbr": "PITT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "California Golden Bears",
+         "short": "Golden Bears",
+         "abbr": "CAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAF",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1094,
    "league": "NCAAF",
    "type": "Team Total",
@@ -1962,10 +1962,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:01 - 1st",
+       "detail": "7:11 - 1st",
        "start": "2026-11-28T23:00Z",
        "period": 1,
-       "clock": "8:01",
+       "clock": "7:11",
        "teams": [
         {
          "name": "South Alabama Jaguars",
@@ -2023,10 +2023,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:52 - 4th",
+       "detail": "5:18 - 4th",
        "start": "2026-11-28T20:30Z",
        "period": 4,
-       "clock": "9:52",
+       "clock": "5:18",
        "teams": [
         {
          "name": "Tulane Green Wave",
@@ -2091,10 +2091,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:11 - 4th",
+       "detail": "7:27 - 4th",
        "start": "2026-11-28T20:30Z",
        "period": 4,
-       "clock": "10:11",
+       "clock": "7:27",
        "teams": [
         {
          "name": "USC Trojans",
