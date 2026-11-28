@@ -1,5 +1,5 @@
 {
- "updated": "Nov 28, 2026, 4:09 PM PT",
+ "updated": "Nov 28, 2026, 4:11 PM PT",
  "record": {
   "w": 301,
   "l": 305,
@@ -127,345 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1092,
-   "league": "NHL",
-   "type": "Player Prop",
-   "matchup": "Toronto Maple Leafs @ Pittsburgh Penguins",
-   "pick": "Tommy Novak (TOR) Under 0.5 points (player prop)",
-   "odds": 120,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-28T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Tommy Novak",
-      "ou": "U",
-      "line": 0.5,
-      "stat": "points",
-      "label": "Tommy Novak U 0.5 points",
-      "path": "hockey/nhl",
-      "event": "401892815",
-      "date": "20261128",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-11-29T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Maple Leafs",
-         "short": "TOR",
-         "abbr": "TOR",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Penguins",
-         "short": "PIT",
-         "abbr": "PIT",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020420
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1098,
-   "league": "NHL",
-   "type": "Parlay",
-   "matchup": "2-leg parlay Colorado Avalanche ML + Carolina Hurricanes ML",
-   "pick": "Ottawa Senators @ Carolina Hurricanes + San Jose Sharks @ Colorado Avalanche",
-   "odds": 101,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-11-28T16:10:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "unknown",
-      "label": "Ottawa Senators @ Carolina Hurricanes",
-      "path": "hockey/nhl",
-      "event": "401892816",
-      "date": "20261128",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-11-29T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020421
-      },
-      "source": "nhl"
-     },
-     {
-      "kind": "unknown",
-      "label": "San Jose Sharks @ Colorado Avalanche",
-      "path": "hockey/nhl",
-      "event": "401892820",
-      "date": "20261128",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-11-29T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020421
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "parlay"
-   }
-  },
-  {
-   "n": 1099,
-   "league": "NHL",
-   "type": "Parlay",
-   "matchup": "2-leg parlay Colorado Avalanche to win in regulation + Carolina Hurricanes to win in regulation (60-min 3-way moneyline, OT/SO does not count)",
-   "pick": "Ottawa Senators @ Carolina Hurricanes + San Jose Sharks @ Colorado Avalanche",
-   "odds": 187,
-   "units": 1.5,
-   "gap": null,
-   "start": "2026-11-28T16:10:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "unknown",
-      "label": "Ottawa Senators @ Carolina Hurricanes",
-      "path": "hockey/nhl",
-      "event": "401892816",
-      "date": "20261128",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-11-29T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020421
-      },
-      "source": "nhl"
-     },
-     {
-      "kind": "unknown",
-      "label": "San Jose Sharks @ Colorado Avalanche",
-      "path": "hockey/nhl",
-      "event": "401892820",
-      "date": "20261128",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-11-29T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020421
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "parlay"
-   }
-  },
-  {
-   "n": 1100,
-   "league": "NHL",
-   "type": "Parlay",
-   "matchup": "2-leg parlay Colorado Avalanche -1.5 (puck line) + Carolina Hurricanes -1.5 (puck line)",
-   "pick": "Ottawa Senators @ Carolina Hurricanes + San Jose Sharks @ Colorado Avalanche",
-   "odds": 300,
-   "units": 0.5,
-   "gap": null,
-   "start": "2026-11-28T16:10:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "unknown",
-      "label": "Ottawa Senators @ Carolina Hurricanes",
-      "path": "hockey/nhl",
-      "event": "401892816",
-      "date": "20261128",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-11-29T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020421
-      },
-      "source": "nhl"
-     },
-     {
-      "kind": "unknown",
-      "label": "San Jose Sharks @ Colorado Avalanche",
-      "path": "hockey/nhl",
-      "event": "401892820",
-      "date": "20261128",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-11-29T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020421
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "parlay"
-   }
-  },
   {
    "n": 1093,
    "league": "NCAAF",
@@ -1715,6 +1376,66 @@
    }
   },
   {
+   "n": 1092,
+   "league": "NHL",
+   "type": "Player Prop",
+   "matchup": "Toronto Maple Leafs @ Pittsburgh Penguins",
+   "pick": "Tommy Novak (TOR) Under 0.5 points (player prop)",
+   "odds": 120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-28T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Tommy Novak",
+      "ou": "U",
+      "line": 0.5,
+      "stat": "points",
+      "label": "Tommy Novak U 0.5 points",
+      "path": "hockey/nhl",
+      "event": "401892815",
+      "date": "20261128",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-11-29T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Maple Leafs",
+         "short": "TOR",
+         "abbr": "TOR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Penguins",
+         "short": "PIT",
+         "abbr": "PIT",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020420
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1094,
    "league": "NCAAF",
    "type": "Team Total",
@@ -1937,6 +1658,285 @@
    }
   },
   {
+   "n": 1098,
+   "league": "NHL",
+   "type": "Parlay",
+   "matchup": "2-leg parlay Colorado Avalanche ML + Carolina Hurricanes ML",
+   "pick": "Ottawa Senators @ Carolina Hurricanes + San Jose Sharks @ Colorado Avalanche",
+   "odds": 101,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-11-28T16:10:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "unknown",
+      "label": "Ottawa Senators @ Carolina Hurricanes",
+      "path": "hockey/nhl",
+      "event": "401892816",
+      "date": "20261128",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-11-29T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Senators",
+         "short": "OTT",
+         "abbr": "OTT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020421
+      },
+      "source": "nhl"
+     },
+     {
+      "kind": "unknown",
+      "label": "San Jose Sharks @ Colorado Avalanche",
+      "path": "hockey/nhl",
+      "event": "401892820",
+      "date": "20261128",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-11-29T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Senators",
+         "short": "OTT",
+         "abbr": "OTT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020421
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "parlay"
+   }
+  },
+  {
+   "n": 1099,
+   "league": "NHL",
+   "type": "Parlay",
+   "matchup": "2-leg parlay Colorado Avalanche to win in regulation + Carolina Hurricanes to win in regulation (60-min 3-way moneyline, OT/SO does not count)",
+   "pick": "Ottawa Senators @ Carolina Hurricanes + San Jose Sharks @ Colorado Avalanche",
+   "odds": 187,
+   "units": 1.5,
+   "gap": null,
+   "start": "2026-11-28T16:10:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "unknown",
+      "label": "Ottawa Senators @ Carolina Hurricanes",
+      "path": "hockey/nhl",
+      "event": "401892816",
+      "date": "20261128",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-11-29T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Senators",
+         "short": "OTT",
+         "abbr": "OTT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020421
+      },
+      "source": "nhl"
+     },
+     {
+      "kind": "unknown",
+      "label": "San Jose Sharks @ Colorado Avalanche",
+      "path": "hockey/nhl",
+      "event": "401892820",
+      "date": "20261128",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-11-29T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Senators",
+         "short": "OTT",
+         "abbr": "OTT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020421
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "parlay"
+   }
+  },
+  {
+   "n": 1100,
+   "league": "NHL",
+   "type": "Parlay",
+   "matchup": "2-leg parlay Colorado Avalanche -1.5 (puck line) + Carolina Hurricanes -1.5 (puck line)",
+   "pick": "Ottawa Senators @ Carolina Hurricanes + San Jose Sharks @ Colorado Avalanche",
+   "odds": 300,
+   "units": 0.5,
+   "gap": null,
+   "start": "2026-11-28T16:10:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "unknown",
+      "label": "Ottawa Senators @ Carolina Hurricanes",
+      "path": "hockey/nhl",
+      "event": "401892816",
+      "date": "20261128",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-11-29T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Senators",
+         "short": "OTT",
+         "abbr": "OTT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020421
+      },
+      "source": "nhl"
+     },
+     {
+      "kind": "unknown",
+      "label": "San Jose Sharks @ Colorado Avalanche",
+      "path": "hockey/nhl",
+      "event": "401892820",
+      "date": "20261128",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-11-29T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Senators",
+         "short": "OTT",
+         "abbr": "OTT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020421
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "parlay"
+   }
+  },
+  {
    "n": 1101,
    "league": "NCAAB",
    "type": "Over/Under",
@@ -2087,10 +2087,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "14:53 - 4th",
        "start": "2026-11-28T20:30Z",
-       "period": 3,
-       "clock": "0:00",
+       "period": 4,
+       "clock": "14:53",
        "teams": [
         {
          "name": "USC Trojans",
