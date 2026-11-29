@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 9:46 AM PT",
+ "updated": "Nov 29, 2026, 10:05 AM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -127,525 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 983,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "New York Giants @ Indianapolis Colts",
-   "pick": "Indianapolis Colts +6.5",
-   "odds": -105,
-   "units": 1.0,
-   "gap": 4.5,
-   "start": "2026-11-29T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Indianapolis Colts",
-      "line": 6.5,
-      "label": "Indianapolis Colts +6.5",
-      "path": "football/nfl",
-      "event": "401873088",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 1:00 PM EST",
-       "start": "2026-11-29T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New York Giants",
-         "short": "Giants",
-         "abbr": "NYG",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Indianapolis Colts",
-         "short": "Colts",
-         "abbr": "IND",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1029,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Tennessee Titans @ Jacksonville Jaguars",
-   "pick": "Jacksonville Jaguars -14.5",
-   "odds": -106,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Jacksonville Jaguars",
-      "line": -14.5,
-      "label": "Jacksonville Jaguars -14.5",
-      "path": "football/nfl",
-      "event": "401873090",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 1:00 PM EST",
-       "start": "2026-11-29T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Tennessee Titans",
-         "short": "Titans",
-         "abbr": "TEN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Jacksonville Jaguars",
-         "short": "Jaguars",
-         "abbr": "JAX",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1031,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "New Orleans Saints @ Cincinnati Bengals",
-   "pick": "Cincinnati Bengals -10",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Cincinnati Bengals",
-      "line": -10.0,
-      "label": "Cincinnati Bengals -10",
-      "path": "football/nfl",
-      "event": "401873087",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 1:00 PM EST",
-       "start": "2026-11-29T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New Orleans Saints",
-         "short": "Saints",
-         "abbr": "NO",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1035,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "New Orleans Saints @ Cincinnati Bengals",
-   "pick": "Over 50",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 50.0,
-      "label": "O 50.0",
-      "path": "football/nfl",
-      "event": "401873087",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 1:00 PM EST",
-       "start": "2026-11-29T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New Orleans Saints",
-         "short": "Saints",
-         "abbr": "NO",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1055,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Baltimore Ravens @ Houston Texans",
-   "pick": "Over 47",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 47.0,
-      "label": "O 47.0",
-      "path": "football/nfl",
-      "event": "401873085",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 1:00 PM EST",
-       "start": "2026-11-29T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Baltimore Ravens",
-         "short": "Ravens",
-         "abbr": "BAL",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Houston Texans",
-         "short": "Texans",
-         "abbr": "HOU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1056,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "New York Jets @ Miami Dolphins",
-   "pick": "Miami Dolphins +5",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Miami Dolphins",
-      "line": 5.0,
-      "label": "Miami Dolphins +5",
-      "path": "football/nfl",
-      "event": "401873089",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 1:00 PM EST",
-       "start": "2026-11-29T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New York Jets",
-         "short": "Jets",
-         "abbr": "NYJ",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Miami Dolphins",
-         "short": "Dolphins",
-         "abbr": "MIA",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1073,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Tennessee Titans @ Jacksonville Jaguars",
-   "pick": "Over 48.5",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 48.5,
-      "label": "O 48.5",
-      "path": "football/nfl",
-      "event": "401873090",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 1:00 PM EST",
-       "start": "2026-11-29T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Tennessee Titans",
-         "short": "Titans",
-         "abbr": "TEN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Jacksonville Jaguars",
-         "short": "Jaguars",
-         "abbr": "JAX",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1090,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Tennessee Titans @ Jacksonville Jaguars",
-   "pick": "Elic Ayomanor longest reception OVER 14.5",
-   "odds": -111,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Elic Ayomanor longest reception",
-      "ou": "O",
-      "line": 14.5,
-      "label": "Elic Ayomanor longest reception O 14.5",
-      "path": "football/nfl",
-      "event": "401873090",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 1:00 PM EST",
-       "start": "2026-11-29T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Tennessee Titans",
-         "short": "Titans",
-         "abbr": "TEN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Jacksonville Jaguars",
-         "short": "Jaguars",
-         "abbr": "JAX",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1110,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Baltimore Ravens @ Houston Texans",
-   "pick": "Justice Hill (BAL) Over 34.5 rushing + receiving yards (player prop)",
-   "odds": -120,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-11-29T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Justice Hill",
-      "ou": "O",
-      "line": 34.5,
-      "stat": "rushing + receiving yards",
-      "label": "Justice Hill O 34.5 rushing + receiving yards",
-      "path": "football/nfl",
-      "event": "401873085",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 1:00 PM EST",
-       "start": "2026-11-29T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Baltimore Ravens",
-         "short": "Ravens",
-         "abbr": "BAL",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Houston Texans",
-         "short": "Texans",
-         "abbr": "HOU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 905,
    "league": "NFL",
@@ -1231,6 +712,466 @@
  ],
  "awaiting": [
   {
+   "n": 983,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "New York Giants @ Indianapolis Colts",
+   "pick": "Indianapolis Colts +6.5",
+   "odds": -105,
+   "units": 1.0,
+   "gap": 4.5,
+   "start": "2026-11-29T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Indianapolis Colts",
+      "line": 6.5,
+      "label": "Indianapolis Colts +6.5",
+      "path": "football/nfl",
+      "event": "401873088",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 1:00 PM EST",
+       "start": "2026-11-29T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New York Giants",
+         "short": "Giants",
+         "abbr": "NYG",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Indianapolis Colts",
+         "short": "Colts",
+         "abbr": "IND",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1029,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Tennessee Titans @ Jacksonville Jaguars",
+   "pick": "Jacksonville Jaguars -14.5",
+   "odds": -106,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Jacksonville Jaguars",
+      "line": -14.5,
+      "label": "Jacksonville Jaguars -14.5",
+      "path": "football/nfl",
+      "event": "401873090",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 1:00 PM EST",
+       "start": "2026-11-29T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1031,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "New Orleans Saints @ Cincinnati Bengals",
+   "pick": "Cincinnati Bengals -10",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Cincinnati Bengals",
+      "line": -10.0,
+      "label": "Cincinnati Bengals -10",
+      "path": "football/nfl",
+      "event": "401873087",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 1:00 PM EST",
+       "start": "2026-11-29T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New Orleans Saints",
+         "short": "Saints",
+         "abbr": "NO",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1035,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "New Orleans Saints @ Cincinnati Bengals",
+   "pick": "Over 50",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 50.0,
+      "label": "O 50.0",
+      "path": "football/nfl",
+      "event": "401873087",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 1:00 PM EST",
+       "start": "2026-11-29T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New Orleans Saints",
+         "short": "Saints",
+         "abbr": "NO",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1055,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Baltimore Ravens @ Houston Texans",
+   "pick": "Over 47",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 47.0,
+      "label": "O 47.0",
+      "path": "football/nfl",
+      "event": "401873085",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 1:00 PM EST",
+       "start": "2026-11-29T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Baltimore Ravens",
+         "short": "Ravens",
+         "abbr": "BAL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Houston Texans",
+         "short": "Texans",
+         "abbr": "HOU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1056,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "New York Jets @ Miami Dolphins",
+   "pick": "Miami Dolphins +5",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Miami Dolphins",
+      "line": 5.0,
+      "label": "Miami Dolphins +5",
+      "path": "football/nfl",
+      "event": "401873089",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 1:00 PM EST",
+       "start": "2026-11-29T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New York Jets",
+         "short": "Jets",
+         "abbr": "NYJ",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Miami Dolphins",
+         "short": "Dolphins",
+         "abbr": "MIA",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1073,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Tennessee Titans @ Jacksonville Jaguars",
+   "pick": "Over 48.5",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 48.5,
+      "label": "O 48.5",
+      "path": "football/nfl",
+      "event": "401873090",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 1:00 PM EST",
+       "start": "2026-11-29T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1090,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Tennessee Titans @ Jacksonville Jaguars",
+   "pick": "Elic Ayomanor longest reception OVER 14.5",
+   "odds": -111,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Elic Ayomanor longest reception",
+      "ou": "O",
+      "line": 14.5,
+      "label": "Elic Ayomanor longest reception O 14.5",
+      "path": "football/nfl",
+      "event": "401873090",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 1:00 PM EST",
+       "start": "2026-11-29T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1107,
    "league": "NCAAB",
    "type": "Spread",
@@ -1254,11 +1195,11 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 12:00 PM EST",
+       "state": "in",
+       "detail": "19:15 - 1st",
        "start": "2026-11-29T17:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "19:15",
        "teams": [
         {
          "name": "Merrimack Warriors",
@@ -1267,12 +1208,75 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Colgate Raiders",
          "short": "Raiders",
          "abbr": "COLG",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1110,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Baltimore Ravens @ Houston Texans",
+   "pick": "Justice Hill (BAL) Over 34.5 rushing + receiving yards (player prop)",
+   "odds": -120,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-11-29T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Justice Hill",
+      "ou": "O",
+      "line": 34.5,
+      "stat": "rushing + receiving yards",
+      "label": "Justice Hill O 34.5 rushing + receiving yards",
+      "path": "football/nfl",
+      "event": "401873085",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 1:00 PM EST",
+       "start": "2026-11-29T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Baltimore Ravens",
+         "short": "Ravens",
+         "abbr": "BAL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Houston Texans",
+         "short": "Texans",
+         "abbr": "HOU",
          "score": 0,
          "ha": "home",
          "winner": null,
@@ -1283,7 +1287,7 @@
       "source": "espn"
      }
     ],
-    "sport": "NCAAB",
+    "sport": "NFL",
     "ticket": "single"
    }
   }
