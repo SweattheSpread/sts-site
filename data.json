@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 3:36 PM PT",
+ "updated": "Nov 29, 2026, 3:39 PM PT",
  "record": {
   "w": 318,
   "l": 318,
@@ -411,10 +411,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:01 - 4th",
+       "detail": "11:06 - 4th",
        "start": "2026-11-29T21:05Z",
        "period": 4,
-       "clock": "12:01",
+       "clock": "11:06",
        "teams": [
         {
          "name": "New England Patriots",
@@ -613,10 +613,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:00 - 3rd",
+       "detail": "0:54 - 3rd",
        "start": "2026-11-29T21:25Z",
        "period": 3,
-       "clock": "1:00",
+       "clock": "0:54",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -635,7 +635,7 @@
          "name": "San Francisco 49ers",
          "short": "49ers",
          "abbr": "SF",
-         "score": 3,
+         "score": 10,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -677,10 +677,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:01 - 4th",
+       "detail": "11:06 - 4th",
        "start": "2026-11-29T21:05Z",
        "period": 4,
-       "clock": "12:01",
+       "clock": "11:06",
        "teams": [
         {
          "name": "New England Patriots",
@@ -744,10 +744,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:00 - 3rd",
+       "detail": "0:54 - 3rd",
        "start": "2026-11-29T21:25Z",
        "period": 3,
-       "clock": "1:00",
+       "clock": "0:54",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -766,7 +766,7 @@
          "name": "San Francisco 49ers",
          "short": "49ers",
          "abbr": "SF",
-         "score": 3,
+         "score": 10,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -809,10 +809,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:13 - 4th",
+       "detail": "10:25 - 4th",
        "start": "2026-11-29T21:25Z",
        "period": 4,
-       "clock": "13:13",
+       "clock": "10:25",
        "teams": [
         {
          "name": "Washington Commanders",
@@ -945,10 +945,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:00 - 3rd",
+       "detail": "0:54 - 3rd",
        "start": "2026-11-29T21:25Z",
        "period": 3,
-       "clock": "1:00",
+       "clock": "0:54",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -967,7 +967,7 @@
          "name": "San Francisco 49ers",
          "short": "49ers",
          "abbr": "SF",
-         "score": 3,
+         "score": 10,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -993,10 +993,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:00 - 3rd",
+       "detail": "0:54 - 3rd",
        "start": "2026-11-29T21:25Z",
        "period": 3,
-       "clock": "1:00",
+       "clock": "0:54",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -1015,7 +1015,7 @@
          "name": "San Francisco 49ers",
          "short": "49ers",
          "abbr": "SF",
-         "score": 3,
+         "score": 10,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1207,16 +1207,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:00 - 1st",
+       "detail": "End of 1st",
        "start": "2026-11-29T23:00Z",
        "period": 1,
-       "clock": "1:00",
+       "clock": "0.0",
        "teams": [
         {
          "name": "Denver Nuggets",
          "short": "Nuggets",
          "abbr": "DEN",
-         "score": 24,
+         "score": 27,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1236,7 +1236,7 @@
         }
        ],
        "stat": {
-        "v": 4,
+        "v": 5,
         "name": "Nikola Jokic"
        }
       },
@@ -1274,10 +1274,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0.1 - 1st",
+       "detail": "11:39 - 2nd",
        "start": "2026-11-29T23:00Z",
-       "period": 1,
-       "clock": "0.1",
+       "period": 2,
+       "clock": "11:39",
        "teams": [
         {
          "name": "Orlando Magic",
@@ -1287,6 +1287,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1298,6 +1299,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
