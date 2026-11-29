@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 1:01 PM PT",
+ "updated": "Nov 29, 2026, 1:03 PM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -853,10 +853,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:31 - 3rd",
+       "detail": "4:59 - 3rd",
        "start": "2026-11-29T18:00Z",
        "period": 3,
-       "clock": "7:31",
+       "clock": "4:59",
        "teams": [
         {
          "name": "New York Giants",
@@ -1115,10 +1115,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:21 - 3rd",
+       "detail": "8:38 - 3rd",
        "start": "2026-11-29T18:00Z",
        "period": 3,
-       "clock": "9:21",
+       "clock": "8:38",
        "teams": [
         {
          "name": "Baltimore Ravens",
@@ -1180,10 +1180,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:50 - 3rd",
+       "detail": "14:09 - 3rd",
        "start": "2026-11-29T18:00Z",
        "period": 3,
-       "clock": "14:50",
+       "clock": "14:09",
        "teams": [
         {
          "name": "New York Jets",
@@ -1442,10 +1442,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:21 - 3rd",
+       "detail": "8:38 - 3rd",
        "start": "2026-11-29T18:00Z",
        "period": 3,
-       "clock": "9:21",
+       "clock": "8:38",
        "teams": [
         {
          "name": "Baltimore Ravens",
@@ -1636,10 +1636,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "20:00 - 2nd",
+       "detail": "18:06 - 2nd",
        "start": "2026-11-29T19:00Z",
        "period": 2,
-       "clock": "20:00",
+       "clock": "18:06",
        "teams": [
         {
          "name": "Howard Bison",
@@ -1657,7 +1657,7 @@
          "name": "Charleston Cougars",
          "short": "Cougars",
          "abbr": "COFC",
-         "score": 33,
+         "score": 35,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1700,10 +1700,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "19:02 - 2nd",
        "start": "2026-11-29T19:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "19:02",
        "teams": [
         {
          "name": "New Hampshire Wildcats",
@@ -1713,6 +1713,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1724,6 +1725,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1761,11 +1763,11 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 3:00 PM EST",
+       "state": "in",
+       "detail": "19:07 - 1st",
        "start": "2026-11-29T20:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "19:07",
        "teams": [
         {
          "name": "Tennessee State Tigers",
@@ -1774,16 +1776,20 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Oklahoma State Cowboys",
          "short": "Cowboys",
          "abbr": "OKST",
-         "score": 0,
+         "score": 3,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
