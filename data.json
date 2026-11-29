@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 11:04 AM PT",
+ "updated": "Nov 29, 2026, 11:06 AM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -794,11 +794,11 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 1:00 PM EST",
+       "state": "in",
+       "detail": "15:00 - 1st",
        "start": "2026-11-29T18:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "15:00",
        "teams": [
         {
          "name": "New York Giants",
@@ -807,7 +807,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Indianapolis Colts",
@@ -816,7 +818,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -852,10 +856,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:55 - 1st",
+       "detail": "12:55 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "14:55",
+       "clock": "12:55",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -913,10 +917,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:54 - 1st",
+       "detail": "14:29 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "14:54",
+       "clock": "14:29",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -975,10 +979,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:54 - 1st",
+       "detail": "14:29 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "14:54",
+       "clock": "14:29",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1037,10 +1041,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:00 - 1st",
+       "detail": "13:39 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "15:00",
+       "clock": "13:39",
        "teams": [
         {
          "name": "Baltimore Ravens",
@@ -1098,10 +1102,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:00 - 1st",
+       "detail": "13:16 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "15:00",
+       "clock": "13:16",
        "teams": [
         {
          "name": "New York Jets",
@@ -1160,10 +1164,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:55 - 1st",
+       "detail": "12:55 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "14:55",
+       "clock": "12:55",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1222,10 +1226,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:55 - 1st",
+       "detail": "12:55 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "14:55",
+       "clock": "12:55",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1283,10 +1287,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "19:42 - 2nd",
        "start": "2026-11-29T17:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "19:42",
        "teams": [
         {
          "name": "Merrimack Warriors",
@@ -1296,6 +1300,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1307,6 +1312,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1346,10 +1352,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:00 - 1st",
+       "detail": "13:39 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "15:00",
+       "clock": "13:39",
        "teams": [
         {
          "name": "Baltimore Ravens",
@@ -1410,10 +1416,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:55 - 1st",
+       "detail": "12:55 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "14:55",
+       "clock": "12:55",
        "teams": [
         {
          "name": "Tennessee Titans",
