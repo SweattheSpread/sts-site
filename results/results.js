@@ -98,9 +98,20 @@
     return { w, l, p, n: g.length, units, risked, roi: risked ? (100 * units / risked) : null, pending: rows.filter(x => x.pending).length, voided: rows.filter(x => x.result === 'V').length, shown: rows.length };
   }
 
+  function displayPick(p) {
+    let pick = p.pick || '';
+    if (p.odds == null) return pick;
+    const token = (p.odds > 0 ? '+' : '') + Math.trunc(p.odds);
+    const escTok = token.replace(/[+-]/g, '\\$&');
+    pick = pick.replace(new RegExp('(?:\\s+at)?\\s*\\(?' + escTok + '\\)?\\s*$', 'i'), '').trim();
+    pick = pick.replace(new RegExp('(?:[;,]\\s*|\\s+)\\(?' + escTok + '\\)?\\s+combined\\s*$', 'i'), '').trim();
+    pick = pick.replace(new RegExp('\\s*\\(?' + escTok + '\\)?(?=\\s*\\()', 'i'), '').trim();
+    return pick;
+  }
   function playText(p) {
-    if (p.matchup && p.pick) return `${p.matchup}: ${p.pick}`;
-    return p.pick || p.matchup || '—';
+    const pick = displayPick(p);
+    if (p.matchup && pick) return `${p.matchup}: ${pick}`;
+    return pick || p.matchup || '—';
   }
   function resultLabel(p) {
     if (p.pending) return 'Pending';

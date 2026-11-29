@@ -40,10 +40,14 @@ const esc = v => String(v ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '
 const odds = o => o == null ? '—' : (o > 0 ? '+' : '') + o, uu = u => u.toFixed(2) + 'u', sg = u => (u > 0 ? '+' : u < 0 ? '−' : '') + Math.abs(u).toFixed(2) + 'u';
 function displayPick(c) {
   let pick = c.pick || '';
-  if (c.odds != null && /[+-]\d+$/.test(String(Math.trunc(c.odds)))) {
-    const token = (c.odds > 0 ? '+' : '') + Math.trunc(c.odds);
-    if (pick.endsWith(token) || pick.endsWith(' ' + token)) pick = pick.slice(0, pick.length - token.length).trim();
-  }
+  if (c.odds == null) return pick;
+  const token = (c.odds > 0 ? '+' : '') + Math.trunc(c.odds);
+  const escTok = token.replace(/[+-]/g, '\\$&');
+  // Trailing juice, optional "at" and/or parentheses: "Patriots +5 (-109)", "Over 37.5 -118", "at -111"
+  pick = pick.replace(new RegExp('(?:\\s+at)?\\s*\\(?' + escTok + '\\)?\\s*$', 'i'), '').trim();
+  pick = pick.replace(new RegExp('(?:[;,]\\s*|\\s+)\\(?' + escTok + '\\)?\\s+combined\\s*$', 'i'), '').trim();
+  // Juice immediately before a book/note parenthetical: "Over 2.5 Rebounds +140 (BetMGM; ...)"
+  pick = pick.replace(new RegExp('\\s*\\(?' + escTok + '\\)?(?=\\s*\\()', 'i'), '').trim();
   return pick;
 }
 
@@ -102,7 +106,7 @@ async function loadData() {
     const fmt = s => new Date(s + 'T12:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
     $('r-fine').textContent = `Official graded bets, ${fmt(r.first)} through ${fmt(r.last)}. ${d.pending} plays are pending and not in these totals. Past bets are a report, not a forecast. Updated ${d.updated}.`;
     calendar(d.daily || {});
-    $('latest').innerHTML = d.latest.map(g => `<li><span class="lg">${esc(g.league)}</span><span class="g">${esc(g.matchup ? g.matchup + ': ' : '')}${esc(g.pick)}</span><span class="u ${g.pl > 0 ? 'win' : g.pl < 0 ? 'loss' : ''} scramble">${sg(g.pl)}</span></li>`).join('');
+    $('latest').innerHTML = d.latest.map(g => `<li><span class="lg">${esc(g.league)}</span><span class="g">${esc(g.matchup ? g.matchup + ': ' : '')}${esc(displayPick(g))}</span><span class="u ${g.pl > 0 ? 'win' : g.pl < 0 ? 'loss' : ''} scramble">${sg(g.pl)}</span></li>`).join('');
     const allPending = [...(d.picks || []), ...(d.awaiting || [])];
     const up = [], live = [], aw = [];
     allPending.forEach(c => (initialBucket(c) === 'up' ? up : initialBucket(c) === 'live' ? live : aw).push(c));
