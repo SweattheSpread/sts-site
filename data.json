@@ -1,5 +1,5 @@
 {
- "updated": "Nov 28, 2026, 5:09 PM PT",
+ "updated": "Nov 28, 2026, 5:13 PM PT",
  "record": {
   "w": 301,
   "l": 305,
@@ -127,65 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1102,
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Oklahoma City Thunder @ Milwaukee Bucks",
-   "pick": "Myles Turner Over 6.5 rebounds (player prop)",
-   "odds": 110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-28T17:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Myles Turner",
-      "ou": "O",
-      "line": 6.5,
-      "stat": "rebounds",
-      "label": "Myles Turner O 6.5 rebounds",
-      "path": "basketball/nba",
-      "event": "401910049",
-      "date": "20261128",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/28 - 8:00 PM EST",
-       "start": "2026-11-29T01:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Oklahoma City Thunder",
-         "short": "Thunder",
-         "abbr": "OKC",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Milwaukee Bucks",
-         "short": "Bucks",
-         "abbr": "MIL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1097,
    "league": "NBA",
@@ -1460,11 +1401,11 @@
       "date": "20261128",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "11/28 - 7:00 PM EST",
+       "state": "in",
+       "detail": "13:43 - 1st",
        "start": "2026-11-29T00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "13:43",
        "teams": [
         {
          "name": "Purdue Boilermakers",
@@ -1473,7 +1414,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Indiana Hoosiers",
@@ -1482,7 +1425,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -1518,11 +1463,11 @@
       "date": "20261128",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "11/28 - 7:00 PM EST",
+       "state": "in",
+       "detail": "13:43 - 1st",
        "start": "2026-11-29T00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "13:43",
        "teams": [
         {
          "name": "Purdue Boilermakers",
@@ -1531,7 +1476,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Indiana Hoosiers",
@@ -1540,7 +1487,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -1679,11 +1628,11 @@
       "date": "20261128",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-11-29T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Senators",
@@ -1716,11 +1665,11 @@
       "date": "20261128",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-11-29T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Senators",
@@ -1772,11 +1721,11 @@
       "date": "20261128",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-11-29T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Senators",
@@ -1809,11 +1758,11 @@
       "date": "20261128",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-11-29T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Senators",
@@ -1865,11 +1814,11 @@
       "date": "20261128",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-11-29T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Senators",
@@ -1902,11 +1851,11 @@
       "date": "20261128",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-11-29T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Senators",
@@ -1962,16 +1911,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "18:17 - 2nd",
+       "detail": "17:01 - 2nd",
        "start": "2026-11-28T23:00Z",
        "period": 2,
-       "clock": "18:17",
+       "clock": "17:01",
        "teams": [
         {
          "name": "South Alabama Jaguars",
          "short": "Jaguars",
          "abbr": "USA",
-         "score": 42,
+         "score": 45,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1997,6 +1946,65 @@
      }
     ],
     "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1102,
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "Oklahoma City Thunder @ Milwaukee Bucks",
+   "pick": "Myles Turner Over 6.5 rebounds (player prop)",
+   "odds": 110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-28T17:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Myles Turner",
+      "ou": "O",
+      "line": 6.5,
+      "stat": "rebounds",
+      "label": "Myles Turner O 6.5 rebounds",
+      "path": "basketball/nba",
+      "event": "401910049",
+      "date": "20261128",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/28 - 8:00 PM EST",
+       "start": "2026-11-29T01:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Oklahoma City Thunder",
+         "short": "Thunder",
+         "abbr": "OKC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Milwaukee Bucks",
+         "short": "Bucks",
+         "abbr": "MIL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
     "ticket": "single"
    }
   },
