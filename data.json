@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 3:00 PM PT",
+ "updated": "Nov 29, 2026, 3:11 PM PT",
  "record": {
   "w": 318,
   "l": 316,
@@ -127,124 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1123,
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Denver Nuggets @ Toronto Raptors",
-   "pick": "Nikola Jokic Under 11.5 rebounds",
-   "odds": 105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T15:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Nikola Jokic",
-      "ou": "U",
-      "line": 11.5,
-      "stat": "rebounds",
-      "label": "Nikola Jokic U 11.5 rebounds",
-      "path": "basketball/nba",
-      "event": "401910057",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 6:00 PM EST",
-       "start": "2026-11-29T23:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Denver Nuggets",
-         "short": "Nuggets",
-         "abbr": "DEN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Toronto Raptors",
-         "short": "Raptors",
-         "abbr": "TOR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1124,
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Orlando Magic @ Detroit Pistons",
-   "pick": "Daniss Jenkins Under 6.5 assists",
-   "odds": -125,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T15:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Daniss Jenkins",
-      "ou": "U",
-      "line": 6.5,
-      "stat": "assists",
-      "label": "Daniss Jenkins U 6.5 assists",
-      "path": "basketball/nba",
-      "event": "401910055",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 6:00 PM EST",
-       "start": "2026-11-29T23:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Orlando Magic",
-         "short": "Magic",
-         "abbr": "ORL",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Detroit Pistons",
-         "short": "Pistons",
-         "abbr": "DET",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1119,
    "league": "NCAAB",
@@ -529,10 +411,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:22 - 3rd",
+       "detail": "5:30 - 3rd",
        "start": "2026-11-29T21:05Z",
        "period": 3,
-       "clock": "11:22",
+       "clock": "5:30",
        "teams": [
         {
          "name": "New England Patriots",
@@ -551,7 +433,7 @@
          "name": "Los Angeles Chargers",
          "short": "Chargers",
          "abbr": "LAC",
-         "score": 7,
+         "score": 10,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -729,10 +611,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "12:20 - 3rd",
        "start": "2026-11-29T21:25Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "12:20",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -742,6 +624,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -754,6 +637,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -791,10 +675,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:22 - 3rd",
+       "detail": "5:30 - 3rd",
        "start": "2026-11-29T21:05Z",
        "period": 3,
-       "clock": "11:22",
+       "clock": "5:30",
        "teams": [
         {
          "name": "New England Patriots",
@@ -813,7 +697,7 @@
          "name": "Los Angeles Chargers",
          "short": "Chargers",
          "abbr": "LAC",
-         "score": 7,
+         "score": 10,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -856,10 +740,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "12:20 - 3rd",
        "start": "2026-11-29T21:25Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "12:20",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -869,6 +753,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -881,6 +766,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -919,10 +805,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:20 - 3rd",
+       "detail": "7:00 - 3rd",
        "start": "2026-11-29T21:25Z",
        "period": 3,
-       "clock": "13:20",
+       "clock": "7:00",
        "teams": [
         {
          "name": "Washington Commanders",
@@ -1053,10 +939,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "12:20 - 3rd",
        "start": "2026-11-29T21:25Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "12:20",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -1066,6 +952,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1078,6 +965,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1099,10 +987,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "12:20 - 3rd",
        "start": "2026-11-29T21:25Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "12:20",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -1112,6 +1000,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1124,6 +1013,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1164,19 +1054,19 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "37.2 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-29T20:30Z",
-       "period": 4,
-       "clock": "37.2",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 121,
+         "score": 124,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1188,9 +1078,9 @@
          "name": "Cleveland Cavaliers",
          "short": "Cavaliers",
          "abbr": "CLE",
-         "score": 118,
+         "score": 119,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1300,19 +1190,19 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:42 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-29T21:00Z",
-       "period": 2,
-       "clock": "1:42",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "North Dakota State Bison",
          "short": "Bison",
          "abbr": "NDSU",
-         "score": 69,
+         "score": 73,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -1324,7 +1214,7 @@
          "abbr": "BOIS",
          "score": 97,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1366,16 +1256,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:17 - 4th",
+       "detail": "6:48 - 4th",
        "start": "2026-11-29T21:00Z",
        "period": 4,
-       "clock": "11:17",
+       "clock": "6:48",
        "teams": [
         {
          "name": "Boston Celtics",
          "short": "Celtics",
          "abbr": "BOS",
-         "score": 88,
+         "score": 92,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1389,7 +1279,7 @@
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 96,
+         "score": 111,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1401,8 +1291,134 @@
         }
        ],
        "stat": {
-        "v": 4,
+        "v": 7,
         "name": "Julian Champagnie"
+       }
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1123,
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "Denver Nuggets @ Toronto Raptors",
+   "pick": "Nikola Jokic Under 11.5 rebounds",
+   "odds": 105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T15:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Nikola Jokic",
+      "ou": "U",
+      "line": 11.5,
+      "stat": "rebounds",
+      "label": "Nikola Jokic U 11.5 rebounds",
+      "path": "basketball/nba",
+      "event": "401910057",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 6:00 PM EST",
+       "start": "2026-11-29T23:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Denver Nuggets",
+         "short": "Nuggets",
+         "abbr": "DEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Toronto Raptors",
+         "short": "Raptors",
+         "abbr": "TOR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1124,
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "Orlando Magic @ Detroit Pistons",
+   "pick": "Daniss Jenkins Under 6.5 assists",
+   "odds": -125,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T15:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Daniss Jenkins",
+      "ou": "U",
+      "line": 6.5,
+      "stat": "assists",
+      "label": "Daniss Jenkins U 6.5 assists",
+      "path": "basketball/nba",
+      "event": "401910055",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "11:38 - 1st",
+       "start": "2026-11-29T23:00Z",
+       "period": 1,
+       "clock": "11:38",
+       "teams": [
+        {
+         "name": "Orlando Magic",
+         "short": "Magic",
+         "abbr": "ORL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Detroit Pistons",
+         "short": "Pistons",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": {
+        "v": 0,
+        "name": "Daniss Jenkins"
        }
       },
       "source": "espn"
