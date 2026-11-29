@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 12:00 PM PT",
+ "updated": "Nov 29, 2026, 12:03 PM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -1095,10 +1095,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:58 - 2nd",
+       "detail": "2:56 - 2nd",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "2:58",
+       "clock": "2:56",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1159,10 +1159,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:58 - 2nd",
+       "detail": "2:56 - 2nd",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "2:58",
+       "clock": "2:56",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1223,10 +1223,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:49 - 2nd",
+       "detail": "10:33 - 2nd",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "10:49",
+       "clock": "10:33",
        "teams": [
         {
          "name": "Baltimore Ravens",
@@ -1542,10 +1542,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:49 - 2nd",
+       "detail": "10:33 - 2nd",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "10:49",
+       "clock": "10:33",
        "teams": [
         {
          "name": "Baltimore Ravens",
@@ -1672,11 +1672,11 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 2:00 PM EST",
+       "state": "in",
+       "detail": "19:57 - 1st",
        "start": "2026-11-29T19:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "19:57",
        "teams": [
         {
          "name": "Howard Bison",
@@ -1685,7 +1685,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Charleston Cougars",
@@ -1694,7 +1696,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -1730,11 +1734,11 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 2:00 PM EST",
+       "state": "in",
+       "detail": "19:57 - 1st",
        "start": "2026-11-29T19:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "19:57",
        "teams": [
         {
          "name": "New Hampshire Wildcats",
