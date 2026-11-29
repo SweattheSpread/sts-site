@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 9:04 AM PT",
+ "updated": "Nov 29, 2026, 9:13 AM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-11-28"
  },
- "pending": 18,
+ "pending": 20,
  "latest": [
   {
    "n": 1104,
@@ -588,6 +588,65 @@
    }
   },
   {
+   "n": 1110,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Baltimore Ravens @ Houston Texans",
+   "pick": "Justice Hill (BAL) Over 34.5 rushing + receiving yards (player prop)",
+   "odds": -120,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-11-29T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Justice Hill",
+      "ou": "O",
+      "line": 34.5,
+      "stat": "rushing + receiving yards",
+      "label": "Justice Hill O 34.5 rushing + receiving yards",
+      "path": "football/nfl",
+      "event": "401873085",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 1:00 PM EST",
+       "start": "2026-11-29T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Baltimore Ravens",
+         "short": "Ravens",
+         "abbr": "BAL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Houston Texans",
+         "short": "Texans",
+         "abbr": "HOU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 905,
    "league": "NFL",
    "type": "Spread",
@@ -870,6 +929,104 @@
     ],
     "sport": "NFL",
     "ticket": "single"
+   }
+  },
+  {
+   "n": 1111,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "Seattle Seahawks @ San Francisco 49ers",
+   "pick": "2-leg same-game parlay Christian McCaffrey (SF) Over 30.5 receiving yards + Christian McCaffrey anytime TD",
+   "odds": 219,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-11-29T13:25:00",
+   "timed": true,
+   "ticket": "sgp",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "2-leg same-game parlay Christian McCaffrey",
+      "ou": "O",
+      "line": 30.5,
+      "label": "2-leg same-game parlay Christian McCaffrey O 30.5",
+      "path": "football/nfl",
+      "event": "401873091",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 4:25 PM EST",
+       "start": "2026-11-29T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Seattle Seahawks",
+         "short": "Seahawks",
+         "abbr": "SEA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "prop",
+      "player": "Christian McCaffrey",
+      "ou": "O",
+      "line": 0.5,
+      "stat": "anytime td",
+      "label": "Christian McCaffrey O 0.5 anytime td",
+      "path": "football/nfl",
+      "event": "401873091",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 4:25 PM EST",
+       "start": "2026-11-29T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Seattle Seahawks",
+         "short": "Seahawks",
+         "abbr": "SEA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "sgp"
    }
   },
   {
