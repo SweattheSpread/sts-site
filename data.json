@@ -1,5 +1,5 @@
 {
- "updated": "Nov 28, 2026, 6:39 PM PT",
+ "updated": "Nov 28, 2026, 6:55 PM PT",
  "record": {
   "w": 305,
   "l": 307,
@@ -1102,10 +1102,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 16:35",
+       "detail": "P2 00:39",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "16:35",
+       "clock": "00:39",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -1165,10 +1165,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:53 - 2nd",
+       "detail": "0:43 - 2nd",
        "start": "2026-11-29T00:30Z",
        "period": 2,
-       "clock": "3:53",
+       "clock": "0:43",
        "teams": [
         {
          "name": "Pittsburgh Panthers",
@@ -1229,10 +1229,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:22 - 2nd",
+       "detail": "Halftime",
        "start": "2026-11-29T00:00Z",
        "period": 2,
-       "clock": "0:22",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Purdue Boilermakers",
@@ -1293,10 +1293,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:22 - 2nd",
+       "detail": "Halftime",
        "start": "2026-11-29T00:00Z",
        "period": 2,
-       "clock": "0:22",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Purdue Boilermakers",
@@ -1357,31 +1357,39 @@
       "date": "20261128",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "11/28 - 8:30 PM EST",
+       "state": "in",
+       "detail": "0.0 - 1st",
        "start": "2026-11-29T01:30Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "0.0",
        "teams": [
         {
          "name": "Philadelphia 76ers",
          "short": "76ers",
          "abbr": "PHI",
-         "score": 0,
+         "score": 16,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Houston Rockets",
          "short": "Rockets",
          "abbr": "HOU",
-         "score": 0,
+         "score": 13,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
-       ]
+       ],
+       "stat": {
+        "v": 2,
+        "name": "Jabari Walker"
+       }
       },
       "source": "espn"
      }
@@ -1413,10 +1421,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 02:07",
+       "detail": "P2 05:33",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "02:07",
+       "clock": "05:33",
        "teams": [
         {
          "name": "Senators",
@@ -1450,10 +1458,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 02:07",
+       "detail": "P2 05:33",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "02:07",
+       "clock": "05:33",
        "teams": [
         {
          "name": "Senators",
@@ -1506,10 +1514,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 02:07",
+       "detail": "P2 05:33",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "02:07",
+       "clock": "05:33",
        "teams": [
         {
          "name": "Senators",
@@ -1543,10 +1551,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 02:07",
+       "detail": "P2 05:33",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "02:07",
+       "clock": "05:33",
        "teams": [
         {
          "name": "Senators",
@@ -1599,10 +1607,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 02:07",
+       "detail": "P2 05:33",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "02:07",
+       "clock": "05:33",
        "teams": [
         {
          "name": "Senators",
@@ -1636,10 +1644,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 02:07",
+       "detail": "P2 05:33",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "02:07",
+       "clock": "05:33",
        "teams": [
         {
          "name": "Senators",
@@ -1696,16 +1704,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:27 - 2nd",
+       "detail": "3:05 - 2nd",
        "start": "2026-11-29T01:00Z",
        "period": 2,
-       "clock": "9:27",
+       "clock": "3:05",
        "teams": [
         {
          "name": "Oklahoma City Thunder",
          "short": "Thunder",
          "abbr": "OKC",
-         "score": 33,
+         "score": 54,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1717,7 +1725,7 @@
          "name": "Milwaukee Bucks",
          "short": "Bucks",
          "abbr": "MIL",
-         "score": 35,
+         "score": 45,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1727,7 +1735,7 @@
         }
        ],
        "stat": {
-        "v": 2,
+        "v": 3,
         "name": "Myles Turner"
        }
       },
