@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 2:56 PM PT",
+ "updated": "Nov 29, 2026, 2:58 PM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -609,10 +609,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:07 - 1st",
+       "detail": "0:18 - 1st",
        "start": "2026-11-29T21:25Z",
        "period": 1,
-       "clock": "2:07",
+       "clock": "0:18",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -799,10 +799,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:07 - 1st",
+       "detail": "0:18 - 1st",
        "start": "2026-11-29T21:25Z",
        "period": 1,
-       "clock": "2:07",
+       "clock": "0:18",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -928,10 +928,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:00 - 2nd",
+       "detail": "14:26 - 2nd",
        "start": "2026-11-29T21:25Z",
        "period": 2,
-       "clock": "15:00",
+       "clock": "14:26",
        "teams": [
         {
          "name": "Washington Commanders",
@@ -1385,10 +1385,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:07 - 1st",
+       "detail": "0:18 - 1st",
        "start": "2026-11-29T21:25Z",
        "period": 1,
-       "clock": "2:07",
+       "clock": "0:18",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -1429,10 +1429,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:07 - 1st",
+       "detail": "0:18 - 1st",
        "start": "2026-11-29T21:25Z",
        "period": 1,
-       "clock": "2:07",
+       "clock": "0:18",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -1493,19 +1493,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "10:26 - 3rd",
        "start": "2026-11-29T20:30Z",
-       "period": 2,
-       "clock": "0.0",
+       "period": 3,
+       "clock": "10:26",
        "teams": [
         {
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 56,
+         "score": 63,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1514,10 +1515,11 @@
          "name": "Cleveland Cavaliers",
          "short": "Cavaliers",
          "abbr": "CLE",
-         "score": 58,
+         "score": 63,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1746,10 +1748,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:12 - 2nd",
+       "detail": "1:51 - 2nd",
        "start": "2026-11-29T20:00Z",
        "period": 2,
-       "clock": "2:12",
+       "clock": "1:51",
        "teams": [
         {
          "name": "Tennessee State Tigers",
@@ -1767,7 +1769,7 @@
          "name": "Oklahoma State Cowboys",
          "short": "Cowboys",
          "abbr": "OKST",
-         "score": 74,
+         "score": 76,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1872,10 +1874,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:23 - 1st",
+       "detail": "0:58 - 1st",
        "start": "2026-11-29T21:00Z",
        "period": 1,
-       "clock": "1:23",
+       "clock": "0:58",
        "teams": [
         {
          "name": "North Dakota State Bison",
@@ -1892,7 +1894,7 @@
          "name": "Boise State Broncos",
          "short": "Broncos",
          "abbr": "BOIS",
-         "score": 43,
+         "score": 45,
          "ha": "home",
          "winner": null,
          "linescores": [
