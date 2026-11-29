@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 1:22 AM PT",
+ "updated": "Nov 29, 2026, 2:16 AM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-11-28"
  },
- "pending": 16,
+ "pending": 18,
  "latest": [
   {
    "n": 1104,
@@ -127,6 +127,63 @@
   }
  ],
  "picks": [
+  {
+   "n": 1107,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Colgate Raiders @ Merrimack Warriors",
+   "pick": "Colgate Raiders +1.5",
+   "odds": -120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T09:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Colgate Raiders",
+      "line": 1.5,
+      "label": "Colgate Raiders +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920776",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 12:00 PM EST",
+       "start": "2026-11-29T17:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Merrimack Warriors",
+         "short": "Warriors",
+         "abbr": "MRMK",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Colgate Raiders",
+         "short": "Raiders",
+         "abbr": "COLG",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
   {
    "n": 983,
    "league": "NFL",
@@ -869,6 +926,63 @@
      }
     ],
     "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1108,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Drake Bulldogs @ North Texas Mean Green",
+   "pick": "North Texas Mean Green +1.5",
+   "odds": -125,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T15:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "North Texas Mean Green",
+      "line": 1.5,
+      "label": "North Texas Mean Green +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401925830",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 6:30 PM EST",
+       "start": "2026-11-29T23:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Drake Bulldogs",
+         "short": "Bulldogs",
+         "abbr": "DRKE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "North Texas Mean Green",
+         "short": "Mean Green",
+         "abbr": "UNT",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
     "ticket": "single"
    }
   },
