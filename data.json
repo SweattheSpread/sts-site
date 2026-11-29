@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 10:13 AM PT",
+ "updated": "Nov 29, 2026, 10:16 AM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-11-28"
  },
- "pending": 20,
+ "pending": 21,
  "latest": [
   {
    "n": 1104,
@@ -127,6 +127,65 @@
   }
  ],
  "picks": [
+  {
+   "n": 1112,
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "Miami Heat @ Cleveland Cavaliers",
+   "pick": "Andrew Wiggins (MIA) Under 1.5 threes (player prop)",
+   "odds": -164,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T12:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Andrew Wiggins",
+      "ou": "U",
+      "line": 1.5,
+      "stat": "threes",
+      "label": "Andrew Wiggins U 1.5 threes",
+      "path": "basketball/nba",
+      "event": "401910054",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 3:30 PM EST",
+       "start": "2026-11-29T20:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Miami Heat",
+         "short": "Heat",
+         "abbr": "MIA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Cleveland Cavaliers",
+         "short": "Cavaliers",
+         "abbr": "CLE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
   {
    "n": 905,
    "league": "NFL",
@@ -1196,10 +1255,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:14 - 1st",
+       "detail": "14:15 - 1st",
        "start": "2026-11-29T17:00Z",
        "period": 1,
-       "clock": "15:14",
+       "clock": "14:15",
        "teams": [
         {
          "name": "Merrimack Warriors",
