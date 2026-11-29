@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 3:05 PM PT",
+ "updated": "Nov 29, 2026, 3:07 PM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -411,10 +411,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:16 - 2nd",
+       "detail": "9:37 - 2nd",
        "start": "2026-11-29T21:05Z",
        "period": 2,
-       "clock": "10:16",
+       "clock": "9:37",
        "teams": [
         {
          "name": "New England Patriots",
@@ -738,10 +738,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:16 - 2nd",
+       "detail": "9:37 - 2nd",
        "start": "2026-11-29T21:05Z",
        "period": 2,
-       "clock": "10:16",
+       "clock": "9:37",
        "teams": [
         {
          "name": "New England Patriots",
@@ -932,10 +932,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:25 - 2nd",
+       "detail": "10:16 - 2nd",
        "start": "2026-11-29T21:25Z",
        "period": 2,
-       "clock": "10:25",
+       "clock": "10:16",
        "teams": [
         {
          "name": "Washington Commanders",
@@ -1501,16 +1501,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:35 - 3rd",
+       "detail": "5:27 - 3rd",
        "start": "2026-11-29T20:30Z",
        "period": 3,
-       "clock": "7:35",
+       "clock": "5:27",
        "teams": [
         {
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 75,
+         "score": 77,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1523,7 +1523,7 @@
          "name": "Cleveland Cavaliers",
          "short": "Cavaliers",
          "abbr": "CLE",
-         "score": 67,
+         "score": 69,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1755,19 +1755,19 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:27 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-29T20:00Z",
-       "period": 2,
-       "clock": "0:27",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Tennessee State Tigers",
          "short": "Tigers",
          "abbr": "TNST",
-         "score": 70,
+         "score": 71,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -1779,7 +1779,7 @@
          "abbr": "OKST",
          "score": 85,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -2008,16 +2008,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:53 - 2nd",
+       "detail": "2:11 - 2nd",
        "start": "2026-11-29T21:00Z",
        "period": 2,
-       "clock": "2:53",
+       "clock": "2:11",
        "teams": [
         {
          "name": "Boston Celtics",
          "short": "Celtics",
          "abbr": "BOS",
-         "score": 47,
+         "score": 50,
          "ha": "away",
          "winner": null,
          "linescores": [
