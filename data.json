@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 3:39 PM PT",
+ "updated": "Nov 29, 2026, 3:41 PM PT",
  "record": {
   "w": 318,
   "l": 318,
@@ -411,10 +411,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:06 - 4th",
+       "detail": "10:19 - 4th",
        "start": "2026-11-29T21:05Z",
        "period": 4,
-       "clock": "11:06",
+       "clock": "10:19",
        "teams": [
         {
          "name": "New England Patriots",
@@ -613,10 +613,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:54 - 3rd",
+       "detail": "0:41 - 3rd",
        "start": "2026-11-29T21:25Z",
        "period": 3,
-       "clock": "0:54",
+       "clock": "0:41",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -677,10 +677,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:06 - 4th",
+       "detail": "10:19 - 4th",
        "start": "2026-11-29T21:05Z",
        "period": 4,
-       "clock": "11:06",
+       "clock": "10:19",
        "teams": [
         {
          "name": "New England Patriots",
@@ -744,10 +744,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:54 - 3rd",
+       "detail": "0:41 - 3rd",
        "start": "2026-11-29T21:25Z",
        "period": 3,
-       "clock": "0:54",
+       "clock": "0:41",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -809,10 +809,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:25 - 4th",
+       "detail": "8:15 - 4th",
        "start": "2026-11-29T21:25Z",
        "period": 4,
-       "clock": "10:25",
+       "clock": "8:15",
        "teams": [
         {
          "name": "Washington Commanders",
@@ -945,10 +945,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:54 - 3rd",
+       "detail": "0:41 - 3rd",
        "start": "2026-11-29T21:25Z",
        "period": 3,
-       "clock": "0:54",
+       "clock": "0:41",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -993,10 +993,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:54 - 3rd",
+       "detail": "0:41 - 3rd",
        "start": "2026-11-29T21:25Z",
        "period": 3,
-       "clock": "0:54",
+       "clock": "0:41",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -1207,9 +1207,9 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "0.0 - 2nd",
        "start": "2026-11-29T23:00Z",
-       "period": 1,
+       "period": 2,
        "clock": "0.0",
        "teams": [
         {
@@ -1220,6 +1220,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1231,12 +1232,13 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
        ],
        "stat": {
-        "v": 5,
+        "v": 4,
         "name": "Nikola Jokic"
        }
       },
@@ -1274,16 +1276,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:39 - 2nd",
+       "detail": "10:12 - 2nd",
        "start": "2026-11-29T23:00Z",
        "period": 2,
-       "clock": "11:39",
+       "clock": "10:12",
        "teams": [
         {
          "name": "Orlando Magic",
          "short": "Magic",
          "abbr": "ORL",
-         "score": 29,
+         "score": 31,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1295,7 +1297,7 @@
          "name": "Detroit Pistons",
          "short": "Pistons",
          "abbr": "DET",
-         "score": 18,
+         "score": 22,
          "ha": "home",
          "winner": null,
          "linescores": [
