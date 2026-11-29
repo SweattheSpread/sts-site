@@ -1,5 +1,5 @@
 {
- "updated": "Nov 28, 2026, 5:30 PM PT",
+ "updated": "Nov 28, 2026, 5:55 PM PT",
  "record": {
   "w": 301,
   "l": 305,
@@ -127,65 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1097,
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Philadelphia 76ers @ Houston Rockets",
-   "pick": "Jabari Walker Under 6.5 rebounds (player prop)",
-   "odds": 100,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-28T17:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Jabari Walker",
-      "ou": "U",
-      "line": 6.5,
-      "stat": "rebounds",
-      "label": "Jabari Walker U 6.5 rebounds",
-      "path": "basketball/nba",
-      "event": "401910050",
-      "date": "20261128",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/28 - 8:30 PM EST",
-       "start": "2026-11-29T01:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Philadelphia 76ers",
-         "short": "76ers",
-         "abbr": "PHI",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Houston Rockets",
-         "short": "Rockets",
-         "abbr": "HOU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1091,
    "league": "NHL",
@@ -1285,10 +1226,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 08:37",
+       "detail": "P1 12:05",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "08:37",
+       "clock": "12:05",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -1303,7 +1244,7 @@
          "name": "Penguins",
          "short": "PIT",
          "abbr": "PIT",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1347,11 +1288,11 @@
       "date": "20261128",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "11/28 - 7:30 PM EST",
+       "state": "in",
+       "detail": "5:34 - 1st",
        "start": "2026-11-29T00:30Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "5:34",
        "teams": [
         {
          "name": "Pittsburgh Panthers",
@@ -1360,16 +1301,20 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "California Golden Bears",
          "short": "Golden Bears",
          "abbr": "CAL",
-         "score": 0,
+         "score": 6,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -1406,10 +1351,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:11 - 1st",
+       "detail": "13:56 - 2nd",
        "start": "2026-11-29T00:00Z",
-       "period": 1,
-       "clock": "7:11",
+       "period": 2,
+       "clock": "13:56",
        "teams": [
         {
          "name": "Purdue Boilermakers",
@@ -1419,6 +1364,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1430,6 +1376,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1468,10 +1415,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:11 - 1st",
+       "detail": "13:56 - 2nd",
        "start": "2026-11-29T00:00Z",
-       "period": 1,
-       "clock": "7:11",
+       "period": 2,
+       "clock": "13:56",
        "teams": [
         {
          "name": "Purdue Boilermakers",
@@ -1481,6 +1428,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1492,6 +1440,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1611,6 +1560,65 @@
    }
   },
   {
+   "n": 1097,
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "Philadelphia 76ers @ Houston Rockets",
+   "pick": "Jabari Walker Under 6.5 rebounds (player prop)",
+   "odds": 100,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-28T17:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Jabari Walker",
+      "ou": "U",
+      "line": 6.5,
+      "stat": "rebounds",
+      "label": "Jabari Walker U 6.5 rebounds",
+      "path": "basketball/nba",
+      "event": "401910050",
+      "date": "20261128",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/28 - 8:30 PM EST",
+       "start": "2026-11-29T01:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Philadelphia 76ers",
+         "short": "76ers",
+         "abbr": "PHI",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Houston Rockets",
+         "short": "Rockets",
+         "abbr": "HOU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1098,
    "league": "NHL",
    "type": "Parlay",
@@ -1633,10 +1641,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 12:07",
+       "detail": "P1 14:39",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "12:07",
+       "clock": "14:39",
        "teams": [
         {
          "name": "Senators",
@@ -1651,7 +1659,7 @@
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 1,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1670,10 +1678,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 12:07",
+       "detail": "P1 14:39",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "12:07",
+       "clock": "14:39",
        "teams": [
         {
          "name": "Senators",
@@ -1688,7 +1696,7 @@
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 1,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1726,10 +1734,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 12:07",
+       "detail": "P1 14:39",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "12:07",
+       "clock": "14:39",
        "teams": [
         {
          "name": "Senators",
@@ -1744,7 +1752,7 @@
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 1,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1763,10 +1771,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 12:07",
+       "detail": "P1 14:39",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "12:07",
+       "clock": "14:39",
        "teams": [
         {
          "name": "Senators",
@@ -1781,7 +1789,7 @@
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 1,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1819,10 +1827,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 12:07",
+       "detail": "P1 14:39",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "12:07",
+       "clock": "14:39",
        "teams": [
         {
          "name": "Senators",
@@ -1837,7 +1845,7 @@
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 1,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1856,10 +1864,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 12:07",
+       "detail": "P1 14:39",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "12:07",
+       "clock": "14:39",
        "teams": [
         {
          "name": "Senators",
@@ -1874,7 +1882,7 @@
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 1,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1915,16 +1923,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:56 - 2nd",
+       "detail": "1:30 - 2nd",
        "start": "2026-11-28T23:00Z",
        "period": 2,
-       "clock": "11:56",
+       "clock": "1:30",
        "teams": [
         {
          "name": "South Alabama Jaguars",
          "short": "Jaguars",
          "abbr": "USA",
-         "score": 51,
+         "score": 74,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1936,7 +1944,7 @@
          "name": "South Dakota State Jackrabbits",
          "short": "Jackrabbits",
          "abbr": "SDST",
-         "score": 43,
+         "score": 67,
          "ha": "home",
          "winner": null,
          "linescores": [
