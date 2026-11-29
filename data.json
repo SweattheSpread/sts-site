@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 2:51 PM PT",
+ "updated": "Nov 29, 2026, 2:53 PM PT",
  "record": {
   "w": 318,
   "l": 316,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-11-29"
  },
- "pending": 18,
+ "pending": 20,
  "latest": [
   {
    "n": 1121,
@@ -127,6 +127,124 @@
   }
  ],
  "picks": [
+  {
+   "n": 1123,
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "Denver Nuggets @ Toronto Raptors",
+   "pick": "Nikola Jokic Under 11.5 rebounds",
+   "odds": 105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T15:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Nikola Jokic",
+      "ou": "U",
+      "line": 11.5,
+      "stat": "rebounds",
+      "label": "Nikola Jokic U 11.5 rebounds",
+      "path": "basketball/nba",
+      "event": "401910057",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 6:00 PM EST",
+       "start": "2026-11-29T23:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Denver Nuggets",
+         "short": "Nuggets",
+         "abbr": "DEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Toronto Raptors",
+         "short": "Raptors",
+         "abbr": "TOR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1124,
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "Orlando Magic @ Detroit Pistons",
+   "pick": "Daniss Jenkins Under 6.5 assists",
+   "odds": -125,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T15:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Daniss Jenkins",
+      "ou": "U",
+      "line": 6.5,
+      "stat": "assists",
+      "label": "Daniss Jenkins U 6.5 assists",
+      "path": "basketball/nba",
+      "event": "401910055",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 6:00 PM EST",
+       "start": "2026-11-29T23:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Orlando Magic",
+         "short": "Magic",
+         "abbr": "ORL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Detroit Pistons",
+         "short": "Pistons",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1119,
    "league": "NCAAB",
@@ -411,10 +529,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:54 - 3rd",
+       "detail": "13:03 - 3rd",
        "start": "2026-11-29T21:05Z",
        "period": 3,
-       "clock": "14:54",
+       "clock": "13:03",
        "teams": [
         {
          "name": "New England Patriots",
@@ -673,10 +791,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:54 - 3rd",
+       "detail": "13:03 - 3rd",
        "start": "2026-11-29T21:05Z",
        "period": 3,
-       "clock": "14:54",
+       "clock": "13:03",
        "teams": [
         {
          "name": "New England Patriots",
@@ -1045,16 +1163,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:26 - 4th",
+       "detail": "3:04 - 4th",
        "start": "2026-11-29T20:30Z",
        "period": 4,
-       "clock": "3:26",
+       "clock": "3:04",
        "teams": [
         {
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 108,
+         "score": 111,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1117,10 +1235,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:14 - 2nd",
+       "detail": "2:34 - 2nd",
        "start": "2026-11-29T21:00Z",
        "period": 2,
-       "clock": "3:14",
+       "clock": "2:34",
        "teams": [
         {
          "name": "Queens University Royals",
@@ -1138,7 +1256,7 @@
          "name": "Houston Cougars",
          "short": "Cougars",
          "abbr": "HOU",
-         "score": 91,
+         "score": 94,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1181,16 +1299,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:59 - 2nd",
+       "detail": "4:17 - 2nd",
        "start": "2026-11-29T21:00Z",
        "period": 2,
-       "clock": "5:59",
+       "clock": "4:17",
        "teams": [
         {
          "name": "North Dakota State Bison",
          "short": "Bison",
          "abbr": "NDSU",
-         "score": 60,
+         "score": 65,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1202,7 +1320,7 @@
          "name": "Boise State Broncos",
          "short": "Broncos",
          "abbr": "BOIS",
-         "score": 84,
+         "score": 88,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1246,16 +1364,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:53 - 3rd",
+       "detail": "1:00 - 3rd",
        "start": "2026-11-29T21:00Z",
        "period": 3,
-       "clock": "1:53",
+       "clock": "1:00",
        "teams": [
         {
          "name": "Boston Celtics",
          "short": "Celtics",
          "abbr": "BOS",
-         "score": 79,
+         "score": 84,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1268,7 +1386,7 @@
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 87,
+         "score": 89,
          "ha": "home",
          "winner": null,
          "linescores": [
