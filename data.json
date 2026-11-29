@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 12:03 PM PT",
+ "updated": "Nov 29, 2026, 12:05 PM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -969,10 +969,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:52 - 2nd",
+       "detail": "8:03 - 2nd",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "8:52",
+       "clock": "8:03",
        "teams": [
         {
          "name": "New York Giants",
@@ -1032,10 +1032,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:52 - 2nd",
+       "detail": "7:17 - 2nd",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "7:52",
+       "clock": "7:17",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1223,10 +1223,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:33 - 2nd",
+       "detail": "8:03 - 2nd",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "10:33",
+       "clock": "8:03",
        "teams": [
         {
          "name": "Baltimore Ravens",
@@ -1286,10 +1286,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:50 - 2nd",
+       "detail": "11:33 - 2nd",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "12:50",
+       "clock": "11:33",
        "teams": [
         {
          "name": "New York Jets",
@@ -1350,10 +1350,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:52 - 2nd",
+       "detail": "7:17 - 2nd",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "7:52",
+       "clock": "7:17",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1414,10 +1414,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:52 - 2nd",
+       "detail": "7:17 - 2nd",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "7:52",
+       "clock": "7:17",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1542,10 +1542,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:33 - 2nd",
+       "detail": "8:03 - 2nd",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "10:33",
+       "clock": "8:03",
        "teams": [
         {
          "name": "Baltimore Ravens",
@@ -1608,10 +1608,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:52 - 2nd",
+       "detail": "7:17 - 2nd",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "7:52",
+       "clock": "7:17",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1673,10 +1673,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "19:57 - 1st",
+       "detail": "18:26 - 1st",
        "start": "2026-11-29T19:00Z",
        "period": 1,
-       "clock": "19:57",
+       "clock": "18:26",
        "teams": [
         {
          "name": "Howard Bison",
@@ -1693,7 +1693,7 @@
          "name": "Charleston Cougars",
          "short": "Cougars",
          "abbr": "COFC",
-         "score": 0,
+         "score": 3,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1735,28 +1735,32 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "19:57 - 1st",
+       "detail": "17:26 - 1st",
        "start": "2026-11-29T19:00Z",
        "period": 1,
-       "clock": "19:57",
+       "clock": "17:26",
        "teams": [
         {
          "name": "New Hampshire Wildcats",
          "short": "Wildcats",
          "abbr": "UNH",
-         "score": 0,
+         "score": 8,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Holy Cross Crusaders",
          "short": "Crusaders",
          "abbr": "HC",
-         "score": 0,
+         "score": 5,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
