@@ -1,5 +1,5 @@
 {
- "updated": "Nov 28, 2026, 6:00 PM PT",
+ "updated": "Nov 28, 2026, 6:02 PM PT",
  "record": {
   "w": 301,
   "l": 305,
@@ -1226,10 +1226,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 07:22",
+       "detail": "P1 04:48",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "07:22",
+       "clock": "04:48",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -1641,10 +1641,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 09:56",
+       "detail": "P1 07:22",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "09:56",
+       "clock": "07:22",
        "teams": [
         {
          "name": "Senators",
@@ -1678,10 +1678,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 09:56",
+       "detail": "P1 07:22",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "09:56",
+       "clock": "07:22",
        "teams": [
         {
          "name": "Senators",
@@ -1734,10 +1734,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 09:56",
+       "detail": "P1 07:22",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "09:56",
+       "clock": "07:22",
        "teams": [
         {
          "name": "Senators",
@@ -1771,10 +1771,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 09:56",
+       "detail": "P1 07:22",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "09:56",
+       "clock": "07:22",
        "teams": [
         {
          "name": "Senators",
@@ -1827,10 +1827,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 09:56",
+       "detail": "P1 07:22",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "09:56",
+       "clock": "07:22",
        "teams": [
         {
          "name": "Senators",
@@ -1864,10 +1864,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 09:56",
+       "detail": "P1 07:22",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "09:56",
+       "clock": "07:22",
        "teams": [
         {
          "name": "Senators",
@@ -1922,11 +1922,11 @@
       "date": "20261128",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:03 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-28T23:00Z",
-       "period": 2,
-       "clock": "0:03",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "South Alabama Jaguars",
@@ -1934,7 +1934,7 @@
          "abbr": "USA",
          "score": 82,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1946,7 +1946,7 @@
          "abbr": "SDST",
          "score": 72,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
