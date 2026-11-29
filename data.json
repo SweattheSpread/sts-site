@@ -1,5 +1,5 @@
 {
- "updated": "Nov 28, 2026, 6:33 PM PT",
+ "updated": "Nov 28, 2026, 6:35 PM PT",
  "record": {
   "w": 305,
   "l": 307,
@@ -608,36 +608,7 @@
       "label": "New England Patriots +5",
       "path": "football/nfl",
       "event": "401873093",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 4:05 PM EST",
-       "start": "2026-11-29T21:05Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Los Angeles Chargers",
-         "short": "Chargers",
-         "abbr": "LAC",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "date": "20261129"
      }
     ],
     "sport": "NFL",
@@ -664,36 +635,7 @@
       "label": "New England Patriots ML",
       "path": "football/nfl",
       "event": "401873093",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 4:05 PM EST",
-       "start": "2026-11-29T21:05Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Los Angeles Chargers",
-         "short": "Chargers",
-         "abbr": "LAC",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "date": "20261129"
      }
     ],
     "sport": "NFL",
@@ -1102,10 +1044,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 03:29",
+       "detail": "P2 01:38",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "03:29",
+       "clock": "01:38",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -1165,10 +1107,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:29 - 2nd",
+       "detail": "3:53 - 2nd",
        "start": "2026-11-29T00:30Z",
        "period": 2,
-       "clock": "6:29",
+       "clock": "3:53",
        "teams": [
         {
          "name": "Pittsburgh Panthers",
@@ -1229,10 +1171,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:13 - 2nd",
+       "detail": "0:24 - 2nd",
        "start": "2026-11-29T00:00Z",
        "period": 2,
-       "clock": "1:13",
+       "clock": "0:24",
        "teams": [
         {
          "name": "Purdue Boilermakers",
@@ -1250,7 +1192,7 @@
          "name": "Indiana Hoosiers",
          "short": "Hoosiers",
          "abbr": "IU",
-         "score": 10,
+         "score": 13,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1293,10 +1235,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:13 - 2nd",
+       "detail": "0:24 - 2nd",
        "start": "2026-11-29T00:00Z",
        "period": 2,
-       "clock": "1:13",
+       "clock": "0:24",
        "teams": [
         {
          "name": "Purdue Boilermakers",
@@ -1314,7 +1256,7 @@
          "name": "Indiana Hoosiers",
          "short": "Hoosiers",
          "abbr": "IU",
-         "score": 10,
+         "score": 13,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1413,10 +1355,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 04:59",
+       "detail": "P2 03:23",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "04:59",
+       "clock": "03:23",
        "teams": [
         {
          "name": "Senators",
@@ -1450,10 +1392,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 04:59",
+       "detail": "P2 03:23",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "04:59",
+       "clock": "03:23",
        "teams": [
         {
          "name": "Senators",
@@ -1506,10 +1448,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 04:59",
+       "detail": "P2 03:23",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "04:59",
+       "clock": "03:23",
        "teams": [
         {
          "name": "Senators",
@@ -1543,10 +1485,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 04:59",
+       "detail": "P2 03:23",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "04:59",
+       "clock": "03:23",
        "teams": [
         {
          "name": "Senators",
@@ -1599,10 +1541,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 04:59",
+       "detail": "P2 03:23",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "04:59",
+       "clock": "03:23",
        "teams": [
         {
          "name": "Senators",
@@ -1636,10 +1578,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 04:59",
+       "detail": "P2 03:23",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "04:59",
+       "clock": "03:23",
        "teams": [
         {
          "name": "Senators",
@@ -1696,10 +1638,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "10:58 - 2nd",
        "start": "2026-11-29T01:00Z",
-       "period": 1,
-       "clock": "0.0",
+       "period": 2,
+       "clock": "10:58",
        "teams": [
         {
          "name": "Oklahoma City Thunder",
@@ -1709,6 +1651,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1716,10 +1659,11 @@
          "name": "Milwaukee Bucks",
          "short": "Bucks",
          "abbr": "MIL",
-         "score": 27,
+         "score": 29,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
