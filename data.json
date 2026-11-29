@@ -1,68 +1,54 @@
 {
- "updated": "Nov 29, 2026, 2:38 PM PT",
+ "updated": "Nov 29, 2026, 2:40 PM PT",
  "record": {
-  "w": 312,
-  "l": 310,
-  "p": 3,
-  "n": 625,
-  "units": 75.8,
-  "risked": 921.71,
-  "roi": 8.22,
+  "w": 318,
+  "l": 316,
+  "p": 4,
+  "n": 638,
+  "units": 82.03,
+  "risked": 946.71,
+  "roi": 8.66,
   "first": "2026-10-12",
-  "last": "2026-11-28"
+  "last": "2026-11-29"
  },
- "pending": 30,
+ "pending": 18,
  "latest": [
   {
-   "n": 1104,
-   "date": "2026-11-28",
-   "day": "2026-11-28",
-   "league": "NCAAF",
-   "type": "Team Total",
-   "matchup": "USC Trojans @ UCLA Bruins",
-   "pick": "USC Trojans team total Over 42.5 LIVE",
-   "odds": -104,
-   "units": 5.0,
-   "result": "W",
-   "pl": 4.81,
-   "ticket": "single"
-  },
-  {
-   "n": 1103,
-   "date": "2026-11-28",
-   "day": "2026-11-28",
-   "league": "NCAAF",
-   "type": "Spread",
-   "matchup": "Tulane Green Wave @ South Florida Bulls",
-   "pick": "Tulane +10.5 LIVE",
+   "n": 1121,
+   "date": "2026-11-29",
+   "day": "2026-11-29",
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "NFL LIVE \u2014 New York Giants @ Indianapolis Colts",
+   "pick": "Jonathan Taylor Over 150.5 rushing yards",
    "odds": -115,
    "units": 3.0,
-   "result": "W",
-   "pl": 2.61,
+   "result": "L",
+   "pl": -3.0,
    "ticket": "single"
   },
   {
-   "n": 1102,
-   "date": "2026-11-28",
-   "day": "2026-11-28",
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Oklahoma City Thunder @ Milwaukee Bucks",
-   "pick": "Myles Turner Over 6.5 rebounds (player prop)",
-   "odds": 110,
+   "n": 1120,
+   "date": "2026-11-29",
+   "day": "2026-11-29",
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Utah State Aggies @ New Mexico Lobos",
+   "pick": "Utah State Aggies +1.5",
+   "odds": -105,
    "units": 1.0,
    "result": "L",
    "pl": -1.0,
    "ticket": "single"
   },
   {
-   "n": 1101,
-   "date": "2026-11-28",
-   "day": "2026-11-28",
+   "n": 1116,
+   "date": "2026-11-29",
+   "day": "2026-11-29",
    "league": "NCAAB",
    "type": "Over/Under",
-   "matchup": "South Alabama Jaguars @ South Dakota State Jackrabbits",
-   "pick": "Over 137.5",
+   "matchup": "Tennessee St Tigers @ Oklahoma St Cowboys",
+   "pick": "Under 169.5",
    "odds": -110,
    "units": 1.0,
    "result": "W",
@@ -70,59 +56,73 @@
    "ticket": "single"
   },
   {
-   "n": 1100,
-   "date": "2026-11-28",
-   "day": "2026-11-28",
-   "league": "NHL",
-   "type": "Parlay",
-   "matchup": "2-leg parlay Colorado Avalanche -1.5 (puck line) + Carolina Hurricanes -1.5 (puck line)",
-   "pick": "Ottawa Senators @ Carolina Hurricanes + San Jose Sharks @ Colorado Avalanche",
-   "odds": 300,
-   "units": 0.5,
+   "n": 1115,
+   "date": "2026-11-29",
+   "day": "2026-11-29",
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "New Hampshire Wildcats @ Holy Cross Crusaders",
+   "pick": "Over 138",
+   "odds": -110,
+   "units": 1.0,
    "result": "L",
-   "pl": -0.5,
-   "ticket": "parlay"
+   "pl": -1.0,
+   "ticket": "single"
   },
   {
-   "n": 1099,
-   "date": "2026-11-28",
-   "day": "2026-11-28",
-   "league": "NHL",
-   "type": "Parlay",
-   "matchup": "2-leg parlay Colorado Avalanche to win in regulation + Carolina Hurricanes to win in regulation (60-min 3-way moneyline, OT/SO does not count)",
-   "pick": "Ottawa Senators @ Carolina Hurricanes + San Jose Sharks @ Colorado Avalanche",
-   "odds": 187,
-   "units": 1.5,
-   "result": "W",
-   "pl": 2.81,
-   "ticket": "parlay"
+   "n": 1114,
+   "date": "2026-11-29",
+   "day": "2026-11-29",
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Howard Bison @ Charleston Cougars",
+   "pick": "Under 156.5",
+   "odds": -115,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
   },
   {
-   "n": 1098,
-   "date": "2026-11-28",
-   "day": "2026-11-28",
-   "league": "NHL",
-   "type": "Parlay",
-   "matchup": "2-leg parlay Colorado Avalanche ML + Carolina Hurricanes ML",
-   "pick": "Ottawa Senators @ Carolina Hurricanes + San Jose Sharks @ Colorado Avalanche",
-   "odds": 101,
-   "units": 3.0,
-   "result": "W",
-   "pl": 3.03,
-   "ticket": "parlay"
-  },
-  {
-   "n": 1097,
-   "date": "2026-11-28",
-   "day": "2026-11-28",
-   "league": "NBA",
+   "n": 1113,
+   "date": "2026-11-29",
+   "day": "2026-11-29",
+   "league": "NFL",
    "type": "Player Prop",
-   "matchup": "Philadelphia 76ers @ Houston Rockets",
-   "pick": "Jabari Walker Under 6.5 rebounds (player prop)",
-   "odds": 100,
+   "matchup": "Tennessee Titans @ Jacksonville Jaguars",
+   "pick": "Cam Ward (TEN) Over 213.5 passing yards (player prop)",
+   "odds": -110,
+   "units": 7.0,
+   "result": "W",
+   "pl": 6.36,
+   "ticket": "single"
+  },
+  {
+   "n": 1110,
+   "date": "2026-11-29",
+   "day": "2026-11-29",
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Baltimore Ravens @ Houston Texans",
+   "pick": "Justice Hill (BAL) Over 34.5 rushing + receiving yards (player prop)",
+   "odds": -120,
+   "units": 5.0,
+   "result": "W",
+   "pl": 4.17,
+   "ticket": "single"
+  },
+  {
+   "n": 1107,
+   "date": "2026-11-29",
+   "day": "2026-11-29",
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Colgate Raiders @ Merrimack Warriors",
+   "pick": "Colgate Raiders +1.5",
+   "odds": -105,
    "units": 1.0,
    "result": "W",
-   "pl": 1.0,
+   "pl": 0.95,
    "ticket": "single"
   }
  ],
@@ -609,10 +609,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:16 - 2nd",
+       "detail": "3:20 - 2nd",
        "start": "2026-11-29T21:25Z",
        "period": 2,
-       "clock": "4:16",
+       "clock": "3:20",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -634,73 +634,6 @@
          "ha": "home",
          "winner": null,
          "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1031,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "New Orleans Saints @ Cincinnati Bengals",
-   "pick": "Cincinnati Bengals -10",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Cincinnati Bengals",
-      "line": -10.0,
-      "label": "Cincinnati Bengals -10",
-      "path": "football/nfl",
-      "event": "401873087",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New Orleans Saints",
-         "short": "Saints",
-         "abbr": "NO",
-         "score": 9,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
-         "score": 19,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
           0,
           0
          ]
@@ -801,10 +734,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:16 - 2nd",
+       "detail": "3:20 - 2nd",
        "start": "2026-11-29T21:25Z",
        "period": 2,
-       "clock": "4:16",
+       "clock": "3:20",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -826,74 +759,6 @@
          "ha": "home",
          "winner": null,
          "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1035,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "New Orleans Saints @ Cincinnati Bengals",
-   "pick": "Over 50",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 50.0,
-      "label": "O 50.0",
-      "path": "football/nfl",
-      "event": "401873087",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New Orleans Saints",
-         "short": "Saints",
-         "abbr": "NO",
-         "score": 9,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
-         "score": 19,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
           0,
           0
          ]
@@ -932,10 +797,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:09 - 2nd",
+       "detail": "1:03 - 2nd",
        "start": "2026-11-29T21:25Z",
        "period": 2,
-       "clock": "1:09",
+       "clock": "1:03",
        "teams": [
         {
          "name": "Washington Commanders",
@@ -957,211 +822,6 @@
          "ha": "home",
          "winner": null,
          "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1055,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Baltimore Ravens @ Houston Texans",
-   "pick": "Over 47",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 47.0,
-      "label": "O 47.0",
-      "path": "football/nfl",
-      "event": "401873085",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final/OT",
-       "start": "2026-11-29T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Baltimore Ravens",
-         "short": "Ravens",
-         "abbr": "BAL",
-         "score": 23,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Houston Texans",
-         "short": "Texans",
-         "abbr": "HOU",
-         "score": 26,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1056,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "New York Jets @ Miami Dolphins",
-   "pick": "Miami Dolphins +5",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Miami Dolphins",
-      "line": 5.0,
-      "label": "Miami Dolphins +5",
-      "path": "football/nfl",
-      "event": "401873089",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New York Jets",
-         "short": "Jets",
-         "abbr": "NYJ",
-         "score": 23,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Miami Dolphins",
-         "short": "Dolphins",
-         "abbr": "MIA",
-         "score": 12,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1073,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Tennessee Titans @ Jacksonville Jaguars",
-   "pick": "Over 48.5",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 48.5,
-      "label": "O 48.5",
-      "path": "football/nfl",
-      "event": "401873090",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Tennessee Titans",
-         "short": "Titans",
-         "abbr": "TEN",
-         "score": 20,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Jacksonville Jaguars",
-         "short": "Jaguars",
-         "abbr": "JAX",
-         "score": 37,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
           0,
           0
          ]
@@ -1244,126 +904,6 @@
    }
   },
   {
-   "n": 1107,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Colgate Raiders @ Merrimack Warriors",
-   "pick": "Colgate Raiders +1.5",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T09:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Colgate Raiders",
-      "line": 1.5,
-      "label": "Colgate Raiders +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920776",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T17:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Merrimack Warriors",
-         "short": "Warriors",
-         "abbr": "MRMK",
-         "score": 54,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Colgate Raiders",
-         "short": "Raiders",
-         "abbr": "COLG",
-         "score": 61,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1110,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Baltimore Ravens @ Houston Texans",
-   "pick": "Justice Hill (BAL) Over 34.5 rushing + receiving yards (player prop)",
-   "odds": -120,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-11-29T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Justice Hill",
-      "ou": "O",
-      "line": 34.5,
-      "stat": "rushing + receiving yards",
-      "label": "Justice Hill O 34.5 rushing + receiving yards",
-      "date": "20261129",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T18:02:56Z",
-       "teams": [
-        {
-         "name": "Baltimore Ravens",
-         "short": "Baltimore Ravens",
-         "abbr": "",
-         "score": 23,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Houston Texans",
-         "short": "Houston Texans",
-         "abbr": "",
-         "score": 26,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
    "n": 1111,
    "league": "NFL",
    "type": "Parlay",
@@ -1389,10 +929,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:16 - 2nd",
+       "detail": "3:20 - 2nd",
        "start": "2026-11-29T21:25Z",
        "period": 2,
-       "clock": "4:16",
+       "clock": "3:20",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -1435,10 +975,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:16 - 2nd",
+       "detail": "3:20 - 2nd",
        "start": "2026-11-29T21:25Z",
        "period": 2,
-       "clock": "4:16",
+       "clock": "3:20",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -1501,16 +1041,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:54 - 4th",
+       "detail": "6:29 - 4th",
        "start": "2026-11-29T20:30Z",
        "period": 4,
-       "clock": "7:54",
+       "clock": "6:29",
        "teams": [
         {
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 96,
+         "score": 101,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1524,7 +1064,7 @@
          "name": "Cleveland Cavaliers",
          "short": "Cavaliers",
          "abbr": "CLE",
-         "score": 95,
+         "score": 103,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1536,7 +1076,7 @@
         }
        ],
        "stat": {
-        "v": 0,
+        "v": 1,
         "name": "Andrew Wiggins"
        }
       },
@@ -1544,255 +1084,6 @@
      }
     ],
     "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1113,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Tennessee Titans @ Jacksonville Jaguars",
-   "pick": "Cam Ward (TEN) Over 213.5 passing yards (player prop)",
-   "odds": -110,
-   "units": 7.0,
-   "gap": null,
-   "start": "2026-11-29T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Cam Ward",
-      "ou": "O",
-      "line": 213.5,
-      "stat": "passing yards",
-      "label": "Cam Ward O 213.5 passing yards",
-      "date": "20261129",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T18:02:42Z",
-       "teams": [
-        {
-         "name": "Tennessee Titans",
-         "short": "Tennessee Titans",
-         "abbr": "",
-         "score": 20,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Jacksonville Jaguars",
-         "short": "Jacksonville Jaguars",
-         "abbr": "",
-         "score": 37,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1114,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Howard Bison @ Charleston Cougars",
-   "pick": "Under 156.5",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T11:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 156.5,
-      "label": "U 156.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401926815",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T19:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Howard Bison",
-         "short": "Bison",
-         "abbr": "HOW",
-         "score": 78,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Charleston Cougars",
-         "short": "Cougars",
-         "abbr": "COFC",
-         "score": 86,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1115,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "New Hampshire Wildcats @ Holy Cross Crusaders",
-   "pick": "Over 138",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T11:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 138.0,
-      "label": "O 138.0",
-      "path": "basketball/mens-college-basketball",
-      "event": "401921288",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T19:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New Hampshire Wildcats",
-         "short": "Wildcats",
-         "abbr": "UNH",
-         "score": 70,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Holy Cross Crusaders",
-         "short": "Crusaders",
-         "abbr": "HC",
-         "score": 64,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1116,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Tennessee St Tigers @ Oklahoma St Cowboys",
-   "pick": "Under 169.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T12:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 169.5,
-      "label": "U 169.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401919043",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T20:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Tennessee State Tigers",
-         "short": "Tigers",
-         "abbr": "TNST",
-         "score": 71,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Oklahoma State Cowboys",
-         "short": "Cowboys",
-         "abbr": "OKST",
-         "score": 85,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
     "ticket": "single"
    }
   },
@@ -1886,10 +1177,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:30 - 2nd",
+       "detail": "10:17 - 2nd",
        "start": "2026-11-29T21:00Z",
        "period": 2,
-       "clock": "11:30",
+       "clock": "10:17",
        "teams": [
         {
          "name": "North Dakota State Bison",
@@ -1907,72 +1198,9 @@
          "name": "Boise State Broncos",
          "short": "Broncos",
          "abbr": "BOIS",
-         "score": 69,
+         "score": 75,
          "ha": "home",
          "winner": null,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1120,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Utah State Aggies @ New Mexico Lobos",
-   "pick": "Utah State Aggies +1.5",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T11:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Utah State Aggies",
-      "line": 1.5,
-      "label": "Utah State Aggies +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401924898",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T19:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Utah State Aggies",
-         "short": "Aggies",
-         "abbr": "USU",
-         "score": 71,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "New Mexico Lobos",
-         "short": "Lobos",
-         "abbr": "UNM",
-         "score": 77,
-         "ha": "home",
-         "winner": true,
          "linescores": [
           0,
           0
@@ -2014,16 +1242,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:59 - 3rd",
+       "detail": "5:24 - 3rd",
        "start": "2026-11-29T21:00Z",
        "period": 3,
-       "clock": "6:59",
+       "clock": "5:24",
        "teams": [
         {
          "name": "Boston Celtics",
          "short": "Celtics",
          "abbr": "BOS",
-         "score": 68,
+         "score": 73,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2036,7 +1264,7 @@
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 72,
+         "score": 75,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2247,6 +1475,10 @@
   "2026-11-28": {
    "u": 9.03,
    "n": 16
+  },
+  "2026-11-29": {
+   "u": 6.23,
+   "n": 13
   }
  }
 }
