@@ -1,5 +1,5 @@
 {
- "updated": "Nov 28, 2026, 7:46 PM PT",
+ "updated": "Nov 28, 2026, 7:48 PM PT",
  "record": {
   "w": 305,
   "l": 307,
@@ -1042,10 +1042,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 00:01",
+       "detail": "P1 14:48",
        "start": "2026-11-29T02:00:00Z",
        "period": 1,
-       "clock": "00:01",
+       "clock": "14:48",
        "teams": [
         {
          "name": "Ducks",
@@ -1105,8 +1105,8 @@
       "date": "20261128",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P4 01:25",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-29T00:00:00Z",
        "period": 4,
        "clock": "01:25",
@@ -1117,7 +1117,7 @@
          "abbr": "TOR",
          "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
@@ -1126,7 +1126,7 @@
          "abbr": "PIT",
          "score": 3,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
@@ -1169,10 +1169,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:03 - 3rd",
+       "detail": "8:11 - 3rd",
        "start": "2026-11-29T00:30Z",
        "period": 3,
-       "clock": "9:03",
+       "clock": "8:11",
        "teams": [
         {
          "name": "Pittsburgh Panthers",
@@ -1235,10 +1235,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:43 - 4th",
+       "detail": "12:55 - 4th",
        "start": "2026-11-29T00:00Z",
        "period": 4,
-       "clock": "13:43",
+       "clock": "12:55",
        "teams": [
         {
          "name": "Purdue Boilermakers",
@@ -1303,10 +1303,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:43 - 4th",
+       "detail": "12:55 - 4th",
        "start": "2026-11-29T00:00Z",
        "period": 4,
-       "clock": "13:43",
+       "clock": "12:55",
        "teams": [
         {
          "name": "Purdue Boilermakers",
@@ -1720,10 +1720,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:28 - 4th",
+       "detail": "10:31 - 4th",
        "start": "2026-11-29T01:00Z",
        "period": 4,
-       "clock": "11:28",
+       "clock": "10:31",
        "teams": [
         {
          "name": "Oklahoma City Thunder",
