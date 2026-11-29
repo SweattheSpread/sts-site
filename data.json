@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 2:54 PM PT",
+ "updated": "Nov 29, 2026, 2:56 PM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -411,16 +411,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:27 - 2nd",
+       "detail": "12:30 - 2nd",
        "start": "2026-11-29T21:05Z",
        "period": 2,
-       "clock": "13:27",
+       "clock": "12:30",
        "teams": [
         {
          "name": "New England Patriots",
          "short": "Patriots",
          "abbr": "NE",
-         "score": 7,
+         "score": 14,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -736,16 +736,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:27 - 2nd",
+       "detail": "12:30 - 2nd",
        "start": "2026-11-29T21:05Z",
        "period": 2,
-       "clock": "13:27",
+       "clock": "12:30",
        "teams": [
         {
          "name": "New England Patriots",
          "short": "Patriots",
          "abbr": "NE",
-         "score": 7,
+         "score": 14,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -928,10 +928,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:49 - 1st",
+       "detail": "15:00 - 2nd",
        "start": "2026-11-29T21:25Z",
-       "period": 1,
-       "clock": "0:49",
+       "period": 2,
+       "clock": "15:00",
        "teams": [
         {
          "name": "Washington Commanders",
@@ -941,6 +941,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -952,6 +953,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1744,16 +1746,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:41 - 2nd",
+       "detail": "2:12 - 2nd",
        "start": "2026-11-29T20:00Z",
        "period": 2,
-       "clock": "3:41",
+       "clock": "2:12",
        "teams": [
         {
          "name": "Tennessee State Tigers",
          "short": "Tigers",
          "abbr": "TNST",
-         "score": 60,
+         "score": 65,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1765,7 +1767,7 @@
          "name": "Oklahoma State Cowboys",
          "short": "Cowboys",
          "abbr": "OKST",
-         "score": 71,
+         "score": 74,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1868,32 +1870,38 @@
       "event": "401925831",
       "date": "20261129",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "in",
-       "detail": "Live",
-       "start": "2026-11-29T21:00:00Z",
+       "detail": "1:23 - 1st",
+       "start": "2026-11-29T21:00Z",
+       "period": 1,
+       "clock": "1:23",
        "teams": [
         {
-         "name": "Boise State Broncos",
-         "short": "Boise State Broncos",
-         "abbr": "",
-         "score": 38,
+         "name": "North Dakota State Bison",
+         "short": "Bison",
+         "abbr": "NDSU",
+         "score": 32,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
-         "name": "North Dakota St Bison",
-         "short": "North Dakota St Bison",
-         "abbr": "",
-         "score": 28,
+         "name": "Boise State Broncos",
+         "short": "Broncos",
+         "abbr": "BOIS",
+         "score": 43,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      }
     ],
     "sport": "NCAAB",
@@ -1990,10 +1998,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:08 - 2nd",
+       "detail": "5:32 - 2nd",
        "start": "2026-11-29T21:00Z",
        "period": 2,
-       "clock": "6:08",
+       "clock": "5:32",
        "teams": [
         {
          "name": "Boston Celtics",
@@ -2011,7 +2019,7 @@
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 41,
+         "score": 47,
          "ha": "home",
          "winner": null,
          "linescores": [
