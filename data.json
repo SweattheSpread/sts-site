@@ -1,18 +1,102 @@
 {
- "updated": "Nov 28, 2026, 6:30 PM PT",
+ "updated": "Nov 28, 2026, 6:33 PM PT",
  "record": {
-  "w": 301,
-  "l": 305,
+  "w": 305,
+  "l": 307,
   "p": 3,
-  "n": 609,
-  "units": 66.79,
-  "risked": 891.7,
-  "roi": 7.49,
+  "n": 615,
+  "units": 66.19,
+  "risked": 907.7,
+  "roi": 7.29,
   "first": "2026-10-12",
-  "last": "2026-11-27"
+  "last": "2026-11-28"
  },
- "pending": 32,
+ "pending": 26,
  "latest": [
+  {
+   "n": 1104,
+   "date": "2026-11-28",
+   "day": "2026-11-28",
+   "league": "NCAAF",
+   "type": "Team Total",
+   "matchup": "USC Trojans @ UCLA Bruins",
+   "pick": "USC Trojans team total Over 42.5 LIVE",
+   "odds": -104,
+   "units": 5.0,
+   "result": "W",
+   "pl": 4.81,
+   "ticket": "single"
+  },
+  {
+   "n": 1103,
+   "date": "2026-11-28",
+   "day": "2026-11-28",
+   "league": "NCAAF",
+   "type": "Spread",
+   "matchup": "Tulane Green Wave @ South Florida Bulls",
+   "pick": "Tulane +7.5 LIVE",
+   "odds": -115,
+   "units": 3.0,
+   "result": "L",
+   "pl": -3.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1101,
+   "date": "2026-11-28",
+   "day": "2026-11-28",
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "South Alabama Jaguars @ South Dakota State Jackrabbits",
+   "pick": "Over 137.5",
+   "odds": -110,
+   "units": 1.0,
+   "result": "W",
+   "pl": 0.91,
+   "ticket": "single"
+  },
+  {
+   "n": 1096,
+   "date": "2026-11-28",
+   "day": "2026-11-28",
+   "league": "NCAAF",
+   "type": "Parlay",
+   "matchup": "Michigan Wolverines @ Ohio State Buckeyes",
+   "pick": "2-leg same-game parlay Jeremiah Smith (OSU) Over 109.5 receiving yards + Jeremiah Smith anytime TD",
+   "odds": 152,
+   "units": 5.0,
+   "result": "L",
+   "pl": -5.0,
+   "ticket": "sgp"
+  },
+  {
+   "n": 1088,
+   "date": "2026-11-28",
+   "day": "2026-11-28",
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Georgia Southern Eagles @ UNC Asheville Bulldogs",
+   "pick": "UNC Asheville +1.5",
+   "odds": -110,
+   "units": 1.0,
+   "result": "W",
+   "pl": 0.91,
+   "ticket": "single"
+  },
+  {
+   "n": 1087,
+   "date": "2026-11-28",
+   "day": "2026-11-28",
+   "league": "NCAAB",
+   "type": "Moneyline",
+   "matchup": "Radford Highlanders @ Hampton Pirates",
+   "pick": "Radford Highlanders moneyline",
+   "odds": -130,
+   "units": 1.0,
+   "result": "W",
+   "pl": 0.77,
+   "ticket": "single"
+  },
   {
    "n": 1086,
    "date": "2026-11-27",
@@ -36,90 +120,6 @@
    "matchup": "Miami Heat @ New York Knicks",
    "pick": "Andrew Wiggins (MIA) Over 7.5 points (player prop)",
    "odds": -105,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1084,
-   "date": "2026-11-27",
-   "day": "2026-11-27",
-   "league": "NFL",
-   "type": "Total",
-   "matchup": "Denver Broncos @ Pittsburgh Steelers",
-   "pick": "Over 47.5 total points LIVE",
-   "odds": -118,
-   "units": 3.0,
-   "result": "L",
-   "pl": -3.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1083,
-   "date": "2026-11-27",
-   "day": "2026-11-27",
-   "league": "NBA",
-   "type": "Spread",
-   "matchup": "New Orleans Pelicans @ Los Angeles Clippers",
-   "pick": "Brook Lopez (LAC) Over 4.5 rebounds (player prop)",
-   "odds": 125,
-   "units": 1.0,
-   "result": "W",
-   "pl": 1.25,
-   "ticket": "single"
-  },
-  {
-   "n": 1081,
-   "date": "2026-11-27",
-   "day": "2026-11-27",
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Texas A&M Aggies @ Marquette Golden Eagles",
-   "pick": "Texas A&M +1.5",
-   "odds": -105,
-   "units": 1.0,
-   "result": "W",
-   "pl": 0.95,
-   "ticket": "single"
-  },
-  {
-   "n": 1080,
-   "date": "2026-11-27",
-   "day": "2026-11-27",
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Miami Hurricanes vs Alabama Crimson Tide, neutral",
-   "pick": "Under 170.5",
-   "odds": -110,
-   "units": 1.0,
-   "result": "W",
-   "pl": 0.91,
-   "ticket": "single"
-  },
-  {
-   "n": 1079,
-   "date": "2026-11-27",
-   "day": "2026-11-27",
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "West Kentucky Hilltoppers @ Illinois Fighting Illini",
-   "pick": "Under 176",
-   "odds": -110,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1078,
-   "date": "2026-11-27",
-   "day": "2026-11-27",
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Colgate Raiders @ Hofstra Pride",
-   "pick": "Hofstra -1.5",
-   "odds": -110,
    "units": 1.0,
    "result": "L",
    "pl": -1.0,
@@ -1016,130 +1016,6 @@
  ],
  "awaiting": [
   {
-   "n": 1087,
-   "league": "NCAAB",
-   "type": "Moneyline",
-   "matchup": "Radford Highlanders @ Hampton Pirates",
-   "pick": "Radford Highlanders moneyline",
-   "odds": -130,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-28T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "unknown",
-      "label": "Radford Highlanders moneyline",
-      "path": "basketball/mens-college-basketball",
-      "event": "401921414",
-      "date": "20261128",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-28T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Hampton Pirates",
-         "short": "Pirates",
-         "abbr": "HAMP",
-         "score": 54,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Radford Highlanders",
-         "short": "Highlanders",
-         "abbr": "RAD",
-         "score": 74,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1088,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Georgia Southern Eagles @ UNC Asheville Bulldogs",
-   "pick": "UNC Asheville +1.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-28T11:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "UNC Asheville",
-      "line": 1.5,
-      "label": "UNC Asheville +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401921031",
-      "date": "20261128",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-28T19:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Georgia Southern Eagles",
-         "short": "Eagles",
-         "abbr": "GASO",
-         "score": 84,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "UNC Asheville Bulldogs",
-         "short": "Bulldogs",
-         "abbr": "UNCA",
-         "score": 91,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
    "n": 1091,
    "league": "NHL",
    "type": "Player Prop",
@@ -1226,10 +1102,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 05:04",
+       "detail": "P2 03:29",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "05:04",
+       "clock": "03:29",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -1289,10 +1165,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:08 - 2nd",
+       "detail": "6:29 - 2nd",
        "start": "2026-11-29T00:30Z",
        "period": 2,
-       "clock": "7:08",
+       "clock": "6:29",
        "teams": [
         {
          "name": "Pittsburgh Panthers",
@@ -1353,10 +1229,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:32 - 2nd",
+       "detail": "1:13 - 2nd",
        "start": "2026-11-29T00:00Z",
        "period": 2,
-       "clock": "1:32",
+       "clock": "1:13",
        "teams": [
         {
          "name": "Purdue Boilermakers",
@@ -1417,10 +1293,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:32 - 2nd",
+       "detail": "1:13 - 2nd",
        "start": "2026-11-29T00:00Z",
        "period": 2,
-       "clock": "1:32",
+       "clock": "1:13",
        "teams": [
         {
          "name": "Purdue Boilermakers",
@@ -1453,112 +1329,6 @@
     ],
     "sport": "NCAAF",
     "ticket": "single"
-   }
-  },
-  {
-   "n": 1096,
-   "league": "NCAAF",
-   "type": "Parlay",
-   "matchup": "Michigan Wolverines @ Ohio State Buckeyes",
-   "pick": "2-leg same-game parlay Jeremiah Smith (OSU) Over 109.5 receiving yards + Jeremiah Smith anytime TD",
-   "odds": 152,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-11-28T09:00:00",
-   "timed": true,
-   "ticket": "sgp",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "2-leg same-game parlay Jeremiah Smith",
-      "ou": "O",
-      "line": 109.5,
-      "label": "2-leg same-game parlay Jeremiah Smith O 109.5",
-      "path": "football/college-football",
-      "event": "401858540",
-      "date": "20261128",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-28T17:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Michigan Wolverines",
-         "short": "Wolverines",
-         "abbr": "MICH",
-         "score": 0,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Ohio State Buckeyes",
-         "short": "Buckeyes",
-         "abbr": "OSU",
-         "score": 45,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "prop",
-      "player": "Jeremiah Smith",
-      "ou": "O",
-      "line": 0.5,
-      "stat": "anytime td",
-      "label": "Jeremiah Smith O 0.5 anytime td",
-      "date": "20261128",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-28T17:14:43Z",
-       "teams": [
-        {
-         "name": "Michigan Wolverines",
-         "short": "Michigan Wolverines",
-         "abbr": "",
-         "score": 0,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Ohio State Buckeyes",
-         "short": "Ohio State Buckeyes",
-         "abbr": "",
-         "score": 45,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NCAAF",
-    "ticket": "sgp"
    }
   },
   {
@@ -1643,10 +1413,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 07:20",
+       "detail": "P2 04:59",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "07:20",
+       "clock": "04:59",
        "teams": [
         {
          "name": "Senators",
@@ -1680,10 +1450,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 07:20",
+       "detail": "P2 04:59",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "07:20",
+       "clock": "04:59",
        "teams": [
         {
          "name": "Senators",
@@ -1736,10 +1506,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 07:20",
+       "detail": "P2 04:59",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "07:20",
+       "clock": "04:59",
        "teams": [
         {
          "name": "Senators",
@@ -1773,10 +1543,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 07:20",
+       "detail": "P2 04:59",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "07:20",
+       "clock": "04:59",
        "teams": [
         {
          "name": "Senators",
@@ -1829,10 +1599,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 07:20",
+       "detail": "P2 04:59",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "07:20",
+       "clock": "04:59",
        "teams": [
         {
          "name": "Senators",
@@ -1866,10 +1636,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 07:20",
+       "detail": "P2 04:59",
        "start": "2026-11-29T00:00:00Z",
        "period": 2,
-       "clock": "07:20",
+       "clock": "04:59",
        "teams": [
         {
          "name": "Senators",
@@ -1900,70 +1670,6 @@
    }
   },
   {
-   "n": 1101,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "South Alabama Jaguars @ South Dakota State Jackrabbits",
-   "pick": "Over 137.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-28T15:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 137.5,
-      "label": "O 137.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401929413",
-      "date": "20261128",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-28T23:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "South Alabama Jaguars",
-         "short": "Jaguars",
-         "abbr": "USA",
-         "score": 82,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "South Dakota State Jackrabbits",
-         "short": "Jackrabbits",
-         "abbr": "SDST",
-         "score": 72,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
    "n": 1102,
    "league": "NBA",
    "type": "Player Prop",
@@ -1990,16 +1696,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:04 - 1st",
+       "detail": "End of 1st",
        "start": "2026-11-29T01:00Z",
        "period": 1,
-       "clock": "1:04",
+       "clock": "0.0",
        "teams": [
         {
          "name": "Oklahoma City Thunder",
          "short": "Thunder",
          "abbr": "OKC",
-         "score": 20,
+         "score": 26,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2010,7 +1716,7 @@
          "name": "Milwaukee Bucks",
          "short": "Bucks",
          "abbr": "MIL",
-         "score": 23,
+         "score": 27,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2027,141 +1733,6 @@
      }
     ],
     "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1103,
-   "league": "NCAAF",
-   "type": "Spread",
-   "matchup": "Tulane Green Wave @ South Florida Bulls",
-   "pick": "Tulane +7.5 LIVE",
-   "odds": -115,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-11-28T12:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Tulane",
-      "line": 7.5,
-      "label": "Tulane +7.5",
-      "path": "football/college-football",
-      "event": "401862839",
-      "date": "20261128",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-28T20:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Tulane Green Wave",
-         "short": "Green Wave",
-         "abbr": "TULN",
-         "score": 24,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "South Florida Bulls",
-         "short": "Bulls",
-         "abbr": "USF",
-         "score": 34,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAF",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1104,
-   "league": "NCAAF",
-   "type": "Team Total",
-   "matchup": "USC Trojans @ UCLA Bruins",
-   "pick": "USC Trojans team total Over 42.5 LIVE",
-   "odds": -104,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-11-28T12:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "USC Trojans",
-      "ou": "O",
-      "line": 42.5,
-      "label": "USC Trojans O 42.5",
-      "path": "football/college-football",
-      "event": "401858543",
-      "date": "20261128",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-28T20:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "USC Trojans",
-         "short": "Trojans",
-         "abbr": "USC",
-         "score": 45,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "UCLA Bruins",
-         "short": "Bruins",
-         "abbr": "UCLA",
-         "score": 10,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAF",
     "ticket": "single"
    }
   }
@@ -2350,6 +1921,10 @@
   "2026-11-27": {
    "u": -1.11,
    "n": 21
+  },
+  "2026-11-28": {
+   "u": -0.6,
+   "n": 6
   }
  }
 }
