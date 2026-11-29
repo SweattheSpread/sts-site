@@ -1,5 +1,5 @@
 {
- "updated": "Nov 28, 2026, 5:13 PM PT",
+ "updated": "Nov 28, 2026, 5:17 PM PT",
  "record": {
   "w": 301,
   "l": 305,
@@ -1284,11 +1284,11 @@
       "date": "20261128",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 19:18",
        "start": "2026-11-29T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "19:18",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -1309,7 +1309,11 @@
          "linescores": []
         }
        ],
-       "nhl_id": 2026020420
+       "nhl_id": 2026020420,
+       "stat": {
+        "v": 0,
+        "name": "T. Novak"
+       }
       },
       "source": "nhl"
      }
@@ -1402,10 +1406,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:43 - 1st",
+       "detail": "11:22 - 1st",
        "start": "2026-11-29T00:00Z",
        "period": 1,
-       "clock": "13:43",
+       "clock": "11:22",
        "teams": [
         {
          "name": "Purdue Boilermakers",
@@ -1464,10 +1468,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:43 - 1st",
+       "detail": "11:22 - 1st",
        "start": "2026-11-29T00:00Z",
        "period": 1,
-       "clock": "13:43",
+       "clock": "11:22",
        "teams": [
         {
          "name": "Purdue Boilermakers",
@@ -1629,10 +1633,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 20:00",
+       "detail": "P1 18:25",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "20:00",
+       "clock": "18:25",
        "teams": [
         {
          "name": "Senators",
@@ -1647,7 +1651,7 @@
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1666,10 +1670,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 20:00",
+       "detail": "P1 18:25",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "20:00",
+       "clock": "18:25",
        "teams": [
         {
          "name": "Senators",
@@ -1684,7 +1688,7 @@
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1722,10 +1726,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 20:00",
+       "detail": "P1 18:25",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "20:00",
+       "clock": "18:25",
        "teams": [
         {
          "name": "Senators",
@@ -1740,7 +1744,7 @@
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1759,10 +1763,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 20:00",
+       "detail": "P1 18:25",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "20:00",
+       "clock": "18:25",
        "teams": [
         {
          "name": "Senators",
@@ -1777,7 +1781,7 @@
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1815,10 +1819,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 20:00",
+       "detail": "P1 18:25",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "20:00",
+       "clock": "18:25",
        "teams": [
         {
          "name": "Senators",
@@ -1833,7 +1837,7 @@
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1852,10 +1856,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 20:00",
+       "detail": "P1 18:25",
        "start": "2026-11-29T00:00:00Z",
        "period": 1,
-       "clock": "20:00",
+       "clock": "18:25",
        "teams": [
         {
          "name": "Senators",
@@ -1870,7 +1874,7 @@
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1911,10 +1915,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "17:01 - 2nd",
+       "detail": "15:36 - 2nd",
        "start": "2026-11-28T23:00Z",
        "period": 2,
-       "clock": "17:01",
+       "clock": "15:36",
        "teams": [
         {
          "name": "South Alabama Jaguars",
@@ -1932,7 +1936,7 @@
          "name": "South Dakota State Jackrabbits",
          "short": "Jackrabbits",
          "abbr": "SDST",
-         "score": 34,
+         "score": 39,
          "ha": "home",
          "winner": null,
          "linescores": [
