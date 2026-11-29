@@ -1,17 +1,17 @@
 {
- "updated": "Nov 28, 2026, 10:03 PM PT",
+ "updated": "Nov 29, 2026, 12:40 AM PT",
  "record": {
-  "w": 306,
-  "l": 306,
+  "w": 312,
+  "l": 310,
   "p": 3,
-  "n": 615,
-  "units": 71.8,
-  "risked": 907.7,
-  "roi": 7.91,
+  "n": 625,
+  "units": 75.83,
+  "risked": 921.7,
+  "roi": 8.23,
   "first": "2026-10-12",
   "last": "2026-11-28"
  },
- "pending": 26,
+ "pending": 16,
  "latest": [
   {
    "n": 1104,
@@ -42,6 +42,20 @@
    "ticket": "single"
   },
   {
+   "n": 1102,
+   "date": "2026-11-28",
+   "day": "2026-11-28",
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "Oklahoma City Thunder @ Milwaukee Bucks",
+   "pick": "Myles Turner Over 6.5 rebounds (player prop)",
+   "odds": 110,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
+  {
    "n": 1101,
    "date": "2026-11-28",
    "day": "2026-11-28",
@@ -56,73 +70,59 @@
    "ticket": "single"
   },
   {
-   "n": 1096,
+   "n": 1100,
    "date": "2026-11-28",
    "day": "2026-11-28",
-   "league": "NCAAF",
+   "league": "NHL",
    "type": "Parlay",
-   "matchup": "Michigan Wolverines @ Ohio State Buckeyes",
-   "pick": "2-leg same-game parlay Jeremiah Smith (OSU) Over 109.5 receiving yards + Jeremiah Smith anytime TD",
-   "odds": 152,
-   "units": 5.0,
+   "matchup": "2-leg parlay Colorado Avalanche -1.5 (puck line) + Carolina Hurricanes -1.5 (puck line)",
+   "pick": "Ottawa Senators @ Carolina Hurricanes + San Jose Sharks @ Colorado Avalanche",
+   "odds": 300,
+   "units": 0.5,
    "result": "L",
-   "pl": -5.0,
-   "ticket": "sgp"
+   "pl": -0.5,
+   "ticket": "parlay"
   },
   {
-   "n": 1088,
+   "n": 1099,
    "date": "2026-11-28",
    "day": "2026-11-28",
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Georgia Southern Eagles @ UNC Asheville Bulldogs",
-   "pick": "UNC Asheville +1.5",
-   "odds": -110,
-   "units": 1.0,
+   "league": "NHL",
+   "type": "Parlay",
+   "matchup": "2-leg parlay Colorado Avalanche to win in regulation + Carolina Hurricanes to win in regulation (60-min 3-way moneyline, OT/SO does not count)",
+   "pick": "Ottawa Senators @ Carolina Hurricanes + San Jose Sharks @ Colorado Avalanche",
+   "odds": 187,
+   "units": 1.5,
    "result": "W",
-   "pl": 0.91,
-   "ticket": "single"
+   "pl": 2.81,
+   "ticket": "parlay"
   },
   {
-   "n": 1087,
+   "n": 1098,
    "date": "2026-11-28",
    "day": "2026-11-28",
-   "league": "NCAAB",
-   "type": "Moneyline",
-   "matchup": "Radford Highlanders @ Hampton Pirates",
-   "pick": "Radford Highlanders moneyline",
-   "odds": -130,
-   "units": 1.0,
+   "league": "NHL",
+   "type": "Parlay",
+   "matchup": "2-leg parlay Colorado Avalanche ML + Carolina Hurricanes ML",
+   "pick": "Ottawa Senators @ Carolina Hurricanes + San Jose Sharks @ Colorado Avalanche",
+   "odds": 101,
+   "units": 3.0,
    "result": "W",
-   "pl": 0.77,
-   "ticket": "single"
+   "pl": 3.03,
+   "ticket": "parlay"
   },
   {
-   "n": 1086,
-   "date": "2026-11-27",
-   "day": "2026-11-27",
+   "n": 1097,
+   "date": "2026-11-28",
+   "day": "2026-11-28",
    "league": "NBA",
    "type": "Player Prop",
-   "matchup": "Denver Nuggets @ Utah Jazz",
-   "pick": "Keyonte George (UTA) Under 6.5 assists (player prop)",
-   "odds": 140,
+   "matchup": "Philadelphia 76ers @ Houston Rockets",
+   "pick": "Jabari Walker Under 6.5 rebounds (player prop)",
+   "odds": 100,
    "units": 1.0,
    "result": "W",
-   "pl": 1.4,
-   "ticket": "single"
-  },
-  {
-   "n": 1085,
-   "date": "2026-11-27",
-   "day": "2026-11-27",
-   "league": "NBA",
-   "type": "Spread",
-   "matchup": "Miami Heat @ New York Knicks",
-   "pick": "Andrew Wiggins (MIA) Over 7.5 points (player prop)",
-   "odds": -105,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
+   "pl": 1.0,
    "ticket": "single"
   }
  ],
@@ -1014,765 +1014,7 @@
    }
   }
  ],
- "awaiting": [
-  {
-   "n": 1091,
-   "league": "NHL",
-   "type": "Player Prop",
-   "matchup": "Anaheim Ducks @ Los Angeles Kings",
-   "pick": "Adrian Kempe (LAK) Over 2.5 shots on goal (player prop)",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-28T18:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Adrian Kempe",
-      "ou": "O",
-      "line": 2.5,
-      "stat": "shots on goal",
-      "label": "Adrian Kempe O 2.5 shots on goal",
-      "path": "hockey/nhl",
-      "event": "401892821",
-      "date": "20261128",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T02:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Ducks",
-         "short": "ANA",
-         "abbr": "ANA",
-         "score": 4,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Kings",
-         "short": "LAK",
-         "abbr": "LAK",
-         "score": 5,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020426,
-       "stat": {
-        "v": 0,
-        "name": "A. Kempe"
-       }
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1092,
-   "league": "NHL",
-   "type": "Player Prop",
-   "matchup": "Toronto Maple Leafs @ Pittsburgh Penguins",
-   "pick": "Tommy Novak (TOR) Under 0.5 points (player prop)",
-   "odds": 120,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-28T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Tommy Novak",
-      "ou": "U",
-      "line": 0.5,
-      "stat": "points",
-      "label": "Tommy Novak U 0.5 points",
-      "path": "hockey/nhl",
-      "event": "401892815",
-      "date": "20261128",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T00:00:00Z",
-       "period": 4,
-       "clock": "01:25",
-       "teams": [
-        {
-         "name": "Maple Leafs",
-         "short": "TOR",
-         "abbr": "TOR",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Penguins",
-         "short": "PIT",
-         "abbr": "PIT",
-         "score": 3,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020420,
-       "stat": {
-        "v": 1,
-        "name": "T. Novak"
-       }
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1093,
-   "league": "NCAAF",
-   "type": "Over/Under",
-   "matchup": "Pittsburgh Panthers @ California Golden Bears",
-   "pick": "Over 46",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-28T16:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 46.0,
-      "label": "O 46.0",
-      "path": "football/college-football",
-      "event": "401858315",
-      "date": "20261128",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Pittsburgh Panthers",
-         "short": "Panthers",
-         "abbr": "PITT",
-         "score": 17,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "California Golden Bears",
-         "short": "Golden Bears",
-         "abbr": "CAL",
-         "score": 41,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAF",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1094,
-   "league": "NCAAF",
-   "type": "Team Total",
-   "matchup": "Purdue Boilermakers @ Indiana Hoosiers",
-   "pick": "Indiana Hoosiers team total Over 37.5",
-   "odds": -120,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-28T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Indiana Hoosiers",
-      "ou": "O",
-      "line": 37.5,
-      "label": "Indiana Hoosiers O 37.5",
-      "path": "football/college-football",
-      "event": "401858538",
-      "date": "20261128",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Purdue Boilermakers",
-         "short": "Boilermakers",
-         "abbr": "PUR",
-         "score": 14,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Indiana Hoosiers",
-         "short": "Hoosiers",
-         "abbr": "IU",
-         "score": 41,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAF",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1095,
-   "league": "NCAAF",
-   "type": "Spread",
-   "matchup": "Purdue Boilermakers @ Indiana Hoosiers",
-   "pick": "Indiana Hoosiers 1st half -13.5",
-   "odds": -112,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-11-28T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Indiana Hoosiers",
-      "line": -13.5,
-      "scope": "1H",
-      "label": "Indiana Hoosiers -13.5",
-      "path": "football/college-football",
-      "event": "401858538",
-      "date": "20261128",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Purdue Boilermakers",
-         "short": "Boilermakers",
-         "abbr": "PUR",
-         "score": 14,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Indiana Hoosiers",
-         "short": "Hoosiers",
-         "abbr": "IU",
-         "score": 41,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAF",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1097,
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Philadelphia 76ers @ Houston Rockets",
-   "pick": "Jabari Walker Under 6.5 rebounds (player prop)",
-   "odds": 100,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-28T17:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Jabari Walker",
-      "ou": "U",
-      "line": 6.5,
-      "stat": "rebounds",
-      "label": "Jabari Walker U 6.5 rebounds",
-      "path": "basketball/nba",
-      "event": "401910050",
-      "date": "20261128",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T01:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Philadelphia 76ers",
-         "short": "76ers",
-         "abbr": "PHI",
-         "score": 93,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Houston Rockets",
-         "short": "Rockets",
-         "abbr": "HOU",
-         "score": 131,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ],
-       "stat": {
-        "v": 5,
-        "name": "Jabari Walker"
-       }
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1098,
-   "league": "NHL",
-   "type": "Parlay",
-   "matchup": "2-leg parlay Colorado Avalanche ML + Carolina Hurricanes ML",
-   "pick": "Ottawa Senators @ Carolina Hurricanes + San Jose Sharks @ Colorado Avalanche",
-   "odds": 101,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-11-28T16:10:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "unknown",
-      "label": "Ottawa Senators @ Carolina Hurricanes",
-      "path": "hockey/nhl",
-      "event": "401892816",
-      "date": "20261128",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 3,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020421
-      },
-      "source": "nhl"
-     },
-     {
-      "kind": "unknown",
-      "label": "San Jose Sharks @ Colorado Avalanche",
-      "path": "hockey/nhl",
-      "event": "401892820",
-      "date": "20261128",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 3,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020421
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "parlay"
-   }
-  },
-  {
-   "n": 1099,
-   "league": "NHL",
-   "type": "Parlay",
-   "matchup": "2-leg parlay Colorado Avalanche to win in regulation + Carolina Hurricanes to win in regulation (60-min 3-way moneyline, OT/SO does not count)",
-   "pick": "Ottawa Senators @ Carolina Hurricanes + San Jose Sharks @ Colorado Avalanche",
-   "odds": 187,
-   "units": 1.5,
-   "gap": null,
-   "start": "2026-11-28T16:10:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "unknown",
-      "label": "Ottawa Senators @ Carolina Hurricanes",
-      "path": "hockey/nhl",
-      "event": "401892816",
-      "date": "20261128",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 3,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020421
-      },
-      "source": "nhl"
-     },
-     {
-      "kind": "unknown",
-      "label": "San Jose Sharks @ Colorado Avalanche",
-      "path": "hockey/nhl",
-      "event": "401892820",
-      "date": "20261128",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 3,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020421
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "parlay"
-   }
-  },
-  {
-   "n": 1100,
-   "league": "NHL",
-   "type": "Parlay",
-   "matchup": "2-leg parlay Colorado Avalanche -1.5 (puck line) + Carolina Hurricanes -1.5 (puck line)",
-   "pick": "Ottawa Senators @ Carolina Hurricanes + San Jose Sharks @ Colorado Avalanche",
-   "odds": 300,
-   "units": 0.5,
-   "gap": null,
-   "start": "2026-11-28T16:10:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "unknown",
-      "label": "Ottawa Senators @ Carolina Hurricanes",
-      "path": "hockey/nhl",
-      "event": "401892816",
-      "date": "20261128",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 3,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020421
-      },
-      "source": "nhl"
-     },
-     {
-      "kind": "unknown",
-      "label": "San Jose Sharks @ Colorado Avalanche",
-      "path": "hockey/nhl",
-      "event": "401892820",
-      "date": "20261128",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 3,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020421
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "parlay"
-   }
-  },
-  {
-   "n": 1102,
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Oklahoma City Thunder @ Milwaukee Bucks",
-   "pick": "Myles Turner Over 6.5 rebounds (player prop)",
-   "odds": 110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-28T17:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Myles Turner",
-      "ou": "O",
-      "line": 6.5,
-      "stat": "rebounds",
-      "label": "Myles Turner O 6.5 rebounds",
-      "path": "basketball/nba",
-      "event": "401910049",
-      "date": "20261128",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T01:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Oklahoma City Thunder",
-         "short": "Thunder",
-         "abbr": "OKC",
-         "score": 111,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Milwaukee Bucks",
-         "short": "Bucks",
-         "abbr": "MIL",
-         "score": 119,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ],
-       "stat": {
-        "v": 3,
-        "name": "Myles Turner"
-       }
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -1959,8 +1201,8 @@
    "n": 21
   },
   "2026-11-28": {
-   "u": 5.01,
-   "n": 6
+   "u": 9.04,
+   "n": 16
   }
  }
 }
