@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 11:25 AM PT",
+ "updated": "Nov 29, 2026, 11:27 AM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-11-28"
  },
- "pending": 22,
+ "pending": 29,
  "latest": [
   {
    "n": 1104,
@@ -128,6 +128,64 @@
  ],
  "picks": [
   {
+   "n": 1116,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Tennessee St Tigers @ Oklahoma St Cowboys",
+   "pick": "Under 169.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T12:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 169.5,
+      "label": "U 169.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401919043",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 3:00 PM EST",
+       "start": "2026-11-29T20:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Tennessee State Tigers",
+         "short": "Tigers",
+         "abbr": "TNST",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Oklahoma State Cowboys",
+         "short": "Cowboys",
+         "abbr": "OKST",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1112,
    "league": "NBA",
    "type": "Player Prop",
@@ -183,6 +241,122 @@
      }
     ],
     "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1117,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Queens Royals @ Houston Cougars",
+   "pick": "Under 154.5",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T13:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 154.5,
+      "label": "U 154.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401922232",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 4:00 PM EST",
+       "start": "2026-11-29T21:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Queens University Royals",
+         "short": "Royals",
+         "abbr": "QUC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Houston Cougars",
+         "short": "Cougars",
+         "abbr": "HOU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1118,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "North Dakota St Bison @ Boise St Broncos",
+   "pick": "Under 154.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T13:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 154.5,
+      "label": "U 154.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401925831",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 4:00 PM EST",
+       "start": "2026-11-29T21:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "North Dakota State Bison",
+         "short": "Bison",
+         "abbr": "NDSU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Boise State Broncos",
+         "short": "Broncos",
+         "abbr": "BOIS",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
     "ticket": "single"
    }
   },
@@ -570,6 +744,64 @@
    }
   },
   {
+   "n": 1119,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Norfolk St Spartans @ Washington Huskies",
+   "pick": "Over 143.5",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T16:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 143.5,
+      "label": "O 143.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401925898",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 7:30 PM EST",
+       "start": "2026-11-30T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Norfolk State Spartans",
+         "short": "Spartans",
+         "abbr": "NORF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Washington Huskies",
+         "short": "Huskies",
+         "abbr": "WASH",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1109,
    "league": "NFL",
    "type": "Over/Under",
@@ -795,10 +1027,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:05 - 1st",
+       "detail": "4:51 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "6:05",
+       "clock": "4:51",
        "teams": [
         {
          "name": "New York Giants",
@@ -856,10 +1088,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:58 - 1st",
+       "detail": "4:03 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "4:58",
+       "clock": "4:03",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -876,7 +1108,7 @@
          "name": "Jacksonville Jaguars",
          "short": "Jaguars",
          "abbr": "JAX",
-         "score": 0,
+         "score": 7,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -917,10 +1149,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:30 - 1st",
+       "detail": "3:09 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "5:30",
+       "clock": "3:09",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -979,10 +1211,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:30 - 1st",
+       "detail": "3:09 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "5:30",
+       "clock": "3:09",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1041,16 +1273,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:46 - 1st",
+       "detail": "6:58 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "7:46",
+       "clock": "6:58",
        "teams": [
         {
          "name": "Baltimore Ravens",
          "short": "Ravens",
          "abbr": "BAL",
-         "score": 0,
+         "score": 7,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1164,10 +1396,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:58 - 1st",
+       "detail": "4:03 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "4:58",
+       "clock": "4:03",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1184,7 +1416,7 @@
          "name": "Jacksonville Jaguars",
          "short": "Jaguars",
          "abbr": "JAX",
-         "score": 0,
+         "score": 7,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1226,10 +1458,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:58 - 1st",
+       "detail": "4:03 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "4:58",
+       "clock": "4:03",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1246,7 +1478,7 @@
          "name": "Jacksonville Jaguars",
          "short": "Jaguars",
          "abbr": "JAX",
-         "score": 0,
+         "score": 7,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1287,10 +1519,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:38 - 2nd",
+       "detail": "9:55 - 2nd",
        "start": "2026-11-29T17:00Z",
        "period": 2,
-       "clock": "11:38",
+       "clock": "9:55",
        "teams": [
         {
          "name": "Merrimack Warriors",
@@ -1308,7 +1540,7 @@
          "name": "Colgate Raiders",
          "short": "Raiders",
          "abbr": "COLG",
-         "score": 36,
+         "score": 38,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1352,16 +1584,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:46 - 1st",
+       "detail": "6:58 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "7:46",
+       "clock": "6:58",
        "teams": [
         {
          "name": "Baltimore Ravens",
          "short": "Ravens",
          "abbr": "BAL",
-         "score": 0,
+         "score": 7,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1416,10 +1648,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:58 - 1st",
+       "detail": "4:03 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "4:58",
+       "clock": "4:03",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1436,7 +1668,7 @@
          "name": "Jacksonville Jaguars",
          "short": "Jaguars",
          "abbr": "JAX",
-         "score": 0,
+         "score": 7,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1450,6 +1682,179 @@
      }
     ],
     "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1114,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Howard Bison @ Charleston Cougars",
+   "pick": "Under 156.5",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T11:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 156.5,
+      "label": "U 156.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401926815",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 2:00 PM EST",
+       "start": "2026-11-29T19:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Howard Bison",
+         "short": "Bison",
+         "abbr": "HOW",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Charleston Cougars",
+         "short": "Cougars",
+         "abbr": "COFC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1115,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "New Hampshire Wildcats @ Holy Cross Crusaders",
+   "pick": "Over 138",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T11:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 138.0,
+      "label": "O 138.0",
+      "path": "basketball/mens-college-basketball",
+      "event": "401921288",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 2:00 PM EST",
+       "start": "2026-11-29T19:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New Hampshire Wildcats",
+         "short": "Wildcats",
+         "abbr": "UNH",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Holy Cross Crusaders",
+         "short": "Crusaders",
+         "abbr": "HC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1120,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Utah State Aggies @ New Mexico Lobos",
+   "pick": "Utah State Aggies +1.5",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T11:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Utah State Aggies",
+      "line": 1.5,
+      "label": "Utah State Aggies +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401924898",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 2:00 PM EST",
+       "start": "2026-11-29T19:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Utah State Aggies",
+         "short": "Aggies",
+         "abbr": "USU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New Mexico Lobos",
+         "short": "Lobos",
+         "abbr": "UNM",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
     "ticket": "single"
    }
   }
