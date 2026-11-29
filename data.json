@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 3:07 PM PT",
+ "updated": "Nov 29, 2026, 3:19 PM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -411,10 +411,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:37 - 2nd",
+       "detail": "4:13 - 2nd",
        "start": "2026-11-29T21:05Z",
        "period": 2,
-       "clock": "9:37",
+       "clock": "4:13",
        "teams": [
         {
          "name": "New England Patriots",
@@ -609,10 +609,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:11 - 2nd",
+       "detail": "9:57 - 2nd",
        "start": "2026-11-29T21:25Z",
        "period": 2,
-       "clock": "13:11",
+       "clock": "9:57",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -738,10 +738,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:37 - 2nd",
+       "detail": "4:13 - 2nd",
        "start": "2026-11-29T21:05Z",
        "period": 2,
-       "clock": "9:37",
+       "clock": "4:13",
        "teams": [
         {
          "name": "New England Patriots",
@@ -801,10 +801,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:11 - 2nd",
+       "detail": "9:57 - 2nd",
        "start": "2026-11-29T21:25Z",
        "period": 2,
-       "clock": "13:11",
+       "clock": "9:57",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -932,10 +932,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:16 - 2nd",
+       "detail": "6:32 - 2nd",
        "start": "2026-11-29T21:25Z",
        "period": 2,
-       "clock": "10:16",
+       "clock": "6:32",
        "teams": [
         {
          "name": "Washington Commanders",
@@ -953,7 +953,7 @@
          "name": "Arizona Cardinals",
          "short": "Cardinals",
          "abbr": "ARI",
-         "score": 0,
+         "score": 7,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1389,10 +1389,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:11 - 2nd",
+       "detail": "9:57 - 2nd",
        "start": "2026-11-29T21:25Z",
        "period": 2,
-       "clock": "13:11",
+       "clock": "9:57",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -1435,10 +1435,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:11 - 2nd",
+       "detail": "9:57 - 2nd",
        "start": "2026-11-29T21:25Z",
        "period": 2,
-       "clock": "13:11",
+       "clock": "9:57",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -1501,16 +1501,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:27 - 3rd",
+       "detail": "1:33 - 3rd",
        "start": "2026-11-29T20:30Z",
        "period": 3,
-       "clock": "5:27",
+       "clock": "1:33",
        "teams": [
         {
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 77,
+         "score": 85,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1523,7 +1523,7 @@
          "name": "Cleveland Cavaliers",
          "short": "Cavaliers",
          "abbr": "CLE",
-         "score": 69,
+         "score": 72,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1820,19 +1820,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "15:30 - 2nd",
        "start": "2026-11-29T21:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "15:30",
        "teams": [
         {
          "name": "Queens University Royals",
          "short": "Royals",
          "abbr": "QUC",
-         "score": 34,
+         "score": 38,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1840,10 +1841,11 @@
          "name": "Houston Cougars",
          "short": "Cougars",
          "abbr": "HOU",
-         "score": 45,
+         "score": 59,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1882,19 +1884,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "17:28 - 2nd",
        "start": "2026-11-29T21:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "17:28",
        "teams": [
         {
          "name": "North Dakota State Bison",
          "short": "Bison",
          "abbr": "NDSU",
-         "score": 36,
+         "score": 46,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1902,10 +1905,11 @@
          "name": "Boise State Broncos",
          "short": "Broncos",
          "abbr": "BOIS",
-         "score": 47,
+         "score": 52,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -2008,16 +2012,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:11 - 2nd",
+       "detail": "Halftime",
        "start": "2026-11-29T21:00Z",
        "period": 2,
-       "clock": "2:11",
+       "clock": "0.1",
        "teams": [
         {
          "name": "Boston Celtics",
          "short": "Celtics",
          "abbr": "BOS",
-         "score": 50,
+         "score": 59,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2029,7 +2033,7 @@
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 54,
+         "score": 60,
          "ha": "home",
          "winner": null,
          "linescores": [
