@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 3:11 PM PT",
+ "updated": "Nov 29, 2026, 3:13 PM PT",
  "record": {
   "w": 318,
   "l": 316,
@@ -411,10 +411,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:30 - 3rd",
+       "detail": "4:12 - 3rd",
        "start": "2026-11-29T21:05Z",
        "period": 3,
-       "clock": "5:30",
+       "clock": "4:12",
        "teams": [
         {
          "name": "New England Patriots",
@@ -611,10 +611,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:20 - 3rd",
+       "detail": "11:32 - 3rd",
        "start": "2026-11-29T21:25Z",
        "period": 3,
-       "clock": "12:20",
+       "clock": "11:32",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -675,10 +675,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:30 - 3rd",
+       "detail": "4:12 - 3rd",
        "start": "2026-11-29T21:05Z",
        "period": 3,
-       "clock": "5:30",
+       "clock": "4:12",
        "teams": [
         {
          "name": "New England Patriots",
@@ -740,10 +740,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:20 - 3rd",
+       "detail": "11:32 - 3rd",
        "start": "2026-11-29T21:25Z",
        "period": 3,
-       "clock": "12:20",
+       "clock": "11:32",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -805,10 +805,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:00 - 3rd",
+       "detail": "6:25 - 3rd",
        "start": "2026-11-29T21:25Z",
        "period": 3,
-       "clock": "7:00",
+       "clock": "6:25",
        "teams": [
         {
          "name": "Washington Commanders",
@@ -939,10 +939,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:20 - 3rd",
+       "detail": "11:32 - 3rd",
        "start": "2026-11-29T21:25Z",
        "period": 3,
-       "clock": "12:20",
+       "clock": "11:32",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -987,10 +987,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:20 - 3rd",
+       "detail": "11:32 - 3rd",
        "start": "2026-11-29T21:25Z",
        "period": 3,
-       "clock": "12:20",
+       "clock": "11:32",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -1328,11 +1328,11 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 6:00 PM EST",
+       "state": "in",
+       "detail": "11:37 - 1st",
        "start": "2026-11-29T23:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "11:37",
        "teams": [
         {
          "name": "Denver Nuggets",
@@ -1341,7 +1341,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Toronto Raptors",
@@ -1350,9 +1352,15 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
-       ]
+       ],
+       "stat": {
+        "v": 0,
+        "name": "Nikola Jokic"
+       }
       },
       "source": "espn"
      }
@@ -1388,16 +1396,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:38 - 1st",
+       "detail": "10:09 - 1st",
        "start": "2026-11-29T23:00Z",
        "period": 1,
-       "clock": "11:38",
+       "clock": "10:09",
        "teams": [
         {
          "name": "Orlando Magic",
          "short": "Magic",
          "abbr": "ORL",
-         "score": 0,
+         "score": 5,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1408,7 +1416,7 @@
          "name": "Detroit Pistons",
          "short": "Pistons",
          "abbr": "DET",
-         "score": 0,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": [
