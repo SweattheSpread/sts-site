@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 12:30 PM PT",
+ "updated": "Nov 29, 2026, 12:38 PM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -969,10 +969,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:02 - 2nd",
+       "detail": "Halftime",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "0:02",
+       "clock": "0:00",
        "teams": [
         {
          "name": "New York Giants",
@@ -990,7 +990,7 @@
          "name": "Indianapolis Colts",
          "short": "Colts",
          "abbr": "IND",
-         "score": 20,
+         "score": 23,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1095,10 +1095,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "12:46 - 3rd",
        "start": "2026-11-29T18:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "12:46",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1108,6 +1108,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1120,6 +1121,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1159,10 +1161,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "12:46 - 3rd",
        "start": "2026-11-29T18:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "12:46",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1172,6 +1174,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1184,6 +1187,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1223,10 +1227,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:12 - 2nd",
+       "detail": "Halftime",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "0:12",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Baltimore Ravens",
@@ -1286,16 +1290,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:38 - 2nd",
+       "detail": "1:26 - 2nd",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "1:38",
+       "clock": "1:26",
        "teams": [
         {
          "name": "New York Jets",
          "short": "Jets",
          "abbr": "NYJ",
-         "score": 10,
+         "score": 17,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1542,10 +1546,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:12 - 2nd",
+       "detail": "Halftime",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "0:12",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Baltimore Ravens",
@@ -1673,16 +1677,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:03 - 1st",
+       "detail": "3:01 - 1st",
        "start": "2026-11-29T19:00Z",
        "period": 1,
-       "clock": "7:03",
+       "clock": "3:01",
        "teams": [
         {
          "name": "Howard Bison",
          "short": "Bison",
          "abbr": "HOW",
-         "score": 22,
+         "score": 31,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1693,7 +1697,7 @@
          "name": "Charleston Cougars",
          "short": "Cougars",
          "abbr": "COFC",
-         "score": 20,
+         "score": 29,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1735,16 +1739,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:03 - 1st",
+       "detail": "4:07 - 1st",
        "start": "2026-11-29T19:00Z",
        "period": 1,
-       "clock": "7:03",
+       "clock": "4:07",
        "teams": [
         {
          "name": "New Hampshire Wildcats",
          "short": "Wildcats",
          "abbr": "UNH",
-         "score": 33,
+         "score": 39,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1755,7 +1759,7 @@
          "name": "Holy Cross Crusaders",
          "short": "Crusaders",
          "abbr": "HC",
-         "score": 15,
+         "score": 20,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1854,16 +1858,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:18 - 1st",
+       "detail": "6:16 - 1st",
        "start": "2026-11-29T19:00Z",
        "period": 1,
-       "clock": "9:18",
+       "clock": "6:16",
        "teams": [
         {
          "name": "Utah State Aggies",
          "short": "Aggies",
          "abbr": "USU",
-         "score": 19,
+         "score": 26,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1874,7 +1878,7 @@
          "name": "New Mexico Lobos",
          "short": "Lobos",
          "abbr": "UNM",
-         "score": 19,
+         "score": 24,
          "ha": "home",
          "winner": null,
          "linescores": [
