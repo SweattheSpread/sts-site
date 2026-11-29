@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 11:40 AM PT",
+ "updated": "Nov 29, 2026, 11:42 AM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -1027,10 +1027,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:18 - 1st",
+       "detail": "15:00 - 2nd",
        "start": "2026-11-29T18:00Z",
-       "period": 1,
-       "clock": "0:18",
+       "period": 2,
+       "clock": "15:00",
        "teams": [
         {
          "name": "New York Giants",
@@ -1040,6 +1040,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1051,6 +1052,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1151,10 +1153,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:24 - 2nd",
+       "detail": "12:03 - 2nd",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "13:24",
+       "clock": "12:03",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1215,10 +1217,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:24 - 2nd",
+       "detail": "12:03 - 2nd",
        "start": "2026-11-29T18:00Z",
        "period": 2,
-       "clock": "13:24",
+       "clock": "12:03",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1279,10 +1281,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:41 - 1st",
+       "detail": "1:20 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "2:41",
+       "clock": "1:20",
        "teams": [
         {
          "name": "Baltimore Ravens",
@@ -1340,10 +1342,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:26 - 1st",
+       "detail": "3:43 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "4:26",
+       "clock": "3:43",
        "teams": [
         {
          "name": "New York Jets",
@@ -1529,10 +1531,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:31 - 2nd",
+       "detail": "4:45 - 2nd",
        "start": "2026-11-29T17:00Z",
        "period": 2,
-       "clock": "6:31",
+       "clock": "4:45",
        "teams": [
         {
          "name": "Merrimack Warriors",
@@ -1550,7 +1552,7 @@
          "name": "Colgate Raiders",
          "short": "Raiders",
          "abbr": "COLG",
-         "score": 41,
+         "score": 47,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1594,10 +1596,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:41 - 1st",
+       "detail": "1:20 - 1st",
        "start": "2026-11-29T18:00Z",
        "period": 1,
-       "clock": "2:41",
+       "clock": "1:20",
        "teams": [
         {
          "name": "Baltimore Ravens",
