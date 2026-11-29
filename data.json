@@ -1,5 +1,5 @@
 {
- "updated": "Nov 28, 2026, 8:06 PM PT",
+ "updated": "Nov 28, 2026, 8:58 PM PT",
  "record": {
   "w": 306,
   "l": 306,
@@ -1042,10 +1042,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 19:37",
+       "detail": "P2 06:52",
        "start": "2026-11-29T02:00:00Z",
        "period": 2,
-       "clock": "19:37",
+       "clock": "06:52",
        "teams": [
         {
          "name": "Ducks",
@@ -1060,7 +1060,7 @@
          "name": "Kings",
          "short": "LAK",
          "abbr": "LAK",
-         "score": 1,
+         "score": 3,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1169,19 +1169,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "0:36 - 4th",
        "start": "2026-11-29T00:30Z",
-       "period": 3,
-       "clock": "0:00",
+       "period": 4,
+       "clock": "0:36",
        "teams": [
         {
          "name": "Pittsburgh Panthers",
          "short": "Panthers",
          "abbr": "PITT",
-         "score": 7,
+         "score": 17,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1191,10 +1192,11 @@
          "name": "California Golden Bears",
          "short": "Golden Bears",
          "abbr": "CAL",
-         "score": 20,
+         "score": 41,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1234,19 +1236,19 @@
       "date": "20261128",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "5:32 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-29T00:00Z",
-       "period": 4,
-       "clock": "5:32",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Purdue Boilermakers",
          "short": "Boilermakers",
          "abbr": "PUR",
-         "score": 7,
+         "score": 14,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1260,7 +1262,7 @@
          "abbr": "IU",
          "score": 41,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1302,19 +1304,19 @@
       "date": "20261128",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "5:32 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-29T00:00Z",
-       "period": 4,
-       "clock": "5:32",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Purdue Boilermakers",
          "short": "Boilermakers",
          "abbr": "PUR",
-         "score": 7,
+         "score": 14,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1328,7 +1330,7 @@
          "abbr": "IU",
          "score": 41,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1371,20 +1373,21 @@
       "date": "20261128",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:55 - 3rd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-29T01:30Z",
-       "period": 3,
-       "clock": "2:55",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Philadelphia 76ers",
          "short": "76ers",
          "abbr": "PHI",
-         "score": 70,
+         "score": 93,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1394,10 +1397,11 @@
          "name": "Houston Rockets",
          "short": "Rockets",
          "abbr": "HOU",
-         "score": 85,
+         "score": 131,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1721,19 +1725,19 @@
       "date": "20261128",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:35 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-29T01:00Z",
-       "period": 4,
-       "clock": "2:35",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Oklahoma City Thunder",
          "short": "Thunder",
          "abbr": "OKC",
-         "score": 103,
+         "score": 111,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1745,9 +1749,9 @@
          "name": "Milwaukee Bucks",
          "short": "Bucks",
          "abbr": "MIL",
-         "score": 107,
+         "score": 119,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
