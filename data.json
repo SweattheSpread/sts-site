@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 1:23 PM PT",
+ "updated": "Nov 29, 2026, 1:25 PM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -127,276 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1030,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Seattle Seahawks @ San Francisco 49ers",
-   "pick": "Over 45",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T13:25:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 45.0,
-      "label": "O 45.0",
-      "path": "football/nfl",
-      "event": "401873091",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 4:25 PM EST",
-       "start": "2026-11-29T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Seattle Seahawks",
-         "short": "Seahawks",
-         "abbr": "SEA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "San Francisco 49ers",
-         "short": "49ers",
-         "abbr": "SF",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1034,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Seattle Seahawks @ San Francisco 49ers",
-   "pick": "Seattle Seahawks +3",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T13:25:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Seattle Seahawks",
-      "line": 3.0,
-      "label": "Seattle Seahawks +3",
-      "path": "football/nfl",
-      "event": "401873091",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 4:25 PM EST",
-       "start": "2026-11-29T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Seattle Seahawks",
-         "short": "Seahawks",
-         "abbr": "SEA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "San Francisco 49ers",
-         "short": "49ers",
-         "abbr": "SF",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1053,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Washington Commanders @ Arizona Cardinals",
-   "pick": "Arizona Cardinals +6.5",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T13:25:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Arizona Cardinals",
-      "line": 6.5,
-      "label": "Arizona Cardinals +6.5",
-      "path": "football/nfl",
-      "event": "401873092",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 4:25 PM EST",
-       "start": "2026-11-29T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Washington Commanders",
-         "short": "Commanders",
-         "abbr": "WSH",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Arizona Cardinals",
-         "short": "Cardinals",
-         "abbr": "ARI",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1111,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "Seattle Seahawks @ San Francisco 49ers",
-   "pick": "2-leg same-game parlay Christian McCaffrey (SF) Over 30.5 receiving yards + Christian McCaffrey anytime TD",
-   "odds": 219,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-11-29T13:25:00",
-   "timed": true,
-   "ticket": "sgp",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "2-leg same-game parlay Christian McCaffrey",
-      "ou": "O",
-      "line": 30.5,
-      "label": "2-leg same-game parlay Christian McCaffrey O 30.5",
-      "path": "football/nfl",
-      "event": "401873091",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 4:25 PM EST",
-       "start": "2026-11-29T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Seattle Seahawks",
-         "short": "Seahawks",
-         "abbr": "SEA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "San Francisco 49ers",
-         "short": "49ers",
-         "abbr": "SF",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "prop",
-      "player": "Christian McCaffrey",
-      "ou": "O",
-      "line": 0.5,
-      "stat": "anytime td",
-      "label": "Christian McCaffrey O 0.5 anytime td",
-      "path": "football/nfl",
-      "event": "401873091",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 4:25 PM EST",
-       "start": "2026-11-29T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Seattle Seahawks",
-         "short": "Seahawks",
-         "abbr": "SEA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "San Francisco 49ers",
-         "short": "49ers",
-         "abbr": "SF",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "sgp"
-   }
-  },
   {
    "n": 1119,
    "league": "NCAAB",
@@ -738,10 +468,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:00 - 4th",
+       "detail": "13:56 - 4th",
        "start": "2026-11-29T18:00Z",
        "period": 4,
-       "clock": "15:00",
+       "clock": "13:56",
        "teams": [
         {
          "name": "New York Giants",
@@ -805,10 +535,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "15:00 - 4th",
        "start": "2026-11-29T18:00Z",
-       "period": 3,
-       "clock": "0:00",
+       "period": 4,
+       "clock": "15:00",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -818,6 +548,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -833,8 +564,67 @@
          "linescores": [
           0,
           0,
+          0,
           0
          ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1030,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Seattle Seahawks @ San Francisco 49ers",
+   "pick": "Over 45",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 45.0,
+      "label": "O 45.0",
+      "path": "football/nfl",
+      "event": "401873091",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 4:25 PM EST",
+       "start": "2026-11-29T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Seattle Seahawks",
+         "short": "Seahawks",
+         "abbr": "SEA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
         }
        ]
       },
@@ -870,10 +660,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:10 - 4th",
+       "detail": "9:24 - 4th",
        "start": "2026-11-29T18:00Z",
        "period": 4,
-       "clock": "10:10",
+       "clock": "9:24",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -969,6 +759,63 @@
    }
   },
   {
+   "n": 1034,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Seattle Seahawks @ San Francisco 49ers",
+   "pick": "Seattle Seahawks +3",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Seattle Seahawks",
+      "line": 3.0,
+      "label": "Seattle Seahawks +3",
+      "path": "football/nfl",
+      "event": "401873091",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 4:25 PM EST",
+       "start": "2026-11-29T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Seattle Seahawks",
+         "short": "Seahawks",
+         "abbr": "SEA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1035,
    "league": "NFL",
    "type": "Over/Under",
@@ -994,10 +841,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:10 - 4th",
+       "detail": "9:24 - 4th",
        "start": "2026-11-29T18:00Z",
        "period": 4,
-       "clock": "10:10",
+       "clock": "9:24",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1026,6 +873,63 @@
           0,
           0
          ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1053,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Washington Commanders @ Arizona Cardinals",
+   "pick": "Arizona Cardinals +6.5",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Arizona Cardinals",
+      "line": 6.5,
+      "label": "Arizona Cardinals +6.5",
+      "path": "football/nfl",
+      "event": "401873092",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 4:25 PM EST",
+       "start": "2026-11-29T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Washington Commanders",
+         "short": "Commanders",
+         "abbr": "WSH",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Arizona Cardinals",
+         "short": "Cardinals",
+         "abbr": "ARI",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
         }
        ]
       },
@@ -1129,10 +1033,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:09 - 3rd",
+       "detail": "3:13 - 3rd",
        "start": "2026-11-29T18:00Z",
        "period": 3,
-       "clock": "4:09",
+       "clock": "3:13",
        "teams": [
         {
          "name": "New York Jets",
@@ -1195,10 +1099,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "15:00 - 4th",
        "start": "2026-11-29T18:00Z",
-       "period": 3,
-       "clock": "0:00",
+       "period": 4,
+       "clock": "15:00",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1208,6 +1112,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1221,6 +1126,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1261,10 +1167,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "15:00 - 4th",
        "start": "2026-11-29T18:00Z",
-       "period": 3,
-       "clock": "0:00",
+       "period": 4,
+       "clock": "15:00",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1274,6 +1180,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1287,6 +1194,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1435,6 +1343,104 @@
    }
   },
   {
+   "n": 1111,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "Seattle Seahawks @ San Francisco 49ers",
+   "pick": "2-leg same-game parlay Christian McCaffrey (SF) Over 30.5 receiving yards + Christian McCaffrey anytime TD",
+   "odds": 219,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-11-29T13:25:00",
+   "timed": true,
+   "ticket": "sgp",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "2-leg same-game parlay Christian McCaffrey",
+      "ou": "O",
+      "line": 30.5,
+      "label": "2-leg same-game parlay Christian McCaffrey O 30.5",
+      "path": "football/nfl",
+      "event": "401873091",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 4:25 PM EST",
+       "start": "2026-11-29T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Seattle Seahawks",
+         "short": "Seahawks",
+         "abbr": "SEA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "prop",
+      "player": "Christian McCaffrey",
+      "ou": "O",
+      "line": 0.5,
+      "stat": "anytime td",
+      "label": "Christian McCaffrey O 0.5 anytime td",
+      "path": "football/nfl",
+      "event": "401873091",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 4:25 PM EST",
+       "start": "2026-11-29T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Seattle Seahawks",
+         "short": "Seahawks",
+         "abbr": "SEA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "sgp"
+   }
+  },
+  {
    "n": 1112,
    "league": "NBA",
    "type": "Player Prop",
@@ -1520,10 +1526,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "15:00 - 4th",
        "start": "2026-11-29T18:00Z",
-       "period": 3,
-       "clock": "0:00",
+       "period": 4,
+       "clock": "15:00",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1533,6 +1539,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1546,6 +1553,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1587,16 +1595,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:20 - 2nd",
+       "detail": "10:22 - 2nd",
        "start": "2026-11-29T19:00Z",
        "period": 2,
-       "clock": "11:20",
+       "clock": "10:22",
        "teams": [
         {
          "name": "Howard Bison",
          "short": "Bison",
          "abbr": "HOW",
-         "score": 52,
+         "score": 54,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1608,7 +1616,7 @@
          "name": "Charleston Cougars",
          "short": "Cougars",
          "abbr": "COFC",
-         "score": 44,
+         "score": 48,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1651,16 +1659,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:08 - 2nd",
+       "detail": "7:22 - 2nd",
        "start": "2026-11-29T19:00Z",
        "period": 2,
-       "clock": "9:08",
+       "clock": "7:22",
        "teams": [
         {
          "name": "New Hampshire Wildcats",
          "short": "Wildcats",
          "abbr": "UNH",
-         "score": 61,
+         "score": 63,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1672,7 +1680,7 @@
          "name": "Holy Cross Crusaders",
          "short": "Crusaders",
          "abbr": "HC",
-         "score": 47,
+         "score": 52,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1715,16 +1723,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:16 - 1st",
+       "detail": "9:36 - 1st",
        "start": "2026-11-29T20:00Z",
        "period": 1,
-       "clock": "11:16",
+       "clock": "9:36",
        "teams": [
         {
          "name": "Tennessee State Tigers",
          "short": "Tigers",
          "abbr": "TNST",
-         "score": 11,
+         "score": 13,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1735,7 +1743,7 @@
          "name": "Oklahoma State Cowboys",
          "short": "Cowboys",
          "abbr": "OKST",
-         "score": 19,
+         "score": 21,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1892,10 +1900,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "16:13 - 2nd",
+       "detail": "15:35 - 2nd",
        "start": "2026-11-29T19:00Z",
        "period": 2,
-       "clock": "16:13",
+       "clock": "15:35",
        "teams": [
         {
          "name": "Utah State Aggies",
@@ -1913,7 +1921,7 @@
          "name": "New Mexico Lobos",
          "short": "Lobos",
          "abbr": "UNM",
-         "score": 47,
+         "score": 49,
          "ha": "home",
          "winner": null,
          "linescores": [
