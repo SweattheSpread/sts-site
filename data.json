@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 10:47 AM PT",
+ "updated": "Nov 29, 2026, 10:49 AM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-11-28"
  },
- "pending": 21,
+ "pending": 22,
  "latest": [
   {
    "n": 1104,
@@ -1255,10 +1255,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:28 - 1st",
+       "detail": "Halftime",
        "start": "2026-11-29T17:00Z",
        "period": 1,
-       "clock": "0:28",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Merrimack Warriors",
@@ -1336,6 +1336,65 @@
          "name": "Houston Texans",
          "short": "Texans",
          "abbr": "HOU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1113,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Tennessee Titans @ Jacksonville Jaguars",
+   "pick": "Cam Ward (TEN) Over 213.5 passing yards (player prop)",
+   "odds": -110,
+   "units": 7.0,
+   "gap": null,
+   "start": "2026-11-29T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Cam Ward",
+      "ou": "O",
+      "line": 213.5,
+      "stat": "passing yards",
+      "label": "Cam Ward O 213.5 passing yards",
+      "path": "football/nfl",
+      "event": "401873090",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 1:00 PM EST",
+       "start": "2026-11-29T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
          "score": 0,
          "ha": "home",
          "winner": null,
