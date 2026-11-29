@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 12:54 PM PT",
+ "updated": "Nov 29, 2026, 12:56 PM PT",
  "record": {
   "w": 312,
   "l": 310,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-11-28"
  },
- "pending": 29,
+ "pending": 30,
  "latest": [
   {
    "n": 1104,
@@ -353,6 +353,65 @@
      }
     ],
     "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1122,
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "Boston Celtics @ San Antonio Spurs",
+   "pick": "Julian Champagnie Under 4.5 rebounds",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T13:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Julian Champagnie",
+      "ou": "U",
+      "line": 4.5,
+      "stat": "rebounds",
+      "label": "Julian Champagnie U 4.5 rebounds",
+      "path": "basketball/nba",
+      "event": "401910052",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 4:00 PM EST",
+       "start": "2026-11-29T21:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Boston Celtics",
+         "short": "Celtics",
+         "abbr": "BOS",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "San Antonio Spurs",
+         "short": "Spurs",
+         "abbr": "SA",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
     "ticket": "single"
    }
   },
@@ -910,10 +969,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:31 - 3rd",
+       "detail": "8:08 - 3rd",
        "start": "2026-11-29T18:00Z",
        "period": 3,
-       "clock": "10:31",
+       "clock": "8:08",
        "teams": [
         {
          "name": "New York Giants",
@@ -975,10 +1034,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:10 - 3rd",
+       "detail": "11:39 - 3rd",
        "start": "2026-11-29T18:00Z",
        "period": 3,
-       "clock": "12:10",
+       "clock": "11:39",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1040,10 +1099,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:17 - 3rd",
+       "detail": "3:09 - 3rd",
        "start": "2026-11-29T18:00Z",
        "period": 3,
-       "clock": "4:17",
+       "clock": "3:09",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1106,10 +1165,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:17 - 3rd",
+       "detail": "3:09 - 3rd",
        "start": "2026-11-29T18:00Z",
        "period": 3,
-       "clock": "4:17",
+       "clock": "3:09",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1301,10 +1360,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:10 - 3rd",
+       "detail": "11:39 - 3rd",
        "start": "2026-11-29T18:00Z",
        "period": 3,
-       "clock": "12:10",
+       "clock": "11:39",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1367,10 +1426,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:10 - 3rd",
+       "detail": "11:39 - 3rd",
        "start": "2026-11-29T18:00Z",
        "period": 3,
-       "clock": "12:10",
+       "clock": "11:39",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1624,10 +1683,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:10 - 3rd",
+       "detail": "11:39 - 3rd",
        "start": "2026-11-29T18:00Z",
        "period": 3,
-       "clock": "12:10",
+       "clock": "11:39",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1872,10 +1931,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:36 - 1st",
+       "detail": "0:32 - 1st",
        "start": "2026-11-29T19:00Z",
        "period": 1,
-       "clock": "0:36",
+       "clock": "0:32",
        "teams": [
         {
          "name": "Utah State Aggies",
