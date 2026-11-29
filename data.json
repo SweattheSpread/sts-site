@@ -1,5 +1,5 @@
 {
- "updated": "Nov 28, 2026, 7:53 PM PT",
+ "updated": "Nov 28, 2026, 7:55 PM PT",
  "record": {
   "w": 305,
   "l": 307,
@@ -1042,10 +1042,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 10:09",
+       "detail": "P1 07:50",
        "start": "2026-11-29T02:00:00Z",
        "period": 1,
-       "clock": "10:09",
+       "clock": "07:50",
        "teams": [
         {
          "name": "Ducks",
@@ -1169,10 +1169,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:05 - 3rd",
+       "detail": "5:51 - 3rd",
        "start": "2026-11-29T00:30Z",
        "period": 3,
-       "clock": "6:05",
+       "clock": "5:51",
        "teams": [
         {
          "name": "Pittsburgh Panthers",
@@ -1235,10 +1235,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:58 - 4th",
+       "detail": "10:57 - 4th",
        "start": "2026-11-29T00:00Z",
        "period": 4,
-       "clock": "10:58",
+       "clock": "10:57",
        "teams": [
         {
          "name": "Purdue Boilermakers",
@@ -1303,10 +1303,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:58 - 4th",
+       "detail": "10:57 - 4th",
        "start": "2026-11-29T00:00Z",
        "period": 4,
-       "clock": "10:58",
+       "clock": "10:57",
        "teams": [
         {
          "name": "Purdue Boilermakers",
@@ -1372,16 +1372,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:54 - 3rd",
+       "detail": "7:22 - 3rd",
        "start": "2026-11-29T01:30Z",
        "period": 3,
-       "clock": "8:54",
+       "clock": "7:22",
        "teams": [
         {
          "name": "Philadelphia 76ers",
          "short": "76ers",
          "abbr": "PHI",
-         "score": 56,
+         "score": 58,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1394,7 +1394,7 @@
          "name": "Houston Rockets",
          "short": "Rockets",
          "abbr": "HOU",
-         "score": 66,
+         "score": 71,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1405,7 +1405,7 @@
         }
        ],
        "stat": {
-        "v": 3,
+        "v": 4,
         "name": "Jabari Walker"
        }
       },
@@ -1722,16 +1722,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:22 - 4th",
+       "detail": "8:07 - 4th",
        "start": "2026-11-29T01:00Z",
        "period": 4,
-       "clock": "9:22",
+       "clock": "8:07",
        "teams": [
         {
          "name": "Oklahoma City Thunder",
          "short": "Thunder",
          "abbr": "OKC",
-         "score": 90,
+         "score": 94,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1745,7 +1745,7 @@
          "name": "Milwaukee Bucks",
          "short": "Bucks",
          "abbr": "MIL",
-         "score": 93,
+         "score": 96,
          "ha": "home",
          "winner": null,
          "linescores": [
