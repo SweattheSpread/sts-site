@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 2:58 PM PT",
+ "updated": "Nov 29, 2026, 3:00 PM PT",
  "record": {
   "w": 318,
   "l": 316,
@@ -529,10 +529,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:28 - 3rd",
+       "detail": "11:22 - 3rd",
        "start": "2026-11-29T21:05Z",
        "period": 3,
-       "clock": "12:28",
+       "clock": "11:22",
        "teams": [
         {
          "name": "New England Patriots",
@@ -791,10 +791,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:28 - 3rd",
+       "detail": "11:22 - 3rd",
        "start": "2026-11-29T21:05Z",
        "period": 3,
-       "clock": "12:28",
+       "clock": "11:22",
        "teams": [
         {
          "name": "New England Patriots",
@@ -919,10 +919,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:15 - 3rd",
+       "detail": "13:20 - 3rd",
        "start": "2026-11-29T21:25Z",
        "period": 3,
-       "clock": "14:15",
+       "clock": "13:20",
        "teams": [
         {
          "name": "Washington Commanders",
@@ -1165,16 +1165,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:23 - 4th",
+       "detail": "37.2 - 4th",
        "start": "2026-11-29T20:30Z",
        "period": 4,
-       "clock": "1:23",
+       "clock": "37.2",
        "teams": [
         {
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 117,
+         "score": 121,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1188,7 +1188,7 @@
          "name": "Cleveland Cavaliers",
          "short": "Cavaliers",
          "abbr": "CLE",
-         "score": 116,
+         "score": 118,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1236,11 +1236,11 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "End of 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-29T21:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Queens University Royals",
@@ -1248,7 +1248,7 @@
          "abbr": "QUC",
          "score": 60,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -1260,7 +1260,7 @@
          "abbr": "HOU",
          "score": 95,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1301,16 +1301,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:20 - 2nd",
+       "detail": "1:42 - 2nd",
        "start": "2026-11-29T21:00Z",
        "period": 2,
-       "clock": "3:20",
+       "clock": "1:42",
        "teams": [
         {
          "name": "North Dakota State Bison",
          "short": "Bison",
          "abbr": "NDSU",
-         "score": 67,
+         "score": 69,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1322,7 +1322,7 @@
          "name": "Boise State Broncos",
          "short": "Broncos",
          "abbr": "BOIS",
-         "score": 93,
+         "score": 97,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1366,10 +1366,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "11:17 - 4th",
        "start": "2026-11-29T21:00Z",
-       "period": 3,
-       "clock": "0.0",
+       "period": 4,
+       "clock": "11:17",
        "teams": [
         {
          "name": "Boston Celtics",
@@ -1381,6 +1381,7 @@
          "linescores": [
           0,
           0,
+          0,
           0
          ]
         },
@@ -1388,10 +1389,11 @@
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 94,
+         "score": 96,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
