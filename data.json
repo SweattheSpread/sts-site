@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 8:06 PM PT",
+ "updated": "Nov 29, 2026, 8:59 PM PT",
  "record": {
   "w": 319,
   "l": 318,
@@ -832,11 +832,11 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "4:58 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-30T01:20Z",
-       "period": 4,
-       "clock": "4:58",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Las Vegas Raiders",
@@ -844,7 +844,7 @@
          "abbr": "LV",
          "score": 16,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -858,7 +858,7 @@
          "abbr": "CLE",
          "score": 13,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1289,11 +1289,11 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "4:58 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-30T01:20Z",
-       "period": 4,
-       "clock": "4:58",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Las Vegas Raiders",
@@ -1301,7 +1301,7 @@
          "abbr": "LV",
          "score": 16,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1315,7 +1315,7 @@
          "abbr": "CLE",
          "score": 13,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1338,11 +1338,11 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "4:58 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-30T01:20Z",
-       "period": 4,
-       "clock": "4:58",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Las Vegas Raiders",
@@ -1350,7 +1350,7 @@
          "abbr": "LV",
          "score": 16,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1364,7 +1364,7 @@
          "abbr": "CLE",
          "score": 13,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
