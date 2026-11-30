@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 4:32 PM PT",
+ "updated": "Nov 29, 2026, 4:36 PM PT",
  "record": {
   "w": 319,
   "l": 318,
@@ -554,11 +554,11 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:48 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-29T21:25Z",
-       "period": 4,
-       "clock": "0:48",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -566,7 +566,7 @@
          "abbr": "SEA",
          "score": 17,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -580,7 +580,7 @@
          "abbr": "SF",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -687,11 +687,11 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:48 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-29T21:25Z",
-       "period": 4,
-       "clock": "0:48",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -699,7 +699,7 @@
          "abbr": "SEA",
          "score": 17,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -713,7 +713,7 @@
          "abbr": "SF",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -890,11 +890,11 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:48 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-29T21:25Z",
-       "period": 4,
-       "clock": "0:48",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -902,7 +902,7 @@
          "abbr": "SEA",
          "score": 17,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -916,7 +916,7 @@
          "abbr": "SF",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -935,49 +935,36 @@
       "line": 0.5,
       "stat": "anytime td",
       "label": "Christian McCaffrey O 0.5 anytime td",
-      "path": "football/nfl",
-      "event": "401873091",
       "date": "20261129",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "0:48 - 4th",
-       "start": "2026-11-29T21:25Z",
-       "period": 4,
-       "clock": "0:48",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-11-29T21:25:36Z",
        "teams": [
         {
          "name": "Seattle Seahawks",
-         "short": "Seahawks",
-         "abbr": "SEA",
+         "short": "Seattle Seahawks",
+         "abbr": "",
          "score": 17,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "San Francisco 49ers",
-         "short": "49ers",
-         "abbr": "SF",
+         "short": "San Francisco 49ers",
+         "abbr": "",
          "score": 20,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -1009,11 +996,11 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 7:30 PM EST",
+       "state": "in",
+       "detail": "18:08 - 1st",
        "start": "2026-11-30T00:30Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "18:08",
        "teams": [
         {
          "name": "Norfolk State Spartans",
@@ -1022,16 +1009,20 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Washington Huskies",
          "short": "Huskies",
          "abbr": "WASH",
-         "score": 0,
+         "score": 4,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -1142,16 +1133,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:28 - 3rd",
+       "detail": "6:21 - 3rd",
        "start": "2026-11-29T23:00Z",
        "period": 3,
-       "clock": "7:28",
+       "clock": "6:21",
        "teams": [
         {
          "name": "Denver Nuggets",
          "short": "Nuggets",
          "abbr": "DEN",
-         "score": 74,
+         "score": 76,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1164,7 +1155,7 @@
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 68,
+         "score": 69,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1213,16 +1204,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:56 - 3rd",
+       "detail": "5:46 - 3rd",
        "start": "2026-11-29T23:00Z",
        "period": 3,
-       "clock": "6:56",
+       "clock": "5:46",
        "teams": [
         {
          "name": "Orlando Magic",
          "short": "Magic",
          "abbr": "ORL",
-         "score": 59,
+         "score": 62,
          "ha": "away",
          "winner": null,
          "linescores": [
