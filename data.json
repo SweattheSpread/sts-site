@@ -1,17 +1,17 @@
 {
- "updated": "Nov 29, 2026, 4:10 PM PT",
+ "updated": "Nov 29, 2026, 4:12 PM PT",
  "record": {
-  "w": 318,
+  "w": 319,
   "l": 318,
   "p": 4,
-  "n": 640,
-  "units": 80.03,
-  "risked": 948.71,
-  "roi": 8.44,
+  "n": 641,
+  "units": 80.64,
+  "risked": 949.71,
+  "roi": 8.49,
   "first": "2026-10-12",
   "last": "2026-11-29"
  },
- "pending": 18,
+ "pending": 17,
  "latest": [
   {
    "n": 1121,
@@ -410,11 +410,11 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "End of 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-29T21:05Z",
-       "period": 4,
-       "clock": "0:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "New England Patriots",
@@ -422,7 +422,7 @@
          "abbr": "NE",
          "score": 35,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -436,7 +436,7 @@
          "abbr": "LAC",
          "score": 10,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -613,10 +613,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:43 - 4th",
+       "detail": "5:18 - 4th",
        "start": "2026-11-29T21:25Z",
        "period": 4,
-       "clock": "5:43",
+       "clock": "5:18",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -678,11 +678,11 @@
       "date": "20261129",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "End of 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-11-29T21:05Z",
-       "period": 4,
-       "clock": "0:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "New England Patriots",
@@ -690,7 +690,7 @@
          "abbr": "NE",
          "score": 35,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -704,7 +704,7 @@
          "abbr": "LAC",
          "score": 10,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -746,10 +746,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:43 - 4th",
+       "detail": "5:18 - 4th",
        "start": "2026-11-29T21:25Z",
        "period": 4,
-       "clock": "5:43",
+       "clock": "5:18",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -813,10 +813,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:55 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-11-29T21:25Z",
        "period": 4,
-       "clock": "2:55",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Washington Commanders",
@@ -949,10 +949,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:43 - 4th",
+       "detail": "5:18 - 4th",
        "start": "2026-11-29T21:25Z",
        "period": 4,
-       "clock": "5:43",
+       "clock": "5:18",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -999,10 +999,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:43 - 4th",
+       "detail": "5:18 - 4th",
        "start": "2026-11-29T21:25Z",
        "period": 4,
-       "clock": "5:43",
+       "clock": "5:18",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -1040,79 +1040,6 @@
     ],
     "sport": "NFL",
     "ticket": "sgp"
-   }
-  },
-  {
-   "n": 1112,
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Miami Heat @ Cleveland Cavaliers",
-   "pick": "Andrew Wiggins (MIA) Under 1.5 threes (player prop)",
-   "odds": -164,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T12:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Andrew Wiggins",
-      "ou": "U",
-      "line": 1.5,
-      "stat": "threes",
-      "label": "Andrew Wiggins U 1.5 threes",
-      "path": "basketball/nba",
-      "event": "401910054",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-11-29T20:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Miami Heat",
-         "short": "Heat",
-         "abbr": "MIA",
-         "score": 124,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Cleveland Cavaliers",
-         "short": "Cavaliers",
-         "abbr": "CLE",
-         "score": 119,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ],
-       "stat": {
-        "v": 1,
-        "name": "Andrew Wiggins"
-       }
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
    }
   },
   {
@@ -1517,8 +1444,8 @@
    "n": 16
   },
   "2026-11-29": {
-   "u": 4.23,
-   "n": 15
+   "u": 4.84,
+   "n": 16
   }
  }
 }
