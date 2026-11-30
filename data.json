@@ -1,5 +1,5 @@
 {
- "updated": "Nov 30, 2026, 4:44 AM PT",
+ "updated": "Nov 30, 2026, 6:34 AM PT",
  "record": {
   "w": 326,
   "l": 325,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-11-29"
  },
- "pending": 5,
+ "pending": 6,
  "latest": [
   {
    "n": 1125,
@@ -127,6 +127,32 @@
   }
  ],
  "picks": [
+  {
+   "n": 1128,
+   "league": "Soccer",
+   "type": "Player Prop",
+   "matchup": "Cagliari v AC Milan",
+   "pick": "Alphadjo Cisse anytime goalscorer",
+   "odds": 230,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-30T11:45:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Alphadjo Cisse anytime goalscorer",
+      "line": 230.0,
+      "label": "Alphadjo Cisse anytime goalscorer +230",
+      "unverified": true
+     }
+    ],
+    "sport": "Soccer",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1126,
    "league": "NCAAB",
