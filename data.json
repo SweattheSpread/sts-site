@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2026, 4:25 PM PT",
+ "updated": "Nov 29, 2026, 4:30 PM PT",
  "record": {
   "w": 319,
   "l": 318,
@@ -127,64 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1119,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Norfolk St Spartans @ Washington Huskies",
-   "pick": "Over 143.5",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-29T16:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 143.5,
-      "label": "O 143.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401925898",
-      "date": "20261129",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/29 - 7:30 PM EST",
-       "start": "2026-11-30T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Norfolk State Spartans",
-         "short": "Spartans",
-         "abbr": "NORF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Washington Huskies",
-         "short": "Huskies",
-         "abbr": "WASH",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1109,
    "league": "NFL",
@@ -613,10 +555,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:19 - 4th",
+       "detail": "1:00 - 4th",
        "start": "2026-11-29T21:25Z",
        "period": 4,
-       "clock": "1:19",
+       "clock": "1:00",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -746,10 +688,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:19 - 4th",
+       "detail": "1:00 - 4th",
        "start": "2026-11-29T21:25Z",
        "period": 4,
-       "clock": "1:19",
+       "clock": "1:00",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -949,10 +891,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:19 - 4th",
+       "detail": "1:00 - 4th",
        "start": "2026-11-29T21:25Z",
        "period": 4,
-       "clock": "1:19",
+       "clock": "1:00",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -999,10 +941,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:19 - 4th",
+       "detail": "1:00 - 4th",
        "start": "2026-11-29T21:25Z",
        "period": 4,
-       "clock": "1:19",
+       "clock": "1:00",
        "teams": [
         {
          "name": "Seattle Seahawks",
@@ -1040,6 +982,64 @@
     ],
     "sport": "NFL",
     "ticket": "sgp"
+   }
+  },
+  {
+   "n": 1119,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Norfolk St Spartans @ Washington Huskies",
+   "pick": "Over 143.5",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-29T16:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 143.5,
+      "label": "O 143.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401925898",
+      "date": "20261129",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/29 - 7:30 PM EST",
+       "start": "2026-11-30T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Norfolk State Spartans",
+         "short": "Spartans",
+         "abbr": "NORF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Washington Huskies",
+         "short": "Huskies",
+         "abbr": "WASH",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
    }
   },
   {
@@ -1142,16 +1142,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0.0 - 3rd",
+       "detail": "8:01 - 3rd",
        "start": "2026-11-29T23:00Z",
        "period": 3,
-       "clock": "0.0",
+       "clock": "8:01",
        "teams": [
         {
          "name": "Denver Nuggets",
          "short": "Nuggets",
          "abbr": "DEN",
-         "score": 57,
+         "score": 69,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1164,7 +1164,7 @@
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 60,
+         "score": 66,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1213,16 +1213,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:12 - 3rd",
+       "detail": "7:27 - 3rd",
        "start": "2026-11-29T23:00Z",
        "period": 3,
-       "clock": "10:12",
+       "clock": "7:27",
        "teams": [
         {
          "name": "Orlando Magic",
          "short": "Magic",
          "abbr": "ORL",
-         "score": 54,
+         "score": 59,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1235,7 +1235,7 @@
          "name": "Detroit Pistons",
          "short": "Pistons",
          "abbr": "DET",
-         "score": 56,
+         "score": 64,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1246,7 +1246,7 @@
         }
        ],
        "stat": {
-        "v": 1,
+        "v": 3,
         "name": "Daniss Jenkins"
        }
       },
