@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 3:16 PM PT",
+ "updated": "Dec 1, 2026, 3:26 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-11-30"
  },
- "pending": 16,
+ "pending": 21,
  "latest": [
   {
    "n": 1138,
@@ -360,6 +360,91 @@
    }
   },
   {
+   "n": 1153,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Albany Great Danes @ Penn State Nittany Lions",
+   "pick": "Under 155.5",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 155.5,
+      "label": "U 155.5",
+      "unverified": true
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1154,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Mercyhurst Lakers @ West Virginia Mountaineers",
+   "pick": "Over 130.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 130.5,
+      "label": "O 130.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401919830",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/1 - 7:00 PM EST",
+       "start": "2026-12-02T00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Mercyhurst Lakers",
+         "short": "Lakers",
+         "abbr": "MERC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "West Virginia Mountaineers",
+         "short": "Mountaineers",
+         "abbr": "WVU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1144,
    "league": "NHL",
    "type": "Player Prop",
@@ -655,6 +740,64 @@
    }
   },
   {
+   "n": 1155,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Belmont Bruins @ Western Kentucky Hilltoppers",
+   "pick": "Over 148.5",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 148.5,
+      "label": "O 148.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920762",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/1 - 7:30 PM EST",
+       "start": "2026-12-02T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Belmont Bruins",
+         "short": "Bruins",
+         "abbr": "BEL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Western Kentucky Hilltoppers",
+         "short": "Hilltoppers",
+         "abbr": "WKU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1143,
    "league": "NHL",
    "type": "Over/Under",
@@ -828,6 +971,122 @@
      }
     ],
     "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1156,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Syracuse Orange @ Oklahoma Sooners",
+   "pick": "Over 145.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T18:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 145.5,
+      "label": "O 145.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401906808",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/1 - 9:00 PM EST",
+       "start": "2026-12-02T02:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Syracuse Orange",
+         "short": "Orange",
+         "abbr": "SYR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Oklahoma Sooners",
+         "short": "Sooners",
+         "abbr": "OU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1157,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "UTEP Miners @ Colorado Buffaloes",
+   "pick": "Over 141",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T18:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 141.0,
+      "label": "O 141.0",
+      "path": "basketball/mens-college-basketball",
+      "event": "401909764",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/1 - 9:00 PM EST",
+       "start": "2026-12-02T02:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "UTEP Miners",
+         "short": "Miners",
+         "abbr": "UTEP",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Colorado Buffaloes",
+         "short": "Buffaloes",
+         "abbr": "COLO",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
     "ticket": "single"
    }
   },
