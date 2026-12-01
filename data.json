@@ -1,5 +1,5 @@
 {
- "updated": "Nov 30, 2026, 4:59 PM PT",
+ "updated": "Nov 30, 2026, 5:01 PM PT",
  "record": {
   "w": 326,
   "l": 325,
@@ -127,64 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1127,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Lindenwood Lions @ Missouri St Bears",
-   "pick": "Over 140.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-30T17:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 140.5,
-      "label": "O 140.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401928625",
-      "date": "20261130",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/30 - 8:00 PM EST",
-       "start": "2026-12-01T01:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Lindenwood Lions",
-         "short": "Lions",
-         "abbr": "LIN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Missouri State Bears",
-         "short": "Bears",
-         "abbr": "MOST",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1134,
    "league": "NBA",
@@ -737,6 +679,64 @@
    }
   },
   {
+   "n": 1127,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Lindenwood Lions @ Missouri St Bears",
+   "pick": "Over 140.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-30T17:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 140.5,
+      "label": "O 140.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401928625",
+      "date": "20261130",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/30 - 8:00 PM EST",
+       "start": "2026-12-01T01:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Lindenwood Lions",
+         "short": "Lions",
+         "abbr": "LIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Missouri State Bears",
+         "short": "Bears",
+         "abbr": "MOST",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1128,
    "league": "Soccer",
    "type": "Player Prop",
@@ -789,10 +789,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:08 - 2nd",
+       "detail": "2:04 - 2nd",
        "start": "2026-12-01T00:00Z",
        "period": 2,
-       "clock": "3:08",
+       "clock": "2:04",
        "teams": [
         {
          "name": "Washington Wizards",
@@ -810,7 +810,7 @@
          "name": "Charlotte Hornets",
          "short": "Hornets",
          "abbr": "CHA",
-         "score": 55,
+         "score": 58,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -856,10 +856,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 09:19",
+       "detail": "P1 07:04",
        "start": "2026-12-01T00:00:00Z",
        "period": 1,
-       "clock": "09:19",
+       "clock": "07:04",
        "teams": [
         {
          "name": "Hurricanes",
