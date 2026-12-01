@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 3:26 PM PT",
+ "updated": "Dec 1, 2026, 3:35 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -127,64 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1147,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Columbia Lions @ St. John's Red Storm",
-   "pick": "Under 156.5",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T15:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 156.5,
-      "label": "U 156.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920683",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/1 - 6:30 PM EST",
-       "start": "2026-12-01T23:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Columbia Lions",
-         "short": "Lions",
-         "abbr": "COLU",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "St. John's Red Storm",
-         "short": "Red Storm",
-         "abbr": "SJU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1140,
    "league": "NCAAB",
@@ -1256,6 +1198,68 @@
      }
     ],
     "sport": "Soccer",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1147,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Columbia Lions @ St. John's Red Storm",
+   "pick": "Under 156.5",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T15:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 156.5,
+      "label": "U 156.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920683",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "18:20 - 1st",
+       "start": "2026-12-01T23:30Z",
+       "period": 1,
+       "clock": "18:20",
+       "teams": [
+        {
+         "name": "Columbia Lions",
+         "short": "Lions",
+         "abbr": "COLU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "St. John's Red Storm",
+         "short": "Red Storm",
+         "abbr": "SJU",
+         "score": 4,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
     "ticket": "single"
    }
   }
