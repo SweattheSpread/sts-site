@@ -1,5 +1,5 @@
 {
- "updated": "Nov 30, 2026, 5:03 PM PT",
+ "updated": "Nov 30, 2026, 5:05 PM PT",
  "record": {
   "w": 326,
   "l": 325,
@@ -642,19 +642,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "18:28 - 2nd",
        "start": "2026-12-01T00:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "18:28",
        "teams": [
         {
          "name": "Binghamton Bearcats",
          "short": "Bearcats",
          "abbr": "BING",
-         "score": 41,
+         "score": 44,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -662,10 +663,11 @@
          "name": "Fairleigh Dickinson Knights",
          "short": "Knights",
          "abbr": "FDU",
-         "score": 36,
+         "score": 38,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -703,29 +705,33 @@
       "date": "20261130",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "11/30 - 8:00 PM EST",
+       "state": "in",
+       "detail": "18:00 - 1st",
        "start": "2026-12-01T01:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "18:00",
        "teams": [
         {
          "name": "Lindenwood Lions",
          "short": "Lions",
          "abbr": "LIN",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Missouri State Bears",
          "short": "Bears",
          "abbr": "MOST",
-         "score": 0,
+         "score": 7,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -789,16 +795,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:22 - 2nd",
+       "detail": "Halftime",
        "start": "2026-12-01T00:00Z",
        "period": 2,
-       "clock": "1:22",
+       "clock": "0.0",
        "teams": [
         {
          "name": "Washington Wizards",
          "short": "Wizards",
          "abbr": "WSH",
-         "score": 43,
+         "score": 48,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -810,7 +816,7 @@
          "name": "Charlotte Hornets",
          "short": "Hornets",
          "abbr": "CHA",
-         "score": 61,
+         "score": 64,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -856,10 +862,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 05:02",
+       "detail": "P1 02:49",
        "start": "2026-12-01T00:00:00Z",
        "period": 1,
-       "clock": "05:02",
+       "clock": "02:49",
        "teams": [
         {
          "name": "Hurricanes",
