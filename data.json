@@ -1,5 +1,5 @@
 {
- "updated": "Nov 30, 2026, 4:37 PM PT",
+ "updated": "Nov 30, 2026, 4:39 PM PT",
  "record": {
   "w": 326,
   "l": 325,
@@ -700,16 +700,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:13 - 1st",
+       "detail": "1:56 - 1st",
        "start": "2026-12-01T00:00Z",
        "period": 1,
-       "clock": "3:13",
+       "clock": "1:56",
        "teams": [
         {
          "name": "Binghamton Bearcats",
          "short": "Bearcats",
          "abbr": "BING",
-         "score": 32,
+         "score": 37,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -720,7 +720,7 @@
          "name": "Fairleigh Dickinson Knights",
          "short": "Knights",
          "abbr": "FDU",
-         "score": 28,
+         "score": 30,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -789,10 +789,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "11:11 - 2nd",
        "start": "2026-12-01T00:00Z",
-       "period": 1,
-       "clock": "0.0",
+       "period": 2,
+       "clock": "11:11",
        "teams": [
         {
          "name": "Washington Wizards",
@@ -802,6 +802,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -809,10 +810,11 @@
          "name": "Charlotte Hornets",
          "short": "Hornets",
          "abbr": "CHA",
-         "score": 35,
+         "score": 38,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -854,10 +856,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 05:24",
+       "detail": "P1 04:38",
        "start": "2026-12-01T00:00:00Z",
        "period": 1,
-       "clock": "05:24",
+       "clock": "04:38",
        "teams": [
         {
          "name": "Hurricanes",
