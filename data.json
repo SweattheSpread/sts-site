@@ -1,5 +1,5 @@
 {
- "updated": "Nov 30, 2026, 3:55 PM PT",
+ "updated": "Nov 30, 2026, 4:04 PM PT",
  "record": {
   "w": 326,
   "l": 325,
@@ -127,64 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1126,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Binghamton Bearcats @ Fairleigh Dickinson Knights",
-   "pick": "Over 136.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-30T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 136.5,
-      "label": "O 136.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401911280",
-      "date": "20261130",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/30 - 7:00 PM EST",
-       "start": "2026-12-01T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Binghamton Bearcats",
-         "short": "Bearcats",
-         "abbr": "BING",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Fairleigh Dickinson Knights",
-         "short": "Knights",
-         "abbr": "FDU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1133,
    "league": "NBA",
@@ -791,6 +733,68 @@
   }
  ],
  "awaiting": [
+  {
+   "n": 1126,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Binghamton Bearcats @ Fairleigh Dickinson Knights",
+   "pick": "Over 136.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-30T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 136.5,
+      "label": "O 136.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401911280",
+      "date": "20261130",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "19:13 - 1st",
+       "start": "2026-12-01T00:00Z",
+       "period": 1,
+       "clock": "19:13",
+       "teams": [
+        {
+         "name": "Binghamton Bearcats",
+         "short": "Bearcats",
+         "abbr": "BING",
+         "score": 5,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Fairleigh Dickinson Knights",
+         "short": "Knights",
+         "abbr": "FDU",
+         "score": 2,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1128,
    "league": "Soccer",
