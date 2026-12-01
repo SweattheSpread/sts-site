@@ -1,5 +1,5 @@
 {
- "updated": "Nov 30, 2026, 6:04 PM PT",
+ "updated": "Nov 30, 2026, 6:09 PM PT",
  "record": {
   "w": 326,
   "l": 325,
@@ -238,10 +238,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:03 - 2nd",
+       "detail": "9:41 - 2nd",
        "start": "2026-12-01T01:15Z",
        "period": 2,
-       "clock": "10:03",
+       "clock": "9:41",
        "teams": [
         {
          "name": "Carolina Panthers",
@@ -366,19 +366,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "19:07 - 2nd",
        "start": "2026-12-01T01:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "19:07",
        "teams": [
         {
          "name": "Lindenwood Lions",
          "short": "Lions",
          "abbr": "LIN",
-         "score": 35,
+         "score": 37,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -386,10 +387,11 @@
          "name": "Missouri State Bears",
          "short": "Bears",
          "abbr": "MOST",
-         "score": 30,
+         "score": 32,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -455,10 +457,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:03 - 2nd",
+       "detail": "9:41 - 2nd",
        "start": "2026-12-01T01:15Z",
        "period": 2,
-       "clock": "10:03",
+       "clock": "9:41",
        "teams": [
         {
          "name": "Carolina Panthers",
@@ -521,10 +523,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:03 - 2nd",
+       "detail": "9:41 - 2nd",
        "start": "2026-12-01T01:15Z",
        "period": 2,
-       "clock": "10:03",
+       "clock": "9:41",
        "teams": [
         {
          "name": "Carolina Panthers",
@@ -583,10 +585,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:03 - 2nd",
+       "detail": "9:41 - 2nd",
        "start": "2026-12-01T01:15Z",
        "period": 2,
-       "clock": "10:03",
+       "clock": "9:41",
        "teams": [
         {
          "name": "Carolina Panthers",
@@ -644,10 +646,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:03 - 2nd",
+       "detail": "9:41 - 2nd",
        "start": "2026-12-01T01:15Z",
        "period": 2,
-       "clock": "10:03",
+       "clock": "9:41",
        "teams": [
         {
          "name": "Carolina Panthers",
@@ -709,16 +711,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:50 - 4th",
+       "detail": "3:37 - 4th",
        "start": "2026-12-01T00:00Z",
        "period": 4,
-       "clock": "5:50",
+       "clock": "3:37",
        "teams": [
         {
          "name": "Washington Wizards",
          "short": "Wizards",
          "abbr": "WSH",
-         "score": 86,
+         "score": 91,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -732,7 +734,7 @@
          "name": "Charlotte Hornets",
          "short": "Hornets",
          "abbr": "CHA",
-         "score": 99,
+         "score": 103,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -918,10 +920,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 05:04",
+       "detail": "P2 00:33",
        "start": "2026-12-01T00:00:00Z",
        "period": 2,
-       "clock": "05:04",
+       "clock": "00:33",
        "teams": [
         {
          "name": "Hurricanes",
@@ -975,16 +977,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:15 - 3rd",
+       "detail": "3:06 - 3rd",
        "start": "2026-12-01T00:30Z",
        "period": 3,
-       "clock": "5:15",
+       "clock": "3:06",
        "teams": [
         {
          "name": "Oklahoma City Thunder",
          "short": "Thunder",
          "abbr": "OKC",
-         "score": 64,
+         "score": 71,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -997,7 +999,7 @@
          "name": "Brooklyn Nets",
          "short": "Nets",
          "abbr": "BKN",
-         "score": 74,
+         "score": 76,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1040,16 +1042,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:15 - 3rd",
+       "detail": "3:06 - 3rd",
        "start": "2026-12-01T00:30Z",
        "period": 3,
-       "clock": "5:15",
+       "clock": "3:06",
        "teams": [
         {
          "name": "Oklahoma City Thunder",
          "short": "Thunder",
          "abbr": "OKC",
-         "score": 64,
+         "score": 71,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1062,7 +1064,7 @@
          "name": "Brooklyn Nets",
          "short": "Nets",
          "abbr": "BKN",
-         "score": 74,
+         "score": 76,
          "ha": "home",
          "winner": null,
          "linescores": [
