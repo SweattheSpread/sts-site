@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 6:37 AM PT",
+ "updated": "Dec 1, 2026, 7:47 AM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-11-30"
  },
- "pending": 5,
+ "pending": 7,
  "latest": [
   {
    "n": 1138,
@@ -269,6 +269,65 @@
    }
   },
   {
+   "n": 1143,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Buffalo Sabres @ Edmonton Oilers",
+   "pick": "Under 6.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T17:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 6.5,
+      "label": "U 6.5",
+      "path": "hockey/nhl",
+      "event": "401892836",
+      "date": "20261201",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-02T01:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Sabres",
+         "short": "BUF",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Oilers",
+         "short": "EDM",
+         "abbr": "EDM",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020441
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1024,
    "league": "NFL",
    "type": "Spread",
@@ -288,6 +347,64 @@
       "line": 1.5,
       "label": "Los Angeles Rams +1.5",
       "unverified": true
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1142,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Kansas City Chiefs @ Los Angeles Rams",
+   "pick": "Over 43.5",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 43.5,
+      "label": "O 43.5",
+      "path": "football/nfl",
+      "event": "401873096",
+      "date": "20261203",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/3 - 8:15 PM EST",
+       "start": "2026-12-04T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Los Angeles Rams",
+         "short": "Rams",
+         "abbr": "LAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
