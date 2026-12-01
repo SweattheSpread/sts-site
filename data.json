@@ -1,5 +1,5 @@
 {
- "updated": "Nov 30, 2026, 5:07 PM PT",
+ "updated": "Nov 30, 2026, 5:10 PM PT",
  "record": {
   "w": 326,
   "l": 325,
@@ -127,124 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1134,
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "San Antonio Spurs @ Milwaukee Bucks",
-   "pick": "De'Aaron Fox (SAS) Under 3.5 rebounds (player prop)",
-   "odds": 110,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-11-30T17:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "De'Aaron Fox",
-      "ou": "U",
-      "line": 3.5,
-      "stat": "rebounds",
-      "label": "De'Aaron Fox U 3.5 rebounds",
-      "path": "basketball/nba",
-      "event": "401910066",
-      "date": "20261130",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/30 - 8:00 PM EST",
-       "start": "2026-12-01T01:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "San Antonio Spurs",
-         "short": "Spurs",
-         "abbr": "SA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Milwaukee Bucks",
-         "short": "Bucks",
-         "abbr": "MIL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1135,
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "San Antonio Spurs @ Milwaukee Bucks",
-   "pick": "Kel'el Ware (MIL) Over 8.5 rebounds (player prop)",
-   "odds": -135,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-11-30T17:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Kel'el Ware",
-      "ou": "O",
-      "line": 8.5,
-      "stat": "rebounds",
-      "label": "Kel'el Ware O 8.5 rebounds",
-      "path": "basketball/nba",
-      "event": "401910066",
-      "date": "20261130",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/30 - 8:00 PM EST",
-       "start": "2026-12-01T01:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "San Antonio Spurs",
-         "short": "Spurs",
-         "abbr": "SA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Milwaukee Bucks",
-         "short": "Bucks",
-         "abbr": "MIL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1054,
    "league": "NFL",
@@ -642,16 +524,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "16:29 - 2nd",
+       "detail": "14:58 - 2nd",
        "start": "2026-12-01T00:00Z",
        "period": 2,
-       "clock": "16:29",
+       "clock": "14:58",
        "teams": [
         {
          "name": "Binghamton Bearcats",
          "short": "Bearcats",
          "abbr": "BING",
-         "score": 49,
+         "score": 51,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -663,7 +545,7 @@
          "name": "Fairleigh Dickinson Knights",
          "short": "Knights",
          "abbr": "FDU",
-         "score": 41,
+         "score": 46,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -706,10 +588,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "17:11 - 1st",
+       "detail": "16:00 - 1st",
        "start": "2026-12-01T01:00Z",
        "period": 1,
-       "clock": "17:11",
+       "clock": "16:00",
        "teams": [
         {
          "name": "Lindenwood Lions",
@@ -726,7 +608,7 @@
          "name": "Missouri State Bears",
          "short": "Bears",
          "abbr": "MOST",
-         "score": 9,
+         "score": 10,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -838,6 +720,124 @@
    }
   },
   {
+   "n": 1134,
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "San Antonio Spurs @ Milwaukee Bucks",
+   "pick": "De'Aaron Fox (SAS) Under 3.5 rebounds (player prop)",
+   "odds": 110,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-11-30T17:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "De'Aaron Fox",
+      "ou": "U",
+      "line": 3.5,
+      "stat": "rebounds",
+      "label": "De'Aaron Fox U 3.5 rebounds",
+      "path": "basketball/nba",
+      "event": "401910066",
+      "date": "20261130",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/30 - 8:00 PM EST",
+       "start": "2026-12-01T01:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "San Antonio Spurs",
+         "short": "Spurs",
+         "abbr": "SA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Milwaukee Bucks",
+         "short": "Bucks",
+         "abbr": "MIL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1135,
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "San Antonio Spurs @ Milwaukee Bucks",
+   "pick": "Kel'el Ware (MIL) Over 8.5 rebounds (player prop)",
+   "odds": -135,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-11-30T17:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Kel'el Ware",
+      "ou": "O",
+      "line": 8.5,
+      "stat": "rebounds",
+      "label": "Kel'el Ware O 8.5 rebounds",
+      "path": "basketball/nba",
+      "event": "401910066",
+      "date": "20261130",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "11/30 - 8:00 PM EST",
+       "start": "2026-12-01T01:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "San Antonio Spurs",
+         "short": "Spurs",
+         "abbr": "SA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Milwaukee Bucks",
+         "short": "Bucks",
+         "abbr": "MIL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1136,
    "league": "NHL",
    "type": "Spread",
@@ -862,10 +862,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 00:19",
+       "detail": "P2 20:00",
        "start": "2026-12-01T00:00:00Z",
-       "period": 1,
-       "clock": "00:19",
+       "period": 2,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Hurricanes",
@@ -919,19 +919,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "10:44 - 2nd",
        "start": "2026-12-01T00:30Z",
-       "period": 1,
-       "clock": "0.0",
+       "period": 2,
+       "clock": "10:44",
        "teams": [
         {
          "name": "Oklahoma City Thunder",
          "short": "Thunder",
          "abbr": "OKC",
-         "score": 26,
+         "score": 30,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -939,10 +940,11 @@
          "name": "Brooklyn Nets",
          "short": "Nets",
          "abbr": "BKN",
-         "score": 38,
+         "score": 43,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -980,19 +982,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "10:44 - 2nd",
        "start": "2026-12-01T00:30Z",
-       "period": 1,
-       "clock": "0.0",
+       "period": 2,
+       "clock": "10:44",
        "teams": [
         {
          "name": "Oklahoma City Thunder",
          "short": "Thunder",
          "abbr": "OKC",
-         "score": 26,
+         "score": 30,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1000,10 +1003,11 @@
          "name": "Brooklyn Nets",
          "short": "Nets",
          "abbr": "BKN",
-         "score": 38,
+         "score": 43,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
