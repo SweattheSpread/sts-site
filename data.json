@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-11-29"
  },
- "pending": 13,
+ "pending": 14,
  "latest": [
   {
    "n": 1125,
@@ -700,10 +700,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:10 - 1st",
+       "detail": "4:19 - 1st",
        "start": "2026-12-01T00:00Z",
        "period": 1,
-       "clock": "5:10",
+       "clock": "4:19",
        "teams": [
         {
          "name": "Binghamton Bearcats",
@@ -789,16 +789,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "32.1 - 1st",
+       "detail": "26.2 - 1st",
        "start": "2026-12-01T00:00Z",
        "period": 1,
-       "clock": "32.1",
+       "clock": "26.2",
        "teams": [
         {
          "name": "Washington Wizards",
          "short": "Wizards",
          "abbr": "WSH",
-         "score": 24,
+         "score": 25,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -826,6 +826,64 @@
      }
     ],
     "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1136,
+   "league": "NHL",
+   "type": "Spread",
+   "matchup": "Carolina Hurricanes @ New York Rangers",
+   "pick": "Carolina Hurricanes -1.5 puck line LIVE",
+   "odds": -133,
+   "units": 1.5,
+   "gap": null,
+   "start": "2026-11-30T16:09:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Carolina Hurricanes",
+      "line": -1.5,
+      "label": "Carolina Hurricanes -1.5",
+      "path": "hockey/nhl",
+      "event": "401892826",
+      "date": "20261130",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 07:02",
+       "start": "2026-12-01T00:00:00Z",
+       "period": 1,
+       "clock": "07:02",
+       "teams": [
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 1,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Rangers",
+         "short": "NYR",
+         "abbr": "NYR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020431
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   }
