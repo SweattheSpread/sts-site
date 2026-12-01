@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 9:15 AM PT",
+ "updated": "Dec 1, 2026, 10:21 AM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-11-30"
  },
- "pending": 10,
+ "pending": 14,
  "latest": [
   {
    "n": 1138,
@@ -154,6 +154,64 @@
    }
   },
   {
+   "n": 1147,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Columbia Lions @ St. John's Red Storm",
+   "pick": "Under 156.5",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T15:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 156.5,
+      "label": "U 156.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920683",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/1 - 6:30 PM EST",
+       "start": "2026-12-01T23:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Columbia Lions",
+         "short": "Lions",
+         "abbr": "COLU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "St. John's Red Storm",
+         "short": "Red Storm",
+         "abbr": "SJU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1140,
    "league": "NCAAB",
    "type": "Over/Under",
@@ -197,6 +255,122 @@
          "name": "Missouri Tigers",
          "short": "Tigers",
          "abbr": "MIZ",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1148,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Mercer Bears @ Georgia St Panthers",
+   "pick": "Under 156",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 156.0,
+      "label": "U 156.0",
+      "path": "basketball/mens-college-basketball",
+      "event": "401929390",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/1 - 7:00 PM EST",
+       "start": "2026-12-02T00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Mercer Bears",
+         "short": "Bears",
+         "abbr": "MER",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Georgia State Panthers",
+         "short": "Panthers",
+         "abbr": "GAST",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1149,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Wofford Terriers @ La Salle Explorers",
+   "pick": "Under 155.5",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 155.5,
+      "label": "U 155.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401925814",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/1 - 7:00 PM EST",
+       "start": "2026-12-02T00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Wofford Terriers",
+         "short": "Terriers",
+         "abbr": "WOF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "La Salle Explorers",
+         "short": "Explorers",
+         "abbr": "LAS",
          "score": 0,
          "ha": "home",
          "winner": null,
@@ -350,6 +524,64 @@
       "side": "North Carolina Tar Heels",
       "line": 1.5,
       "label": "North Carolina Tar Heels +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401912712",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/1 - 7:30 PM EST",
+       "start": "2026-12-02T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Arkansas Razorbacks",
+         "short": "Razorbacks",
+         "abbr": "ARK",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "North Carolina Tar Heels",
+         "short": "Tar Heels",
+         "abbr": "UNC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1150,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Arkansas Razorbacks @ North Carolina Tar Heels",
+   "pick": "Over 152.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 152.5,
+      "label": "O 152.5",
       "path": "basketball/mens-college-basketball",
       "event": "401912712",
       "date": "20261201",
