@@ -1,5 +1,5 @@
 {
- "updated": "Nov 30, 2026, 5:14 PM PT",
+ "updated": "Nov 30, 2026, 5:18 PM PT",
  "record": {
   "w": 326,
   "l": 325,
@@ -128,292 +128,6 @@
  ],
  "picks": [
   {
-   "n": 1054,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
-   "pick": "Over 43.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-30T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 43.5,
-      "label": "O 43.5",
-      "path": "football/nfl",
-      "event": "401873094",
-      "date": "20261130",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/30 - 8:15 PM EST",
-       "start": "2026-12-01T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Carolina Panthers",
-         "short": "Panthers",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Tampa Bay Buccaneers",
-         "short": "Buccaneers",
-         "abbr": "TB",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1129,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
-   "pick": "Darren Waller (CAR) Over 28.5 receiving yards (player prop)",
-   "odds": -110,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-11-30T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Darren Waller",
-      "ou": "O",
-      "line": 28.5,
-      "stat": "receiving yards",
-      "label": "Darren Waller O 28.5 receiving yards",
-      "path": "football/nfl",
-      "event": "401873094",
-      "date": "20261130",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/30 - 8:15 PM EST",
-       "start": "2026-12-01T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Carolina Panthers",
-         "short": "Panthers",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Tampa Bay Buccaneers",
-         "short": "Buccaneers",
-         "abbr": "TB",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1130,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
-   "pick": "Bucky Irving (TB) anytime TD (player prop)",
-   "odds": -145,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-11-30T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Bucky Irving",
-      "ou": "O",
-      "line": 0.5,
-      "stat": "anytime td",
-      "label": "Bucky Irving O 0.5 anytime td",
-      "path": "football/nfl",
-      "event": "401873094",
-      "date": "20261130",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/30 - 8:15 PM EST",
-       "start": "2026-12-01T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Carolina Panthers",
-         "short": "Panthers",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Tampa Bay Buccaneers",
-         "short": "Buccaneers",
-         "abbr": "TB",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1131,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
-   "pick": "Bucky Irving (TB) first TD (player prop)",
-   "odds": 400,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-11-30T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "unknown",
-      "label": "Bucky Irving first TD",
-      "path": "football/nfl",
-      "event": "401873094",
-      "date": "20261130",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/30 - 8:15 PM EST",
-       "start": "2026-12-01T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Carolina Panthers",
-         "short": "Panthers",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Tampa Bay Buccaneers",
-         "short": "Buccaneers",
-         "abbr": "TB",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1132,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
-   "pick": "Darren Waller (CAR) first TD (player prop)",
-   "odds": 1900,
-   "units": 0.5,
-   "gap": null,
-   "start": "2026-11-30T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "unknown",
-      "label": "Darren Waller first TD",
-      "path": "football/nfl",
-      "event": "401873094",
-      "date": "20261130",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "11/30 - 8:15 PM EST",
-       "start": "2026-12-01T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Carolina Panthers",
-         "short": "Panthers",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Tampa Bay Buccaneers",
-         "short": "Buccaneers",
-         "abbr": "TB",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
    "n": 1024,
    "league": "NFL",
    "type": "Spread",
@@ -499,6 +213,68 @@
  ],
  "awaiting": [
   {
+   "n": 1054,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
+   "pick": "Over 43.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-30T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 43.5,
+      "label": "O 43.5",
+      "path": "football/nfl",
+      "event": "401873094",
+      "date": "20261130",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "13:44 - 1st",
+       "start": "2026-12-01T01:15Z",
+       "period": 1,
+       "clock": "13:44",
+       "teams": [
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "short": "Buccaneers",
+         "abbr": "TB",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1126,
    "league": "NCAAB",
    "type": "Over/Under",
@@ -524,10 +300,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:24 - 2nd",
+       "detail": "11:37 - 2nd",
        "start": "2026-12-01T00:00Z",
        "period": 2,
-       "clock": "13:24",
+       "clock": "11:37",
        "teams": [
         {
          "name": "Binghamton Bearcats",
@@ -545,7 +321,7 @@
          "name": "Fairleigh Dickinson Knights",
          "short": "Knights",
          "abbr": "FDU",
-         "score": 46,
+         "score": 48,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -588,16 +364,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:16 - 1st",
+       "detail": "11:33 - 1st",
        "start": "2026-12-01T01:00Z",
        "period": 1,
-       "clock": "15:16",
+       "clock": "11:33",
        "teams": [
         {
          "name": "Lindenwood Lions",
          "short": "Lions",
          "abbr": "LIN",
-         "score": 9,
+         "score": 10,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -608,7 +384,7 @@
          "name": "Missouri State Bears",
          "short": "Bears",
          "abbr": "MOST",
-         "score": 12,
+         "score": 14,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -647,6 +423,252 @@
      }
     ],
     "sport": "Soccer",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1129,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
+   "pick": "Darren Waller (CAR) Over 28.5 receiving yards (player prop)",
+   "odds": -110,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-11-30T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Darren Waller",
+      "ou": "O",
+      "line": 28.5,
+      "stat": "receiving yards",
+      "label": "Darren Waller O 28.5 receiving yards",
+      "path": "football/nfl",
+      "event": "401873094",
+      "date": "20261130",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "13:44 - 1st",
+       "start": "2026-12-01T01:15Z",
+       "period": 1,
+       "clock": "13:44",
+       "teams": [
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "short": "Buccaneers",
+         "abbr": "TB",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1130,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
+   "pick": "Bucky Irving (TB) anytime TD (player prop)",
+   "odds": -145,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-11-30T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Bucky Irving",
+      "ou": "O",
+      "line": 0.5,
+      "stat": "anytime td",
+      "label": "Bucky Irving O 0.5 anytime td",
+      "path": "football/nfl",
+      "event": "401873094",
+      "date": "20261130",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "13:44 - 1st",
+       "start": "2026-12-01T01:15Z",
+       "period": 1,
+       "clock": "13:44",
+       "teams": [
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "short": "Buccaneers",
+         "abbr": "TB",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1131,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
+   "pick": "Bucky Irving (TB) first TD (player prop)",
+   "odds": 400,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-30T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "unknown",
+      "label": "Bucky Irving first TD",
+      "path": "football/nfl",
+      "event": "401873094",
+      "date": "20261130",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "13:44 - 1st",
+       "start": "2026-12-01T01:15Z",
+       "period": 1,
+       "clock": "13:44",
+       "teams": [
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "short": "Buccaneers",
+         "abbr": "TB",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1132,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
+   "pick": "Darren Waller (CAR) first TD (player prop)",
+   "odds": 1900,
+   "units": 0.5,
+   "gap": null,
+   "start": "2026-11-30T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "unknown",
+      "label": "Darren Waller first TD",
+      "path": "football/nfl",
+      "event": "401873094",
+      "date": "20261130",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "13:44 - 1st",
+       "start": "2026-12-01T01:15Z",
+       "period": 1,
+       "clock": "13:44",
+       "teams": [
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "short": "Buccaneers",
+         "abbr": "TB",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
     "ticket": "single"
    }
   },
@@ -746,16 +768,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:22 - 1st",
+       "detail": "8:30 - 1st",
        "start": "2026-12-01T01:00Z",
        "period": 1,
-       "clock": "9:22",
+       "clock": "8:30",
        "teams": [
         {
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 5,
+         "score": 10,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -766,7 +788,7 @@
          "name": "Milwaukee Bucks",
          "short": "Bucks",
          "abbr": "MIL",
-         "score": 12,
+         "score": 15,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -813,16 +835,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:22 - 1st",
+       "detail": "8:30 - 1st",
        "start": "2026-12-01T01:00Z",
        "period": 1,
-       "clock": "9:22",
+       "clock": "8:30",
        "teams": [
         {
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 5,
+         "score": 10,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -833,7 +855,7 @@
          "name": "Milwaukee Bucks",
          "short": "Bucks",
          "abbr": "MIL",
-         "score": 12,
+         "score": 15,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -878,10 +900,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 19:09",
+       "detail": "P2 16:48",
        "start": "2026-12-01T00:00:00Z",
        "period": 2,
-       "clock": "19:09",
+       "clock": "16:48",
        "teams": [
         {
          "name": "Hurricanes",
@@ -935,16 +957,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:34 - 2nd",
+       "detail": "8:35 - 2nd",
        "start": "2026-12-01T00:30Z",
        "period": 2,
-       "clock": "9:34",
+       "clock": "8:35",
        "teams": [
         {
          "name": "Oklahoma City Thunder",
          "short": "Thunder",
          "abbr": "OKC",
-         "score": 34,
+         "score": 36,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -956,7 +978,7 @@
          "name": "Brooklyn Nets",
          "short": "Nets",
          "abbr": "BKN",
-         "score": 46,
+         "score": 50,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -998,16 +1020,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:34 - 2nd",
+       "detail": "8:35 - 2nd",
        "start": "2026-12-01T00:30Z",
        "period": 2,
-       "clock": "9:34",
+       "clock": "8:35",
        "teams": [
         {
          "name": "Oklahoma City Thunder",
          "short": "Thunder",
          "abbr": "OKC",
-         "score": 34,
+         "score": 36,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1019,7 +1041,7 @@
          "name": "Brooklyn Nets",
          "short": "Nets",
          "abbr": "BKN",
-         "score": 46,
+         "score": 50,
          "ha": "home",
          "winner": null,
          "linescores": [
