@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 4:44 AM PT",
+ "updated": "Dec 1, 2026, 6:37 AM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-11-30"
  },
- "pending": 4,
+ "pending": 5,
  "latest": [
   {
    "n": 1138,
@@ -127,6 +127,32 @@
   }
  ],
  "picks": [
+  {
+   "n": 1141,
+   "league": "Soccer",
+   "type": "Player Prop",
+   "matchup": "Coventry City v Ipswich Town",
+   "pick": "Jack Rudoni Anytime Goalscorer",
+   "odds": 240,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T12:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Jack Rudoni Anytime Goalscorer",
+      "line": 240.0,
+      "label": "Jack Rudoni Anytime Goalscorer +240",
+      "unverified": true
+     }
+    ],
+    "sport": "Soccer",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1140,
    "league": "NCAAB",
