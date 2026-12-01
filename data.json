@@ -1,5 +1,5 @@
 {
- "updated": "Nov 30, 2026, 5:05 PM PT",
+ "updated": "Nov 30, 2026, 5:07 PM PT",
  "record": {
   "w": 326,
   "l": 325,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-11-29"
  },
- "pending": 14,
+ "pending": 16,
  "latest": [
   {
    "n": 1125,
@@ -642,16 +642,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "18:28 - 2nd",
+       "detail": "16:29 - 2nd",
        "start": "2026-12-01T00:00Z",
        "period": 2,
-       "clock": "18:28",
+       "clock": "16:29",
        "teams": [
         {
          "name": "Binghamton Bearcats",
          "short": "Bearcats",
          "abbr": "BING",
-         "score": 44,
+         "score": 49,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -663,7 +663,7 @@
          "name": "Fairleigh Dickinson Knights",
          "short": "Knights",
          "abbr": "FDU",
-         "score": 38,
+         "score": 41,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -706,16 +706,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "18:00 - 1st",
+       "detail": "17:11 - 1st",
        "start": "2026-12-01T01:00Z",
        "period": 1,
-       "clock": "18:00",
+       "clock": "17:11",
        "teams": [
         {
          "name": "Lindenwood Lions",
          "short": "Lions",
          "abbr": "LIN",
-         "score": 3,
+         "score": 6,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -726,7 +726,7 @@
          "name": "Missouri State Bears",
          "short": "Bears",
          "abbr": "MOST",
-         "score": 7,
+         "score": 9,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -862,10 +862,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 02:49",
+       "detail": "P1 00:46",
        "start": "2026-12-01T00:00:00Z",
        "period": 1,
-       "clock": "02:49",
+       "clock": "00:46",
        "teams": [
         {
          "name": "Hurricanes",
@@ -892,6 +892,127 @@
      }
     ],
     "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1137,
+   "league": "NBA",
+   "type": "Moneyline",
+   "matchup": "Oklahoma City Thunder @ Brooklyn Nets",
+   "pick": "Brooklyn Nets ML LIVE",
+   "odds": 175,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-11-30T16:41:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Brooklyn Nets",
+      "label": "Brooklyn Nets ML",
+      "path": "basketball/nba",
+      "event": "401910063",
+      "date": "20261130",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "End of 1st",
+       "start": "2026-12-01T00:30Z",
+       "period": 1,
+       "clock": "0.0",
+       "teams": [
+        {
+         "name": "Oklahoma City Thunder",
+         "short": "Thunder",
+         "abbr": "OKC",
+         "score": 26,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Brooklyn Nets",
+         "short": "Nets",
+         "abbr": "BKN",
+         "score": 38,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1138,
+   "league": "NBA",
+   "type": "Spread",
+   "matchup": "Oklahoma City Thunder @ Brooklyn Nets",
+   "pick": "Brooklyn Nets +5.5 LIVE",
+   "odds": -115,
+   "units": 2.5,
+   "gap": null,
+   "start": "2026-11-30T16:41:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Brooklyn Nets",
+      "line": 5.5,
+      "label": "Brooklyn Nets +5.5",
+      "path": "basketball/nba",
+      "event": "401910063",
+      "date": "20261130",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "End of 1st",
+       "start": "2026-12-01T00:30Z",
+       "period": 1,
+       "clock": "0.0",
+       "teams": [
+        {
+         "name": "Oklahoma City Thunder",
+         "short": "Thunder",
+         "abbr": "OKC",
+         "score": 26,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Brooklyn Nets",
+         "short": "Nets",
+         "abbr": "BKN",
+         "score": 38,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
     "ticket": "single"
    }
   }
