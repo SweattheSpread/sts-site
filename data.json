@@ -1,5 +1,5 @@
 {
- "updated": "Nov 30, 2026, 8:03 PM PT",
+ "updated": "Nov 30, 2026, 8:53 PM PT",
  "record": {
   "w": 326,
   "l": 325,
@@ -237,11 +237,11 @@
       "date": "20261130",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "4:12 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-01T01:15Z",
-       "period": 4,
-       "clock": "4:12",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Carolina Panthers",
@@ -249,7 +249,7 @@
          "abbr": "CAR",
          "score": 38,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -263,7 +263,7 @@
          "abbr": "TB",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -455,49 +455,36 @@
       "line": 28.5,
       "stat": "receiving yards",
       "label": "Darren Waller O 28.5 receiving yards",
-      "path": "football/nfl",
-      "event": "401873094",
       "date": "20261130",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "4:12 - 4th",
-       "start": "2026-12-01T01:15Z",
-       "period": 4,
-       "clock": "4:12",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-01T01:16:02Z",
        "teams": [
         {
          "name": "Carolina Panthers",
-         "short": "Panthers",
-         "abbr": "CAR",
+         "short": "Carolina Panthers",
+         "abbr": "",
          "score": 38,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         },
         {
          "name": "Tampa Bay Buccaneers",
-         "short": "Buccaneers",
-         "abbr": "TB",
+         "short": "Tampa Bay Buccaneers",
+         "abbr": "",
          "score": 20,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -525,49 +512,36 @@
       "line": 0.5,
       "stat": "anytime td",
       "label": "Bucky Irving O 0.5 anytime td",
-      "path": "football/nfl",
-      "event": "401873094",
       "date": "20261130",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "4:12 - 4th",
-       "start": "2026-12-01T01:15Z",
-       "period": 4,
-       "clock": "4:12",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-01T01:16:02Z",
        "teams": [
         {
          "name": "Carolina Panthers",
-         "short": "Panthers",
-         "abbr": "CAR",
+         "short": "Carolina Panthers",
+         "abbr": "",
          "score": 38,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         },
         {
          "name": "Tampa Bay Buccaneers",
-         "short": "Buccaneers",
-         "abbr": "TB",
+         "short": "Tampa Bay Buccaneers",
+         "abbr": "",
          "score": 20,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -596,11 +570,11 @@
       "date": "20261130",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "4:12 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-01T01:15Z",
-       "period": 4,
-       "clock": "4:12",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Carolina Panthers",
@@ -608,7 +582,7 @@
          "abbr": "CAR",
          "score": 38,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -622,7 +596,7 @@
          "abbr": "TB",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -661,11 +635,11 @@
       "date": "20261130",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "4:12 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-01T01:15Z",
-       "period": 4,
-       "clock": "4:12",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Carolina Panthers",
@@ -673,7 +647,7 @@
          "abbr": "CAR",
          "score": 38,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -687,7 +661,7 @@
          "abbr": "TB",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1135,49 +1109,36 @@
       "line": 213.5,
       "stat": "rushing yards live",
       "label": "Chuba Hubbard O 213.5 rushing yards live",
-      "path": "football/nfl",
-      "event": "401873094",
       "date": "20261130",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "4:12 - 4th",
-       "start": "2026-12-01T01:15Z",
-       "period": 4,
-       "clock": "4:12",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-01T01:16:02Z",
        "teams": [
         {
          "name": "Carolina Panthers",
-         "short": "Panthers",
-         "abbr": "CAR",
+         "short": "Carolina Panthers",
+         "abbr": "",
          "score": 38,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         },
         {
          "name": "Tampa Bay Buccaneers",
-         "short": "Buccaneers",
-         "abbr": "TB",
+         "short": "Tampa Bay Buccaneers",
+         "abbr": "",
          "score": 20,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
