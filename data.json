@@ -1,5 +1,5 @@
 {
- "updated": "Nov 30, 2026, 5:10 PM PT",
+ "updated": "Nov 30, 2026, 5:12 PM PT",
  "record": {
   "w": 326,
   "l": 325,
@@ -524,10 +524,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:58 - 2nd",
+       "detail": "14:50 - 2nd",
        "start": "2026-12-01T00:00Z",
        "period": 2,
-       "clock": "14:58",
+       "clock": "14:50",
        "teams": [
         {
          "name": "Binghamton Bearcats",
@@ -745,11 +745,11 @@
       "date": "20261130",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "11/30 - 8:00 PM EST",
+       "state": "in",
+       "detail": "10:59 - 1st",
        "start": "2026-12-01T01:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "10:59",
        "teams": [
         {
          "name": "San Antonio Spurs",
@@ -758,18 +758,26 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Milwaukee Bucks",
          "short": "Bucks",
          "abbr": "MIL",
-         "score": 0,
+         "score": 4,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
-       ]
+       ],
+       "stat": {
+        "v": 0,
+        "name": "De'Aaron Fox"
+       }
       },
       "source": "espn"
      }
@@ -804,11 +812,11 @@
       "date": "20261130",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "11/30 - 8:00 PM EST",
+       "state": "in",
+       "detail": "10:59 - 1st",
        "start": "2026-12-01T01:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "10:59",
        "teams": [
         {
          "name": "San Antonio Spurs",
@@ -817,18 +825,26 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Milwaukee Bucks",
          "short": "Bucks",
          "abbr": "MIL",
-         "score": 0,
+         "score": 4,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
-       ]
+       ],
+       "stat": {
+        "v": 0,
+        "name": "Kel'el Ware"
+       }
       },
       "source": "espn"
      }
@@ -862,10 +878,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 20:00",
+       "detail": "P2 19:35",
        "start": "2026-12-01T00:00:00Z",
        "period": 2,
-       "clock": "20:00",
+       "clock": "19:35",
        "teams": [
         {
          "name": "Hurricanes",
@@ -919,16 +935,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:44 - 2nd",
+       "detail": "9:34 - 2nd",
        "start": "2026-12-01T00:30Z",
        "period": 2,
-       "clock": "10:44",
+       "clock": "9:34",
        "teams": [
         {
          "name": "Oklahoma City Thunder",
          "short": "Thunder",
          "abbr": "OKC",
-         "score": 30,
+         "score": 34,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -940,7 +956,7 @@
          "name": "Brooklyn Nets",
          "short": "Nets",
          "abbr": "BKN",
-         "score": 43,
+         "score": 46,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -982,16 +998,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:44 - 2nd",
+       "detail": "9:34 - 2nd",
        "start": "2026-12-01T00:30Z",
        "period": 2,
-       "clock": "10:44",
+       "clock": "9:34",
        "teams": [
         {
          "name": "Oklahoma City Thunder",
          "short": "Thunder",
          "abbr": "OKC",
-         "score": 30,
+         "score": 34,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1003,7 +1019,7 @@
          "name": "Brooklyn Nets",
          "short": "Nets",
          "abbr": "BKN",
-         "score": 43,
+         "score": 46,
          "ha": "home",
          "winner": null,
          "linescores": [
