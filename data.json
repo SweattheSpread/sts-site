@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 12:33 AM PT",
+ "updated": "Dec 1, 2026, 1:19 AM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-11-30"
  },
- "pending": 2,
+ "pending": 3,
  "latest": [
   {
    "n": 1138,
@@ -127,6 +127,63 @@
   }
  ],
  "picks": [
+  {
+   "n": 1139,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Arkansas Razorbacks @ North Carolina Tar Heels",
+   "pick": "North Carolina Tar Heels +1.5",
+   "odds": -120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "North Carolina Tar Heels",
+      "line": 1.5,
+      "label": "North Carolina Tar Heels +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401912712",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/1 - 7:30 PM EST",
+       "start": "2026-12-02T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Arkansas Razorbacks",
+         "short": "Razorbacks",
+         "abbr": "ARK",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "North Carolina Tar Heels",
+         "short": "Tar Heels",
+         "abbr": "UNC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1024,
    "league": "NFL",
