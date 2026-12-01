@@ -1,5 +1,5 @@
 {
- "updated": "Nov 30, 2026, 6:48 PM PT",
+ "updated": "Nov 30, 2026, 6:50 PM PT",
  "record": {
   "w": 326,
   "l": 325,
@@ -784,10 +784,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:53 - 4th",
+       "detail": "9:17 - 4th",
        "start": "2026-12-01T01:00Z",
        "period": 4,
-       "clock": "9:53",
+       "clock": "9:17",
        "teams": [
         {
          "name": "San Antonio Spurs",
@@ -807,7 +807,7 @@
          "name": "Milwaukee Bucks",
          "short": "Bucks",
          "abbr": "MIL",
-         "score": 104,
+         "score": 106,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -857,10 +857,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:53 - 4th",
+       "detail": "9:17 - 4th",
        "start": "2026-12-01T01:00Z",
        "period": 4,
-       "clock": "9:53",
+       "clock": "9:17",
        "teams": [
         {
          "name": "San Antonio Spurs",
@@ -880,7 +880,7 @@
          "name": "Milwaukee Bucks",
          "short": "Bucks",
          "abbr": "MIL",
-         "score": 104,
+         "score": 106,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -928,10 +928,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 01:13",
+       "detail": "P3 00:10",
        "start": "2026-12-01T00:00:00Z",
        "period": 3,
-       "clock": "01:13",
+       "clock": "00:10",
        "teams": [
         {
          "name": "Hurricanes",
@@ -984,11 +984,11 @@
       "date": "20261130",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "32.1 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-01T00:30Z",
-       "period": 4,
-       "clock": "32.1",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Oklahoma City Thunder",
@@ -996,7 +996,7 @@
          "abbr": "OKC",
          "score": 109,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1010,7 +1010,7 @@
          "abbr": "BKN",
          "score": 101,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1051,11 +1051,11 @@
       "date": "20261130",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "32.1 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-01T00:30Z",
-       "period": 4,
-       "clock": "32.1",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Oklahoma City Thunder",
@@ -1063,7 +1063,7 @@
          "abbr": "OKC",
          "score": 109,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1077,7 +1077,7 @@
          "abbr": "BKN",
          "score": 101,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
