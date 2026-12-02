@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 5:58 PM PT",
+ "updated": "Dec 1, 2026, 6:05 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -127,122 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1156,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Syracuse Orange @ Oklahoma Sooners",
-   "pick": "Over 145.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T18:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 145.5,
-      "label": "O 145.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401906808",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/1 - 9:00 PM EST",
-       "start": "2026-12-02T02:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Syracuse Orange",
-         "short": "Orange",
-         "abbr": "SYR",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Oklahoma Sooners",
-         "short": "Sooners",
-         "abbr": "OU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1157,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "UTEP Miners @ Colorado Buffaloes",
-   "pick": "Over 141",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T18:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 141.0,
-      "label": "O 141.0",
-      "path": "basketball/mens-college-basketball",
-      "event": "401909764",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/1 - 9:00 PM EST",
-       "start": "2026-12-02T02:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "UTEP Miners",
-         "short": "Miners",
-         "abbr": "UTEP",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Colorado Buffaloes",
-         "short": "Buffaloes",
-         "abbr": "COLO",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1024,
    "league": "NFL",
@@ -411,16 +295,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:53 - 2nd",
+       "detail": "11:56 - 2nd",
        "start": "2026-12-02T00:30Z",
        "period": 2,
-       "clock": "12:53",
+       "clock": "11:56",
        "teams": [
         {
          "name": "Arkansas Razorbacks",
          "short": "Razorbacks",
          "abbr": "ARK",
-         "score": 55,
+         "score": 58,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -432,7 +316,7 @@
          "name": "North Carolina Tar Heels",
          "short": "Tar Heels",
          "abbr": "UNC",
-         "score": 55,
+         "score": 58,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -474,11 +358,11 @@
       "date": "20261201",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "End of 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-02T00:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Pittsburgh Panthers",
@@ -486,7 +370,7 @@
          "abbr": "PITT",
          "score": 74,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -498,7 +382,7 @@
          "abbr": "MIZ",
          "score": 61,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -565,10 +449,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 01:36",
+       "detail": "P2 18:10",
        "start": "2026-12-02T01:00:00Z",
-       "period": 1,
-       "clock": "01:36",
+       "period": 2,
+       "clock": "18:10",
        "teams": [
         {
          "name": "Sabres",
@@ -625,10 +509,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 18:07",
+       "detail": "P3 13:32",
        "start": "2026-12-02T00:00:00Z",
        "period": 3,
-       "clock": "18:07",
+       "clock": "13:32",
        "teams": [
         {
          "name": "Canucks",
@@ -689,10 +573,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 18:07",
+       "detail": "P3 13:32",
        "start": "2026-12-02T00:00:00Z",
        "period": 3,
-       "clock": "18:07",
+       "clock": "13:32",
        "teams": [
         {
          "name": "Canucks",
@@ -753,16 +637,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:24 - 1st",
+       "detail": "45.1 - 1st",
        "start": "2026-12-02T01:30Z",
        "period": 1,
-       "clock": "3:24",
+       "clock": "45.1",
        "teams": [
         {
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 24,
+         "score": 31,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -773,7 +657,7 @@
          "name": "Houston Rockets",
          "short": "Rockets",
          "abbr": "HOU",
-         "score": 18,
+         "score": 28,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -879,19 +763,19 @@
       "date": "20261201",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:06 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-02T00:00Z",
-       "period": 2,
-       "clock": "0:06",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Mercer Bears",
          "short": "Bears",
          "abbr": "MER",
-         "score": 86,
+         "score": 87,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -903,7 +787,7 @@
          "abbr": "GAST",
          "score": 86,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -944,16 +828,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:45 - 2nd",
+       "detail": "0:19 - 2nd",
        "start": "2026-12-02T00:00Z",
        "period": 2,
-       "clock": "1:45",
+       "clock": "0:19",
        "teams": [
         {
          "name": "Wofford Terriers",
          "short": "Terriers",
          "abbr": "WOF",
-         "score": 78,
+         "score": 84,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -965,7 +849,7 @@
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 84,
+         "score": 88,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1008,16 +892,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:53 - 2nd",
+       "detail": "11:56 - 2nd",
        "start": "2026-12-02T00:30Z",
        "period": 2,
-       "clock": "12:53",
+       "clock": "11:56",
        "teams": [
         {
          "name": "Arkansas Razorbacks",
          "short": "Razorbacks",
          "abbr": "ARK",
-         "score": 55,
+         "score": 58,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1029,7 +913,7 @@
          "name": "North Carolina Tar Heels",
          "short": "Tar Heels",
          "abbr": "UNC",
-         "score": 55,
+         "score": 58,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1073,16 +957,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:59 - 2nd",
+       "detail": "2:55 - 2nd",
        "start": "2026-12-02T01:00Z",
        "period": 2,
-       "clock": "6:59",
+       "clock": "2:55",
        "teams": [
         {
          "name": "New York Knicks",
          "short": "Knicks",
          "abbr": "NY",
-         "score": 46,
+         "score": 58,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1094,7 +978,7 @@
          "name": "Chicago Bulls",
          "short": "Bulls",
          "abbr": "CHI",
-         "score": 48,
+         "score": 57,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1139,10 +1023,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 18:07",
+       "detail": "P3 13:32",
        "start": "2026-12-02T00:00:00Z",
        "period": 3,
-       "clock": "18:07",
+       "clock": "13:32",
        "teams": [
         {
          "name": "Canucks",
@@ -1203,7 +1087,7 @@
          "name": "Albany Great Danes",
          "short": "Albany Great Danes",
          "abbr": "",
-         "score": 56,
+         "score": 62,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1212,7 +1096,7 @@
          "name": "Penn State Nittany Lions",
          "short": "Penn State Nittany Lions",
          "abbr": "",
-         "score": 83,
+         "score": 94,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1251,19 +1135,19 @@
       "date": "20261201",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "3:59 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-02T00:00Z",
-       "period": 2,
-       "clock": "3:59",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Mercyhurst Lakers",
          "short": "Lakers",
          "abbr": "MERC",
-         "score": 40,
+         "score": 46,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -1273,9 +1157,9 @@
          "name": "West Virginia Mountaineers",
          "short": "Mountaineers",
          "abbr": "WVU",
-         "score": 75,
+         "score": 87,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1316,16 +1200,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:21 - 2nd",
+       "detail": "7:48 - 2nd",
        "start": "2026-12-02T00:30Z",
        "period": 2,
-       "clock": "11:21",
+       "clock": "7:48",
        "teams": [
         {
          "name": "Belmont Bruins",
          "short": "Bruins",
          "abbr": "BEL",
-         "score": 52,
+         "score": 56,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1337,11 +1221,131 @@
          "name": "Western Kentucky Hilltoppers",
          "short": "Hilltoppers",
          "abbr": "WKU",
-         "score": 46,
+         "score": 54,
          "ha": "home",
          "winner": null,
          "linescores": [
           0,
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1156,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Syracuse Orange @ Oklahoma Sooners",
+   "pick": "Over 145.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T18:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 145.5,
+      "label": "O 145.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401906808",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/1 - 9:00 PM EST",
+       "start": "2026-12-02T02:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Syracuse Orange",
+         "short": "Orange",
+         "abbr": "SYR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Oklahoma Sooners",
+         "short": "Sooners",
+         "abbr": "OU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1157,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "UTEP Miners @ Colorado Buffaloes",
+   "pick": "Over 141",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T18:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 141.0,
+      "label": "O 141.0",
+      "path": "basketball/mens-college-basketball",
+      "event": "401909764",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "17:12 - 1st",
+       "start": "2026-12-02T02:00Z",
+       "period": 1,
+       "clock": "17:12",
+       "teams": [
+        {
+         "name": "UTEP Miners",
+         "short": "Miners",
+         "abbr": "UTEP",
+         "score": 5,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Colorado Buffaloes",
+         "short": "Buffaloes",
+         "abbr": "COLO",
+         "score": 5,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
           0
          ]
         }
