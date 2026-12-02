@@ -1,128 +1,128 @@
 {
- "updated": "Dec 1, 2026, 9:14 PM PT",
+ "updated": "Dec 1, 2026, 11:41 PM PT",
  "record": {
-  "w": 333,
-  "l": 332,
+  "w": 343,
+  "l": 340,
   "p": 5,
-  "n": 670,
-  "units": 72.44,
-  "risked": 993.71,
-  "roi": 7.29,
+  "n": 688,
+  "units": 69.88,
+  "risked": 1015.71,
+  "roi": 6.88,
   "first": "2026-10-12",
-  "last": "2026-11-30"
+  "last": "2026-12-01"
  },
- "pending": 21,
+ "pending": 3,
  "latest": [
   {
-   "n": 1138,
-   "date": "2026-11-30",
-   "day": "2026-11-30",
-   "league": "NBA",
-   "type": "Spread",
-   "matchup": "Oklahoma City Thunder @ Brooklyn Nets",
-   "pick": "Brooklyn Nets +5.5 LIVE",
+   "n": 1157,
+   "date": "2026-12-01",
+   "day": "2026-12-01",
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "UTEP Miners @ Colorado Buffaloes",
+   "pick": "Over 141",
+   "odds": -110,
+   "units": 1.0,
+   "result": "W",
+   "pl": 0.91,
+   "ticket": "single"
+  },
+  {
+   "n": 1156,
+   "date": "2026-12-01",
+   "day": "2026-12-01",
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Syracuse Orange @ Oklahoma Sooners",
+   "pick": "Over 145.5",
+   "odds": -110,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1155,
+   "date": "2026-12-01",
+   "day": "2026-12-01",
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Belmont Bruins @ Western Kentucky Hilltoppers",
+   "pick": "Over 148.5",
+   "odds": -105,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1154,
+   "date": "2026-12-01",
+   "day": "2026-12-01",
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Mercyhurst Lakers @ West Virginia Mountaineers",
+   "pick": "Over 130.5",
+   "odds": -110,
+   "units": 1.0,
+   "result": "W",
+   "pl": 0.91,
+   "ticket": "single"
+  },
+  {
+   "n": 1153,
+   "date": "2026-12-01",
+   "day": "2026-12-01",
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Albany Great Danes @ Penn State Nittany Lions",
+   "pick": "Under 155.5",
    "odds": -115,
-   "units": 2.5,
-   "result": "L",
-   "pl": -2.5,
-   "ticket": "single"
-  },
-  {
-   "n": 1137,
-   "date": "2026-11-30",
-   "day": "2026-11-30",
-   "league": "NBA",
-   "type": "Moneyline",
-   "matchup": "Oklahoma City Thunder @ Brooklyn Nets",
-   "pick": "Brooklyn Nets ML LIVE",
-   "odds": 175,
    "units": 1.0,
    "result": "L",
    "pl": -1.0,
    "ticket": "single"
   },
   {
-   "n": 1136,
-   "date": "2026-11-30",
-   "day": "2026-11-30",
+   "n": 1152,
+   "date": "2026-12-01",
+   "day": "2026-12-01",
    "league": "NHL",
-   "type": "Spread",
-   "matchup": "Carolina Hurricanes @ New York Rangers",
-   "pick": "Carolina Hurricanes -1.5 puck line LIVE",
-   "odds": -133,
-   "units": 1.5,
-   "result": "W",
-   "pl": 1.13,
-   "ticket": "single"
-  },
-  {
-   "n": 1135,
-   "date": "2026-11-30",
-   "day": "2026-11-30",
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "San Antonio Spurs @ Milwaukee Bucks",
-   "pick": "Kel'el Ware (MIL) Over 8.5 rebounds (player prop)",
-   "odds": -135,
-   "units": 3.0,
-   "result": "W",
-   "pl": 2.22,
-   "ticket": "single"
-  },
-  {
-   "n": 1134,
-   "date": "2026-11-30",
-   "day": "2026-11-30",
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "San Antonio Spurs @ Milwaukee Bucks",
-   "pick": "De'Aaron Fox (SAS) Under 3.5 rebounds (player prop)",
-   "odds": 110,
-   "units": 2.0,
+   "type": "Over/Under",
+   "matchup": "Vancouver Canucks @ Washington Capitals",
+   "pick": "1st Period Over 1.5 goals",
+   "odds": -155,
+   "units": 5.0,
    "result": "L",
-   "pl": -2.0,
+   "pl": -5.0,
    "ticket": "single"
   },
   {
-   "n": 1133,
-   "date": "2026-11-30",
-   "day": "2026-11-30",
+   "n": 1151,
+   "date": "2026-12-01",
+   "day": "2026-12-01",
    "league": "NBA",
    "type": "Player Prop",
-   "matchup": "Washington Wizards @ Charlotte Hornets",
-   "pick": "Kyshawn George (WAS) Under 2.5 threes (player prop)",
-   "odds": -154,
+   "matchup": "New York Knicks @ Chicago Bulls",
+   "pick": "Karl-Anthony Towns Under 13.5 rebounds",
+   "odds": -110,
    "units": 1.0,
    "result": "W",
-   "pl": 0.65,
+   "pl": 0.91,
    "ticket": "single"
   },
   {
-   "n": 1132,
-   "date": "2026-11-30",
-   "day": "2026-11-30",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
-   "pick": "Darren Waller (CAR) first TD (player prop)",
-   "odds": 1900,
-   "units": 0.5,
-   "result": "L",
-   "pl": -0.5,
-   "ticket": "single"
-  },
-  {
-   "n": 1131,
-   "date": "2026-11-30",
-   "day": "2026-11-30",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
-   "pick": "Bucky Irving (TB) first TD (player prop)",
-   "odds": 400,
+   "n": 1150,
+   "date": "2026-12-01",
+   "day": "2026-12-01",
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Arkansas Razorbacks @ North Carolina Tar Heels",
+   "pick": "Over 152.5",
+   "odds": -110,
    "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
+   "result": "W",
+   "pl": 0.91,
    "ticket": "single"
   }
  ],
@@ -269,1088 +269,7 @@
    }
   }
  ],
- "awaiting": [
-  {
-   "n": 1139,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Arkansas Razorbacks @ North Carolina Tar Heels",
-   "pick": "North Carolina Tar Heels +1.5",
-   "odds": -120,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "North Carolina Tar Heels",
-      "line": 1.5,
-      "label": "North Carolina Tar Heels +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401912712",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-02T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Arkansas Razorbacks",
-         "short": "Razorbacks",
-         "abbr": "ARK",
-         "score": 83,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "North Carolina Tar Heels",
-         "short": "Tar Heels",
-         "abbr": "UNC",
-         "score": 82,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1140,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Pittsburgh Panthers @ Missouri Tigers",
-   "pick": "Under 151",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 151.0,
-      "label": "U 151.0",
-      "path": "basketball/mens-college-basketball",
-      "event": "401909710",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-02T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Pittsburgh Panthers",
-         "short": "Panthers",
-         "abbr": "PITT",
-         "score": 74,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Missouri Tigers",
-         "short": "Tigers",
-         "abbr": "MIZ",
-         "score": 61,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1141,
-   "league": "Soccer",
-   "type": "Player Prop",
-   "matchup": "Coventry City v Ipswich Town",
-   "pick": "Jack Rudoni Anytime Goalscorer",
-   "odds": 240,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T12:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Jack Rudoni Anytime Goalscorer",
-      "line": 240.0,
-      "label": "Jack Rudoni Anytime Goalscorer +240",
-      "unverified": true
-     }
-    ],
-    "sport": "Soccer",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1143,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Buffalo Sabres @ Edmonton Oilers",
-   "pick": "Under 6.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T17:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 6.5,
-      "label": "U 6.5",
-      "path": "hockey/nhl",
-      "event": "401892836",
-      "date": "20261201",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final/SO",
-       "start": "2026-12-02T01:00:00Z",
-       "period": 5,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Sabres",
-         "short": "BUF",
-         "abbr": "BUF",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Oilers",
-         "short": "EDM",
-         "abbr": "EDM",
-         "score": 3,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020441
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1144,
-   "league": "NHL",
-   "type": "Player Prop",
-   "matchup": "Vancouver Canucks @ Washington Capitals",
-   "pick": "Dylan Strome Under 0.5 points",
-   "odds": 145,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Dylan Strome",
-      "ou": "U",
-      "line": 0.5,
-      "stat": "points +145",
-      "label": "Dylan Strome U 0.5 points +145",
-      "path": "hockey/nhl",
-      "event": "401892834",
-      "date": "20261201",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-02T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Canucks",
-         "short": "VAN",
-         "abbr": "VAN",
-         "score": 0,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Capitals",
-         "short": "WSH",
-         "abbr": "WSH",
-         "score": 3,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020439,
-       "stat": {
-        "v": 0,
-        "name": "D. Strome"
-       }
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1145,
-   "league": "NHL",
-   "type": "Player Prop",
-   "matchup": "Vancouver Canucks @ Washington Capitals",
-   "pick": "Tom Wilson Under 0.5 points",
-   "odds": 135,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Tom Wilson",
-      "ou": "U",
-      "line": 0.5,
-      "stat": "points +135",
-      "label": "Tom Wilson U 0.5 points +135",
-      "path": "hockey/nhl",
-      "event": "401892834",
-      "date": "20261201",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-02T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Canucks",
-         "short": "VAN",
-         "abbr": "VAN",
-         "score": 0,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Capitals",
-         "short": "WSH",
-         "abbr": "WSH",
-         "score": 3,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020439,
-       "stat": {
-        "v": 1,
-        "name": "T. Wilson"
-       }
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1146,
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Toronto Raptors @ Houston Rockets",
-   "pick": "Kevin Durant Over 1.5 threes",
-   "odds": -120,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T17:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Kevin Durant",
-      "ou": "O",
-      "line": 1.5,
-      "stat": "threes -120",
-      "label": "Kevin Durant O 1.5 threes -120",
-      "date": "20261201",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-02T01:42:00Z",
-       "teams": [
-        {
-         "name": "Toronto Raptors",
-         "short": "Toronto Raptors",
-         "abbr": "",
-         "score": 114,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Houston Rockets",
-         "short": "Houston Rockets",
-         "abbr": "",
-         "score": 119,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1147,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Columbia Lions @ St. John's Red Storm",
-   "pick": "Under 156.5",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T15:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 156.5,
-      "label": "U 156.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920683",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-01T23:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Columbia Lions",
-         "short": "Lions",
-         "abbr": "COLU",
-         "score": 57,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "St. John's Red Storm",
-         "short": "Red Storm",
-         "abbr": "SJU",
-         "score": 92,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1148,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Mercer Bears @ Georgia St Panthers",
-   "pick": "Under 156",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 156.0,
-      "label": "U 156.0",
-      "path": "basketball/mens-college-basketball",
-      "event": "401929390",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-02T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Mercer Bears",
-         "short": "Bears",
-         "abbr": "MER",
-         "score": 87,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Georgia State Panthers",
-         "short": "Panthers",
-         "abbr": "GAST",
-         "score": 86,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1149,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Wofford Terriers @ La Salle Explorers",
-   "pick": "Under 155.5",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 155.5,
-      "label": "U 155.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401925814",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-02T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Wofford Terriers",
-         "short": "Terriers",
-         "abbr": "WOF",
-         "score": 86,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "La Salle Explorers",
-         "short": "Explorers",
-         "abbr": "LAS",
-         "score": 93,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1150,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Arkansas Razorbacks @ North Carolina Tar Heels",
-   "pick": "Over 152.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 152.5,
-      "label": "O 152.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401912712",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-02T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Arkansas Razorbacks",
-         "short": "Razorbacks",
-         "abbr": "ARK",
-         "score": 83,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "North Carolina Tar Heels",
-         "short": "Tar Heels",
-         "abbr": "UNC",
-         "score": 82,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1151,
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "New York Knicks @ Chicago Bulls",
-   "pick": "Karl-Anthony Towns Under 13.5 rebounds",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T17:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Karl-Anthony Towns",
-      "ou": "U",
-      "line": 13.5,
-      "stat": "rebounds -110",
-      "label": "Karl-Anthony Towns U 13.5 rebounds -110",
-      "date": "20261201",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-02T01:13:00Z",
-       "teams": [
-        {
-         "name": "New York Knicks",
-         "short": "New York Knicks",
-         "abbr": "",
-         "score": 117,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Chicago Bulls",
-         "short": "Chicago Bulls",
-         "abbr": "",
-         "score": 123,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1152,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Vancouver Canucks @ Washington Capitals",
-   "pick": "1st Period Over 1.5 goals",
-   "odds": -155,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-12-01T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 1.5,
-      "scope": "1P",
-      "label": "O 1.5",
-      "path": "hockey/nhl",
-      "event": "401892834",
-      "date": "20261201",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-02T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Canucks",
-         "short": "VAN",
-         "abbr": "VAN",
-         "score": 0,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Capitals",
-         "short": "WSH",
-         "abbr": "WSH",
-         "score": 3,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020439
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1153,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Albany Great Danes @ Penn State Nittany Lions",
-   "pick": "Under 155.5",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 155.5,
-      "label": "U 155.5",
-      "unverified": true,
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-02T00:00:00Z",
-       "teams": [
-        {
-         "name": "Albany Great Danes",
-         "short": "Albany Great Danes",
-         "abbr": "",
-         "score": 64,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Penn State Nittany Lions",
-         "short": "Penn State Nittany Lions",
-         "abbr": "",
-         "score": 97,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1154,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Mercyhurst Lakers @ West Virginia Mountaineers",
-   "pick": "Over 130.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 130.5,
-      "label": "O 130.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401919830",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-02T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Mercyhurst Lakers",
-         "short": "Lakers",
-         "abbr": "MERC",
-         "score": 46,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "West Virginia Mountaineers",
-         "short": "Mountaineers",
-         "abbr": "WVU",
-         "score": 87,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1155,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Belmont Bruins @ Western Kentucky Hilltoppers",
-   "pick": "Over 148.5",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 148.5,
-      "label": "O 148.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920762",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-02T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Belmont Bruins",
-         "short": "Bruins",
-         "abbr": "BEL",
-         "score": 62,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Western Kentucky Hilltoppers",
-         "short": "Hilltoppers",
-         "abbr": "WKU",
-         "score": 74,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1156,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Syracuse Orange @ Oklahoma Sooners",
-   "pick": "Over 145.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T18:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 145.5,
-      "label": "O 145.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401906808",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-02T02:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Syracuse Orange",
-         "short": "Orange",
-         "abbr": "SYR",
-         "score": 66,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Oklahoma Sooners",
-         "short": "Sooners",
-         "abbr": "OU",
-         "score": 62,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1157,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "UTEP Miners @ Colorado Buffaloes",
-   "pick": "Over 141",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T18:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 141.0,
-      "label": "O 141.0",
-      "path": "basketball/mens-college-basketball",
-      "event": "401909764",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-02T02:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "UTEP Miners",
-         "short": "Miners",
-         "abbr": "UTEP",
-         "score": 56,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Colorado Buffaloes",
-         "short": "Buffaloes",
-         "abbr": "COLO",
-         "score": 88,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -1547,6 +466,10 @@
   "2026-11-30": {
    "u": -4.2,
    "n": 14
+  },
+  "2026-12-01": {
+   "u": -2.56,
+   "n": 18
   }
  }
 }
