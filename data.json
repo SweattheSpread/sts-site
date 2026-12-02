@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 6:05 PM PT",
+ "updated": "Dec 1, 2026, 6:07 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -295,10 +295,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:56 - 2nd",
+       "detail": "11:58 - 2nd",
        "start": "2026-12-02T00:30Z",
        "period": 2,
-       "clock": "11:56",
+       "clock": "11:58",
        "teams": [
         {
          "name": "Arkansas Razorbacks",
@@ -449,10 +449,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 18:10",
+       "detail": "P2 16:48",
        "start": "2026-12-02T01:00:00Z",
        "period": 2,
-       "clock": "18:10",
+       "clock": "16:48",
        "teams": [
         {
          "name": "Sabres",
@@ -509,10 +509,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 13:32",
+       "detail": "P3 13:29",
        "start": "2026-12-02T00:00:00Z",
        "period": 3,
-       "clock": "13:32",
+       "clock": "13:29",
        "teams": [
         {
          "name": "Canucks",
@@ -573,10 +573,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 13:32",
+       "detail": "P3 13:29",
        "start": "2026-12-02T00:00:00Z",
        "period": 3,
-       "clock": "13:32",
+       "clock": "13:29",
        "teams": [
         {
          "name": "Canucks",
@@ -637,16 +637,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "45.1 - 1st",
+       "detail": "14.5 - 1st",
        "start": "2026-12-02T01:30Z",
        "period": 1,
-       "clock": "45.1",
+       "clock": "14.5",
        "teams": [
         {
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 31,
+         "score": 33,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -657,7 +657,7 @@
          "name": "Houston Rockets",
          "short": "Rockets",
          "abbr": "HOU",
-         "score": 28,
+         "score": 32,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -828,16 +828,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:19 - 2nd",
+       "detail": "0:04 - 2nd",
        "start": "2026-12-02T00:00Z",
        "period": 2,
-       "clock": "0:19",
+       "clock": "0:04",
        "teams": [
         {
          "name": "Wofford Terriers",
          "short": "Terriers",
          "abbr": "WOF",
-         "score": 84,
+         "score": 86,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -849,7 +849,7 @@
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 88,
+         "score": 89,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -892,10 +892,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:56 - 2nd",
+       "detail": "11:58 - 2nd",
        "start": "2026-12-02T00:30Z",
        "period": 2,
-       "clock": "11:56",
+       "clock": "11:58",
        "teams": [
         {
          "name": "Arkansas Razorbacks",
@@ -957,16 +957,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:55 - 2nd",
+       "detail": "2:03 - 2nd",
        "start": "2026-12-02T01:00Z",
        "period": 2,
-       "clock": "2:55",
+       "clock": "2:03",
        "teams": [
         {
          "name": "New York Knicks",
          "short": "Knicks",
          "abbr": "NY",
-         "score": 58,
+         "score": 61,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1023,10 +1023,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 13:32",
+       "detail": "P3 13:29",
        "start": "2026-12-02T00:00:00Z",
        "period": 3,
-       "clock": "13:32",
+       "clock": "13:29",
        "teams": [
         {
          "name": "Canucks",
@@ -1079,26 +1079,26 @@
       "unverified": true,
       "snapshot": {
        "source": "odds-api",
-       "state": "in",
-       "detail": "Live",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-02T00:00:00Z",
        "teams": [
         {
          "name": "Albany Great Danes",
          "short": "Albany Great Danes",
          "abbr": "",
-         "score": 62,
+         "score": 64,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Penn State Nittany Lions",
          "short": "Penn State Nittany Lions",
          "abbr": "",
-         "score": 94,
+         "score": 97,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ]
@@ -1263,11 +1263,11 @@
       "date": "20261201",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/1 - 9:00 PM EST",
+       "state": "in",
+       "detail": "19:15 - 1st",
        "start": "2026-12-02T02:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "19:15",
        "teams": [
         {
          "name": "Syracuse Orange",
@@ -1276,7 +1276,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Oklahoma Sooners",
@@ -1285,7 +1287,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -1322,16 +1326,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "17:12 - 1st",
+       "detail": "15:51 - 1st",
        "start": "2026-12-02T02:00Z",
        "period": 1,
-       "clock": "17:12",
+       "clock": "15:51",
        "teams": [
         {
          "name": "UTEP Miners",
          "short": "Miners",
          "abbr": "UTEP",
-         "score": 5,
+         "score": 7,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1342,7 +1346,7 @@
          "name": "Colorado Buffaloes",
          "short": "Buffaloes",
          "abbr": "COLO",
-         "score": 5,
+         "score": 8,
          "ha": "home",
          "winner": null,
          "linescores": [
