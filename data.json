@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 6:41 PM PT",
+ "updated": "Dec 1, 2026, 6:52 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -294,11 +294,11 @@
       "date": "20261201",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:12 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-02T00:30Z",
-       "period": 2,
-       "clock": "0:12",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Arkansas Razorbacks",
@@ -306,7 +306,7 @@
          "abbr": "ARK",
          "score": 83,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -318,7 +318,7 @@
          "abbr": "UNC",
          "score": 82,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -449,10 +449,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 12:13",
+       "detail": "P2 01:14",
        "start": "2026-12-02T01:00:00Z",
        "period": 2,
-       "clock": "12:13",
+       "clock": "01:14",
        "teams": [
         {
          "name": "Sabres",
@@ -637,10 +637,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "11:41 - 3rd",
        "start": "2026-12-02T01:30Z",
-       "period": 2,
-       "clock": "0.0",
+       "period": 3,
+       "clock": "11:41",
        "teams": [
         {
          "name": "Toronto Raptors",
@@ -650,6 +650,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -662,6 +663,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -893,11 +895,11 @@
       "date": "20261201",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:12 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-02T00:30Z",
-       "period": 2,
-       "clock": "0:12",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Arkansas Razorbacks",
@@ -905,7 +907,7 @@
          "abbr": "ARK",
          "score": 83,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -917,7 +919,7 @@
          "abbr": "UNC",
          "score": 82,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -959,16 +961,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:51 - 3rd",
+       "detail": "1:18 - 3rd",
        "start": "2026-12-02T01:00Z",
        "period": 3,
-       "clock": "6:51",
+       "clock": "1:18",
        "teams": [
         {
          "name": "New York Knicks",
          "short": "Knicks",
          "abbr": "NY",
-         "score": 84,
+         "score": 90,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -981,7 +983,7 @@
          "name": "Chicago Bulls",
          "short": "Bulls",
          "abbr": "CHI",
-         "score": 69,
+         "score": 84,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1268,16 +1270,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:09 - 1st",
+       "detail": "1:03 - 1st",
        "start": "2026-12-02T02:00Z",
        "period": 1,
-       "clock": "5:09",
+       "clock": "1:03",
        "teams": [
         {
          "name": "Syracuse Orange",
          "short": "Orange",
          "abbr": "SYR",
-         "score": 24,
+         "score": 32,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1288,7 +1290,7 @@
          "name": "Oklahoma Sooners",
          "short": "Sooners",
          "abbr": "OU",
-         "score": 23,
+         "score": 29,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1330,10 +1332,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:37 - 1st",
+       "detail": "Halftime",
        "start": "2026-12-02T02:00Z",
        "period": 1,
-       "clock": "3:37",
+       "clock": "0:00",
        "teams": [
         {
          "name": "UTEP Miners",
@@ -1350,7 +1352,7 @@
          "name": "Colorado Buffaloes",
          "short": "Buffaloes",
          "abbr": "COLO",
-         "score": 47,
+         "score": 54,
          "ha": "home",
          "winner": null,
          "linescores": [
