@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 10:24 AM PT",
+ "updated": "Dec 2, 2026, 3:23 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-01"
  },
- "pending": 22,
+ "pending": 25,
  "latest": [
   {
    "n": 1157,
@@ -302,6 +302,64 @@
    }
   },
   {
+   "n": 1177,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "SIU Edwardsville Cougars @ Indiana State Sycamores",
+   "pick": "Over 137.5",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-02T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 137.5,
+      "label": "O 137.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401926146",
+      "date": "20261202",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/2 - 7:00 PM EST",
+       "start": "2026-12-03T00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "SIU Edwardsville Cougars",
+         "short": "Cougars",
+         "abbr": "SIUE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Indiana State Sycamores",
+         "short": "Sycamores",
+         "abbr": "INST",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1175,
    "league": "NCAAB",
    "type": "Over/Under",
@@ -460,6 +518,122 @@
          "name": "Saint Louis Billikens",
          "short": "Billikens",
          "abbr": "SLU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1178,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Illinois State Redbirds @ Eastern Illinois Panthers",
+   "pick": "Over 140.5",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-02T17:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 140.5,
+      "label": "O 140.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401926070",
+      "date": "20261202",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/2 - 8:00 PM EST",
+       "start": "2026-12-03T01:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Illinois State Redbirds",
+         "short": "Redbirds",
+         "abbr": "ILST",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Eastern Illinois Panthers",
+         "short": "Panthers",
+         "abbr": "EIU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1179,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Houston Christian Huskies @ Louisiana Ragin' Cajuns",
+   "pick": "Over 129.5",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-02T17:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 129.5,
+      "label": "O 129.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401924955",
+      "date": "20261202",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/2 - 8:00 PM EST",
+       "start": "2026-12-03T01:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Houston Christian Huskies",
+         "short": "Huskies",
+         "abbr": "HCU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Louisiana Ragin' Cajuns",
+         "short": "Ragin' Cajuns",
+         "abbr": "UL",
          "score": 0,
          "ha": "home",
          "winner": null,
