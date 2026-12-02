@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 6:57 PM PT",
+ "updated": "Dec 1, 2026, 7:00 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -449,10 +449,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 19:12",
+       "detail": "P3 17:11",
        "start": "2026-12-02T01:00:00Z",
        "period": 3,
-       "clock": "19:12",
+       "clock": "17:11",
        "teams": [
         {
          "name": "Sabres",
@@ -637,16 +637,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:32 - 3rd",
+       "detail": "8:55 - 3rd",
        "start": "2026-12-02T01:30Z",
        "period": 3,
-       "clock": "10:32",
+       "clock": "8:55",
        "teams": [
         {
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 62,
+         "score": 69,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -961,10 +961,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "11:26 - 4th",
        "start": "2026-12-02T01:00Z",
-       "period": 3,
-       "clock": "0.1",
+       "period": 4,
+       "clock": "11:26",
        "teams": [
         {
          "name": "New York Knicks",
@@ -974,6 +974,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -987,6 +988,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
