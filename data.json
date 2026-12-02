@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 7:02 PM PT",
+ "updated": "Dec 1, 2026, 7:52 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -448,11 +448,11 @@
       "date": "20261201",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 16:03",
+       "state": "post",
+       "detail": "Final/SO",
        "start": "2026-12-02T01:00:00Z",
-       "period": 3,
-       "clock": "16:03",
+       "period": 5,
+       "clock": "00:00",
        "teams": [
         {
          "name": "Sabres",
@@ -460,16 +460,16 @@
          "abbr": "BUF",
          "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Oilers",
          "short": "EDM",
          "abbr": "EDM",
-         "score": 2,
+         "score": 3,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
@@ -637,19 +637,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:32 - 3rd",
+       "detail": "18.9 - 4th",
        "start": "2026-12-02T01:30Z",
-       "period": 3,
-       "clock": "8:32",
+       "period": 4,
+       "clock": "18.9",
        "teams": [
         {
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 69,
+         "score": 112,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -659,10 +660,11 @@
          "name": "Houston Rockets",
          "short": "Rockets",
          "abbr": "HOU",
-         "score": 67,
+         "score": 118,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -955,49 +957,36 @@
       "line": 13.5,
       "stat": "rebounds -110",
       "label": "Karl-Anthony Towns U 13.5 rebounds -110",
-      "path": "basketball/nba",
-      "event": "401910071",
       "date": "20261201",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "10:34 - 4th",
-       "start": "2026-12-02T01:00Z",
-       "period": 4,
-       "clock": "10:34",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-02T01:13:00Z",
        "teams": [
         {
          "name": "New York Knicks",
-         "short": "Knicks",
-         "abbr": "NY",
-         "score": 93,
+         "short": "New York Knicks",
+         "abbr": "",
+         "score": 117,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "Chicago Bulls",
-         "short": "Bulls",
-         "abbr": "CHI",
-         "score": 91,
+         "short": "Chicago Bulls",
+         "abbr": "",
+         "score": 123,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NBA",
@@ -1272,19 +1261,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "10:22 - 2nd",
        "start": "2026-12-02T02:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "10:22",
        "teams": [
         {
          "name": "Syracuse Orange",
          "short": "Orange",
          "abbr": "SYR",
-         "score": 32,
+         "score": 46,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1292,10 +1282,11 @@
          "name": "Oklahoma Sooners",
          "short": "Sooners",
          "abbr": "OU",
-         "score": 32,
+         "score": 51,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1333,20 +1324,21 @@
       "date": "20261201",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "Halftime",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-02T02:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "UTEP Miners",
          "short": "Miners",
          "abbr": "UTEP",
-         "score": 24,
+         "score": 56,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1354,10 +1346,11 @@
          "name": "Colorado Buffaloes",
          "short": "Buffaloes",
          "abbr": "COLO",
-         "score": 54,
+         "score": 88,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
+          0,
           0
          ]
         }
