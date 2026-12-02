@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 6:49 AM PT",
+ "updated": "Dec 2, 2026, 7:48 AM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-01"
  },
- "pending": 10,
+ "pending": 15,
  "latest": [
   {
    "n": 1157,
@@ -499,6 +499,236 @@
    }
   },
   {
+   "n": 1165,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Washington Commanders @ Tennessee Titans",
+   "pick": "Washington Commanders -4",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Washington Commanders",
+      "line": -4.0,
+      "label": "Washington Commanders -4",
+      "path": "football/nfl",
+      "event": "401873102",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 1:00 PM EST",
+       "start": "2026-12-06T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Washington Commanders",
+         "short": "Commanders",
+         "abbr": "WSH",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1166,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "San Francisco 49ers @ New York Giants",
+   "pick": "Over 46",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 46.0,
+      "label": "O 46.0",
+      "path": "football/nfl",
+      "event": "401873095",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 1:00 PM EST",
+       "start": "2026-12-06T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New York Giants",
+         "short": "Giants",
+         "abbr": "NYG",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1167,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Detroit Lions @ Atlanta Falcons",
+   "pick": "Detroit Lions -5.5",
+   "odds": -106,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Detroit Lions",
+      "line": -5.5,
+      "label": "Detroit Lions -5.5",
+      "path": "football/nfl",
+      "event": "401873098",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 1:00 PM EST",
+       "start": "2026-12-06T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Detroit Lions",
+         "short": "Lions",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Atlanta Falcons",
+         "short": "Falcons",
+         "abbr": "ATL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1168,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Jacksonville Jaguars @ Chicago Bears",
+   "pick": "Over 45.5",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 45.5,
+      "label": "O 45.5",
+      "path": "football/nfl",
+      "event": "401873100",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 1:00 PM EST",
+       "start": "2026-12-06T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Chicago Bears",
+         "short": "Bears",
+         "abbr": "CHI",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1164,
    "league": "NFL",
    "type": "Spread",
@@ -598,6 +828,64 @@
          "name": "New England Patriots",
          "short": "Patriots",
          "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1169,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Carolina Panthers @ Minnesota Vikings",
+   "pick": "Over 43.5",
+   "odds": -118,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 43.5,
+      "label": "O 43.5",
+      "path": "football/nfl",
+      "event": "401873106",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 4:25 PM EST",
+       "start": "2026-12-06T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Minnesota Vikings",
+         "short": "Vikings",
+         "abbr": "MIN",
          "score": 0,
          "ha": "home",
          "winner": null,
