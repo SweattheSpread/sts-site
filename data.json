@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 4:33 PM PT",
+ "updated": "Dec 1, 2026, 4:36 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -588,10 +588,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "18:23 - 1st",
+       "detail": "17:21 - 1st",
        "start": "2026-12-02T00:30Z",
        "period": 1,
-       "clock": "18:23",
+       "clock": "17:21",
        "teams": [
         {
          "name": "Arkansas Razorbacks",
@@ -650,16 +650,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:27 - 1st",
+       "detail": "4:30 - 1st",
        "start": "2026-12-02T00:00Z",
        "period": 1,
-       "clock": "5:27",
+       "clock": "4:30",
        "teams": [
         {
          "name": "Pittsburgh Panthers",
          "short": "Panthers",
          "abbr": "PITT",
-         "score": 27,
+         "score": 29,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -739,10 +739,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 06:18",
+       "detail": "P1 04:23",
        "start": "2026-12-02T00:00:00Z",
        "period": 1,
-       "clock": "06:18",
+       "clock": "04:23",
        "teams": [
         {
          "name": "Canucks",
@@ -803,10 +803,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 06:18",
+       "detail": "P1 04:23",
        "start": "2026-12-02T00:00:00Z",
        "period": 1,
-       "clock": "06:18",
+       "clock": "04:23",
        "teams": [
         {
          "name": "Canucks",
@@ -866,19 +866,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "18:50 - 2nd",
        "start": "2026-12-01T23:30Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "18:50",
        "teams": [
         {
          "name": "Columbia Lions",
          "short": "Lions",
          "abbr": "COLU",
-         "score": 24,
+         "score": 26,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -890,6 +891,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -928,16 +930,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:26 - 1st",
+       "detail": "5:32 - 1st",
        "start": "2026-12-02T00:00Z",
        "period": 1,
-       "clock": "6:26",
+       "clock": "5:32",
        "teams": [
         {
          "name": "Mercer Bears",
          "short": "Bears",
          "abbr": "MER",
-         "score": 20,
+         "score": 21,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -990,16 +992,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:30 - 1st",
+       "detail": "2:49 - 1st",
        "start": "2026-12-02T00:00Z",
        "period": 1,
-       "clock": "4:30",
+       "clock": "2:49",
        "teams": [
         {
          "name": "Wofford Terriers",
          "short": "Terriers",
          "abbr": "WOF",
-         "score": 28,
+         "score": 33,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1010,7 +1012,7 @@
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 34,
+         "score": 35,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1052,10 +1054,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "18:23 - 1st",
+       "detail": "17:21 - 1st",
        "start": "2026-12-02T00:30Z",
        "period": 1,
-       "clock": "18:23",
+       "clock": "17:21",
        "teams": [
         {
          "name": "Arkansas Razorbacks",
@@ -1115,10 +1117,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 06:18",
+       "detail": "P1 04:23",
        "start": "2026-12-02T00:00:00Z",
        "period": 1,
-       "clock": "06:18",
+       "clock": "04:23",
        "teams": [
         {
          "name": "Canucks",
@@ -1228,10 +1230,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:49 - 1st",
+       "detail": "6:35 - 1st",
        "start": "2026-12-02T00:00Z",
        "period": 1,
-       "clock": "7:49",
+       "clock": "6:35",
        "teams": [
         {
          "name": "Mercyhurst Lakers",
@@ -1290,16 +1292,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "19:08 - 1st",
+       "detail": "17:14 - 1st",
        "start": "2026-12-02T00:30Z",
        "period": 1,
-       "clock": "19:08",
+       "clock": "17:14",
        "teams": [
         {
          "name": "Belmont Bruins",
          "short": "Bruins",
          "abbr": "BEL",
-         "score": 0,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1310,7 +1312,7 @@
          "name": "Western Kentucky Hilltoppers",
          "short": "Hilltoppers",
          "abbr": "WKU",
-         "score": 0,
+         "score": 3,
          "ha": "home",
          "winner": null,
          "linescores": [
