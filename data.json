@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 4:09 PM PT",
+ "updated": "Dec 1, 2026, 4:14 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -127,186 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1144,
-   "league": "NHL",
-   "type": "Player Prop",
-   "matchup": "Vancouver Canucks @ Washington Capitals",
-   "pick": "Dylan Strome Under 0.5 points",
-   "odds": 145,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Dylan Strome",
-      "ou": "U",
-      "line": 0.5,
-      "stat": "points +145",
-      "label": "Dylan Strome U 0.5 points +145",
-      "path": "hockey/nhl",
-      "event": "401892834",
-      "date": "20261201",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-02T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Canucks",
-         "short": "VAN",
-         "abbr": "VAN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Capitals",
-         "short": "WSH",
-         "abbr": "WSH",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020439
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1145,
-   "league": "NHL",
-   "type": "Player Prop",
-   "matchup": "Vancouver Canucks @ Washington Capitals",
-   "pick": "Tom Wilson Under 0.5 points",
-   "odds": 135,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Tom Wilson",
-      "ou": "U",
-      "line": 0.5,
-      "stat": "points +135",
-      "label": "Tom Wilson U 0.5 points +135",
-      "path": "hockey/nhl",
-      "event": "401892834",
-      "date": "20261201",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-02T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Canucks",
-         "short": "VAN",
-         "abbr": "VAN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Capitals",
-         "short": "WSH",
-         "abbr": "WSH",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020439
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1152,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Vancouver Canucks @ Washington Capitals",
-   "pick": "1st Period Over 1.5 goals",
-   "odds": -155,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-12-01T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 1.5,
-      "scope": "1P",
-      "label": "O 1.5",
-      "path": "hockey/nhl",
-      "event": "401892834",
-      "date": "20261201",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-02T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Canucks",
-         "short": "VAN",
-         "abbr": "VAN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Capitals",
-         "short": "WSH",
-         "abbr": "WSH",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020439
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1139,
    "league": "NCAAB",
@@ -942,16 +762,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:52 - 1st",
+       "detail": "13:49 - 1st",
        "start": "2026-12-02T00:00Z",
        "period": 1,
-       "clock": "15:52",
+       "clock": "13:49",
        "teams": [
         {
          "name": "Pittsburgh Panthers",
          "short": "Panthers",
          "abbr": "PITT",
-         "score": 2,
+         "score": 7,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -962,7 +782,7 @@
          "name": "Missouri Tigers",
          "short": "Tigers",
          "abbr": "MIZ",
-         "score": 11,
+         "score": 13,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1005,6 +825,134 @@
    }
   },
   {
+   "n": 1144,
+   "league": "NHL",
+   "type": "Player Prop",
+   "matchup": "Vancouver Canucks @ Washington Capitals",
+   "pick": "Dylan Strome Under 0.5 points",
+   "odds": 145,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Dylan Strome",
+      "ou": "U",
+      "line": 0.5,
+      "stat": "points +145",
+      "label": "Dylan Strome U 0.5 points +145",
+      "path": "hockey/nhl",
+      "event": "401892834",
+      "date": "20261201",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:52",
+       "start": "2026-12-02T00:00:00Z",
+       "period": 1,
+       "clock": "18:52",
+       "teams": [
+        {
+         "name": "Canucks",
+         "short": "VAN",
+         "abbr": "VAN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Capitals",
+         "short": "WSH",
+         "abbr": "WSH",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020439,
+       "stat": {
+        "v": 0,
+        "name": "D. Strome"
+       }
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1145,
+   "league": "NHL",
+   "type": "Player Prop",
+   "matchup": "Vancouver Canucks @ Washington Capitals",
+   "pick": "Tom Wilson Under 0.5 points",
+   "odds": 135,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Tom Wilson",
+      "ou": "U",
+      "line": 0.5,
+      "stat": "points +135",
+      "label": "Tom Wilson U 0.5 points +135",
+      "path": "hockey/nhl",
+      "event": "401892834",
+      "date": "20261201",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:52",
+       "start": "2026-12-02T00:00:00Z",
+       "period": 1,
+       "clock": "18:52",
+       "teams": [
+        {
+         "name": "Canucks",
+         "short": "VAN",
+         "abbr": "VAN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Capitals",
+         "short": "WSH",
+         "abbr": "WSH",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020439,
+       "stat": {
+        "v": 0,
+        "name": "T. Wilson"
+       }
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1147,
    "league": "NCAAB",
    "type": "Over/Under",
@@ -1030,10 +978,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:41 - 1st",
+       "detail": "1:46 - 1st",
        "start": "2026-12-01T23:30Z",
        "period": 1,
-       "clock": "3:41",
+       "clock": "1:46",
        "teams": [
         {
          "name": "Columbia Lions",
@@ -1050,7 +998,7 @@
          "name": "St. John's Red Storm",
          "short": "Red Storm",
          "abbr": "SJU",
-         "score": 37,
+         "score": 39,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1092,16 +1040,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:39 - 1st",
+       "detail": "13:57 - 1st",
        "start": "2026-12-02T00:00Z",
        "period": 1,
-       "clock": "15:39",
+       "clock": "13:57",
        "teams": [
         {
          "name": "Mercer Bears",
          "short": "Bears",
          "abbr": "MER",
-         "score": 4,
+         "score": 6,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1112,7 +1060,7 @@
          "name": "Georgia State Panthers",
          "short": "Panthers",
          "abbr": "GAST",
-         "score": 13,
+         "score": 16,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1154,10 +1102,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:19 - 1st",
+       "detail": "13:23 - 1st",
        "start": "2026-12-02T00:00Z",
        "period": 1,
-       "clock": "14:19",
+       "clock": "13:23",
        "teams": [
         {
          "name": "Wofford Terriers",
@@ -1174,7 +1122,7 @@
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 15,
+         "score": 18,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1187,6 +1135,66 @@
      }
     ],
     "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1152,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Vancouver Canucks @ Washington Capitals",
+   "pick": "1st Period Over 1.5 goals",
+   "odds": -155,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-12-01T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 1.5,
+      "scope": "1P",
+      "label": "O 1.5",
+      "path": "hockey/nhl",
+      "event": "401892834",
+      "date": "20261201",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:52",
+       "start": "2026-12-02T00:00:00Z",
+       "period": 1,
+       "clock": "18:52",
+       "teams": [
+        {
+         "name": "Canucks",
+         "short": "VAN",
+         "abbr": "VAN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Capitals",
+         "short": "WSH",
+         "abbr": "WSH",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020439
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   },
@@ -1221,7 +1229,7 @@
          "name": "Albany Great Danes",
          "short": "Albany Great Danes",
          "abbr": "",
-         "score": 7,
+         "score": 8,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1270,10 +1278,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:46 - 1st",
+       "detail": "15:14 - 1st",
        "start": "2026-12-02T00:00Z",
        "period": 1,
-       "clock": "15:46",
+       "clock": "15:14",
        "teams": [
         {
          "name": "Mercyhurst Lakers",
