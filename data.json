@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 7:57 PM PT",
+ "updated": "Dec 1, 2026, 8:02 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -631,49 +631,36 @@
       "line": 1.5,
       "stat": "threes -120",
       "label": "Kevin Durant O 1.5 threes -120",
-      "path": "basketball/nba",
-      "event": "401910072",
       "date": "20261201",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "11.0 - 4th",
-       "start": "2026-12-02T01:30Z",
-       "period": 4,
-       "clock": "11.0",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-02T01:42:00Z",
        "teams": [
         {
          "name": "Toronto Raptors",
-         "short": "Raptors",
-         "abbr": "TOR",
+         "short": "Toronto Raptors",
+         "abbr": "",
          "score": 114,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "Houston Rockets",
-         "short": "Rockets",
-         "abbr": "HOU",
-         "score": 118,
+         "short": "Houston Rockets",
+         "abbr": "",
+         "score": 119,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NBA",
