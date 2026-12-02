@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 3:56 PM PT",
+ "updated": "Dec 1, 2026, 4:02 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -127,265 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1140,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Pittsburgh Panthers @ Missouri Tigers",
-   "pick": "Under 151",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 151.0,
-      "label": "U 151.0",
-      "path": "basketball/mens-college-basketball",
-      "event": "401909710",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/1 - 7:00 PM EST",
-       "start": "2026-12-02T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Pittsburgh Panthers",
-         "short": "Panthers",
-         "abbr": "PITT",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Missouri Tigers",
-         "short": "Tigers",
-         "abbr": "MIZ",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1148,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Mercer Bears @ Georgia St Panthers",
-   "pick": "Under 156",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 156.0,
-      "label": "U 156.0",
-      "path": "basketball/mens-college-basketball",
-      "event": "401929390",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/1 - 7:00 PM EST",
-       "start": "2026-12-02T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Mercer Bears",
-         "short": "Bears",
-         "abbr": "MER",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Georgia State Panthers",
-         "short": "Panthers",
-         "abbr": "GAST",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1149,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Wofford Terriers @ La Salle Explorers",
-   "pick": "Under 155.5",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 155.5,
-      "label": "U 155.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401925814",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/1 - 7:00 PM EST",
-       "start": "2026-12-02T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Wofford Terriers",
-         "short": "Terriers",
-         "abbr": "WOF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "La Salle Explorers",
-         "short": "Explorers",
-         "abbr": "LAS",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1153,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Albany Great Danes @ Penn State Nittany Lions",
-   "pick": "Under 155.5",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 155.5,
-      "label": "U 155.5",
-      "unverified": true
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1154,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Mercyhurst Lakers @ West Virginia Mountaineers",
-   "pick": "Over 130.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 130.5,
-      "label": "O 130.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401919830",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/1 - 7:00 PM EST",
-       "start": "2026-12-02T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Mercyhurst Lakers",
-         "short": "Lakers",
-         "abbr": "MERC",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "West Virginia Mountaineers",
-         "short": "Mountaineers",
-         "abbr": "WVU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1144,
    "league": "NHL",
@@ -1176,6 +917,68 @@
  ],
  "awaiting": [
   {
+   "n": 1140,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Pittsburgh Panthers @ Missouri Tigers",
+   "pick": "Under 151",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 151.0,
+      "label": "U 151.0",
+      "path": "basketball/mens-college-basketball",
+      "event": "401909710",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "19:35 - 1st",
+       "start": "2026-12-02T00:00Z",
+       "period": 1,
+       "clock": "19:35",
+       "teams": [
+        {
+         "name": "Pittsburgh Panthers",
+         "short": "Panthers",
+         "abbr": "PITT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Missouri Tigers",
+         "short": "Tigers",
+         "abbr": "MIZ",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1141,
    "league": "Soccer",
    "type": "Player Prop",
@@ -1227,16 +1030,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:27 - 1st",
+       "detail": "6:32 - 1st",
        "start": "2026-12-01T23:30Z",
        "period": 1,
-       "clock": "8:27",
+       "clock": "6:32",
        "teams": [
         {
          "name": "Columbia Lions",
          "short": "Lions",
          "abbr": "COLU",
-         "score": 15,
+         "score": 18,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1248,6 +1051,238 @@
          "short": "Red Storm",
          "abbr": "SJU",
          "score": 32,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1148,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Mercer Bears @ Georgia St Panthers",
+   "pick": "Under 156",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 156.0,
+      "label": "U 156.0",
+      "path": "basketball/mens-college-basketball",
+      "event": "401929390",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/1 - 7:00 PM EST",
+       "start": "2026-12-02T00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Mercer Bears",
+         "short": "Bears",
+         "abbr": "MER",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Georgia State Panthers",
+         "short": "Panthers",
+         "abbr": "GAST",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1149,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Wofford Terriers @ La Salle Explorers",
+   "pick": "Under 155.5",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 155.5,
+      "label": "U 155.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401925814",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/1 - 7:00 PM EST",
+       "start": "2026-12-02T00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Wofford Terriers",
+         "short": "Terriers",
+         "abbr": "WOF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "La Salle Explorers",
+         "short": "Explorers",
+         "abbr": "LAS",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1153,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Albany Great Danes @ Penn State Nittany Lions",
+   "pick": "Under 155.5",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 155.5,
+      "label": "U 155.5",
+      "unverified": true,
+      "snapshot": {
+       "source": "odds-api",
+       "state": "in",
+       "detail": "Live",
+       "start": "2026-12-02T00:00:00Z",
+       "teams": [
+        {
+         "name": "Albany Great Danes",
+         "short": "Albany Great Danes",
+         "abbr": "",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Penn State Nittany Lions",
+         "short": "Penn State Nittany Lions",
+         "abbr": "",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1154,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Mercyhurst Lakers @ West Virginia Mountaineers",
+   "pick": "Over 130.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 130.5,
+      "label": "O 130.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401919830",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "19:58 - 1st",
+       "start": "2026-12-02T00:00Z",
+       "period": 1,
+       "clock": "19:58",
+       "teams": [
+        {
+         "name": "Mercyhurst Lakers",
+         "short": "Lakers",
+         "abbr": "MERC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "West Virginia Mountaineers",
+         "short": "Mountaineers",
+         "abbr": "WVU",
+         "score": 0,
          "ha": "home",
          "winner": null,
          "linescores": [
