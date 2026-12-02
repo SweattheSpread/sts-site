@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 1:18 AM PT",
+ "updated": "Dec 2, 2026, 3:29 AM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-01"
  },
- "pending": 6,
+ "pending": 7,
  "latest": [
   {
    "n": 1157,
@@ -416,6 +416,63 @@
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1161,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Minnesota Vikings @ New England Patriots",
+   "pick": "New England Patriots +5",
+   "odds": -109,
+   "units": 1.5,
+   "gap": 7.3,
+   "start": "2026-12-10T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "New England Patriots",
+      "line": 5.0,
+      "label": "New England Patriots +5",
+      "path": "football/nfl",
+      "event": "401873109",
+      "date": "20261210",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/10 - 8:15 PM EST",
+       "start": "2026-12-11T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Minnesota Vikings",
+         "short": "Vikings",
+         "abbr": "MIN",
          "score": 0,
          "ha": "away",
          "winner": null,
