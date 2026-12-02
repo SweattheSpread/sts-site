@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 5:20 PM PT",
+ "updated": "Dec 1, 2026, 5:22 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -470,10 +470,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:30 - 1st",
+       "detail": "1:24 - 1st",
        "start": "2026-12-02T00:30Z",
        "period": 1,
-       "clock": "1:30",
+       "clock": "1:24",
        "teams": [
         {
          "name": "Arkansas Razorbacks",
@@ -490,7 +490,7 @@
          "name": "North Carolina Tar Heels",
          "short": "Tar Heels",
          "abbr": "UNC",
-         "score": 37,
+         "score": 39,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -532,10 +532,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:22 - 2nd",
+       "detail": "12:39 - 2nd",
        "start": "2026-12-02T00:00Z",
        "period": 2,
-       "clock": "13:22",
+       "clock": "12:39",
        "teams": [
         {
          "name": "Pittsburgh Panthers",
@@ -622,10 +622,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 11:59",
+       "detail": "P1 11:08",
        "start": "2026-12-02T01:00:00Z",
        "period": 1,
-       "clock": "11:59",
+       "clock": "11:08",
        "teams": [
         {
          "name": "Sabres",
@@ -682,10 +682,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 09:22",
+       "detail": "P2 07:55",
        "start": "2026-12-02T00:00:00Z",
        "period": 2,
-       "clock": "09:22",
+       "clock": "07:55",
        "teams": [
         {
          "name": "Canucks",
@@ -746,10 +746,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 09:22",
+       "detail": "P2 07:55",
        "start": "2026-12-02T00:00:00Z",
        "period": 2,
-       "clock": "09:22",
+       "clock": "07:55",
        "teams": [
         {
          "name": "Canucks",
@@ -808,19 +808,19 @@
       "date": "20261201",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:34 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-01T23:30Z",
-       "period": 2,
-       "clock": "0:34",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Columbia Lions",
          "short": "Lions",
          "abbr": "COLU",
-         "score": 54,
+         "score": 57,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -832,7 +832,7 @@
          "abbr": "SJU",
          "score": 92,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -873,16 +873,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:43 - 2nd",
+       "detail": "11:50 - 2nd",
        "start": "2026-12-02T00:00Z",
        "period": 2,
-       "clock": "13:43",
+       "clock": "11:50",
        "teams": [
         {
          "name": "Mercer Bears",
          "short": "Bears",
          "abbr": "MER",
-         "score": 47,
+         "score": 53,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -894,7 +894,7 @@
          "name": "Georgia State Panthers",
          "short": "Panthers",
          "abbr": "GAST",
-         "score": 57,
+         "score": 59,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -937,16 +937,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:56 - 2nd",
+       "detail": "11:05 - 2nd",
        "start": "2026-12-02T00:00Z",
        "period": 2,
-       "clock": "11:56",
+       "clock": "11:05",
        "teams": [
         {
          "name": "Wofford Terriers",
          "short": "Terriers",
          "abbr": "WOF",
-         "score": 47,
+         "score": 49,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -958,7 +958,7 @@
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 56,
+         "score": 59,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1001,10 +1001,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:30 - 1st",
+       "detail": "1:24 - 1st",
        "start": "2026-12-02T00:30Z",
        "period": 1,
-       "clock": "1:30",
+       "clock": "1:24",
        "teams": [
         {
          "name": "Arkansas Razorbacks",
@@ -1021,7 +1021,7 @@
          "name": "North Carolina Tar Heels",
          "short": "Tar Heels",
          "abbr": "UNC",
-         "score": 37,
+         "score": 39,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1064,16 +1064,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:00 - 1st",
+       "detail": "7:33 - 1st",
        "start": "2026-12-02T01:00Z",
        "period": 1,
-       "clock": "9:00",
+       "clock": "7:33",
        "teams": [
         {
          "name": "New York Knicks",
          "short": "Knicks",
          "abbr": "NY",
-         "score": 15,
+         "score": 17,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1084,7 +1084,7 @@
          "name": "Chicago Bulls",
          "short": "Bulls",
          "abbr": "CHI",
-         "score": 4,
+         "score": 9,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1128,10 +1128,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 09:22",
+       "detail": "P2 07:55",
        "start": "2026-12-02T00:00:00Z",
        "period": 2,
-       "clock": "09:22",
+       "clock": "07:55",
        "teams": [
         {
          "name": "Canucks",
@@ -1192,7 +1192,7 @@
          "name": "Albany Great Danes",
          "short": "Albany Great Danes",
          "abbr": "",
-         "score": 40,
+         "score": 42,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1241,16 +1241,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "18:07 - 2nd",
+       "detail": "16:50 - 2nd",
        "start": "2026-12-02T00:00Z",
        "period": 2,
-       "clock": "18:07",
+       "clock": "16:50",
        "teams": [
         {
          "name": "Mercyhurst Lakers",
          "short": "Lakers",
          "abbr": "MERC",
-         "score": 21,
+         "score": 23,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1262,7 +1262,7 @@
          "name": "West Virginia Mountaineers",
          "short": "Mountaineers",
          "abbr": "WVU",
-         "score": 42,
+         "score": 44,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1305,7 +1305,7 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:00 - 1st",
+       "detail": "Halftime",
        "start": "2026-12-02T00:30Z",
        "period": 1,
        "clock": "0:00",
