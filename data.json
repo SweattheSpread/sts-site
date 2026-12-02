@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 4:29 PM PT",
+ "updated": "Dec 1, 2026, 4:31 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -127,179 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1139,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Arkansas Razorbacks @ North Carolina Tar Heels",
-   "pick": "North Carolina Tar Heels +1.5",
-   "odds": -120,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "North Carolina Tar Heels",
-      "line": 1.5,
-      "label": "North Carolina Tar Heels +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401912712",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/1 - 7:30 PM EST",
-       "start": "2026-12-02T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Arkansas Razorbacks",
-         "short": "Razorbacks",
-         "abbr": "ARK",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "North Carolina Tar Heels",
-         "short": "Tar Heels",
-         "abbr": "UNC",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1150,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Arkansas Razorbacks @ North Carolina Tar Heels",
-   "pick": "Over 152.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 152.5,
-      "label": "O 152.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401912712",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/1 - 7:30 PM EST",
-       "start": "2026-12-02T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Arkansas Razorbacks",
-         "short": "Razorbacks",
-         "abbr": "ARK",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "North Carolina Tar Heels",
-         "short": "Tar Heels",
-         "abbr": "UNC",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1155,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Belmont Bruins @ Western Kentucky Hilltoppers",
-   "pick": "Over 148.5",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-01T16:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 148.5,
-      "label": "O 148.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920762",
-      "date": "20261201",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/1 - 7:30 PM EST",
-       "start": "2026-12-02T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Belmont Bruins",
-         "short": "Bruins",
-         "abbr": "BEL",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Western Kentucky Hilltoppers",
-         "short": "Hilltoppers",
-         "abbr": "WKU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1143,
    "league": "NHL",
@@ -737,6 +564,63 @@
  ],
  "awaiting": [
   {
+   "n": 1139,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Arkansas Razorbacks @ North Carolina Tar Heels",
+   "pick": "North Carolina Tar Heels +1.5",
+   "odds": -120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "North Carolina Tar Heels",
+      "line": 1.5,
+      "label": "North Carolina Tar Heels +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401912712",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/1 - 7:30 PM EST",
+       "start": "2026-12-02T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Arkansas Razorbacks",
+         "short": "Razorbacks",
+         "abbr": "ARK",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "North Carolina Tar Heels",
+         "short": "Tar Heels",
+         "abbr": "UNC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1140,
    "league": "NCAAB",
    "type": "Over/Under",
@@ -762,16 +646,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:29 - 1st",
+       "detail": "7:02 - 1st",
        "start": "2026-12-02T00:00Z",
        "period": 1,
-       "clock": "7:29",
+       "clock": "7:02",
        "teams": [
         {
          "name": "Pittsburgh Panthers",
          "short": "Panthers",
          "abbr": "PITT",
-         "score": 23,
+         "score": 25,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -782,7 +666,7 @@
          "name": "Missouri Tigers",
          "short": "Tigers",
          "abbr": "MIZ",
-         "score": 24,
+         "score": 26,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -851,10 +735,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 09:08",
+       "detail": "P1 07:43",
        "start": "2026-12-02T00:00:00Z",
        "period": 1,
-       "clock": "09:08",
+       "clock": "07:43",
        "teams": [
         {
          "name": "Canucks",
@@ -915,10 +799,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 09:08",
+       "detail": "P1 07:43",
        "start": "2026-12-02T00:00:00Z",
        "period": 1,
-       "clock": "09:08",
+       "clock": "07:43",
        "teams": [
         {
          "name": "Canucks",
@@ -1040,16 +924,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:50 - 1st",
+       "detail": "7:16 - 1st",
        "start": "2026-12-02T00:00Z",
        "period": 1,
-       "clock": "7:50",
+       "clock": "7:16",
        "teams": [
         {
          "name": "Mercer Bears",
          "short": "Bears",
          "abbr": "MER",
-         "score": 16,
+         "score": 19,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1111,7 +995,7 @@
          "name": "Wofford Terriers",
          "short": "Terriers",
          "abbr": "WOF",
-         "score": 24,
+         "score": 25,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1128,6 +1012,64 @@
          "linescores": [
           0
          ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1150,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Arkansas Razorbacks @ North Carolina Tar Heels",
+   "pick": "Over 152.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 152.5,
+      "label": "O 152.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401912712",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/1 - 7:30 PM EST",
+       "start": "2026-12-02T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Arkansas Razorbacks",
+         "short": "Razorbacks",
+         "abbr": "ARK",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "North Carolina Tar Heels",
+         "short": "Tar Heels",
+         "abbr": "UNC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
         }
        ]
       },
@@ -1165,10 +1107,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 09:08",
+       "detail": "P1 07:43",
        "start": "2026-12-02T00:00:00Z",
        "period": 1,
-       "clock": "09:08",
+       "clock": "07:43",
        "teams": [
         {
          "name": "Canucks",
@@ -1229,7 +1171,7 @@
          "name": "Albany Great Danes",
          "short": "Albany Great Danes",
          "abbr": "",
-         "score": 15,
+         "score": 17,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1238,7 +1180,7 @@
          "name": "Penn State Nittany Lions",
          "short": "Penn State Nittany Lions",
          "abbr": "",
-         "score": 21,
+         "score": 29,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1278,10 +1220,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:32 - 1st",
+       "detail": "7:49 - 1st",
        "start": "2026-12-02T00:00Z",
        "period": 1,
-       "clock": "8:32",
+       "clock": "7:49",
        "teams": [
         {
          "name": "Mercyhurst Lakers",
@@ -1304,6 +1246,64 @@
          "linescores": [
           0
          ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1155,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Belmont Bruins @ Western Kentucky Hilltoppers",
+   "pick": "Over 148.5",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-01T16:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 148.5,
+      "label": "O 148.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920762",
+      "date": "20261201",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/1 - 7:30 PM EST",
+       "start": "2026-12-02T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Belmont Bruins",
+         "short": "Bruins",
+         "abbr": "BEL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Western Kentucky Hilltoppers",
+         "short": "Hilltoppers",
+         "abbr": "WKU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
         }
        ]
       },
