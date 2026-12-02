@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 7:00 PM PT",
+ "updated": "Dec 1, 2026, 7:02 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -449,10 +449,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 17:11",
+       "detail": "P3 16:03",
        "start": "2026-12-02T01:00:00Z",
        "period": 3,
-       "clock": "17:11",
+       "clock": "16:03",
        "teams": [
         {
          "name": "Sabres",
@@ -637,10 +637,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:55 - 3rd",
+       "detail": "8:32 - 3rd",
        "start": "2026-12-02T01:30Z",
        "period": 3,
-       "clock": "8:55",
+       "clock": "8:32",
        "teams": [
         {
          "name": "Toronto Raptors",
@@ -659,7 +659,7 @@
          "name": "Houston Rockets",
          "short": "Rockets",
          "abbr": "HOU",
-         "score": 63,
+         "score": 67,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -961,16 +961,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:26 - 4th",
+       "detail": "10:34 - 4th",
        "start": "2026-12-02T01:00Z",
        "period": 4,
-       "clock": "11:26",
+       "clock": "10:34",
        "teams": [
         {
          "name": "New York Knicks",
          "short": "Knicks",
          "abbr": "NY",
-         "score": 90,
+         "score": 93,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -984,7 +984,7 @@
          "name": "Chicago Bulls",
          "short": "Bulls",
          "abbr": "CHI",
-         "score": 86,
+         "score": 91,
          "ha": "home",
          "winner": null,
          "linescores": [
