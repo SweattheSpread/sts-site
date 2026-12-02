@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 12:26 AM PT",
+ "updated": "Dec 2, 2026, 1:18 AM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-01"
  },
- "pending": 3,
+ "pending": 6,
  "latest": [
   {
    "n": 1157,
@@ -127,6 +127,177 @@
   }
  ],
  "picks": [
+  {
+   "n": 1158,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Houston Christian Huskies @ Louisiana Ragin' Cajuns",
+   "pick": "Houston Christian +1.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-02T17:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Houston Christian",
+      "line": 1.5,
+      "label": "Houston Christian +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401924955",
+      "date": "20261202",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/2 - 8:00 PM EST",
+       "start": "2026-12-03T01:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Houston Christian Huskies",
+         "short": "Huskies",
+         "abbr": "HCU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Louisiana Ragin' Cajuns",
+         "short": "Ragin' Cajuns",
+         "abbr": "UL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1159,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "California Golden Bears @ Utah Utes",
+   "pick": "California +1.5",
+   "odds": -118,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-02T18:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "California",
+      "line": 1.5,
+      "label": "California +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401918058",
+      "date": "20261202",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/2 - 9:00 PM EST",
+       "start": "2026-12-03T02:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "California Golden Bears",
+         "short": "Golden Bears",
+         "abbr": "CAL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Utah Utes",
+         "short": "Utes",
+         "abbr": "UTAH",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1160,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "UNLV Rebels @ San Francisco Dons",
+   "pick": "UNLV +1.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-02T19:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "UNLV",
+      "line": 1.5,
+      "label": "UNLV +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401921066",
+      "date": "20261202",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/2 - 10:00 PM EST",
+       "start": "2026-12-03T03:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "UNLV Rebels",
+         "short": "Rebels",
+         "abbr": "UNLV",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "San Francisco Dons",
+         "short": "Dons",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1024,
    "league": "NFL",
