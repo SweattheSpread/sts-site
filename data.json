@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 6:28 PM PT",
+ "updated": "Dec 1, 2026, 6:30 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -449,10 +449,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 03:49",
+       "detail": "P2 03:01",
        "start": "2026-12-02T01:00:00Z",
        "period": 2,
-       "clock": "03:49",
+       "clock": "03:01",
        "teams": [
         {
          "name": "Sabres",
@@ -509,10 +509,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 02:54",
+       "detail": "P3 02:05",
        "start": "2026-12-02T00:00:00Z",
        "period": 3,
-       "clock": "02:54",
+       "clock": "02:05",
        "teams": [
         {
          "name": "Canucks",
@@ -573,10 +573,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 02:54",
+       "detail": "P3 02:05",
        "start": "2026-12-02T00:00:00Z",
        "period": 3,
-       "clock": "02:54",
+       "clock": "02:05",
        "teams": [
         {
          "name": "Canucks",
@@ -637,16 +637,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:09 - 2nd",
+       "detail": "2:35 - 2nd",
        "start": "2026-12-02T01:30Z",
        "period": 2,
-       "clock": "3:09",
+       "clock": "2:35",
        "teams": [
         {
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 53,
+         "score": 57,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -959,16 +959,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:31 - 3rd",
+       "detail": "9:42 - 3rd",
        "start": "2026-12-02T01:00Z",
        "period": 3,
-       "clock": "11:31",
+       "clock": "9:42",
        "teams": [
         {
          "name": "New York Knicks",
          "short": "Knicks",
          "abbr": "NY",
-         "score": 70,
+         "score": 72,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -981,7 +981,7 @@
          "name": "Chicago Bulls",
          "short": "Bulls",
          "abbr": "CHI",
-         "score": 62,
+         "score": 65,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1027,10 +1027,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 02:54",
+       "detail": "P3 02:05",
        "start": "2026-12-02T00:00:00Z",
        "period": 3,
-       "clock": "02:54",
+       "clock": "02:05",
        "teams": [
         {
          "name": "Canucks",
@@ -1204,10 +1204,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:31 - 2nd",
+       "detail": "End of 2nd",
        "start": "2026-12-02T00:30Z",
        "period": 2,
-       "clock": "0:31",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Belmont Bruins",
@@ -1268,10 +1268,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:07 - 1st",
+       "detail": "10:31 - 1st",
        "start": "2026-12-02T02:00Z",
        "period": 1,
-       "clock": "11:07",
+       "clock": "10:31",
        "teams": [
         {
          "name": "Syracuse Orange",
@@ -1330,16 +1330,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:47 - 1st",
+       "detail": "8:02 - 1st",
        "start": "2026-12-02T02:00Z",
        "period": 1,
-       "clock": "8:47",
+       "clock": "8:02",
        "teams": [
         {
          "name": "UTEP Miners",
          "short": "Miners",
          "abbr": "UTEP",
-         "score": 17,
+         "score": 21,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1350,7 +1350,7 @@
          "name": "Colorado Buffaloes",
          "short": "Buffaloes",
          "abbr": "COLO",
-         "score": 35,
+         "score": 40,
          "ha": "home",
          "winner": null,
          "linescores": [
