@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 4:46 AM PT",
+ "updated": "Dec 2, 2026, 6:49 AM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-01"
  },
- "pending": 9,
+ "pending": 10,
  "latest": [
   {
    "n": 1157,
@@ -484,6 +484,63 @@
          "name": "Los Angeles Rams",
          "short": "Rams",
          "abbr": "LAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1164,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Miami Dolphins @ Denver Broncos",
+   "pick": "Miami Dolphins +16.5",
+   "odds": -108,
+   "units": 1.0,
+   "gap": 4.8,
+   "start": "2026-12-06T13:05:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Miami Dolphins",
+      "line": 16.5,
+      "label": "Miami Dolphins +16.5",
+      "path": "football/nfl",
+      "event": "401873103",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 4:05 PM EST",
+       "start": "2026-12-06T21:05Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Miami Dolphins",
+         "short": "Dolphins",
+         "abbr": "MIA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Denver Broncos",
+         "short": "Broncos",
+         "abbr": "DEN",
          "score": 0,
          "ha": "home",
          "winner": null,
