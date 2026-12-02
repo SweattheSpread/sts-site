@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 6:55 PM PT",
+ "updated": "Dec 1, 2026, 6:57 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -449,10 +449,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 20:00",
+       "detail": "P3 19:12",
        "start": "2026-12-02T01:00:00Z",
        "period": 3,
-       "clock": "20:00",
+       "clock": "19:12",
        "teams": [
         {
          "name": "Sabres",
@@ -467,7 +467,7 @@
          "name": "Oilers",
          "short": "EDM",
          "abbr": "EDM",
-         "score": 1,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -637,16 +637,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:50 - 3rd",
+       "detail": "10:32 - 3rd",
        "start": "2026-12-02T01:30Z",
        "period": 3,
-       "clock": "10:50",
+       "clock": "10:32",
        "teams": [
         {
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 60,
+         "score": 62,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -961,10 +961,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "28.7 - 3rd",
+       "detail": "End of 3rd",
        "start": "2026-12-02T01:00Z",
        "period": 3,
-       "clock": "28.7",
+       "clock": "0.1",
        "teams": [
         {
          "name": "New York Knicks",
@@ -1270,10 +1270,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:11 - 1st",
+       "detail": "Halftime",
        "start": "2026-12-02T02:00Z",
        "period": 1,
-       "clock": "0:11",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Syracuse Orange",
