@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 2026, 8:04 PM PT",
+ "updated": "Dec 1, 2026, 8:56 PM PT",
  "record": {
   "w": 333,
   "l": 332,
@@ -1247,19 +1247,19 @@
       "date": "20261201",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "6:22 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-02T02:00Z",
-       "period": 2,
-       "clock": "6:22",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Syracuse Orange",
          "short": "Orange",
          "abbr": "SYR",
-         "score": 53,
+         "score": 66,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1269,9 +1269,9 @@
          "name": "Oklahoma Sooners",
          "short": "Sooners",
          "abbr": "OU",
-         "score": 54,
+         "score": 62,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
