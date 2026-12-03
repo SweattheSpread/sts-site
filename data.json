@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 9:11 PM PT",
+ "updated": "Dec 2, 2026, 9:15 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -993,19 +993,19 @@
       "date": "20261202",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:56 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-03T03:00Z",
-       "period": 2,
-       "clock": "0:56",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "UNLV Rebels",
          "short": "Rebels",
          "abbr": "UNLV",
-         "score": 73,
+         "score": 75,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1015,9 +1015,9 @@
          "name": "San Francisco Dons",
          "short": "Dons",
          "abbr": "SF",
-         "score": 55,
+         "score": 58,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
