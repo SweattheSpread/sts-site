@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 8:11 PM PT",
+ "updated": "Dec 2, 2026, 8:14 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -930,19 +930,19 @@
       "date": "20261202",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:09 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-03T02:00Z",
-       "period": 2,
-       "clock": "0:09",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "California Golden Bears",
          "short": "Golden Bears",
          "abbr": "CAL",
-         "score": 76,
+         "score": 78,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -954,7 +954,7 @@
          "abbr": "UTAH",
          "score": 74,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
