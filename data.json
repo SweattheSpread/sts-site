@@ -1,54 +1,54 @@
 {
- "updated": "Dec 2, 2026, 10:00 PM PT",
+ "updated": "Dec 2, 2026, 11:43 PM PT",
  "record": {
-  "w": 343,
-  "l": 340,
+  "w": 349,
+  "l": 347,
   "p": 5,
-  "n": 688,
-  "units": 69.88,
-  "risked": 1015.71,
-  "roi": 6.88,
+  "n": 701,
+  "units": 66.27,
+  "risked": 1030.7,
+  "roi": 6.43,
   "first": "2026-10-12",
-  "last": "2026-12-01"
+  "last": "2026-12-02"
  },
- "pending": 27,
+ "pending": 14,
  "latest": [
   {
-   "n": 1157,
-   "date": "2026-12-01",
-   "day": "2026-12-01",
+   "n": 1180,
+   "date": "2026-12-02",
+   "day": "2026-12-02",
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Pittsburgh Penguins @ St. Louis Blues",
+   "pick": "St. Louis Blues ML",
+   "odds": -138,
+   "units": 3.0,
+   "result": "L",
+   "pl": -3.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1179,
+   "date": "2026-12-02",
+   "day": "2026-12-02",
    "league": "NCAAB",
    "type": "Over/Under",
-   "matchup": "UTEP Miners @ Colorado Buffaloes",
-   "pick": "Over 141",
-   "odds": -110,
+   "matchup": "Houston Christian Huskies @ Louisiana Ragin' Cajuns",
+   "pick": "Over 129.5",
+   "odds": -105,
    "units": 1.0,
    "result": "W",
-   "pl": 0.91,
+   "pl": 0.95,
    "ticket": "single"
   },
   {
-   "n": 1156,
-   "date": "2026-12-01",
-   "day": "2026-12-01",
+   "n": 1178,
+   "date": "2026-12-02",
+   "day": "2026-12-02",
    "league": "NCAAB",
    "type": "Over/Under",
-   "matchup": "Syracuse Orange @ Oklahoma Sooners",
-   "pick": "Over 145.5",
-   "odds": -110,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1155,
-   "date": "2026-12-01",
-   "day": "2026-12-01",
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Belmont Bruins @ Western Kentucky Hilltoppers",
-   "pick": "Over 148.5",
+   "matchup": "Illinois State Redbirds @ Eastern Illinois Panthers",
+   "pick": "Over 140.5",
    "odds": -105,
    "units": 1.0,
    "result": "L",
@@ -56,27 +56,13 @@
    "ticket": "single"
   },
   {
-   "n": 1154,
-   "date": "2026-12-01",
-   "day": "2026-12-01",
+   "n": 1177,
+   "date": "2026-12-02",
+   "day": "2026-12-02",
    "league": "NCAAB",
    "type": "Over/Under",
-   "matchup": "Mercyhurst Lakers @ West Virginia Mountaineers",
-   "pick": "Over 130.5",
-   "odds": -110,
-   "units": 1.0,
-   "result": "W",
-   "pl": 0.91,
-   "ticket": "single"
-  },
-  {
-   "n": 1153,
-   "date": "2026-12-01",
-   "day": "2026-12-01",
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Albany Great Danes @ Penn State Nittany Lions",
-   "pick": "Under 155.5",
+   "matchup": "SIU Edwardsville Cougars @ Indiana State Sycamores",
+   "pick": "Over 137.5",
    "odds": -115,
    "units": 1.0,
    "result": "L",
@@ -84,45 +70,59 @@
    "ticket": "single"
   },
   {
-   "n": 1152,
-   "date": "2026-12-01",
-   "day": "2026-12-01",
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Vancouver Canucks @ Washington Capitals",
-   "pick": "1st Period Over 1.5 goals",
-   "odds": -155,
-   "units": 5.0,
-   "result": "L",
-   "pl": -5.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1151,
-   "date": "2026-12-01",
-   "day": "2026-12-01",
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "New York Knicks @ Chicago Bulls",
-   "pick": "Karl-Anthony Towns Under 13.5 rebounds",
-   "odds": -110,
-   "units": 1.0,
-   "result": "W",
-   "pl": 0.91,
-   "ticket": "single"
-  },
-  {
-   "n": 1150,
-   "date": "2026-12-01",
-   "day": "2026-12-01",
+   "n": 1176,
+   "date": "2026-12-02",
+   "day": "2026-12-02",
    "league": "NCAAB",
    "type": "Over/Under",
-   "matchup": "Arkansas Razorbacks @ North Carolina Tar Heels",
-   "pick": "Over 152.5",
+   "matchup": "Arkansas-Pine Bluff Golden Lions @ Saint Louis Billikens",
+   "pick": "Under 162",
+   "odds": -110,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1175,
+   "date": "2026-12-02",
+   "day": "2026-12-02",
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Kentucky Wildcats @ Virginia Cavaliers",
+   "pick": "Under 154.5",
    "odds": -110,
    "units": 1.0,
    "result": "W",
    "pl": 0.91,
+   "ticket": "single"
+  },
+  {
+   "n": 1174,
+   "date": "2026-12-02",
+   "day": "2026-12-02",
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Detroit Mercy Titans @ Purdue Fort Wayne Mastodons",
+   "pick": "Under 155.5",
+   "odds": -115,
+   "units": 1.0,
+   "result": "W",
+   "pl": 0.87,
+   "ticket": "single"
+  },
+  {
+   "n": 1173,
+   "date": "2026-12-02",
+   "day": "2026-12-02",
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Loyola (MD) Greyhounds @ Dayton Flyers",
+   "pick": "Over 139.5",
+   "odds": -115,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
    "ticket": "single"
   }
  ],
@@ -898,830 +898,7 @@
    }
   }
  ],
- "awaiting": [
-  {
-   "n": 1158,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Houston Christian Huskies @ Louisiana Ragin' Cajuns",
-   "pick": "Houston Christian +1.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-02T17:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Houston Christian",
-      "line": 1.5,
-      "label": "Houston Christian +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401924955",
-      "date": "20261202",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-03T01:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Houston Christian Huskies",
-         "short": "Huskies",
-         "abbr": "HCU",
-         "score": 68,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Louisiana Ragin' Cajuns",
-         "short": "Ragin' Cajuns",
-         "abbr": "UL",
-         "score": 63,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1159,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "California Golden Bears @ Utah Utes",
-   "pick": "California +1.5",
-   "odds": -118,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-02T18:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "California",
-      "line": 1.5,
-      "label": "California +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401918058",
-      "date": "20261202",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-03T02:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "California Golden Bears",
-         "short": "Golden Bears",
-         "abbr": "CAL",
-         "score": 78,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Utah Utes",
-         "short": "Utes",
-         "abbr": "UTAH",
-         "score": 74,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1160,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "UNLV Rebels @ San Francisco Dons",
-   "pick": "UNLV +1.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-02T19:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "UNLV",
-      "line": 1.5,
-      "label": "UNLV +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401921066",
-      "date": "20261202",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-03T03:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "UNLV Rebels",
-         "short": "Rebels",
-         "abbr": "UNLV",
-         "score": 75,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "San Francisco Dons",
-         "short": "Dons",
-         "abbr": "SF",
-         "score": 58,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1162,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Toledo Rockets @ Ohio Bobcats",
-   "pick": "Under 160",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-02T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 160.0,
-      "label": "U 160.0",
-      "path": "basketball/mens-college-basketball",
-      "event": "401911038",
-      "date": "20261202",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-03T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Toledo Rockets",
-         "short": "Rockets",
-         "abbr": "TOL",
-         "score": 85,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Ohio Bobcats",
-         "short": "Bobcats",
-         "abbr": "OHIO",
-         "score": 82,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1163,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Ohio State Buckeyes @ Nebraska Cornhuskers",
-   "pick": "Under 151.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-02T17:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 151.5,
-      "label": "U 151.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401921878",
-      "date": "20261202",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-03T01:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Ohio State Buckeyes",
-         "short": "Buckeyes",
-         "abbr": "OSU",
-         "score": 85,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Nebraska Cornhuskers",
-         "short": "Cornhuskers",
-         "abbr": "NEB",
-         "score": 75,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1173,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Loyola (MD) Greyhounds @ Dayton Flyers",
-   "pick": "Over 139.5",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-02T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 139.5,
-      "label": "O 139.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401921268",
-      "date": "20261202",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-03T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Loyola Maryland Greyhounds",
-         "short": "Greyhounds",
-         "abbr": "L-MD",
-         "score": 43,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Dayton Flyers",
-         "short": "Flyers",
-         "abbr": "DAY",
-         "score": 87,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1174,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Detroit Mercy Titans @ Purdue Fort Wayne Mastodons",
-   "pick": "Under 155.5",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-02T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 155.5,
-      "label": "U 155.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401919203",
-      "date": "20261202",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-03T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Detroit Mercy Titans",
-         "short": "Titans",
-         "abbr": "DETM",
-         "score": 65,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Purdue Fort Wayne Mastodons",
-         "short": "Mastodons",
-         "abbr": "PFW",
-         "score": 58,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1175,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Kentucky Wildcats @ Virginia Cavaliers",
-   "pick": "Under 154.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-02T16:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 154.5,
-      "label": "U 154.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920430",
-      "date": "20261202",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-03T00:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Kentucky Wildcats",
-         "short": "Wildcats",
-         "abbr": "UK",
-         "score": 76,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Virginia Cavaliers",
-         "short": "Cavaliers",
-         "abbr": "UVA",
-         "score": 73,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1176,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Arkansas-Pine Bluff Golden Lions @ Saint Louis Billikens",
-   "pick": "Under 162",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-02T17:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 162.0,
-      "label": "U 162.0",
-      "path": "basketball/mens-college-basketball",
-      "event": "401911256",
-      "date": "20261202",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-03T01:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Arkansas-Pine Bluff Golden Lions",
-         "short": "Golden Lions",
-         "abbr": "UAPB",
-         "score": 65,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Saint Louis Billikens",
-         "short": "Billikens",
-         "abbr": "SLU",
-         "score": 110,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1177,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "SIU Edwardsville Cougars @ Indiana State Sycamores",
-   "pick": "Over 137.5",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-02T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 137.5,
-      "label": "O 137.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401926146",
-      "date": "20261202",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-03T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "SIU Edwardsville Cougars",
-         "short": "Cougars",
-         "abbr": "SIUE",
-         "score": 55,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Indiana State Sycamores",
-         "short": "Sycamores",
-         "abbr": "INST",
-         "score": 69,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1178,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Illinois State Redbirds @ Eastern Illinois Panthers",
-   "pick": "Over 140.5",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-02T17:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 140.5,
-      "label": "O 140.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401926070",
-      "date": "20261202",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-03T01:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Illinois State Redbirds",
-         "short": "Redbirds",
-         "abbr": "ILST",
-         "score": 74,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Eastern Illinois Panthers",
-         "short": "Panthers",
-         "abbr": "EIU",
-         "score": 57,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1179,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Houston Christian Huskies @ Louisiana Ragin' Cajuns",
-   "pick": "Over 129.5",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-02T17:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 129.5,
-      "label": "O 129.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401924955",
-      "date": "20261202",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-03T01:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Houston Christian Huskies",
-         "short": "Huskies",
-         "abbr": "HCU",
-         "score": 68,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Louisiana Ragin' Cajuns",
-         "short": "Ragin' Cajuns",
-         "abbr": "UL",
-         "score": 63,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1180,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Pittsburgh Penguins @ St. Louis Blues",
-   "pick": "St. Louis Blues ML",
-   "odds": -138,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-02T17:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "St. Louis Blues",
-      "label": "St. Louis Blues ML",
-      "path": "hockey/nhl",
-      "event": "401892841",
-      "date": "20261202",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-03T01:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Penguins",
-         "short": "PIT",
-         "abbr": "PIT",
-         "score": 3,
-         "ha": "away",
-         "winner": true,
-         "linescores": []
-        },
-        {
-         "name": "Blues",
-         "short": "STL",
-         "abbr": "STL",
-         "score": 2,
-         "ha": "home",
-         "winner": false,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020446
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -1922,6 +1099,10 @@
   "2026-12-01": {
    "u": -2.56,
    "n": 18
+  },
+  "2026-12-02": {
+   "u": -3.6,
+   "n": 13
   }
  }
 }
