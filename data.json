@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 6:08 PM PT",
+ "updated": "Dec 2, 2026, 6:12 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -986,10 +986,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "17:03 - 1st",
+       "detail": "15:39 - 1st",
        "start": "2026-12-03T02:00Z",
        "period": 1,
-       "clock": "17:03",
+       "clock": "15:39",
        "teams": [
         {
          "name": "California Golden Bears",
@@ -1006,7 +1006,7 @@
          "name": "Utah Utes",
          "short": "Utes",
          "abbr": "UTAH",
-         "score": 0,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1112,10 +1112,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:25 - 1st",
+       "detail": "3:05 - 1st",
        "start": "2026-12-03T01:30Z",
        "period": 1,
-       "clock": "3:25",
+       "clock": "3:05",
        "teams": [
         {
          "name": "Ohio State Buckeyes",
@@ -1302,16 +1302,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:53 - 2nd",
+       "detail": "3:14 - 2nd",
        "start": "2026-12-03T00:15Z",
        "period": 2,
-       "clock": "3:53",
+       "clock": "3:14",
        "teams": [
         {
          "name": "Kentucky Wildcats",
          "short": "Wildcats",
          "abbr": "UK",
-         "score": 64,
+         "score": 67,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1323,7 +1323,7 @@
          "name": "Virginia Cavaliers",
          "short": "Cavaliers",
          "abbr": "UVA",
-         "score": 61,
+         "score": 63,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1490,40 +1490,32 @@
       "event": "401926070",
       "date": "20261202",
       "snapshot": {
-       "source": "espn",
+       "source": "odds-api",
        "state": "in",
-       "detail": "16:02 - 2nd",
-       "start": "2026-12-03T01:00Z",
-       "period": 2,
-       "clock": "16:02",
+       "detail": "Live",
+       "start": "2026-12-03T01:00:00Z",
        "teams": [
         {
-         "name": "Illinois State Redbirds",
-         "short": "Redbirds",
-         "abbr": "ILST",
-         "score": 43,
+         "name": "Illinois St Redbirds",
+         "short": "Illinois St Redbirds",
+         "abbr": "",
+         "score": 49,
          "ha": "away",
          "winner": null,
-         "linescores": [
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
          "name": "Eastern Illinois Panthers",
-         "short": "Panthers",
-         "abbr": "EIU",
-         "score": 33,
+         "short": "Eastern Illinois Panthers",
+         "abbr": "",
+         "score": 35,
          "ha": "home",
          "winner": null,
-         "linescores": [
-          0,
-          0
-         ]
+         "linescores": []
         }
        ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NCAAB",
@@ -1616,10 +1608,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 16:04",
+       "detail": "P2 14:23",
        "start": "2026-12-03T01:00:00Z",
        "period": 2,
-       "clock": "16:04",
+       "clock": "14:23",
        "teams": [
         {
          "name": "Penguins",
@@ -1634,7 +1626,7 @@
          "name": "Blues",
          "short": "STL",
          "abbr": "STL",
-         "score": 1,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1673,19 +1665,19 @@
       "date": "20261202",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:58 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-03T00:15Z",
-       "period": 2,
-       "clock": "0:58",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Vanderbilt Commodores",
          "short": "Commodores",
          "abbr": "VAN",
-         "score": 81,
+         "score": 82,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1697,7 +1689,7 @@
          "abbr": "ND",
          "score": 67,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
