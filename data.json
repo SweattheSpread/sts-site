@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 9:15 PM PT",
+ "updated": "Dec 2, 2026, 10:00 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-01"
  },
- "pending": 26,
+ "pending": 27,
  "latest": [
   {
    "n": 1157,
@@ -127,6 +127,62 @@
   }
  ],
  "picks": [
+  {
+   "n": 1181,
+   "league": "NCAAB",
+   "type": "Moneyline",
+   "matchup": "Princeton Tigers @ Vermont Catamounts",
+   "pick": "Princeton ML",
+   "odds": -130,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T15:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Princeton",
+      "label": "Princeton ML",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920696",
+      "date": "20261203",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/3 - 6:00 PM EST",
+       "start": "2026-12-03T23:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Princeton Tigers",
+         "short": "Tigers",
+         "abbr": "PRIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Vermont Catamounts",
+         "short": "Catamounts",
+         "abbr": "UVM",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1024,
    "league": "NFL",
