@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 4:06 PM PT",
+ "updated": "Dec 2, 2026, 4:07 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-01"
  },
- "pending": 25,
+ "pending": 26,
  "latest": [
   {
    "n": 1157,
@@ -413,6 +413,63 @@
      }
     ],
     "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1180,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Pittsburgh Penguins @ St. Louis Blues",
+   "pick": "St. Louis Blues ML",
+   "odds": -138,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-02T17:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "St. Louis Blues",
+      "label": "St. Louis Blues ML",
+      "path": "hockey/nhl",
+      "event": "401892841",
+      "date": "20261202",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-03T01:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Penguins",
+         "short": "PIT",
+         "abbr": "PIT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Blues",
+         "short": "STL",
+         "abbr": "STL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020446
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   },
@@ -1330,16 +1387,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "19:46 - 1st",
+       "detail": "18:58 - 1st",
        "start": "2026-12-03T00:00Z",
        "period": 1,
-       "clock": "19:46",
+       "clock": "18:58",
        "teams": [
         {
          "name": "Toledo Rockets",
          "short": "Rockets",
          "abbr": "TOL",
-         "score": 0,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1392,10 +1449,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "19:25 - 1st",
+       "detail": "19:10 - 1st",
        "start": "2026-12-03T00:00Z",
        "period": 1,
-       "clock": "19:25",
+       "clock": "19:10",
        "teams": [
         {
          "name": "Loyola Maryland Greyhounds",
@@ -1454,16 +1511,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "17:22 - 1st",
+       "detail": "16:56 - 1st",
        "start": "2026-12-03T00:00Z",
        "period": 1,
-       "clock": "17:22",
+       "clock": "16:56",
        "teams": [
         {
          "name": "Detroit Mercy Titans",
          "short": "Titans",
          "abbr": "DETM",
-         "score": 4,
+         "score": 6,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1516,10 +1573,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "16:42 - 1st",
+       "detail": "16:18 - 1st",
        "start": "2026-12-03T00:00Z",
        "period": 1,
-       "clock": "16:42",
+       "clock": "16:18",
        "teams": [
         {
          "name": "SIU Edwardsville Cougars",

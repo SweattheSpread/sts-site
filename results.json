@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 4:06 PM PT",
+ "updated": "Dec 2, 2026, 4:07 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-01"
  },
- "pending": 25,
+ "pending": 26,
  "plays": [
   {
    "n": 334,
@@ -11321,6 +11321,22 @@
    "pick": "Over 129.5",
    "odds": -105,
    "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1180,
+   "date": "2026-12-02",
+   "day": "2026-12-02",
+   "league": "NHL",
+   "market": "ml",
+   "market_label": "Moneyline",
+   "ticket": "single",
+   "matchup": "Pittsburgh Penguins @ St. Louis Blues",
+   "pick": "St. Louis Blues ML",
+   "odds": -138,
+   "units": 3.0,
    "result": null,
    "pl": null,
    "pending": true
