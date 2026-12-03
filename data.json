@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 4:43 PM PT",
+ "updated": "Dec 2, 2026, 4:45 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -494,36 +494,7 @@
       "label": "California +1.5",
       "path": "basketball/mens-college-basketball",
       "event": "401918058",
-      "date": "20261202",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/2 - 9:00 PM EST",
-       "start": "2026-12-03T02:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "California Golden Bears",
-         "short": "Golden Bears",
-         "abbr": "CAL",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Utah Utes",
-         "short": "Utes",
-         "abbr": "UTAH",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "date": "20261202"
      }
     ],
     "sport": "NCAAB",
@@ -1329,16 +1300,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:24 - 1st",
+       "detail": "0:06 - 1st",
        "start": "2026-12-03T00:00Z",
        "period": 1,
-       "clock": "3:24",
+       "clock": "0:06",
        "teams": [
         {
          "name": "Toledo Rockets",
          "short": "Rockets",
          "abbr": "TOL",
-         "score": 28,
+         "score": 35,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1349,7 +1320,7 @@
          "name": "Ohio Bobcats",
          "short": "Bobcats",
          "abbr": "OHIO",
-         "score": 28,
+         "score": 35,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1391,10 +1362,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:15 - 1st",
+       "detail": "Halftime",
        "start": "2026-12-03T00:00Z",
        "period": 1,
-       "clock": "1:15",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Loyola Maryland Greyhounds",
@@ -1411,7 +1382,7 @@
          "name": "Dayton Flyers",
          "short": "Flyers",
          "abbr": "DAY",
-         "score": 37,
+         "score": 42,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1453,16 +1424,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:53 - 1st",
+       "detail": "Halftime",
        "start": "2026-12-03T00:00Z",
        "period": 1,
-       "clock": "1:53",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Detroit Mercy Titans",
          "short": "Titans",
          "abbr": "DETM",
-         "score": 32,
+         "score": 35,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1473,7 +1444,7 @@
          "name": "Purdue Fort Wayne Mastodons",
          "short": "Mastodons",
          "abbr": "PFW",
-         "score": 23,
+         "score": 28,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1515,10 +1486,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:31 - 1st",
+       "detail": "8:00 - 1st",
        "start": "2026-12-03T00:15Z",
        "period": 1,
-       "clock": "9:31",
+       "clock": "8:00",
        "teams": [
         {
          "name": "Kentucky Wildcats",
@@ -1577,10 +1548,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:15 - 1st",
+       "detail": "0:00 - 1st",
        "start": "2026-12-03T00:00Z",
        "period": 1,
-       "clock": "2:15",
+       "clock": "0:00",
        "teams": [
         {
          "name": "SIU Edwardsville Cougars",
@@ -1597,7 +1568,7 @@
          "name": "Indiana State Sycamores",
          "short": "Sycamores",
          "abbr": "INST",
-         "score": 30,
+         "score": 31,
          "ha": "home",
          "winner": null,
          "linescores": [
