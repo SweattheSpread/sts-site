@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 1:08 AM PT",
+ "updated": "Dec 3, 2026, 3:29 AM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-02"
  },
- "pending": 15,
+ "pending": 16,
  "latest": [
   {
    "n": 1180,
@@ -859,6 +859,65 @@
       "side": "Pittsburgh Steelers",
       "line": 2.5,
       "label": "Pittsburgh Steelers +2.5",
+      "path": "football/nfl",
+      "event": "401873107",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 8:20 PM EST",
+       "start": "2026-12-07T01:20Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Houston Texans",
+         "short": "Texans",
+         "abbr": "HOU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Pittsburgh Steelers",
+         "short": "Steelers",
+         "abbr": "PIT",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1183,
+   "league": "NFL",
+   "type": "Prop",
+   "matchup": "Houston Texans @ Pittsburgh Steelers",
+   "pick": "Tank Dell longest reception Over 16.5",
+   "odds": -120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T17:20:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Tank Dell longest reception",
+      "ou": "O",
+      "line": 16.5,
+      "stat": "-120",
+      "label": "Tank Dell longest reception O 16.5 -120",
       "path": "football/nfl",
       "event": "401873107",
       "date": "20261206",
