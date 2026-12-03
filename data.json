@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 9:06 AM PT",
+ "updated": "Dec 3, 2026, 9:20 AM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-02"
  },
- "pending": 18,
+ "pending": 23,
  "latest": [
   {
    "n": 1180,
@@ -283,6 +283,183 @@
    }
   },
   {
+   "n": 1189,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Florida Panthers @ Toronto Maple Leafs",
+   "pick": "Easton Cowan Over 1.5 shots on goal (BetMGM)",
+   "odds": 130,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Easton Cowan",
+      "ou": "O",
+      "line": 1.5,
+      "label": "Easton Cowan O 1.5",
+      "path": "hockey/nhl",
+      "event": "401892843",
+      "date": "20261203",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-04T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Panthers",
+         "short": "FLA",
+         "abbr": "FLA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Maple Leafs",
+         "short": "TOR",
+         "abbr": "TOR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020448
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1190,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Florida Panthers @ Toronto Maple Leafs",
+   "pick": "Aleksander Barkov Under 0.5 points (BetMGM)",
+   "odds": 140,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Aleksander Barkov",
+      "ou": "U",
+      "line": 0.5,
+      "label": "Aleksander Barkov U 0.5",
+      "path": "hockey/nhl",
+      "event": "401892843",
+      "date": "20261203",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-04T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Panthers",
+         "short": "FLA",
+         "abbr": "FLA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Maple Leafs",
+         "short": "TOR",
+         "abbr": "TOR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020448
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1191,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "San Jose Sharks @ New York Rangers",
+   "pick": "Pavel Dorofeyev Under 0.5 points (BetMGM)",
+   "odds": 135,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Pavel Dorofeyev",
+      "ou": "U",
+      "line": 0.5,
+      "label": "Pavel Dorofeyev U 0.5",
+      "path": "hockey/nhl",
+      "event": "401892846",
+      "date": "20261203",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-04T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Sharks",
+         "short": "SJS",
+         "abbr": "SJS",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Rangers",
+         "short": "NYR",
+         "abbr": "NYR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020451
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1182,
    "league": "NCAAB",
    "type": "Spread",
@@ -336,6 +513,122 @@
      }
     ],
     "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1187,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Washington Wizards @ Miami Heat",
+   "pick": "AJ Dybantsa Over 1.5 threes (BetMGM)",
+   "odds": 165,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T16:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "AJ Dybantsa",
+      "ou": "O",
+      "line": 1.5,
+      "label": "AJ Dybantsa O 1.5",
+      "path": "basketball/nba",
+      "event": "401910086",
+      "date": "20261203",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/3 - 7:30 PM EST",
+       "start": "2026-12-04T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Washington Wizards",
+         "short": "Wizards",
+         "abbr": "WSH",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Miami Heat",
+         "short": "Heat",
+         "abbr": "MIA",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1188,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Cleveland Cavaliers @ Chicago Bulls",
+   "pick": "Josh Giddey Under 13.5 points (BetMGM)",
+   "odds": 100,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T17:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Josh Giddey",
+      "ou": "U",
+      "line": 13.5,
+      "label": "Josh Giddey U 13.5",
+      "path": "basketball/nba",
+      "event": "401910087",
+      "date": "20261203",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/3 - 8:00 PM EST",
+       "start": "2026-12-04T01:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Cleveland Cavaliers",
+         "short": "Cavaliers",
+         "abbr": "CLE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Chicago Bulls",
+         "short": "Bulls",
+         "abbr": "CHI",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
     "ticket": "single"
    }
   },
