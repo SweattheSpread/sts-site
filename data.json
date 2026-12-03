@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 11:39 AM PT",
+ "updated": "Dec 3, 2026, 12:47 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-02"
  },
- "pending": 24,
+ "pending": 25,
  "latest": [
   {
    "n": 1180,
@@ -737,6 +737,64 @@
       "ou": "O",
       "line": 43.5,
       "label": "O 43.5",
+      "path": "football/nfl",
+      "event": "401873096",
+      "date": "20261203",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/3 - 8:15 PM EST",
+       "start": "2026-12-04T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Los Angeles Rams",
+         "short": "Rams",
+         "abbr": "LAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1193,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Kansas City Chiefs @ Los Angeles Rams",
+   "pick": "Konata Mumpfield (LAR) Over 43.5 receiving yards (player prop)",
+   "odds": -110,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-12-03T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Konata Mumpfield",
+      "ou": "O",
+      "line": 43.5,
+      "label": "Konata Mumpfield O 43.5",
       "path": "football/nfl",
       "event": "401873096",
       "date": "20261203",
