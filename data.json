@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 12:49 PM PT",
+ "updated": "Dec 3, 2026, 1:54 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-02"
  },
- "pending": 25,
+ "pending": 26,
  "latest": [
   {
    "n": 1180,
@@ -887,6 +887,64 @@
      }
     ],
     "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1194,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Utah Jazz @ Portland Trail Blazers",
+   "pick": "Toumani Camara Under 4.5 rebounds (BetMGM)",
+   "odds": 120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T19:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Toumani Camara",
+      "ou": "U",
+      "line": 4.5,
+      "label": "Toumani Camara U 4.5",
+      "path": "basketball/nba",
+      "event": "401910089",
+      "date": "20261203",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/3 - 10:00 PM EST",
+       "start": "2026-12-04T03:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Utah Jazz",
+         "short": "Jazz",
+         "abbr": "UTAH",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Portland Trail Blazers",
+         "short": "Trail Blazers",
+         "abbr": "POR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
     "ticket": "single"
    }
   },
