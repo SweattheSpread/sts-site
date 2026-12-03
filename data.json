@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 3:56 PM PT",
+ "updated": "Dec 3, 2026, 3:57 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-02"
  },
- "pending": 28,
+ "pending": 29,
  "latest": [
   {
    "n": 1180,
@@ -511,6 +511,65 @@
         }
        ],
        "nhl_id": 2026020451
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1197,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Columbus Blue Jackets @ Carolina Hurricanes",
+   "pick": "Carolina Hurricanes team total Over 3.5 goals",
+   "odds": -152,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-03T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Carolina Hurricanes",
+      "ou": "O",
+      "line": 3.5,
+      "label": "Carolina Hurricanes O 3.5",
+      "path": "hockey/nhl",
+      "event": "401892848",
+      "date": "20261203",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-04T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Blue Jackets",
+         "short": "CBJ",
+         "abbr": "CBJ",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020453
       },
       "source": "nhl"
      }
