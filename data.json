@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 6:26 PM PT",
+ "updated": "Dec 2, 2026, 6:28 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -925,10 +925,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:35 - 2nd",
+       "detail": "13:36 - 2nd",
        "start": "2026-12-03T01:00Z",
        "period": 2,
-       "clock": "14:35",
+       "clock": "13:36",
        "teams": [
         {
          "name": "Houston Christian Huskies",
@@ -946,7 +946,7 @@
          "name": "Louisiana Ragin' Cajuns",
          "short": "Ragin' Cajuns",
          "abbr": "UL",
-         "score": 38,
+         "score": 40,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -988,16 +988,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:41 - 1st",
+       "detail": "7:41 - 1st",
        "start": "2026-12-03T02:00Z",
        "period": 1,
-       "clock": "8:41",
+       "clock": "7:41",
        "teams": [
         {
          "name": "California Golden Bears",
          "short": "Golden Bears",
          "abbr": "CAL",
-         "score": 20,
+         "score": 24,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1303,11 +1303,11 @@
       "date": "20261202",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:00 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-03T00:15Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Kentucky Wildcats",
@@ -1315,7 +1315,7 @@
          "abbr": "UK",
          "score": 76,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1327,7 +1327,7 @@
          "abbr": "UVA",
          "score": 73,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -1496,16 +1496,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:09 - 2nd",
+       "detail": "9:10 - 2nd",
        "start": "2026-12-03T01:00Z",
        "period": 2,
-       "clock": "10:09",
+       "clock": "9:10",
        "teams": [
         {
          "name": "Illinois State Redbirds",
          "short": "Redbirds",
          "abbr": "ILST",
-         "score": 60,
+         "score": 63,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1560,10 +1560,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:35 - 2nd",
+       "detail": "13:36 - 2nd",
        "start": "2026-12-03T01:00Z",
        "period": 2,
-       "clock": "14:35",
+       "clock": "13:36",
        "teams": [
         {
          "name": "Houston Christian Huskies",
@@ -1581,7 +1581,7 @@
          "name": "Louisiana Ragin' Cajuns",
          "short": "Ragin' Cajuns",
          "abbr": "UL",
-         "score": 38,
+         "score": 40,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1622,10 +1622,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 07:11",
+       "detail": "P2 05:46",
        "start": "2026-12-03T01:00:00Z",
        "period": 2,
-       "clock": "07:11",
+       "clock": "05:46",
        "teams": [
         {
          "name": "Penguins",
