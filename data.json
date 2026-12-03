@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 4:02 PM PT",
+ "updated": "Dec 2, 2026, 4:04 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -1445,20 +1445,22 @@
       "date": "20261202",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/2 - 7:00 PM EST",
+       "state": "in",
+       "detail": "19:08 - 1st",
        "start": "2026-12-03T00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "19:08",
        "teams": [
         {
          "name": "Detroit Mercy Titans",
          "short": "Titans",
          "abbr": "DETM",
-         "score": 0,
+         "score": 2,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Purdue Fort Wayne Mastodons",
@@ -1467,7 +1469,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -1503,29 +1507,33 @@
       "date": "20261202",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/2 - 7:00 PM EST",
+       "state": "in",
+       "detail": "18:30 - 1st",
        "start": "2026-12-03T00:00Z",
-       "period": 0,
-       "clock": "0:00",
+       "period": 1,
+       "clock": "18:30",
        "teams": [
         {
          "name": "SIU Edwardsville Cougars",
          "short": "Cougars",
          "abbr": "SIUE",
-         "score": 0,
+         "score": 2,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Indiana State Sycamores",
          "short": "Sycamores",
          "abbr": "INST",
-         "score": 0,
+         "score": 2,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
