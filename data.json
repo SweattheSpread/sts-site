@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 6:00 PM PT",
+ "updated": "Dec 2, 2026, 6:02 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -1044,10 +1044,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:03 - 2nd",
+       "detail": "0:02 - 2nd",
        "start": "2026-12-03T00:00Z",
        "period": 2,
-       "clock": "0:03",
+       "clock": "0:02",
        "teams": [
         {
          "name": "Toledo Rockets",
@@ -1065,7 +1065,7 @@
          "name": "Ohio Bobcats",
          "short": "Bobcats",
          "abbr": "OHIO",
-         "score": 81,
+         "score": 82,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1108,16 +1108,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:27 - 1st",
+       "detail": "6:45 - 1st",
        "start": "2026-12-03T01:30Z",
        "period": 1,
-       "clock": "8:27",
+       "clock": "6:45",
        "teams": [
         {
          "name": "Ohio State Buckeyes",
          "short": "Buckeyes",
          "abbr": "OSU",
-         "score": 22,
+         "score": 25,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1233,19 +1233,19 @@
       "date": "20261202",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:09 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-03T00:00Z",
-       "period": 2,
-       "clock": "0:09",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Detroit Mercy Titans",
          "short": "Titans",
          "abbr": "DETM",
-         "score": 63,
+         "score": 65,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1257,7 +1257,7 @@
          "abbr": "PFW",
          "score": 58,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -1298,16 +1298,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:02 - 2nd",
+       "detail": "6:43 - 2nd",
        "start": "2026-12-03T00:15Z",
        "period": 2,
-       "clock": "7:02",
+       "clock": "6:43",
        "teams": [
         {
          "name": "Kentucky Wildcats",
          "short": "Wildcats",
          "abbr": "UK",
-         "score": 58,
+         "score": 60,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1319,7 +1319,7 @@
          "name": "Virginia Cavaliers",
          "short": "Cavaliers",
          "abbr": "UVA",
-         "score": 59,
+         "score": 61,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1488,19 +1488,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "19:48 - 2nd",
        "start": "2026-12-03T01:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "19:48",
        "teams": [
         {
          "name": "Illinois State Redbirds",
          "short": "Redbirds",
          "abbr": "ILST",
-         "score": 37,
+         "score": 38,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1512,6 +1513,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1610,10 +1612,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 20:00",
+       "detail": "P2 19:51",
        "start": "2026-12-03T01:00:00Z",
        "period": 2,
-       "clock": "20:00",
+       "clock": "19:51",
        "teams": [
         {
          "name": "Penguins",
