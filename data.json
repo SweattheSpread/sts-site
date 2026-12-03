@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 6:41 AM PT",
+ "updated": "Dec 3, 2026, 7:45 AM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-02"
  },
- "pending": 17,
+ "pending": 18,
  "latest": [
   {
    "n": 1180,
@@ -342,6 +342,65 @@
       "kind": "ml",
       "side": "Utah Mammoth",
       "label": "Utah Mammoth ML",
+      "path": "hockey/nhl",
+      "event": "401892853",
+      "date": "20261203",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-04T03:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Mammoth",
+         "short": "UTA",
+         "abbr": "UTA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Golden Knights",
+         "short": "VGK",
+         "abbr": "VGK",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020458
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1185,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Utah Mammoth @ Vegas Golden Knights",
+   "pick": "Under 6.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T19:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 6.5,
+      "label": "U 6.5",
       "path": "hockey/nhl",
       "event": "401892853",
       "date": "20261203",
