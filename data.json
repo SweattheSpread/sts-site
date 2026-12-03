@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 6:46 PM PT",
+ "updated": "Dec 2, 2026, 6:47 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-01"
  },
- "pending": 27,
+ "pending": 26,
  "latest": [
   {
    "n": 1157,
@@ -1498,10 +1498,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:09 - 2nd",
+       "detail": "1:55 - 2nd",
        "start": "2026-12-03T01:00Z",
        "period": 2,
-       "clock": "2:09",
+       "clock": "1:55",
        "teams": [
         {
          "name": "Illinois State Redbirds",
@@ -1624,10 +1624,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 08:34",
+       "detail": "P2 08:19",
        "start": "2026-12-03T01:00:00Z",
        "period": 2,
-       "clock": "08:34",
+       "clock": "08:19",
        "teams": [
         {
          "name": "Penguins",
@@ -1654,69 +1654,6 @@
      }
     ],
     "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1181,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Vanderbilt Commodores @ Notre Dame Fighting Irish",
-   "pick": "Notre Dame -4.5 LIVE",
-   "odds": -110,
-   "units": 2.5,
-   "gap": null,
-   "start": "2026-12-02T16:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Notre Dame",
-      "line": -4.5,
-      "label": "Notre Dame -4.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401921647",
-      "date": "20261202",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-03T00:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Vanderbilt Commodores",
-         "short": "Commodores",
-         "abbr": "VAN",
-         "score": 82,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Notre Dame Fighting Irish",
-         "short": "Fighting Irish",
-         "abbr": "ND",
-         "score": 67,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
     "ticket": "single"
    }
   }
