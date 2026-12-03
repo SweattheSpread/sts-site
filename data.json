@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 4:04 PM PT",
+ "updated": "Dec 2, 2026, 4:06 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -1329,11 +1329,11 @@
       "date": "20261202",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/2 - 7:00 PM EST",
+       "state": "in",
+       "detail": "19:46 - 1st",
        "start": "2026-12-03T00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "19:46",
        "teams": [
         {
          "name": "Toledo Rockets",
@@ -1342,7 +1342,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Ohio Bobcats",
@@ -1351,7 +1353,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -1387,11 +1391,11 @@
       "date": "20261202",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/2 - 7:00 PM EST",
+       "state": "in",
+       "detail": "19:25 - 1st",
        "start": "2026-12-03T00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "19:25",
        "teams": [
         {
          "name": "Loyola Maryland Greyhounds",
@@ -1400,7 +1404,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Dayton Flyers",
@@ -1409,7 +1415,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -1446,16 +1454,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "19:08 - 1st",
+       "detail": "17:22 - 1st",
        "start": "2026-12-03T00:00Z",
        "period": 1,
-       "clock": "19:08",
+       "clock": "17:22",
        "teams": [
         {
          "name": "Detroit Mercy Titans",
          "short": "Titans",
          "abbr": "DETM",
-         "score": 2,
+         "score": 4,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1466,7 +1474,7 @@
          "name": "Purdue Fort Wayne Mastodons",
          "short": "Mastodons",
          "abbr": "PFW",
-         "score": 0,
+         "score": 5,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1508,10 +1516,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "18:30 - 1st",
+       "detail": "16:42 - 1st",
        "start": "2026-12-03T00:00Z",
        "period": 1,
-       "clock": "18:30",
+       "clock": "16:42",
        "teams": [
         {
          "name": "SIU Edwardsville Cougars",
@@ -1528,7 +1536,7 @@
          "name": "Indiana State Sycamores",
          "short": "Sycamores",
          "abbr": "INST",
-         "score": 2,
+         "score": 7,
          "ha": "home",
          "winner": null,
          "linescores": [
