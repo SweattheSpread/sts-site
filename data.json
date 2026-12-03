@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 5:01 PM PT",
+ "updated": "Dec 2, 2026, 5:04 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -1039,11 +1039,11 @@
       "date": "20261202",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/2 - 8:00 PM EST",
+       "state": "in",
+       "detail": "19:09 - 1st",
        "start": "2026-12-03T01:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "19:09",
        "teams": [
         {
          "name": "Houston Christian Huskies",
@@ -1052,7 +1052,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Louisiana Ragin' Cajuns",
@@ -1061,7 +1063,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -1160,10 +1164,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "19:23 - 2nd",
        "start": "2026-12-03T00:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "19:23",
        "teams": [
         {
          "name": "Loyola Maryland Greyhounds",
@@ -1173,6 +1177,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1180,10 +1185,11 @@
          "name": "Dayton Flyers",
          "short": "Flyers",
          "abbr": "DAY",
-         "score": 42,
+         "score": 44,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1222,10 +1228,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "19:19 - 2nd",
        "start": "2026-12-03T00:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "19:19",
        "teams": [
         {
          "name": "Detroit Mercy Titans",
@@ -1235,6 +1241,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1242,10 +1249,11 @@
          "name": "Purdue Fort Wayne Mastodons",
          "short": "Mastodons",
          "abbr": "PFW",
-         "score": 28,
+         "score": 30,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1284,16 +1292,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:55 - 1st",
+       "detail": "0:38 - 1st",
        "start": "2026-12-03T00:15Z",
        "period": 1,
-       "clock": "2:55",
+       "clock": "0:38",
        "teams": [
         {
          "name": "Kentucky Wildcats",
          "short": "Wildcats",
          "abbr": "UK",
-         "score": 21,
+         "score": 28,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1304,7 +1312,7 @@
          "name": "Virginia Cavaliers",
          "short": "Cavaliers",
          "abbr": "UVA",
-         "score": 35,
+         "score": 41,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1464,17 +1472,15 @@
       "event": "401926070",
       "date": "20261202",
       "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/2 - 8:00 PM EST",
-       "start": "2026-12-03T01:00Z",
-       "period": null,
-       "clock": null,
+       "source": "odds-api",
+       "state": "in",
+       "detail": "Live",
+       "start": "2026-12-03T01:00:00Z",
        "teams": [
         {
-         "name": "Illinois State Redbirds",
-         "short": "Redbirds",
-         "abbr": "ILST",
+         "name": "Illinois St Redbirds",
+         "short": "Illinois St Redbirds",
+         "abbr": "",
          "score": 0,
          "ha": "away",
          "winner": null,
@@ -1482,8 +1488,8 @@
         },
         {
          "name": "Eastern Illinois Panthers",
-         "short": "Panthers",
-         "abbr": "EIU",
+         "short": "Eastern Illinois Panthers",
+         "abbr": "",
          "score": 0,
          "ha": "home",
          "winner": null,
@@ -1491,7 +1497,7 @@
         }
        ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NCAAB",
@@ -1523,11 +1529,11 @@
       "date": "20261202",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/2 - 8:00 PM EST",
+       "state": "in",
+       "detail": "19:09 - 1st",
        "start": "2026-12-03T01:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "19:09",
        "teams": [
         {
          "name": "Houston Christian Huskies",
@@ -1536,7 +1542,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Louisiana Ragin' Cajuns",
@@ -1545,7 +1553,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -1638,10 +1648,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:19 - 1st",
+       "detail": "Halftime",
        "start": "2026-12-03T00:15Z",
        "period": 1,
-       "clock": "0:19",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Vanderbilt Commodores",
