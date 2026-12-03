@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 8:29 PM PT",
+ "updated": "Dec 2, 2026, 8:51 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -805,7 +805,36 @@
       "label": "New England Patriots +5",
       "path": "football/nfl",
       "event": "401873109",
-      "date": "20261210"
+      "date": "20261210",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/10 - 8:15 PM EST",
+       "start": "2026-12-11T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Minnesota Vikings",
+         "short": "Vikings",
+         "abbr": "MIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -965,16 +994,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:58 - 2nd",
+       "detail": "5:57 - 2nd",
        "start": "2026-12-03T03:00Z",
        "period": 2,
-       "clock": "6:58",
+       "clock": "5:57",
        "teams": [
         {
          "name": "UNLV Rebels",
          "short": "Rebels",
          "abbr": "UNLV",
-         "score": 63,
+         "score": 68,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -986,7 +1015,7 @@
          "name": "San Francisco Dons",
          "short": "Dons",
          "abbr": "SF",
-         "score": 43,
+         "score": 46,
          "ha": "home",
          "winner": null,
          "linescores": [
