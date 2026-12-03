@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 4:45 PM PT",
+ "updated": "Dec 2, 2026, 4:49 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-01"
  },
- "pending": 26,
+ "pending": 27,
  "latest": [
   {
    "n": 1157,
@@ -494,7 +494,36 @@
       "label": "California +1.5",
       "path": "basketball/mens-college-basketball",
       "event": "401918058",
-      "date": "20261202"
+      "date": "20261202",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/2 - 9:00 PM EST",
+       "start": "2026-12-03T02:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "California Golden Bears",
+         "short": "Golden Bears",
+         "abbr": "CAL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Utah Utes",
+         "short": "Utes",
+         "abbr": "UTAH",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NCAAB",
@@ -1548,7 +1577,7 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:00 - 1st",
+       "detail": "Halftime",
        "start": "2026-12-03T00:00Z",
        "period": 1,
        "clock": "0:00",
@@ -1557,7 +1586,7 @@
          "name": "SIU Edwardsville Cougars",
          "short": "Cougars",
          "abbr": "SIUE",
-         "score": 27,
+         "score": 30,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1569,6 +1598,67 @@
          "short": "Sycamores",
          "abbr": "INST",
          "score": 31,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1181,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Vanderbilt Commodores @ Notre Dame Fighting Irish",
+   "pick": "Notre Dame -4.5 LIVE",
+   "odds": -110,
+   "units": 2.5,
+   "gap": null,
+   "start": "2026-12-02T16:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Notre Dame",
+      "line": -4.5,
+      "label": "Notre Dame -4.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401921647",
+      "date": "20261202",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "5:52 - 1st",
+       "start": "2026-12-03T00:15Z",
+       "period": 1,
+       "clock": "5:52",
+       "teams": [
+        {
+         "name": "Vanderbilt Commodores",
+         "short": "Commodores",
+         "abbr": "VAN",
+         "score": 25,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Notre Dame Fighting Irish",
+         "short": "Fighting Irish",
+         "abbr": "ND",
+         "score": 33,
          "ha": "home",
          "winner": null,
          "linescores": [
