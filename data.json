@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 3:18 PM PT",
+ "updated": "Dec 3, 2026, 3:20 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-02"
  },
- "pending": 26,
+ "pending": 27,
  "latest": [
   {
    "n": 1180,
@@ -224,6 +224,63 @@
     ],
     "sport": "NHL",
     "ticket": "parlay"
+   }
+  },
+  {
+   "n": 1195,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "South Dakota Coyotes @ North Florida Ospreys",
+   "pick": "North Florida +1.5",
+   "odds": -125,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "North Florida",
+      "line": 1.5,
+      "label": "North Florida +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401922225",
+      "date": "20261203",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/3 - 7:00 PM EST",
+       "start": "2026-12-04T00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "South Dakota Coyotes",
+         "short": "Coyotes",
+         "abbr": "SDAK",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "North Florida Ospreys",
+         "short": "Ospreys",
+         "abbr": "UNF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
    }
   },
   {
@@ -1607,10 +1664,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:08 - 1st",
+       "detail": "10:24 - 1st",
        "start": "2026-12-03T23:00Z",
        "period": 1,
-       "clock": "11:08",
+       "clock": "10:24",
        "teams": [
         {
          "name": "Princeton Tigers",
@@ -1627,7 +1684,7 @@
          "name": "Vermont Catamounts",
          "short": "Catamounts",
          "abbr": "UVM",
-         "score": 16,
+         "score": 18,
          "ha": "home",
          "winner": null,
          "linescores": [
