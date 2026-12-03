@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 6:53 PM PT",
+ "updated": "Dec 2, 2026, 7:45 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1160,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "UNLV Rebels @ San Francisco Dons",
-   "pick": "UNLV +1.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-02T19:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "UNLV",
-      "line": 1.5,
-      "label": "UNLV +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401921066",
-      "date": "20261202",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/2 - 10:00 PM EST",
-       "start": "2026-12-03T03:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "UNLV Rebels",
-         "short": "Rebels",
-         "abbr": "UNLV",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "San Francisco Dons",
-         "short": "Dons",
-         "abbr": "SF",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1024,
    "league": "NFL",
@@ -924,19 +867,19 @@
       "date": "20261202",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "5:53 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-03T01:00Z",
-       "period": 2,
-       "clock": "5:53",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Houston Christian Huskies",
          "short": "Huskies",
          "abbr": "HCU",
-         "score": 54,
+         "score": 68,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -946,9 +889,9 @@
          "name": "Louisiana Ragin' Cajuns",
          "short": "Ragin' Cajuns",
          "abbr": "UL",
-         "score": 44,
+         "score": 63,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -988,19 +931,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "5:17 - 2nd",
        "start": "2026-12-03T02:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "5:17",
        "teams": [
         {
          "name": "California Golden Bears",
          "short": "Golden Bears",
          "abbr": "CAL",
-         "score": 33,
+         "score": 62,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1008,7 +952,69 @@
          "name": "Utah Utes",
          "short": "Utes",
          "abbr": "UTAH",
-         "score": 39,
+         "score": 62,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1160,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "UNLV Rebels @ San Francisco Dons",
+   "pick": "UNLV +1.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-02T19:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "UNLV",
+      "line": 1.5,
+      "label": "UNLV +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401921066",
+      "date": "20261202",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "1:17 - 1st",
+       "start": "2026-12-03T03:00Z",
+       "period": 1,
+       "clock": "1:17",
+       "teams": [
+        {
+         "name": "UNLV Rebels",
+         "short": "Rebels",
+         "abbr": "UNLV",
+         "score": 29,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "San Francisco Dons",
+         "short": "Dons",
+         "abbr": "SF",
+         "score": 25,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1113,19 +1119,19 @@
       "date": "20261202",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "10:23 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-03T01:30Z",
-       "period": 2,
-       "clock": "10:23",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Ohio State Buckeyes",
          "short": "Buckeyes",
          "abbr": "OSU",
-         "score": 62,
+         "score": 85,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1135,9 +1141,9 @@
          "name": "Nebraska Cornhuskers",
          "short": "Cornhuskers",
          "abbr": "NEB",
-         "score": 56,
+         "score": 75,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -1369,19 +1375,19 @@
       "date": "20261202",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "5:11 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-03T01:00Z",
-       "period": 2,
-       "clock": "5:11",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Arkansas-Pine Bluff Golden Lions",
          "short": "Golden Lions",
          "abbr": "UAPB",
-         "score": 50,
+         "score": 65,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -1391,9 +1397,9 @@
          "name": "Saint Louis Billikens",
          "short": "Billikens",
          "abbr": "SLU",
-         "score": 99,
+         "score": 110,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1561,19 +1567,19 @@
       "date": "20261202",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "5:53 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-03T01:00Z",
-       "period": 2,
-       "clock": "5:53",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Houston Christian Huskies",
          "short": "Huskies",
          "abbr": "HCU",
-         "score": 54,
+         "score": 68,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1583,9 +1589,9 @@
          "name": "Louisiana Ragin' Cajuns",
          "short": "Ragin' Cajuns",
          "abbr": "UL",
-         "score": 44,
+         "score": 63,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -1623,19 +1629,19 @@
       "date": "20261202",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P2 02:05",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-03T01:00:00Z",
-       "period": 2,
-       "clock": "02:05",
+       "period": 3,
+       "clock": "00:00",
        "teams": [
         {
          "name": "Penguins",
          "short": "PIT",
          "abbr": "PIT",
-         "score": 2,
+         "score": 3,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -1644,7 +1650,7 @@
          "abbr": "STL",
          "score": 2,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ],
