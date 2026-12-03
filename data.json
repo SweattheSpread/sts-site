@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 5:57 PM PT",
+ "updated": "Dec 2, 2026, 6:00 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1159,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "California Golden Bears @ Utah Utes",
-   "pick": "California +1.5",
-   "odds": -118,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-02T18:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "California",
-      "line": 1.5,
-      "label": "California +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401918058",
-      "date": "20261202",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/2 - 9:00 PM EST",
-       "start": "2026-12-03T02:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "California Golden Bears",
-         "short": "Golden Bears",
-         "abbr": "CAL",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Utah Utes",
-         "short": "Utes",
-         "abbr": "UTAH",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1160,
    "league": "NCAAB",
@@ -982,7 +925,7 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:00 - 1st",
+       "detail": "Halftime",
        "start": "2026-12-03T01:00Z",
        "period": 1,
        "clock": "0:00",
@@ -1019,6 +962,63 @@
    }
   },
   {
+   "n": 1159,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "California Golden Bears @ Utah Utes",
+   "pick": "California +1.5",
+   "odds": -118,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-02T18:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "California",
+      "line": 1.5,
+      "label": "California +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401918058",
+      "date": "20261202",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/2 - 9:00 PM EST",
+       "start": "2026-12-03T02:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "California Golden Bears",
+         "short": "Golden Bears",
+         "abbr": "CAL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Utah Utes",
+         "short": "Utes",
+         "abbr": "UTAH",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1162,
    "league": "NCAAB",
    "type": "Over/Under",
@@ -1044,16 +1044,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:32 - 2nd",
+       "detail": "0:03 - 2nd",
        "start": "2026-12-03T00:00Z",
        "period": 2,
-       "clock": "0:32",
+       "clock": "0:03",
        "teams": [
         {
          "name": "Toledo Rockets",
          "short": "Rockets",
          "abbr": "TOL",
-         "score": 80,
+         "score": 84,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1108,16 +1108,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:51 - 1st",
+       "detail": "8:27 - 1st",
        "start": "2026-12-03T01:30Z",
        "period": 1,
-       "clock": "9:51",
+       "clock": "8:27",
        "teams": [
         {
          "name": "Ohio State Buckeyes",
          "short": "Buckeyes",
          "abbr": "OSU",
-         "score": 20,
+         "score": 22,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1234,16 +1234,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:30 - 2nd",
+       "detail": "0:09 - 2nd",
        "start": "2026-12-03T00:00Z",
        "period": 2,
-       "clock": "0:30",
+       "clock": "0:09",
        "teams": [
         {
          "name": "Detroit Mercy Titans",
          "short": "Titans",
          "abbr": "DETM",
-         "score": 61,
+         "score": 63,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1298,10 +1298,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:44 - 2nd",
+       "detail": "7:02 - 2nd",
        "start": "2026-12-03T00:15Z",
        "period": 2,
-       "clock": "7:44",
+       "clock": "7:02",
        "teams": [
         {
          "name": "Kentucky Wildcats",
@@ -1362,10 +1362,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:03 - 1st",
+       "detail": "Halftime",
        "start": "2026-12-03T01:00Z",
        "period": 1,
-       "clock": "0:03",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Arkansas-Pine Bluff Golden Lions",
@@ -1550,7 +1550,7 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:00 - 1st",
+       "detail": "Halftime",
        "start": "2026-12-03T01:00Z",
        "period": 1,
        "clock": "0:00",
@@ -1610,10 +1610,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 02:59",
+       "detail": "P2 20:00",
        "start": "2026-12-03T01:00:00Z",
-       "period": 1,
-       "clock": "02:59",
+       "period": 2,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Penguins",
@@ -1668,16 +1668,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:54 - 2nd",
+       "detail": "4:32 - 2nd",
        "start": "2026-12-03T00:15Z",
        "period": 2,
-       "clock": "4:54",
+       "clock": "4:32",
        "teams": [
         {
          "name": "Vanderbilt Commodores",
          "short": "Commodores",
          "abbr": "VAN",
-         "score": 72,
+         "score": 73,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1689,7 +1689,7 @@
          "name": "Notre Dame Fighting Irish",
          "short": "Fighting Irish",
          "abbr": "ND",
-         "score": 54,
+         "score": 55,
          "ha": "home",
          "winner": null,
          "linescores": [
