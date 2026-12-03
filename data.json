@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 2026, 6:49 PM PT",
+ "updated": "Dec 2, 2026, 6:51 PM PT",
  "record": {
   "w": 343,
   "l": 340,
@@ -925,16 +925,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:42 - 2nd",
+       "detail": "6:41 - 2nd",
        "start": "2026-12-03T01:00Z",
        "period": 2,
-       "clock": "7:42",
+       "clock": "6:41",
        "teams": [
         {
          "name": "Houston Christian Huskies",
          "short": "Huskies",
          "abbr": "HCU",
-         "score": 50,
+         "score": 52,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -946,7 +946,7 @@
          "name": "Louisiana Ragin' Cajuns",
          "short": "Ragin' Cajuns",
          "abbr": "UL",
-         "score": 40,
+         "score": 44,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1114,16 +1114,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:16 - 2nd",
+       "detail": "11:54 - 2nd",
        "start": "2026-12-03T01:30Z",
        "period": 2,
-       "clock": "13:16",
+       "clock": "11:54",
        "teams": [
         {
          "name": "Ohio State Buckeyes",
          "short": "Buckeyes",
          "abbr": "OSU",
-         "score": 56,
+         "score": 62,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1135,7 +1135,7 @@
          "name": "Nebraska Cornhuskers",
          "short": "Cornhuskers",
          "abbr": "NEB",
-         "score": 52,
+         "score": 56,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1370,10 +1370,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:31 - 2nd",
+       "detail": "6:08 - 2nd",
        "start": "2026-12-03T01:00Z",
        "period": 2,
-       "clock": "7:31",
+       "clock": "6:08",
        "teams": [
         {
          "name": "Arkansas-Pine Bluff Golden Lions",
@@ -1391,7 +1391,7 @@
          "name": "Saint Louis Billikens",
          "short": "Billikens",
          "abbr": "SLU",
-         "score": 92,
+         "score": 96,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1497,11 +1497,11 @@
       "date": "20261202",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:23 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-03T01:00Z",
-       "period": 2,
-       "clock": "1:23",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Illinois State Redbirds",
@@ -1509,7 +1509,7 @@
          "abbr": "ILST",
          "score": 74,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1519,9 +1519,9 @@
          "name": "Eastern Illinois Panthers",
          "short": "Panthers",
          "abbr": "EIU",
-         "score": 53,
+         "score": 57,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -1562,16 +1562,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:42 - 2nd",
+       "detail": "6:41 - 2nd",
        "start": "2026-12-03T01:00Z",
        "period": 2,
-       "clock": "7:42",
+       "clock": "6:41",
        "teams": [
         {
          "name": "Houston Christian Huskies",
          "short": "Huskies",
          "abbr": "HCU",
-         "score": 50,
+         "score": 52,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1583,7 +1583,7 @@
          "name": "Louisiana Ragin' Cajuns",
          "short": "Ragin' Cajuns",
          "abbr": "UL",
-         "score": 40,
+         "score": 44,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1624,10 +1624,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 06:37",
+       "detail": "P2 04:06",
        "start": "2026-12-03T01:00:00Z",
        "period": 2,
-       "clock": "06:37",
+       "clock": "04:06",
        "teams": [
         {
          "name": "Penguins",
