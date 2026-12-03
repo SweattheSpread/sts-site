@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 8:09 AM PT",
+ "updated": "Dec 3, 2026, 9:05 AM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-02"
  },
- "pending": 17,
+ "pending": 18,
  "latest": [
   {
    "n": 1180,
@@ -181,6 +181,105 @@
     ],
     "sport": "NCAAB",
     "ticket": "single"
+   }
+  },
+  {
+   "n": 1186,
+   "league": "NHL",
+   "type": "Parlay",
+   "matchup": "New Jersey Devils @ Ottawa Senators / Columbus Blue Jackets @ Carolina Hurricanes",
+   "pick": "2-leg parlay (Play of the Day) Timo Meier Over 2.5 shots on goal -155 + Taylor Hall Over 1.5 shots on goal -125",
+   "odds": 196,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-03T16:00:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "2-leg parlay Timo Meier",
+      "ou": "O",
+      "line": 2.5,
+      "label": "2-leg parlay Timo Meier O 2.5",
+      "path": "hockey/nhl",
+      "event": "401892844",
+      "date": "20261203",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-04T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Devils",
+         "short": "NJD",
+         "abbr": "NJD",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Senators",
+         "short": "OTT",
+         "abbr": "OTT",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020449
+      },
+      "source": "nhl"
+     },
+     {
+      "kind": "team_total",
+      "side": "Taylor Hall",
+      "ou": "O",
+      "line": 1.5,
+      "label": "Taylor Hall O 1.5",
+      "path": "hockey/nhl",
+      "event": "401892844",
+      "date": "20261203",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-04T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Devils",
+         "short": "NJD",
+         "abbr": "NJD",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Senators",
+         "short": "OTT",
+         "abbr": "OTT",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020449
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "parlay"
    }
   },
   {
