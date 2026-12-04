@@ -1,5 +1,5 @@
 {
- "updated": "Dec 4, 2026, 7:50 AM PT",
+ "updated": "Dec 4, 2026, 8:13 AM PT",
  "record": {
   "w": 356,
   "l": 354,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-03"
  },
- "pending": 19,
+ "pending": 18,
  "latest": [
   {
    "n": 1197,
@@ -233,65 +233,6 @@
         }
        ],
        "nhl_id": 2026020461
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1204,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Buffalo Sabres @ Vancouver Canucks",
-   "pick": "Under 6.5",
-   "odds": 105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-04T18:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 6.5,
-      "label": "U 6.5",
-      "path": "hockey/nhl",
-      "event": "401892857",
-      "date": "20261204",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-05T02:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Sabres",
-         "short": "BUF",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Canucks",
-         "short": "VAN",
-         "abbr": "VAN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020462
       },
       "source": "nhl"
      }
