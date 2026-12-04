@@ -1,5 +1,5 @@
 {
- "updated": "Dec 4, 2026, 2:50 PM PT",
+ "updated": "Dec 4, 2026, 3:12 PM PT",
  "record": {
   "w": 356,
   "l": 354,
@@ -127,64 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1205,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Brown Bears @ Bryant Bulldogs",
-   "pick": "Over 136.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-04T15:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 136.5,
-      "label": "O 136.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401911314",
-      "date": "20261204",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/4 - 6:00 PM EST",
-       "start": "2026-12-04T23:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Brown Bears",
-         "short": "Bears",
-         "abbr": "BRWN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Bryant Bulldogs",
-         "short": "Bulldogs",
-         "abbr": "BRY",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1198,
    "league": "NCAAB",
@@ -1280,7 +1222,70 @@
    }
   }
  ],
- "awaiting": [],
+ "awaiting": [
+  {
+   "n": 1205,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Brown Bears @ Bryant Bulldogs",
+   "pick": "Over 136.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-04T15:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 136.5,
+      "label": "O 136.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401911314",
+      "date": "20261204",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:22 - 1st",
+       "start": "2026-12-04T23:00Z",
+       "period": 1,
+       "clock": "15:22",
+       "teams": [
+        {
+         "name": "Brown Bears",
+         "short": "Bears",
+         "abbr": "BRWN",
+         "score": 5,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Bryant Bulldogs",
+         "short": "Bulldogs",
+         "abbr": "BRY",
+         "score": 11,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  }
+ ],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
