@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 8:12 PM PT",
+ "updated": "Dec 3, 2026, 8:14 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-02"
  },
- "pending": 29,
+ "pending": 27,
  "latest": [
   {
    "n": 1180,
@@ -819,127 +819,6 @@
  ],
  "awaiting": [
   {
-   "n": 1024,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Kansas City Chiefs @ Los Angeles Rams",
-   "pick": "Los Angeles Rams +1.5 spread",
-   "odds": -109,
-   "units": 1.0,
-   "gap": 5.1,
-   "start": "2026-12-03T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Los Angeles Rams",
-      "line": 1.5,
-      "label": "Los Angeles Rams +1.5",
-      "unverified": true,
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-04T01:16:51Z",
-       "teams": [
-        {
-         "name": "Kansas City Chiefs",
-         "short": "Kansas City Chiefs",
-         "abbr": "",
-         "score": 17,
-         "ha": "away",
-         "winner": true,
-         "linescores": []
-        },
-        {
-         "name": "Los Angeles Rams",
-         "short": "Los Angeles Rams",
-         "abbr": "",
-         "score": 10,
-         "ha": "home",
-         "winner": false,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1142,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Kansas City Chiefs @ Los Angeles Rams",
-   "pick": "Over 43.5",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-03T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 43.5,
-      "label": "O 43.5",
-      "path": "football/nfl",
-      "event": "401873096",
-      "date": "20261203",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-04T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
-         "score": 17,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Los Angeles Rams",
-         "short": "Rams",
-         "abbr": "LAR",
-         "score": 10,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
    "n": 1181,
    "league": "NCAAB",
    "type": "Moneyline",
@@ -1088,10 +967,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 16:20",
+       "detail": "P2 14:50",
        "start": "2026-12-04T03:00:00Z",
        "period": 2,
-       "clock": "16:20",
+       "clock": "14:50",
        "teams": [
         {
          "name": "Mammoth",
