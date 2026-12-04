@@ -1,5 +1,5 @@
 {
- "updated": "Dec 4, 2026, 3:32 AM PT",
+ "updated": "Dec 4, 2026, 7:48 AM PT",
  "record": {
   "w": 356,
   "l": 354,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-03"
  },
- "pending": 16,
+ "pending": 17,
  "latest": [
   {
    "n": 1197,
@@ -837,6 +837,63 @@
       "line": 16.5,
       "stat": "-140",
       "label": "Khalil Shakir longest reception O 16.5 -140",
+      "path": "football/nfl",
+      "event": "401873105",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 4:25 PM EST",
+       "start": "2026-12-06T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1202,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Buffalo Bills @ New England Patriots",
+   "pick": "Buffalo Bills -8.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Buffalo Bills",
+      "line": -8.5,
+      "label": "Buffalo Bills -8.5",
       "path": "football/nfl",
       "event": "401873105",
       "date": "20261206",
