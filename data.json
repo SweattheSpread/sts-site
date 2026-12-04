@@ -1,5 +1,5 @@
 {
- "updated": "Dec 4, 2026, 8:13 AM PT",
+ "updated": "Dec 4, 2026, 11:03 AM PT",
  "record": {
   "w": 356,
   "l": 354,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-03"
  },
- "pending": 18,
+ "pending": 20,
  "latest": [
   {
    "n": 1197,
@@ -128,6 +128,64 @@
  ],
  "picks": [
   {
+   "n": 1205,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Brown Bears @ Bryant Bulldogs",
+   "pick": "Over 136.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-04T15:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 136.5,
+      "label": "O 136.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401911314",
+      "date": "20261204",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/4 - 6:00 PM EST",
+       "start": "2026-12-04T23:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Brown Bears",
+         "short": "Bears",
+         "abbr": "BRWN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Bryant Bulldogs",
+         "short": "Bulldogs",
+         "abbr": "BRY",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1198,
    "league": "NCAAB",
    "type": "Spread",
@@ -238,6 +296,64 @@
      }
     ],
     "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1206,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Florida A&M Rattlers @ Norfolk St Spartans",
+   "pick": "Over 135.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-04T17:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 135.5,
+      "label": "O 135.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401925899",
+      "date": "20261204",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/4 - 8:30 PM EST",
+       "start": "2026-12-05T01:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Florida A&M Rattlers",
+         "short": "Rattlers",
+         "abbr": "FAMU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Norfolk State Spartans",
+         "short": "Spartans",
+         "abbr": "NORF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
     "ticket": "single"
    }
   },
