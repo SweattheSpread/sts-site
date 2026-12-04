@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 6:41 PM PT",
+ "updated": "Dec 3, 2026, 6:52 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -963,7 +963,7 @@
          "name": "Kansas City Chiefs",
          "short": "Kansas City Chiefs",
          "abbr": "",
-         "score": 6,
+         "score": 9,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1012,16 +1012,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:12 - 2nd",
+       "detail": "Halftime",
        "start": "2026-12-04T01:15Z",
        "period": 2,
-       "clock": "0:12",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Kansas City Chiefs",
          "short": "Chiefs",
          "abbr": "KC",
-         "score": 6,
+         "score": 9,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1300,16 +1300,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:59 - 4th",
+       "detail": "1:49 - 4th",
        "start": "2026-12-04T00:30Z",
        "period": 4,
-       "clock": "5:59",
+       "clock": "1:49",
        "teams": [
         {
          "name": "Washington Wizards",
          "short": "Wizards",
          "abbr": "WSH",
-         "score": 100,
+         "score": 109,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1323,7 +1323,7 @@
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 98,
+         "score": 115,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1368,16 +1368,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:36 - 3rd",
+       "detail": "11.0 - 3rd",
        "start": "2026-12-04T01:00Z",
        "period": 3,
-       "clock": "4:36",
+       "clock": "11.0",
        "teams": [
         {
          "name": "Cleveland Cavaliers",
          "short": "Cavaliers",
          "abbr": "CLE",
-         "score": 80,
+         "score": 85,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1390,7 +1390,7 @@
          "name": "Chicago Bulls",
          "short": "Bulls",
          "abbr": "CHI",
-         "score": 64,
+         "score": 76,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1551,11 +1551,11 @@
       "date": "20261203",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 04:09",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-04T00:00:00Z",
        "period": 3,
-       "clock": "04:09",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Sharks",
@@ -1563,7 +1563,7 @@
          "abbr": "SJS",
          "score": 3,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
@@ -1572,7 +1572,7 @@
          "abbr": "NYR",
          "score": 10,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
@@ -1610,11 +1610,11 @@
       "date": "20261203",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 04:09",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-04T00:00:00Z",
        "period": 3,
-       "clock": "04:09",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Sharks",
@@ -1622,7 +1622,7 @@
          "abbr": "SJS",
          "score": 3,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
@@ -1631,7 +1631,7 @@
          "abbr": "NYR",
          "score": 10,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
@@ -1670,16 +1670,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:12 - 2nd",
+       "detail": "Halftime",
        "start": "2026-12-04T01:15Z",
        "period": 2,
-       "clock": "0:12",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Kansas City Chiefs",
          "short": "Chiefs",
          "abbr": "KC",
-         "score": 6,
+         "score": 9,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1797,16 +1797,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:12 - 2nd",
+       "detail": "Halftime",
        "start": "2026-12-04T01:15Z",
        "period": 2,
-       "clock": "0:12",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Kansas City Chiefs",
          "short": "Chiefs",
          "abbr": "KC",
-         "score": 6,
+         "score": 9,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1860,11 +1860,11 @@
       "date": "20261203",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 01:57",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-04T00:00:00Z",
        "period": 3,
-       "clock": "01:57",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Blue Jackets",
@@ -1872,7 +1872,7 @@
          "abbr": "CBJ",
          "score": 3,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -1881,7 +1881,7 @@
          "abbr": "CAR",
          "score": 2,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ],
