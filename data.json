@@ -1,5 +1,5 @@
 {
- "updated": "Dec 4, 2026, 3:14 PM PT",
+ "updated": "Dec 4, 2026, 3:16 PM PT",
  "record": {
   "w": 356,
   "l": 354,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-03"
  },
- "pending": 20,
+ "pending": 21,
  "latest": [
   {
    "n": 1197,
@@ -181,6 +181,33 @@
      }
     ],
     "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1207,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Philadelphia 76ers @ Atlanta Hawks",
+   "pick": "LeBron James Over 7.5 Rebounds (76ers @ Hawks) (Circa)",
+   "odds": 115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-04T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "LeBron James",
+      "ou": "O",
+      "line": 7.5,
+      "label": "LeBron James O 7.5",
+      "unverified": true
+     }
+    ],
+    "sport": "NBA",
     "ticket": "single"
    }
   },
@@ -1249,16 +1276,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:14 - 1st",
+       "detail": "12:38 - 1st",
        "start": "2026-12-04T23:00Z",
        "period": 1,
-       "clock": "13:14",
+       "clock": "12:38",
        "teams": [
         {
          "name": "Brown Bears",
          "short": "Bears",
          "abbr": "BRWN",
-         "score": 10,
+         "score": 12,
          "ha": "away",
          "winner": null,
          "linescores": [
