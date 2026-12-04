@@ -893,44 +893,34 @@
       "kind": "ml",
       "side": "Princeton",
       "label": "Princeton ML",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920696",
-      "date": "20261203",
+      "unverified": true,
       "snapshot": {
-       "source": "espn",
+       "source": "odds-api",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-03T23:00Z",
-       "period": null,
-       "clock": null,
+       "start": "2026-12-03T23:00:00Z",
        "teams": [
         {
          "name": "Princeton Tigers",
-         "short": "Tigers",
-         "abbr": "PRIN",
+         "short": "Princeton Tigers",
+         "abbr": "",
          "score": 78,
          "ha": "away",
          "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
          "name": "Vermont Catamounts",
-         "short": "Catamounts",
-         "abbr": "UVM",
+         "short": "Vermont Catamounts",
+         "abbr": "",
          "score": 73,
          "ha": "home",
          "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
+         "linescores": []
         }
        ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NCAAB",
@@ -957,20 +947,20 @@
       "line": 2.0,
       "label": "Northern Illinois +2",
       "path": "basketball/mens-college-basketball",
-      "event": "401919206",
+      "event": "401926070",
       "date": "20261203",
       "snapshot": {
        "source": "espn",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-04T00:30Z",
+       "start": "2026-12-03T01:00Z",
        "period": null,
        "clock": null,
        "teams": [
         {
-         "name": "Northern Illinois Huskies",
-         "short": "Huskies",
-         "abbr": "NIU",
+         "name": "Illinois State Redbirds",
+         "short": "Redbirds",
+         "abbr": "ILST",
          "score": 74,
          "ha": "away",
          "winner": true,
@@ -980,10 +970,10 @@
          ]
         },
         {
-         "name": "Green Bay Phoenix",
-         "short": "Phoenix",
-         "abbr": "GB",
-         "score": 71,
+         "name": "Eastern Illinois Panthers",
+         "short": "Panthers",
+         "abbr": "EIU",
+         "score": 57,
          "ha": "home",
          "winner": false,
          "linescores": [
@@ -1024,10 +1014,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 18:39",
+       "detail": "P3 18:36",
        "start": "2026-12-04T03:00:00Z",
        "period": 3,
-       "clock": "18:39",
+       "clock": "18:36",
        "teams": [
         {
          "name": "Mammoth",
@@ -1684,21 +1674,21 @@
       "line": 1.5,
       "label": "North Florida +1.5",
       "path": "basketball/mens-college-basketball",
-      "event": "401922225",
+      "event": "401923264",
       "date": "20261203",
       "snapshot": {
        "source": "espn",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-04T00:00Z",
+       "start": "2026-12-03T00:00Z",
        "period": null,
        "clock": null,
        "teams": [
         {
-         "name": "South Dakota Coyotes",
-         "short": "Coyotes",
-         "abbr": "SDAK",
-         "score": 78,
+         "name": "Florida Atlantic Owls",
+         "short": "Owls",
+         "abbr": "FAU",
+         "score": 97,
          "ha": "away",
          "winner": true,
          "linescores": [
@@ -1707,10 +1697,10 @@
          ]
         },
         {
-         "name": "North Florida Ospreys",
-         "short": "Ospreys",
-         "abbr": "UNF",
-         "score": 67,
+         "name": "Florida International Panthers",
+         "short": "Panthers",
+         "abbr": "FIU",
+         "score": 83,
          "ha": "home",
          "winner": false,
          "linescores": [
