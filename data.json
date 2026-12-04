@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 9:46 PM PT",
+ "updated": "Dec 3, 2026, 9:49 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -1080,11 +1080,11 @@
       "date": "20261203",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 00:43",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-04T03:00:00Z",
        "period": 3,
-       "clock": "00:43",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Mammoth",
@@ -1092,7 +1092,7 @@
          "abbr": "UTA",
          "score": 1,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
@@ -1101,7 +1101,7 @@
          "abbr": "VGK",
          "score": 6,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
