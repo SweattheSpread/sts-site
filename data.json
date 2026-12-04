@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 9:31 PM PT",
+ "updated": "Dec 3, 2026, 9:40 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-02"
  },
- "pending": 28,
+ "pending": 29,
  "latest": [
   {
    "n": 1180,
@@ -181,6 +181,63 @@
      }
     ],
     "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1199,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Chicago Blackhawks @ St. Louis Blues",
+   "pick": "Chicago Blackhawks ML",
+   "odds": 223,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-04T17:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Chicago Blackhawks",
+      "label": "Chicago Blackhawks ML",
+      "path": "hockey/nhl",
+      "event": "401892856",
+      "date": "20261204",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-05T01:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Blackhawks",
+         "short": "CHI",
+         "abbr": "CHI",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Blues",
+         "short": "STL",
+         "abbr": "STL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020461
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   },
@@ -1024,10 +1081,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 07:36",
+       "detail": "P3 02:15",
        "start": "2026-12-04T03:00:00Z",
        "period": 3,
-       "clock": "07:36",
+       "clock": "02:15",
        "teams": [
         {
          "name": "Mammoth",
