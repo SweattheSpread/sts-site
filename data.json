@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 7:56 PM PT",
+ "updated": "Dec 3, 2026, 8:07 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -840,8 +840,8 @@
       "unverified": true,
       "snapshot": {
        "source": "odds-api",
-       "state": "in",
-       "detail": "Live",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-04T01:16:51Z",
        "teams": [
         {
@@ -850,7 +850,7 @@
          "abbr": "",
          "score": 17,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -859,7 +859,7 @@
          "abbr": "",
          "score": 10,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ]
@@ -896,11 +896,11 @@
       "date": "20261203",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "3:25 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-04T01:15Z",
-       "period": 4,
-       "clock": "3:25",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Kansas City Chiefs",
@@ -908,7 +908,7 @@
          "abbr": "KC",
          "score": 17,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -922,7 +922,7 @@
          "abbr": "LAR",
          "score": 10,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1088,10 +1088,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 06:44",
+       "detail": "P2 19:03",
        "start": "2026-12-04T03:00:00Z",
-       "period": 1,
-       "clock": "06:44",
+       "period": 2,
+       "clock": "19:03",
        "teams": [
         {
          "name": "Mammoth",
@@ -1617,11 +1617,11 @@
       "date": "20261203",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "3:25 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-04T01:15Z",
-       "period": 4,
-       "clock": "3:25",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Kansas City Chiefs",
@@ -1629,7 +1629,7 @@
          "abbr": "KC",
          "score": 17,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1643,7 +1643,7 @@
          "abbr": "LAR",
          "score": 10,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1686,16 +1686,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:28 - 2nd",
+       "detail": "0.0 - 2nd",
        "start": "2026-12-04T03:00Z",
        "period": 2,
-       "clock": "4:28",
+       "clock": "0.0",
        "teams": [
         {
          "name": "Utah Jazz",
          "short": "Jazz",
          "abbr": "UTAH",
-         "score": 39,
+         "score": 52,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1707,7 +1707,7 @@
          "name": "Portland Trail Blazers",
          "short": "Trail Blazers",
          "abbr": "POR",
-         "score": 28,
+         "score": 53,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1812,11 +1812,11 @@
       "date": "20261203",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "3:25 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-04T01:15Z",
-       "period": 4,
-       "clock": "3:25",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Kansas City Chiefs",
@@ -1824,7 +1824,7 @@
          "abbr": "KC",
          "score": 17,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1838,7 +1838,7 @@
          "abbr": "LAR",
          "score": 10,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
