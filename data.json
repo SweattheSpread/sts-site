@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 6:58 PM PT",
+ "updated": "Dec 3, 2026, 7:52 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -127,121 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1184,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Utah Mammoth @ Vegas Golden Knights",
-   "pick": "Utah Mammoth ML",
-   "odds": 165,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-03T19:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Utah Mammoth",
-      "label": "Utah Mammoth ML",
-      "path": "hockey/nhl",
-      "event": "401892853",
-      "date": "20261203",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-04T03:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Mammoth",
-         "short": "UTA",
-         "abbr": "UTA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Golden Knights",
-         "short": "VGK",
-         "abbr": "VGK",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020458
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1194,
-   "league": "NBA",
-   "type": "Over/Under",
-   "matchup": "Utah Jazz @ Portland Trail Blazers",
-   "pick": "Toumani Camara Under 4.5 rebounds (BetMGM)",
-   "odds": 120,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-03T19:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Toumani Camara",
-      "ou": "U",
-      "line": 4.5,
-      "label": "Toumani Camara U 4.5",
-      "path": "basketball/nba",
-      "event": "401910089",
-      "date": "20261203",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/3 - 10:00 PM EST",
-       "start": "2026-12-04T03:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Utah Jazz",
-         "short": "Jazz",
-         "abbr": "UTAH",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Portland Trail Blazers",
-         "short": "Trail Blazers",
-         "abbr": "POR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1165,
    "league": "NFL",
@@ -963,7 +848,7 @@
          "name": "Kansas City Chiefs",
          "short": "Kansas City Chiefs",
          "abbr": "",
-         "score": 9,
+         "score": 17,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -972,7 +857,7 @@
          "name": "Los Angeles Rams",
          "short": "Los Angeles Rams",
          "abbr": "",
-         "score": 7,
+         "score": 10,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1012,19 +897,21 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "4:26 - 4th",
        "start": "2026-12-04T01:15Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 4,
+       "clock": "4:26",
        "teams": [
         {
          "name": "Kansas City Chiefs",
          "short": "Chiefs",
          "abbr": "KC",
-         "score": 9,
+         "score": 17,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
+          0,
           0,
           0
          ]
@@ -1033,10 +920,12 @@
          "name": "Los Angeles Rams",
          "short": "Rams",
          "abbr": "LAR",
-         "score": 7,
+         "score": 10,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
+          0,
           0,
           0
          ]
@@ -1176,6 +1065,63 @@
    }
   },
   {
+   "n": 1184,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Utah Mammoth @ Vegas Golden Knights",
+   "pick": "Utah Mammoth ML",
+   "odds": 165,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T19:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Utah Mammoth",
+      "label": "Utah Mammoth ML",
+      "path": "hockey/nhl",
+      "event": "401892853",
+      "date": "20261203",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 10:59",
+       "start": "2026-12-04T03:00:00Z",
+       "period": 1,
+       "clock": "10:59",
+       "teams": [
+        {
+         "name": "Mammoth",
+         "short": "UTA",
+         "abbr": "UTA",
+         "score": 1,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Golden Knights",
+         "short": "VGK",
+         "abbr": "VGK",
+         "score": 2,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020458
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1186,
    "league": "NHL",
    "type": "Parlay",
@@ -1299,19 +1245,19 @@
       "date": "20261203",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "39.4 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-04T00:30Z",
-       "period": 4,
-       "clock": "39.4",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Washington Wizards",
          "short": "Wizards",
          "abbr": "WSH",
-         "score": 112,
+         "score": 121,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1323,9 +1269,9 @@
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 119,
+         "score": 125,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1367,19 +1313,19 @@
       "date": "20261203",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "11:47 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-04T01:00Z",
-       "period": 4,
-       "clock": "11:47",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cleveland Cavaliers",
          "short": "Cavaliers",
          "abbr": "CLE",
-         "score": 86,
+         "score": 116,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1391,9 +1337,9 @@
          "name": "Chicago Bulls",
          "short": "Bulls",
          "abbr": "CHI",
-         "score": 78,
+         "score": 104,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1672,19 +1618,21 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "4:26 - 4th",
        "start": "2026-12-04T01:15Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 4,
+       "clock": "4:26",
        "teams": [
         {
          "name": "Kansas City Chiefs",
          "short": "Chiefs",
          "abbr": "KC",
-         "score": 9,
+         "score": 17,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
+          0,
           0,
           0
          ]
@@ -1693,7 +1641,73 @@
          "name": "Los Angeles Rams",
          "short": "Rams",
          "abbr": "LAR",
-         "score": 7,
+         "score": 10,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1194,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Utah Jazz @ Portland Trail Blazers",
+   "pick": "Toumani Camara Under 4.5 rebounds (BetMGM)",
+   "odds": 120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T19:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Toumani Camara",
+      "ou": "U",
+      "line": 4.5,
+      "label": "Toumani Camara U 4.5",
+      "path": "basketball/nba",
+      "event": "401910089",
+      "date": "20261203",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "7:25 - 2nd",
+       "start": "2026-12-04T03:00Z",
+       "period": 2,
+       "clock": "7:25",
+       "teams": [
+        {
+         "name": "Utah Jazz",
+         "short": "Jazz",
+         "abbr": "UTAH",
+         "score": 37,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        },
+        {
+         "name": "Portland Trail Blazers",
+         "short": "Trail Blazers",
+         "abbr": "POR",
+         "score": 24,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1706,7 +1720,7 @@
       "source": "espn"
      }
     ],
-    "sport": "NFL",
+    "sport": "NBA",
     "ticket": "single"
    }
   },
@@ -1799,19 +1813,21 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "4:26 - 4th",
        "start": "2026-12-04T01:15Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 4,
+       "clock": "4:26",
        "teams": [
         {
          "name": "Kansas City Chiefs",
          "short": "Chiefs",
          "abbr": "KC",
-         "score": 9,
+         "score": 17,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
+          0,
           0,
           0
          ]
@@ -1820,10 +1836,12 @@
          "name": "Los Angeles Rams",
          "short": "Rams",
          "abbr": "LAR",
-         "score": 7,
+         "score": 10,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
+          0,
           0,
           0
          ]
