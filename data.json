@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 4:04 PM PT",
+ "updated": "Dec 3, 2026, 4:07 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -270,11 +270,11 @@
       "date": "20261203",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-12-04T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Sharks",
@@ -329,11 +329,11 @@
       "date": "20261203",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-12-04T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Sharks",
@@ -388,11 +388,11 @@
       "date": "20261203",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-12-04T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Blue Jackets",
@@ -1625,10 +1625,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "16:47 - 2nd",
+       "detail": "15:34 - 2nd",
        "start": "2026-12-03T23:00Z",
        "period": 2,
-       "clock": "16:47",
+       "clock": "15:34",
        "teams": [
         {
          "name": "Princeton Tigers",
@@ -1646,7 +1646,7 @@
          "name": "Vermont Catamounts",
          "short": "Catamounts",
          "abbr": "UVM",
-         "score": 44,
+         "score": 46,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1688,11 +1688,11 @@
       "date": "20261203",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-12-04T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Devils",
@@ -1728,11 +1728,11 @@
       "date": "20261203",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-12-04T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Devils",
@@ -1787,16 +1787,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "19:00 - 1st",
+       "detail": "17:07 - 1st",
        "start": "2026-12-04T00:00Z",
        "period": 1,
-       "clock": "19:00",
+       "clock": "17:07",
        "teams": [
         {
          "name": "South Dakota Coyotes",
          "short": "Coyotes",
          "abbr": "SDAK",
-         "score": 0,
+         "score": 6,
          "ha": "away",
          "winner": null,
          "linescores": [
