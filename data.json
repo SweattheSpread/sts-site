@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 3:58 PM PT",
+ "updated": "Dec 3, 2026, 4:00 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -127,162 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1186,
-   "league": "NHL",
-   "type": "Parlay",
-   "matchup": "New Jersey Devils @ Ottawa Senators / Columbus Blue Jackets @ Carolina Hurricanes",
-   "pick": "2-leg parlay (Play of the Day) Timo Meier Over 2.5 shots on goal -155 + Taylor Hall Over 1.5 shots on goal -125",
-   "odds": 196,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-03T16:00:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "2-leg parlay Timo Meier",
-      "ou": "O",
-      "line": 2.5,
-      "label": "2-leg parlay Timo Meier O 2.5",
-      "path": "hockey/nhl",
-      "event": "401892844",
-      "date": "20261203",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-04T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Devils",
-         "short": "NJD",
-         "abbr": "NJD",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020449
-      },
-      "source": "nhl"
-     },
-     {
-      "kind": "team_total",
-      "side": "Taylor Hall",
-      "ou": "O",
-      "line": 1.5,
-      "label": "Taylor Hall O 1.5",
-      "path": "hockey/nhl",
-      "event": "401892844",
-      "date": "20261203",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-04T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Devils",
-         "short": "NJD",
-         "abbr": "NJD",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020449
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "parlay"
-   }
-  },
-  {
-   "n": 1195,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "South Dakota Coyotes @ North Florida Ospreys",
-   "pick": "North Florida +1.5",
-   "odds": -125,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-03T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "North Florida",
-      "line": 1.5,
-      "label": "North Florida +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401922225",
-      "date": "20261203",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/3 - 7:00 PM EST",
-       "start": "2026-12-04T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "South Dakota Coyotes",
-         "short": "Coyotes",
-         "abbr": "SDAK",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "North Florida Ospreys",
-         "short": "Ospreys",
-         "abbr": "UNF",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1189,
    "league": "NHL",
@@ -1781,19 +1625,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "19:31 - 2nd",
        "start": "2026-12-03T23:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "19:31",
        "teams": [
         {
          "name": "Princeton Tigers",
          "short": "Tigers",
          "abbr": "PRIN",
-         "score": 37,
+         "score": 39,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1805,8 +1650,165 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1186,
+   "league": "NHL",
+   "type": "Parlay",
+   "matchup": "New Jersey Devils @ Ottawa Senators / Columbus Blue Jackets @ Carolina Hurricanes",
+   "pick": "2-leg parlay (Play of the Day) Timo Meier Over 2.5 shots on goal -155 + Taylor Hall Over 1.5 shots on goal -125",
+   "odds": 196,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-03T16:00:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "2-leg parlay Timo Meier",
+      "ou": "O",
+      "line": 2.5,
+      "label": "2-leg parlay Timo Meier O 2.5",
+      "path": "hockey/nhl",
+      "event": "401892844",
+      "date": "20261203",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-04T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Devils",
+         "short": "NJD",
+         "abbr": "NJD",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Senators",
+         "short": "OTT",
+         "abbr": "OTT",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020449
+      },
+      "source": "nhl"
+     },
+     {
+      "kind": "team_total",
+      "side": "Taylor Hall",
+      "ou": "O",
+      "line": 1.5,
+      "label": "Taylor Hall O 1.5",
+      "path": "hockey/nhl",
+      "event": "401892844",
+      "date": "20261203",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-04T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Devils",
+         "short": "NJD",
+         "abbr": "NJD",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Senators",
+         "short": "OTT",
+         "abbr": "OTT",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020449
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "parlay"
+   }
+  },
+  {
+   "n": 1195,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "South Dakota Coyotes @ North Florida Ospreys",
+   "pick": "North Florida +1.5",
+   "odds": -125,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "North Florida",
+      "line": 1.5,
+      "label": "North Florida +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401922225",
+      "date": "20261203",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/3 - 7:00 PM EST",
+       "start": "2026-12-04T00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "South Dakota Coyotes",
+         "short": "Coyotes",
+         "abbr": "SDAK",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "North Florida Ospreys",
+         "short": "Ospreys",
+         "abbr": "UNF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
         }
        ]
       },
