@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 4:07 PM PT",
+ "updated": "Dec 3, 2026, 4:09 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -152,11 +152,11 @@
       "date": "20261203",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-12-04T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Panthers",
@@ -211,11 +211,11 @@
       "date": "20261203",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-12-04T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Panthers",
@@ -389,10 +389,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 20:00",
+       "detail": "P1 19:51",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "20:00",
+       "clock": "19:51",
        "teams": [
         {
          "name": "Blue Jackets",
@@ -1689,10 +1689,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 20:00",
+       "detail": "P1 19:33",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "20:00",
+       "clock": "19:33",
        "teams": [
         {
          "name": "Devils",
@@ -1729,10 +1729,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 20:00",
+       "detail": "P1 19:33",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "20:00",
+       "clock": "19:33",
        "teams": [
         {
          "name": "Devils",
@@ -1787,16 +1787,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "17:07 - 1st",
+       "detail": "15:03 - 1st",
        "start": "2026-12-04T00:00Z",
        "period": 1,
-       "clock": "17:07",
+       "clock": "15:03",
        "teams": [
         {
          "name": "South Dakota Coyotes",
          "short": "Coyotes",
          "abbr": "SDAK",
-         "score": 6,
+         "score": 11,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1807,7 +1807,7 @@
          "name": "North Florida Ospreys",
          "short": "Ospreys",
          "abbr": "UNF",
-         "score": 2,
+         "score": 8,
          "ha": "home",
          "winner": null,
          "linescores": [
