@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 4:09 PM PT",
+ "updated": "Dec 3, 2026, 4:11 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -127,301 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1189,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Florida Panthers @ Toronto Maple Leafs",
-   "pick": "Easton Cowan Over 1.5 shots on goal (BetMGM)",
-   "odds": 130,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-03T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Easton Cowan",
-      "ou": "O",
-      "line": 1.5,
-      "label": "Easton Cowan O 1.5",
-      "path": "hockey/nhl",
-      "event": "401892843",
-      "date": "20261203",
-      "snapshot": {
-       "source": "nhl",
-       "state": "in",
-       "detail": "P1 20:00",
-       "start": "2026-12-04T00:00:00Z",
-       "period": 1,
-       "clock": "20:00",
-       "teams": [
-        {
-         "name": "Panthers",
-         "short": "FLA",
-         "abbr": "FLA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Maple Leafs",
-         "short": "TOR",
-         "abbr": "TOR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020448
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1190,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Florida Panthers @ Toronto Maple Leafs",
-   "pick": "Aleksander Barkov Under 0.5 points (BetMGM)",
-   "odds": 140,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-03T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Aleksander Barkov",
-      "ou": "U",
-      "line": 0.5,
-      "label": "Aleksander Barkov U 0.5",
-      "path": "hockey/nhl",
-      "event": "401892843",
-      "date": "20261203",
-      "snapshot": {
-       "source": "nhl",
-       "state": "in",
-       "detail": "P1 20:00",
-       "start": "2026-12-04T00:00:00Z",
-       "period": 1,
-       "clock": "20:00",
-       "teams": [
-        {
-         "name": "Panthers",
-         "short": "FLA",
-         "abbr": "FLA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Maple Leafs",
-         "short": "TOR",
-         "abbr": "TOR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020448
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1191,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "San Jose Sharks @ New York Rangers",
-   "pick": "Pavel Dorofeyev Under 0.5 points (BetMGM)",
-   "odds": 135,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-03T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Pavel Dorofeyev",
-      "ou": "U",
-      "line": 0.5,
-      "label": "Pavel Dorofeyev U 0.5",
-      "path": "hockey/nhl",
-      "event": "401892846",
-      "date": "20261203",
-      "snapshot": {
-       "source": "nhl",
-       "state": "in",
-       "detail": "P1 20:00",
-       "start": "2026-12-04T00:00:00Z",
-       "period": 1,
-       "clock": "20:00",
-       "teams": [
-        {
-         "name": "Sharks",
-         "short": "SJS",
-         "abbr": "SJS",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Rangers",
-         "short": "NYR",
-         "abbr": "NYR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020451
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1192,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "San Jose Sharks @ New York Rangers",
-   "pick": "Tye Kartye Over 1.5 shots on goal (BetMGM)",
-   "odds": 100,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-03T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Tye Kartye",
-      "ou": "O",
-      "line": 1.5,
-      "label": "Tye Kartye O 1.5",
-      "path": "hockey/nhl",
-      "event": "401892846",
-      "date": "20261203",
-      "snapshot": {
-       "source": "nhl",
-       "state": "in",
-       "detail": "P1 20:00",
-       "start": "2026-12-04T00:00:00Z",
-       "period": 1,
-       "clock": "20:00",
-       "teams": [
-        {
-         "name": "Sharks",
-         "short": "SJS",
-         "abbr": "SJS",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Rangers",
-         "short": "NYR",
-         "abbr": "NYR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020451
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1197,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Columbus Blue Jackets @ Carolina Hurricanes",
-   "pick": "Carolina Hurricanes team total Over 3.5 goals",
-   "odds": -152,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-03T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Carolina Hurricanes",
-      "ou": "O",
-      "line": 3.5,
-      "label": "Carolina Hurricanes O 3.5",
-      "path": "hockey/nhl",
-      "event": "401892848",
-      "date": "20261203",
-      "snapshot": {
-       "source": "nhl",
-       "state": "in",
-       "detail": "P1 19:51",
-       "start": "2026-12-04T00:00:00Z",
-       "period": 1,
-       "clock": "19:51",
-       "teams": [
-        {
-         "name": "Blue Jackets",
-         "short": "CBJ",
-         "abbr": "CBJ",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020453
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1182,
    "league": "NCAAB",
@@ -1625,16 +1330,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:34 - 2nd",
+       "detail": "14:14 - 2nd",
        "start": "2026-12-03T23:00Z",
        "period": 2,
-       "clock": "15:34",
+       "clock": "14:14",
        "teams": [
         {
          "name": "Princeton Tigers",
          "short": "Tigers",
          "abbr": "PRIN",
-         "score": 49,
+         "score": 51,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1646,7 +1351,7 @@
          "name": "Vermont Catamounts",
          "short": "Catamounts",
          "abbr": "UVM",
-         "score": 46,
+         "score": 48,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1689,10 +1394,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 19:33",
+       "detail": "P1 17:52",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "19:33",
+       "clock": "17:52",
        "teams": [
         {
          "name": "Devils",
@@ -1729,10 +1434,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 19:33",
+       "detail": "P1 17:52",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "19:33",
+       "clock": "17:52",
        "teams": [
         {
          "name": "Devils",
@@ -1763,6 +1468,242 @@
    }
   },
   {
+   "n": 1189,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Florida Panthers @ Toronto Maple Leafs",
+   "pick": "Easton Cowan Over 1.5 shots on goal (BetMGM)",
+   "odds": 130,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Easton Cowan",
+      "ou": "O",
+      "line": 1.5,
+      "label": "Easton Cowan O 1.5",
+      "path": "hockey/nhl",
+      "event": "401892843",
+      "date": "20261203",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:28",
+       "start": "2026-12-04T00:00:00Z",
+       "period": 1,
+       "clock": "18:28",
+       "teams": [
+        {
+         "name": "Panthers",
+         "short": "FLA",
+         "abbr": "FLA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Maple Leafs",
+         "short": "TOR",
+         "abbr": "TOR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020448
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1190,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Florida Panthers @ Toronto Maple Leafs",
+   "pick": "Aleksander Barkov Under 0.5 points (BetMGM)",
+   "odds": 140,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Aleksander Barkov",
+      "ou": "U",
+      "line": 0.5,
+      "label": "Aleksander Barkov U 0.5",
+      "path": "hockey/nhl",
+      "event": "401892843",
+      "date": "20261203",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:28",
+       "start": "2026-12-04T00:00:00Z",
+       "period": 1,
+       "clock": "18:28",
+       "teams": [
+        {
+         "name": "Panthers",
+         "short": "FLA",
+         "abbr": "FLA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Maple Leafs",
+         "short": "TOR",
+         "abbr": "TOR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020448
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1191,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "San Jose Sharks @ New York Rangers",
+   "pick": "Pavel Dorofeyev Under 0.5 points (BetMGM)",
+   "odds": 135,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Pavel Dorofeyev",
+      "ou": "U",
+      "line": 0.5,
+      "label": "Pavel Dorofeyev U 0.5",
+      "path": "hockey/nhl",
+      "event": "401892846",
+      "date": "20261203",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 19:23",
+       "start": "2026-12-04T00:00:00Z",
+       "period": 1,
+       "clock": "19:23",
+       "teams": [
+        {
+         "name": "Sharks",
+         "short": "SJS",
+         "abbr": "SJS",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Rangers",
+         "short": "NYR",
+         "abbr": "NYR",
+         "score": 1,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020451
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1192,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "San Jose Sharks @ New York Rangers",
+   "pick": "Tye Kartye Over 1.5 shots on goal (BetMGM)",
+   "odds": 100,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Tye Kartye",
+      "ou": "O",
+      "line": 1.5,
+      "label": "Tye Kartye O 1.5",
+      "path": "hockey/nhl",
+      "event": "401892846",
+      "date": "20261203",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 19:23",
+       "start": "2026-12-04T00:00:00Z",
+       "period": 1,
+       "clock": "19:23",
+       "teams": [
+        {
+         "name": "Sharks",
+         "short": "SJS",
+         "abbr": "SJS",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Rangers",
+         "short": "NYR",
+         "abbr": "NYR",
+         "score": 1,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020451
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1195,
    "league": "NCAAB",
    "type": "Spread",
@@ -1787,10 +1728,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:03 - 1st",
+       "detail": "14:30 - 1st",
        "start": "2026-12-04T00:00Z",
        "period": 1,
-       "clock": "15:03",
+       "clock": "14:30",
        "teams": [
         {
          "name": "South Dakota Coyotes",
@@ -1820,6 +1761,65 @@
      }
     ],
     "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1197,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Columbus Blue Jackets @ Carolina Hurricanes",
+   "pick": "Carolina Hurricanes team total Over 3.5 goals",
+   "odds": -152,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-03T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Carolina Hurricanes",
+      "ou": "O",
+      "line": 3.5,
+      "label": "Carolina Hurricanes O 3.5",
+      "path": "hockey/nhl",
+      "event": "401892848",
+      "date": "20261203",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:56",
+       "start": "2026-12-04T00:00:00Z",
+       "period": 1,
+       "clock": "18:56",
+       "teams": [
+        {
+         "name": "Blue Jackets",
+         "short": "CBJ",
+         "abbr": "CBJ",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020453
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   }
