@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 6:19 PM PT",
+ "updated": "Dec 3, 2026, 6:21 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -963,7 +963,7 @@
          "name": "Kansas City Chiefs",
          "short": "Kansas City Chiefs",
          "abbr": "",
-         "score": 3,
+         "score": 6,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1012,16 +1012,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:36 - 2nd",
+       "detail": "3:46 - 2nd",
        "start": "2026-12-04T01:15Z",
        "period": 2,
-       "clock": "4:36",
+       "clock": "3:46",
        "teams": [
         {
          "name": "Kansas City Chiefs",
          "short": "Chiefs",
          "abbr": "KC",
-         "score": 3,
+         "score": 6,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1137,10 +1137,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:49 - 2nd",
+       "detail": "2:18 - 2nd",
        "start": "2026-12-04T00:30Z",
        "period": 2,
-       "clock": "2:49",
+       "clock": "2:18",
        "teams": [
         {
          "name": "Northern Illinois Huskies",
@@ -1158,7 +1158,7 @@
          "name": "Green Bay Phoenix",
          "short": "Phoenix",
          "abbr": "GB",
-         "score": 61,
+         "score": 62,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1201,10 +1201,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 07:44",
+       "detail": "P3 06:26",
        "start": "2026-12-04T00:00:00Z",
        "period": 3,
-       "clock": "07:44",
+       "clock": "06:26",
        "teams": [
         {
          "name": "Devils",
@@ -1241,10 +1241,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 07:44",
+       "detail": "P3 06:26",
        "start": "2026-12-04T00:00:00Z",
        "period": 3,
-       "clock": "07:44",
+       "clock": "06:26",
        "teams": [
         {
          "name": "Devils",
@@ -1300,16 +1300,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:43 - 3rd",
+       "detail": "6.9 - 3rd",
        "start": "2026-12-04T00:30Z",
        "period": 3,
-       "clock": "1:43",
+       "clock": "6.9",
        "teams": [
         {
          "name": "Washington Wizards",
          "short": "Wizards",
          "abbr": "WSH",
-         "score": 84,
+         "score": 88,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1322,7 +1322,7 @@
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 75,
+         "score": 80,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1366,10 +1366,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "12:00 - 3rd",
        "start": "2026-12-04T01:00Z",
-       "period": 2,
-       "clock": "0.0",
+       "period": 3,
+       "clock": "12:00",
        "teams": [
         {
          "name": "Cleveland Cavaliers",
@@ -1379,6 +1379,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1391,6 +1392,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1430,10 +1432,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 09:03",
+       "detail": "P3 06:54",
        "start": "2026-12-04T00:00:00Z",
        "period": 3,
-       "clock": "09:03",
+       "clock": "06:54",
        "teams": [
         {
          "name": "Panthers",
@@ -1489,10 +1491,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 09:03",
+       "detail": "P3 06:54",
        "start": "2026-12-04T00:00:00Z",
        "period": 3,
-       "clock": "09:03",
+       "clock": "06:54",
        "teams": [
         {
          "name": "Panthers",
@@ -1548,10 +1550,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 13:35",
+       "detail": "P3 12:43",
        "start": "2026-12-04T00:00:00Z",
        "period": 3,
-       "clock": "13:35",
+       "clock": "12:43",
        "teams": [
         {
          "name": "Sharks",
@@ -1607,10 +1609,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 13:35",
+       "detail": "P3 12:43",
        "start": "2026-12-04T00:00:00Z",
        "period": 3,
-       "clock": "13:35",
+       "clock": "12:43",
        "teams": [
         {
          "name": "Sharks",
@@ -1666,16 +1668,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:36 - 2nd",
+       "detail": "3:46 - 2nd",
        "start": "2026-12-04T01:15Z",
        "period": 2,
-       "clock": "4:36",
+       "clock": "3:46",
        "teams": [
         {
          "name": "Kansas City Chiefs",
          "short": "Chiefs",
          "abbr": "KC",
-         "score": 3,
+         "score": 6,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1793,16 +1795,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:36 - 2nd",
+       "detail": "3:46 - 2nd",
        "start": "2026-12-04T01:15Z",
        "period": 2,
-       "clock": "4:36",
+       "clock": "3:46",
        "teams": [
         {
          "name": "Kansas City Chiefs",
          "short": "Chiefs",
          "abbr": "KC",
-         "score": 3,
+         "score": 6,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1857,10 +1859,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 09:49",
+       "detail": "P3 09:17",
        "start": "2026-12-04T00:00:00Z",
        "period": 3,
-       "clock": "09:49",
+       "clock": "09:17",
        "teams": [
         {
          "name": "Blue Jackets",
