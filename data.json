@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 9:28 PM PT",
+ "updated": "Dec 3, 2026, 9:31 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -1024,10 +1024,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 08:41",
+       "detail": "P3 07:36",
        "start": "2026-12-04T03:00:00Z",
        "period": 3,
-       "clock": "08:41",
+       "clock": "07:36",
        "teams": [
         {
          "name": "Mammoth",
@@ -1042,7 +1042,7 @@
          "name": "Golden Knights",
          "short": "VGK",
          "abbr": "VGK",
-         "score": 3,
+         "score": 4,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1621,11 +1621,11 @@
       "date": "20261203",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "13.3 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-04T03:00Z",
-       "period": 4,
-       "clock": "13.3",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Utah Jazz",
@@ -1633,7 +1633,7 @@
          "abbr": "UTAH",
          "score": 109,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1645,9 +1645,9 @@
          "name": "Portland Trail Blazers",
          "short": "Trail Blazers",
          "abbr": "POR",
-         "score": 116,
+         "score": 118,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
