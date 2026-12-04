@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 4:39 PM PT",
+ "updated": "Dec 3, 2026, 4:42 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -127,64 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1187,
-   "league": "NBA",
-   "type": "Over/Under",
-   "matchup": "Washington Wizards @ Miami Heat",
-   "pick": "AJ Dybantsa Over 1.5 threes (BetMGM)",
-   "odds": 165,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-03T16:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "AJ Dybantsa",
-      "ou": "O",
-      "line": 1.5,
-      "label": "AJ Dybantsa O 1.5",
-      "path": "basketball/nba",
-      "event": "401910086",
-      "date": "20261203",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/3 - 7:30 PM EST",
-       "start": "2026-12-04T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Washington Wizards",
-         "short": "Wizards",
-         "abbr": "WSH",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Miami Heat",
-         "short": "Heat",
-         "abbr": "MIA",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1188,
    "league": "NBA",
@@ -1273,16 +1215,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:53 - 2nd",
+       "detail": "0:41 - 2nd",
        "start": "2026-12-03T23:00Z",
        "period": 2,
-       "clock": "2:53",
+       "clock": "0:41",
        "teams": [
         {
          "name": "Princeton Tigers",
          "short": "Tigers",
          "abbr": "PRIN",
-         "score": 70,
+         "score": 76,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1294,7 +1236,7 @@
          "name": "Vermont Catamounts",
          "short": "Catamounts",
          "abbr": "UVM",
-         "score": 68,
+         "score": 73,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1336,16 +1278,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "16:27 - 1st",
+       "detail": "13:49 - 1st",
        "start": "2026-12-04T00:30Z",
        "period": 1,
-       "clock": "16:27",
+       "clock": "13:49",
        "teams": [
         {
          "name": "Northern Illinois Huskies",
          "short": "Huskies",
          "abbr": "NIU",
-         "score": 8,
+         "score": 10,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1356,7 +1298,7 @@
          "name": "Green Bay Phoenix",
          "short": "Phoenix",
          "abbr": "GB",
-         "score": 0,
+         "score": 11,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1398,10 +1340,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 01:49",
+       "detail": "P1 01:02",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "01:49",
+       "clock": "01:02",
        "teams": [
         {
          "name": "Devils",
@@ -1416,7 +1358,7 @@
          "name": "Senators",
          "short": "OTT",
          "abbr": "OTT",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1438,10 +1380,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 01:49",
+       "detail": "P1 01:02",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "01:49",
+       "clock": "01:02",
        "teams": [
         {
          "name": "Devils",
@@ -1456,7 +1398,7 @@
          "name": "Senators",
          "short": "OTT",
          "abbr": "OTT",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1469,6 +1411,68 @@
     ],
     "sport": "NHL",
     "ticket": "parlay"
+   }
+  },
+  {
+   "n": 1187,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Washington Wizards @ Miami Heat",
+   "pick": "AJ Dybantsa Over 1.5 threes (BetMGM)",
+   "odds": 165,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T16:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "AJ Dybantsa",
+      "ou": "O",
+      "line": 1.5,
+      "label": "AJ Dybantsa O 1.5",
+      "path": "basketball/nba",
+      "event": "401910086",
+      "date": "20261203",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "11:00 - 1st",
+       "start": "2026-12-04T00:30Z",
+       "period": 1,
+       "clock": "11:00",
+       "teams": [
+        {
+         "name": "Washington Wizards",
+         "short": "Wizards",
+         "abbr": "WSH",
+         "score": 2,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Miami Heat",
+         "short": "Heat",
+         "abbr": "MIA",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
    }
   },
   {
@@ -1497,10 +1501,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 03:34",
+       "detail": "P1 00:40",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "03:34",
+       "clock": "00:40",
        "teams": [
         {
          "name": "Panthers",
@@ -1515,7 +1519,7 @@
          "name": "Maple Leafs",
          "short": "TOR",
          "abbr": "TOR",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1556,10 +1560,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 03:34",
+       "detail": "P1 00:40",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "03:34",
+       "clock": "00:40",
        "teams": [
         {
          "name": "Panthers",
@@ -1574,7 +1578,7 @@
          "name": "Maple Leafs",
          "short": "TOR",
          "abbr": "TOR",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1615,16 +1619,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 05:38",
+       "detail": "P1 03:44",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "05:38",
+       "clock": "03:44",
        "teams": [
         {
          "name": "Sharks",
          "short": "SJS",
          "abbr": "SJS",
-         "score": 0,
+         "score": 1,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1674,16 +1678,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 05:38",
+       "detail": "P1 03:44",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "05:38",
+       "clock": "03:44",
        "teams": [
         {
          "name": "Sharks",
          "short": "SJS",
          "abbr": "SJS",
-         "score": 0,
+         "score": 1,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1732,16 +1736,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:15 - 1st",
+       "detail": "1:17 - 1st",
        "start": "2026-12-04T00:00Z",
        "period": 1,
-       "clock": "3:15",
+       "clock": "1:17",
        "teams": [
         {
          "name": "South Dakota Coyotes",
          "short": "Coyotes",
          "abbr": "SDAK",
-         "score": 34,
+         "score": 38,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1752,7 +1756,7 @@
          "name": "North Florida Ospreys",
          "short": "Ospreys",
          "abbr": "UNF",
-         "score": 23,
+         "score": 25,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1794,10 +1798,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 04:52",
+       "detail": "P1 02:13",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "04:52",
+       "clock": "02:13",
        "teams": [
         {
          "name": "Blue Jackets",
