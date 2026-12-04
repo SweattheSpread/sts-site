@@ -1,5 +1,5 @@
 {
- "updated": "Dec 4, 2026, 12:27 AM PT",
+ "updated": "Dec 4, 2026, 3:31 AM PT",
  "record": {
   "w": 356,
   "l": 354,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-03"
  },
- "pending": 14,
+ "pending": 16,
  "latest": [
   {
    "n": 1197,
@@ -743,6 +743,124 @@
          "name": "Minnesota Vikings",
          "short": "Vikings",
          "abbr": "MIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1200,
+   "league": "NFL",
+   "type": "Prop",
+   "matchup": "Buffalo Bills @ New England Patriots",
+   "pick": "Ty Johnson longest reception Over 10.5",
+   "odds": -111,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Ty Johnson longest reception",
+      "ou": "O",
+      "line": 10.5,
+      "stat": "-111",
+      "label": "Ty Johnson longest reception O 10.5 -111",
+      "path": "football/nfl",
+      "event": "401873105",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 4:25 PM EST",
+       "start": "2026-12-06T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1201,
+   "league": "NFL",
+   "type": "Prop",
+   "matchup": "Buffalo Bills @ New England Patriots",
+   "pick": "Khalil Shakir longest reception Over 16.5",
+   "odds": -140,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Khalil Shakir longest reception",
+      "ou": "O",
+      "line": 16.5,
+      "stat": "-140",
+      "label": "Khalil Shakir longest reception O 16.5 -140",
+      "path": "football/nfl",
+      "event": "401873105",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 4:25 PM EST",
+       "start": "2026-12-06T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
          "score": 0,
          "ha": "home",
          "winner": null,
