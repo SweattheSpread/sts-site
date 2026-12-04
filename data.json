@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 4:29 PM PT",
+ "updated": "Dec 3, 2026, 4:31 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1182,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Northern Illinois Huskies @ Green Bay Phoenix",
-   "pick": "Northern Illinois +2",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-03T16:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Northern Illinois",
-      "line": 2.0,
-      "label": "Northern Illinois +2",
-      "path": "basketball/mens-college-basketball",
-      "event": "401919206",
-      "date": "20261203",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/3 - 7:30 PM EST",
-       "start": "2026-12-04T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Northern Illinois Huskies",
-         "short": "Huskies",
-         "abbr": "NIU",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Green Bay Phoenix",
-         "short": "Phoenix",
-         "abbr": "GB",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1187,
    "league": "NBA",
@@ -1330,16 +1273,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:45 - 2nd",
+       "detail": "6:14 - 2nd",
        "start": "2026-12-03T23:00Z",
        "period": 2,
-       "clock": "6:45",
+       "clock": "6:14",
        "teams": [
         {
          "name": "Princeton Tigers",
          "short": "Tigers",
          "abbr": "PRIN",
-         "score": 61,
+         "score": 63,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1358,6 +1301,63 @@
           0,
           0
          ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1182,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Northern Illinois Huskies @ Green Bay Phoenix",
+   "pick": "Northern Illinois +2",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-03T16:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Northern Illinois",
+      "line": 2.0,
+      "label": "Northern Illinois +2",
+      "path": "basketball/mens-college-basketball",
+      "event": "401919206",
+      "date": "20261203",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/3 - 7:30 PM EST",
+       "start": "2026-12-04T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Northern Illinois Huskies",
+         "short": "Huskies",
+         "abbr": "NIU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Green Bay Phoenix",
+         "short": "Phoenix",
+         "abbr": "GB",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
         }
        ]
       },
@@ -1394,10 +1394,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 06:56",
+       "detail": "P1 05:29",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "06:56",
+       "clock": "05:29",
        "teams": [
         {
          "name": "Devils",
@@ -1434,10 +1434,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 06:56",
+       "detail": "P1 05:29",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "06:56",
+       "clock": "05:29",
        "teams": [
         {
          "name": "Devils",
@@ -1611,10 +1611,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 11:30",
+       "detail": "P1 09:59",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "11:30",
+       "clock": "09:59",
        "teams": [
         {
          "name": "Sharks",
@@ -1670,10 +1670,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 11:30",
+       "detail": "P1 09:59",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "11:30",
+       "clock": "09:59",
        "teams": [
         {
          "name": "Sharks",
@@ -1728,10 +1728,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:48 - 1st",
+       "detail": "6:46 - 1st",
        "start": "2026-12-04T00:00Z",
        "period": 1,
-       "clock": "6:48",
+       "clock": "6:46",
        "teams": [
         {
          "name": "South Dakota Coyotes",
@@ -1790,10 +1790,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 09:00",
+       "detail": "P1 07:58",
        "start": "2026-12-04T00:00:00Z",
        "period": 1,
-       "clock": "09:00",
+       "clock": "07:58",
        "teams": [
         {
          "name": "Blue Jackets",
