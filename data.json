@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 2026, 6:55 PM PT",
+ "updated": "Dec 3, 2026, 6:58 PM PT",
  "record": {
   "w": 349,
   "l": 347,
@@ -1300,10 +1300,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "48.7 - 4th",
+       "detail": "39.4 - 4th",
        "start": "2026-12-04T00:30Z",
        "period": 4,
-       "clock": "48.7",
+       "clock": "39.4",
        "teams": [
         {
          "name": "Washington Wizards",
@@ -1368,19 +1368,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "11:47 - 4th",
        "start": "2026-12-04T01:00Z",
-       "period": 3,
-       "clock": "0.0",
+       "period": 4,
+       "clock": "11:47",
        "teams": [
         {
          "name": "Cleveland Cavaliers",
          "short": "Cavaliers",
          "abbr": "CLE",
-         "score": 85,
+         "score": 86,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1394,6 +1395,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
