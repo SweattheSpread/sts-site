@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 10:06 AM PT",
+ "updated": "Dec 5, 2026, 10:08 AM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -150,11 +150,11 @@
       "date": "20261205",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-12-05T18:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Red Wings",
@@ -205,11 +205,11 @@
       "unverified": true,
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 19:56",
        "start": "2026-12-05T18:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "19:56",
        "teams": [
         {
          "name": "Panthers",
