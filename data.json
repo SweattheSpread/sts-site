@@ -1,5 +1,5 @@
 {
- "updated": "Dec 4, 2026, 7:39 PM PT",
+ "updated": "Dec 4, 2026, 9:09 PM PT",
  "record": {
   "w": 356,
   "l": 354,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-03"
  },
- "pending": 21,
+ "pending": 29,
  "latest": [
   {
    "n": 1197,
@@ -127,6 +127,462 @@
   }
  ],
  "picks": [
+  {
+   "n": 1215,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Arizona St Sun Devils @ Oklahoma Sooners",
+   "pick": "Oklahoma Sooners +2",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T09:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Oklahoma Sooners",
+      "line": 2.0,
+      "label": "Oklahoma Sooners +2",
+      "path": "basketball/mens-college-basketball",
+      "event": "401906809",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 12:00 PM EST",
+       "start": "2026-12-05T17:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Arizona State Sun Devils",
+         "short": "Sun Devils",
+         "abbr": "ASU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Oklahoma Sooners",
+         "short": "Sooners",
+         "abbr": "OU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1208,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Yale Bulldogs @ Delaware Blue Hens",
+   "pick": "Delaware Blue Hens +1.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T11:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Delaware Blue Hens",
+      "line": 1.5,
+      "label": "Delaware Blue Hens +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920908",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 2:00 PM EST",
+       "start": "2026-12-05T19:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Yale Bulldogs",
+         "short": "Bulldogs",
+         "abbr": "YALE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Delaware Blue Hens",
+         "short": "Blue Hens",
+         "abbr": "DEL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1209,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "La Salle Explorers @ Drexel Dragons",
+   "pick": "Drexel Dragons +1.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T11:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Drexel Dragons",
+      "line": 1.5,
+      "label": "Drexel Dragons +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401929278",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 2:00 PM EST",
+       "start": "2026-12-05T19:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "La Salle Explorers",
+         "short": "Explorers",
+         "abbr": "LAS",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Drexel Dragons",
+         "short": "Dragons",
+         "abbr": "DREX",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1210,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "TCU Horned Frogs @ Notre Dame Fighting Irish",
+   "pick": "Notre Dame Fighting Irish +1.5",
+   "odds": -120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T11:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Notre Dame Fighting Irish",
+      "line": 1.5,
+      "label": "Notre Dame Fighting Irish +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401919051",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 2:00 PM EST",
+       "start": "2026-12-05T19:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "TCU Horned Frogs",
+         "short": "Horned Frogs",
+         "abbr": "TCU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Notre Dame Fighting Irish",
+         "short": "Fighting Irish",
+         "abbr": "ND",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1211,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Washington Huskies @ Utah Utes",
+   "pick": "Washington Huskies +1.5",
+   "odds": -118,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T12:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Washington Huskies",
+      "line": 1.5,
+      "label": "Washington Huskies +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401921760",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 3:00 PM EST",
+       "start": "2026-12-05T20:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Washington Huskies",
+         "short": "Huskies",
+         "abbr": "WASH",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Utah Utes",
+         "short": "Utes",
+         "abbr": "UTAH",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1212,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Temple Owls @ Pennsylvania Quakers",
+   "pick": "Pennsylvania Quakers +1.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T13:45:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Pennsylvania Quakers",
+      "line": 1.5,
+      "label": "Pennsylvania Quakers +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401929279",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 4:45 PM EST",
+       "start": "2026-12-05T21:45Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Temple Owls",
+         "short": "Owls",
+         "abbr": "TEM",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Pennsylvania Quakers",
+         "short": "Quakers",
+         "abbr": "PENN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1213,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "UAB Blazers @ Troy Trojans",
+   "pick": "Troy Trojans +2.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T14:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Troy Trojans",
+      "line": 2.5,
+      "label": "Troy Trojans +2.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401919023",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 5:15 PM EST",
+       "start": "2026-12-05T22:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "UAB Blazers",
+         "short": "Blazers",
+         "abbr": "UAB",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Troy Trojans",
+         "short": "Trojans",
+         "abbr": "TROY",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1214,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Gonzaga Bulldogs @ UCLA Bruins",
+   "pick": "Gonzaga Bulldogs +1.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T20:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Gonzaga Bulldogs",
+      "line": 1.5,
+      "label": "Gonzaga Bulldogs +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401926138",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 11:30 PM EST",
+       "start": "2026-12-06T04:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Gonzaga Bulldogs",
+         "short": "Bulldogs",
+         "abbr": "GONZ",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "UCLA Bruins",
+         "short": "Bruins",
+         "abbr": "UCLA",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1165,
    "league": "NFL",
