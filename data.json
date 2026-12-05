@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 2:48 PM PT",
+ "updated": "Dec 5, 2026, 2:57 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -407,16 +407,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:28 - 2nd",
+       "detail": "Halftime",
        "start": "2026-12-05T21:00Z",
        "period": 2,
-       "clock": "0:28",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Texas Longhorns",
          "short": "Longhorns",
          "abbr": "TEX",
-         "score": 3,
+         "score": 10,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1582,7 +1582,36 @@
       "label": "New England Patriots +5",
       "path": "football/nfl",
       "event": "401873109",
-      "date": "20261210"
+      "date": "20261210",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/10 - 8:15 PM EST",
+       "start": "2026-12-11T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Minnesota Vikings",
+         "short": "Vikings",
+         "abbr": "MIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -1929,10 +1958,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:33 - 1st",
+       "detail": "15:03 - 1st",
        "start": "2026-12-05T22:47Z",
        "period": 1,
-       "clock": "15:33",
+       "clock": "15:03",
        "teams": [
         {
          "name": "UAB Blazers",
@@ -2578,10 +2607,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:45 - 1st",
+       "detail": "3:11 - 1st",
        "start": "2026-12-05T22:00Z",
        "period": 1,
-       "clock": "3:45",
+       "clock": "3:11",
        "teams": [
         {
          "name": "Cal State Northridge Matadors",
@@ -2598,7 +2627,7 @@
          "name": "Cal State Bakersfield Roadrunners",
          "short": "Roadrunners",
          "abbr": "CSUB",
-         "score": 26,
+         "score": 27,
          "ha": "home",
          "winner": null,
          "linescores": [
