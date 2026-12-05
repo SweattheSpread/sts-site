@@ -1,5 +1,5 @@
 {
- "updated": "Dec 4, 2026, 3:56 PM PT",
+ "updated": "Dec 4, 2026, 4:00 PM PT",
  "record": {
   "w": 356,
   "l": 354,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1198,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Lafayette Leopards @ Fairleigh Dickinson Knights",
-   "pick": "Fairleigh Dickinson +1.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-04T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Fairleigh Dickinson",
-      "line": 1.5,
-      "label": "Fairleigh Dickinson +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401919763",
-      "date": "20261204",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/4 - 7:00 PM EST",
-       "start": "2026-12-05T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Lafayette Leopards",
-         "short": "Leopards",
-         "abbr": "LAF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Fairleigh Dickinson Knights",
-         "short": "Knights",
-         "abbr": "FDU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1207,
    "league": "NBA",
@@ -1251,6 +1194,63 @@
  ],
  "awaiting": [
   {
+   "n": 1198,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Lafayette Leopards @ Fairleigh Dickinson Knights",
+   "pick": "Fairleigh Dickinson +1.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-04T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Fairleigh Dickinson",
+      "line": 1.5,
+      "label": "Fairleigh Dickinson +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401919763",
+      "date": "20261204",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/4 - 7:00 PM EST",
+       "start": "2026-12-05T00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Lafayette Leopards",
+         "short": "Leopards",
+         "abbr": "LAF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Fairleigh Dickinson Knights",
+         "short": "Knights",
+         "abbr": "FDU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1205,
    "league": "NCAAB",
    "type": "Over/Under",
@@ -1276,10 +1276,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "19:38 - 2nd",
        "start": "2026-12-04T23:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "19:38",
        "teams": [
         {
          "name": "Brown Bears",
@@ -1289,6 +1289,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1300,6 +1301,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
