@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 12:59 PM PT",
+ "updated": "Dec 5, 2026, 1:01 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-04"
  },
- "pending": 41,
+ "pending": 43,
  "latest": [
   {
    "n": 1207,
@@ -471,6 +471,63 @@
    }
   },
   {
+   "n": 1233,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Colorado Avalanche @ New York Rangers",
+   "pick": "Will Cuylle Under 2.5 Shots on Goal (Avalanche @ Rangers) (BetMGM)",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Will Cuylle",
+      "ou": "U",
+      "line": 2.5,
+      "label": "Will Cuylle U 2.5",
+      "unverified": true,
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-06T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Avalanche",
+         "short": "COL",
+         "abbr": "COL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Rangers",
+         "short": "NYR",
+         "abbr": "NYR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020470
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1223,
    "league": "NBA",
    "type": "Over/Under",
@@ -663,6 +720,33 @@
      }
     ],
     "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1234,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Memphis Grizzlies @ Portland Trail Blazers",
+   "pick": "Scoot Henderson Under 1.5 Threes (Grizzlies @ Trail Blazers) (BetMGM)",
+   "odds": 120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T19:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Scoot Henderson",
+      "ou": "U",
+      "line": 1.5,
+      "label": "Scoot Henderson U 1.5",
+      "unverified": true
+     }
+    ],
+    "sport": "NBA",
     "ticket": "single"
    }
   },
@@ -1735,16 +1819,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:56 - 2nd",
+       "detail": "2:44 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "3:56",
+       "clock": "2:44",
        "teams": [
         {
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 65,
+         "score": 68,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1756,7 +1840,7 @@
          "name": "Drexel Dragons",
          "short": "Dragons",
          "abbr": "DREX",
-         "score": 55,
+         "score": 58,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1798,16 +1882,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:24 - 2nd",
+       "detail": "1:20 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "3:24",
+       "clock": "1:20",
        "teams": [
         {
          "name": "TCU Horned Frogs",
          "short": "Horned Frogs",
          "abbr": "TCU",
-         "score": 66,
+         "score": 72,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1819,7 +1903,7 @@
          "name": "Notre Dame Fighting Irish",
          "short": "Fighting Irish",
          "abbr": "ND",
-         "score": 65,
+         "score": 70,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2149,16 +2233,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:46 - 2nd",
+       "detail": "2:45 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "3:46",
+       "clock": "2:45",
        "teams": [
         {
          "name": "Western Michigan Broncos",
          "short": "Broncos",
          "abbr": "WMU",
-         "score": 54,
+         "score": 56,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2170,7 +2254,7 @@
          "name": "Bowling Green Falcons",
          "short": "Falcons",
          "abbr": "BGSU",
-         "score": 73,
+         "score": 77,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2217,7 +2301,7 @@
          "name": "Oakland Golden Grizzlies",
          "short": "Oakland Golden Grizzlies",
          "abbr": "",
-         "score": 91,
+         "score": 95,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2265,16 +2349,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:54 - 2nd",
+       "detail": "3:38 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "3:54",
+       "clock": "3:38",
        "teams": [
         {
          "name": "Monmouth Hawks",
          "short": "Hawks",
          "abbr": "MONM",
-         "score": 52,
+         "score": 54,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2286,7 +2370,7 @@
          "name": "Lehigh Mountain Hawks",
          "short": "Mountain Hawks",
          "abbr": "LEH",
-         "score": 56,
+         "score": 57,
          "ha": "home",
          "winner": null,
          "linescores": [
