@@ -1,18 +1,88 @@
 {
- "updated": "Dec 4, 2026, 9:11 PM PT",
+ "updated": "Dec 4, 2026, 11:43 PM PT",
  "record": {
-  "w": 356,
-  "l": 354,
+  "w": 357,
+  "l": 358,
   "p": 5,
-  "n": 715,
-  "units": 62.24,
-  "risked": 1053.2,
-  "roi": 5.91,
+  "n": 720,
+  "units": 59.15,
+  "risked": 1058.2,
+  "roi": 5.59,
   "first": "2026-10-12",
-  "last": "2026-12-03"
+  "last": "2026-12-04"
  },
- "pending": 32,
+ "pending": 27,
  "latest": [
+  {
+   "n": 1207,
+   "date": "2026-12-04",
+   "day": "2026-12-04",
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Philadelphia 76ers @ Atlanta Hawks",
+   "pick": "LeBron James Over 7.5 Rebounds (76ers @ Hawks) (Circa)",
+   "odds": 115,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1206,
+   "date": "2026-12-04",
+   "day": "2026-12-04",
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Florida A&M Rattlers @ Norfolk St Spartans",
+   "pick": "Over 135.5",
+   "odds": -110,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1205,
+   "date": "2026-12-04",
+   "day": "2026-12-04",
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Brown Bears @ Bryant Bulldogs",
+   "pick": "Over 136.5",
+   "odds": -110,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1199,
+   "date": "2026-12-04",
+   "day": "2026-12-04",
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Chicago Blackhawks @ St. Louis Blues",
+   "pick": "Chicago Blackhawks ML",
+   "odds": 223,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1198,
+   "date": "2026-12-04",
+   "day": "2026-12-04",
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Lafayette Leopards @ Fairleigh Dickinson Knights",
+   "pick": "Fairleigh Dickinson +1.5",
+   "odds": -110,
+   "units": 1.0,
+   "result": "W",
+   "pl": 0.91,
+   "ticket": "single"
+  },
   {
    "n": 1197,
    "date": "2026-12-03",
@@ -53,76 +123,6 @@
    "units": 1.0,
    "result": "L",
    "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1194,
-   "date": "2026-12-03",
-   "day": "2026-12-03",
-   "league": "NBA",
-   "type": "Over/Under",
-   "matchup": "Utah Jazz @ Portland Trail Blazers",
-   "pick": "Toumani Camara Under 4.5 rebounds (BetMGM)",
-   "odds": 120,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1193,
-   "date": "2026-12-03",
-   "day": "2026-12-03",
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Kansas City Chiefs @ Los Angeles Rams",
-   "pick": "Konata Mumpfield (LAR) Over 43.5 receiving yards (player prop)",
-   "odds": -110,
-   "units": 5.0,
-   "result": "L",
-   "pl": -5.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1192,
-   "date": "2026-12-03",
-   "day": "2026-12-03",
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "San Jose Sharks @ New York Rangers",
-   "pick": "Tye Kartye Over 1.5 shots on goal (BetMGM)",
-   "odds": 100,
-   "units": 1.0,
-   "result": "W",
-   "pl": 1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1190,
-   "date": "2026-12-03",
-   "day": "2026-12-03",
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Florida Panthers @ Toronto Maple Leafs",
-   "pick": "Aleksander Barkov Under 0.5 points (BetMGM)",
-   "odds": 140,
-   "units": 1.0,
-   "result": "W",
-   "pl": 1.4,
-   "ticket": "single"
-  },
-  {
-   "n": 1189,
-   "date": "2026-12-03",
-   "day": "2026-12-03",
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Florida Panthers @ Toronto Maple Leafs",
-   "pick": "Easton Cowan Over 1.5 shots on goal (BetMGM)",
-   "odds": 130,
-   "units": 1.0,
-   "result": "W",
-   "pl": 1.3,
    "ticket": "single"
   }
  ],
@@ -1652,310 +1652,7 @@
    }
   }
  ],
- "awaiting": [
-  {
-   "n": 1198,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Lafayette Leopards @ Fairleigh Dickinson Knights",
-   "pick": "Fairleigh Dickinson +1.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-04T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Fairleigh Dickinson",
-      "line": 1.5,
-      "label": "Fairleigh Dickinson +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401919763",
-      "date": "20261204",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-05T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Lafayette Leopards",
-         "short": "Leopards",
-         "abbr": "LAF",
-         "score": 74,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Fairleigh Dickinson Knights",
-         "short": "Knights",
-         "abbr": "FDU",
-         "score": 78,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1199,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Chicago Blackhawks @ St. Louis Blues",
-   "pick": "Chicago Blackhawks ML",
-   "odds": 223,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-04T17:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Chicago Blackhawks",
-      "label": "Chicago Blackhawks ML",
-      "path": "hockey/nhl",
-      "event": "401892856",
-      "date": "20261204",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-05T01:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Blackhawks",
-         "short": "CHI",
-         "abbr": "CHI",
-         "score": 0,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Blues",
-         "short": "STL",
-         "abbr": "STL",
-         "score": 3,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020461
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1205,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Brown Bears @ Bryant Bulldogs",
-   "pick": "Over 136.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-04T15:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 136.5,
-      "label": "O 136.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401911314",
-      "date": "20261204",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-04T23:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Brown Bears",
-         "short": "Bears",
-         "abbr": "BRWN",
-         "score": 67,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Bryant Bulldogs",
-         "short": "Bulldogs",
-         "abbr": "BRY",
-         "score": 64,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1206,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Florida A&M Rattlers @ Norfolk St Spartans",
-   "pick": "Over 135.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-04T17:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 135.5,
-      "label": "O 135.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401925899",
-      "date": "20261204",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-05T01:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Florida A&M Rattlers",
-         "short": "Rattlers",
-         "abbr": "FAMU",
-         "score": 59,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Norfolk State Spartans",
-         "short": "Spartans",
-         "abbr": "NORF",
-         "score": 70,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1207,
-   "league": "NBA",
-   "type": "Over/Under",
-   "matchup": "Philadelphia 76ers @ Atlanta Hawks",
-   "pick": "LeBron James Over 7.5 Rebounds (76ers @ Hawks) (Circa)",
-   "odds": 115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-04T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "LeBron James",
-      "ou": "O",
-      "line": 7.5,
-      "label": "LeBron James O 7.5",
-      "unverified": true,
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-05T00:13:00Z",
-       "teams": [
-        {
-         "name": "Philadelphia 76ers",
-         "short": "Philadelphia 76ers",
-         "abbr": "",
-         "score": 98,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Atlanta Hawks",
-         "short": "Atlanta Hawks",
-         "abbr": "",
-         "score": 107,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -2164,6 +1861,10 @@
   "2026-12-03": {
    "u": -4.03,
    "n": 14
+  },
+  "2026-12-04": {
+   "u": -3.09,
+   "n": 5
   }
  }
 }
