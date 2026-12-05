@@ -1,5 +1,5 @@
 {
- "updated": "Dec 4, 2026, 4:12 PM PT",
+ "updated": "Dec 4, 2026, 4:14 PM PT",
  "record": {
   "w": 356,
   "l": 354,
@@ -1191,10 +1191,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "16:45 - 1st",
+       "detail": "15:57 - 1st",
        "start": "2026-12-05T00:00Z",
        "period": 1,
-       "clock": "16:45",
+       "clock": "15:57",
        "teams": [
         {
          "name": "Lafayette Leopards",
@@ -1253,16 +1253,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:47 - 2nd",
+       "detail": "12:52 - 2nd",
        "start": "2026-12-04T23:00Z",
        "period": 2,
-       "clock": "14:47",
+       "clock": "12:52",
        "teams": [
         {
          "name": "Brown Bears",
          "short": "Bears",
          "abbr": "BRWN",
-         "score": 55,
+         "score": 57,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1274,7 +1274,7 @@
          "name": "Bryant Bulldogs",
          "short": "Bulldogs",
          "abbr": "BRY",
-         "score": 42,
+         "score": 46,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1314,8 +1314,8 @@
       "unverified": true,
       "snapshot": {
        "source": "odds-api",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "Live",
        "start": "2026-12-05T00:13:00Z",
        "teams": [
         {
