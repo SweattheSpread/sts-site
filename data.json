@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 12:21 PM PT",
+ "updated": "Dec 5, 2026, 12:24 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-04"
  },
- "pending": 38,
+ "pending": 40,
  "latest": [
   {
    "n": 1207,
@@ -295,6 +295,121 @@
      }
     ],
     "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1230,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Toronto Maple Leafs @ Carolina Hurricanes",
+   "pick": "Carolina Hurricanes to win in REGULATION (60-minute 3-way result; tie after regulation LOSES; not OT-inclusive ML, not draw-no-bet)",
+   "odds": -159,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-05T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Carolina Hurricanes",
+      "label": "Carolina Hurricanes ML",
+      "path": "hockey/nhl",
+      "event": "401892866",
+      "date": "20261205",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-06T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Maple Leafs",
+         "short": "TOR",
+         "abbr": "TOR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020471
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1231,
+   "league": "NHL",
+   "type": "Spread",
+   "matchup": "Toronto Maple Leafs @ Carolina Hurricanes",
+   "pick": "Carolina Hurricanes -1.5 (full-game puck line)",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Carolina Hurricanes",
+      "line": -1.5,
+      "label": "Carolina Hurricanes -1.5",
+      "path": "hockey/nhl",
+      "event": "401892866",
+      "date": "20261205",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-06T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Maple Leafs",
+         "short": "TOR",
+         "abbr": "TOR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020471
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   },
@@ -1500,16 +1615,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:01 - 2nd",
+       "detail": "9:56 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "10:01",
+       "clock": "9:56",
        "teams": [
         {
          "name": "Yale Bulldogs",
          "short": "Bulldogs",
          "abbr": "YALE",
-         "score": 45,
+         "score": 46,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1563,10 +1678,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "16:51 - 2nd",
+       "detail": "16:01 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "16:51",
+       "clock": "16:01",
        "teams": [
         {
          "name": "La Salle Explorers",
@@ -1584,7 +1699,7 @@
          "name": "Drexel Dragons",
          "short": "Dragons",
          "abbr": "DREX",
-         "score": 28,
+         "score": 30,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1626,16 +1741,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:45 - 2nd",
+       "detail": "14:28 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "14:45",
+       "clock": "14:28",
        "teams": [
         {
          "name": "TCU Horned Frogs",
          "short": "Horned Frogs",
          "abbr": "TCU",
-         "score": 46,
+         "score": 48,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1689,16 +1804,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:01 - 1st",
+       "detail": "7:48 - 1st",
        "start": "2026-12-05T20:00Z",
        "period": 1,
-       "clock": "10:01",
+       "clock": "7:48",
        "teams": [
         {
          "name": "Washington Huskies",
          "short": "Huskies",
          "abbr": "WASH",
-         "score": 14,
+         "score": 16,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1709,7 +1824,7 @@
          "name": "Utah Utes",
          "short": "Utes",
          "abbr": "UTAH",
-         "score": 26,
+         "score": 28,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1977,10 +2092,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:27 - 2nd",
+       "detail": "15:20 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "15:27",
+       "clock": "15:20",
        "teams": [
         {
          "name": "Western Michigan Broncos",
@@ -2045,7 +2160,7 @@
          "name": "Oakland Golden Grizzlies",
          "short": "Oakland Golden Grizzlies",
          "abbr": "",
-         "score": 69,
+         "score": 70,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2054,7 +2169,7 @@
          "name": "IUPUI Jaguars",
          "short": "IUPUI Jaguars",
          "abbr": "",
-         "score": 57,
+         "score": 60,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2093,16 +2208,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:59 - 2nd",
+       "detail": "13:11 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "13:59",
+       "clock": "13:11",
        "teams": [
         {
          "name": "Monmouth Hawks",
          "short": "Hawks",
          "abbr": "MONM",
-         "score": 36,
+         "score": 39,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2155,16 +2270,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 11:35",
+       "detail": "P3 10:12",
        "start": "2026-12-05T18:00:00Z",
        "period": 3,
-       "clock": "11:35",
+       "clock": "10:12",
        "teams": [
         {
          "name": "Red Wings",
          "short": "DET",
          "abbr": "DET",
-         "score": 1,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2210,10 +2325,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 10:13",
+       "detail": "P3 08:37",
        "start": "2026-12-05T18:00:00Z",
        "period": 3,
-       "clock": "10:13",
+       "clock": "08:37",
        "teams": [
         {
          "name": "Panthers",

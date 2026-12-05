@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 12:21 PM PT",
+ "updated": "Dec 5, 2026, 12:24 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-04"
  },
- "pending": 38,
+ "pending": 40,
  "plays": [
   {
    "n": 334,
@@ -12008,6 +12008,38 @@
    "matchup": "Dallas Stars @ Vancouver Canucks",
    "pick": "Marco Rossi Over 1.5 Shots on Goal (Stars @ Canucks) (BetMGM)",
    "odds": 110,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1230,
+   "date": "2026-12-05",
+   "day": "2026-12-05",
+   "league": "NHL",
+   "market": "ml",
+   "market_label": "Moneyline",
+   "ticket": "single",
+   "matchup": "Toronto Maple Leafs @ Carolina Hurricanes",
+   "pick": "Carolina Hurricanes to win in REGULATION (60-minute 3-way result; tie after regulation LOSES; not OT-inclusive ML, not draw-no-bet)",
+   "odds": -159,
+   "units": 3.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1231,
+   "date": "2026-12-05",
+   "day": "2026-12-05",
+   "league": "NHL",
+   "market": "spread",
+   "market_label": "Spread",
+   "ticket": "single",
+   "matchup": "Toronto Maple Leafs @ Carolina Hurricanes",
+   "pick": "Carolina Hurricanes -1.5 (full-game puck line)",
+   "odds": -108,
    "units": 1.0,
    "result": null,
    "pl": null,
