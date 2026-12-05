@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 10:08 AM PT",
+ "updated": "Dec 5, 2026, 10:11 AM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -127,118 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1224,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Detroit Red Wings @ Boston Bruins",
-   "pick": "Boston Bruins to win in REGULATION (60-minute 3-way result; tie after regulation LOSES; not OT-inclusive ML, not draw-no-bet)",
-   "odds": -101,
-   "units": 1.5,
-   "gap": null,
-   "start": "2026-12-05T10:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Boston Bruins",
-      "label": "Boston Bruins ML",
-      "path": "hockey/nhl",
-      "event": "401892859",
-      "date": "20261205",
-      "snapshot": {
-       "source": "nhl",
-       "state": "in",
-       "detail": "P1 20:00",
-       "start": "2026-12-05T18:00:00Z",
-       "period": 1,
-       "clock": "20:00",
-       "teams": [
-        {
-         "name": "Red Wings",
-         "short": "DET",
-         "abbr": "DET",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Bruins",
-         "short": "BOS",
-         "abbr": "BOS",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020464
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1225,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Florida Panthers @ Montr\u00e9al Canadiens",
-   "pick": "Montr\u00e9al Canadiens ML",
-   "odds": -107,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-05T10:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Montr\u00e9al Canadiens",
-      "label": "Montr\u00e9al Canadiens ML",
-      "unverified": true,
-      "snapshot": {
-       "source": "nhl",
-       "state": "in",
-       "detail": "P1 19:56",
-       "start": "2026-12-05T18:00:00Z",
-       "period": 1,
-       "clock": "19:56",
-       "teams": [
-        {
-         "name": "Panthers",
-         "short": "FLA",
-         "abbr": "FLA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Canadiens",
-         "short": "MTL",
-         "abbr": "MTL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020465
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1208,
    "league": "NCAAB",
@@ -2007,6 +1895,118 @@
      }
     ],
     "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1224,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Detroit Red Wings @ Boston Bruins",
+   "pick": "Boston Bruins to win in REGULATION (60-minute 3-way result; tie after regulation LOSES; not OT-inclusive ML, not draw-no-bet)",
+   "odds": -101,
+   "units": 1.5,
+   "gap": null,
+   "start": "2026-12-05T10:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Boston Bruins",
+      "label": "Boston Bruins ML",
+      "path": "hockey/nhl",
+      "event": "401892859",
+      "date": "20261205",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 17:42",
+       "start": "2026-12-05T18:00:00Z",
+       "period": 1,
+       "clock": "17:42",
+       "teams": [
+        {
+         "name": "Red Wings",
+         "short": "DET",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Bruins",
+         "short": "BOS",
+         "abbr": "BOS",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020464
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1225,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Florida Panthers @ Montr\u00e9al Canadiens",
+   "pick": "Montr\u00e9al Canadiens ML",
+   "odds": -107,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T10:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Montr\u00e9al Canadiens",
+      "label": "Montr\u00e9al Canadiens ML",
+      "unverified": true,
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:43",
+       "start": "2026-12-05T18:00:00Z",
+       "period": 1,
+       "clock": "18:43",
+       "teams": [
+        {
+         "name": "Panthers",
+         "short": "FLA",
+         "abbr": "FLA",
+         "score": 1,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Canadiens",
+         "short": "MTL",
+         "abbr": "MTL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020465
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   }
