@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 2:13 PM PT",
+ "updated": "Dec 5, 2026, 2:20 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-04"
  },
- "pending": 43,
+ "pending": 45,
  "latest": [
   {
    "n": 1207,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1213,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "UAB Blazers @ Troy Trojans",
-   "pick": "Troy Trojans +2.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-05T14:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Troy Trojans",
-      "line": 2.5,
-      "label": "Troy Trojans +2.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401919023",
-      "date": "20261205",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/5 - 5:15 PM EST",
-       "start": "2026-12-05T22:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "UAB Blazers",
-         "short": "Blazers",
-         "abbr": "UAB",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Troy Trojans",
-         "short": "Trojans",
-         "abbr": "TROY",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1230,
    "league": "NHL",
@@ -464,10 +407,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:51 - 2nd",
+       "detail": "9:29 - 2nd",
        "start": "2026-12-05T21:00Z",
        "period": 2,
-       "clock": "10:51",
+       "clock": "9:29",
        "teams": [
         {
          "name": "Texas Longhorns",
@@ -635,6 +578,60 @@
       "ou": "U",
       "line": 1.5,
       "label": "Scoot Henderson U 1.5",
+      "unverified": true
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1235,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Memphis Grizzlies @ Portland Trail Blazers",
+   "pick": "Jaylen Wells Under 9.5 Points (Grizzlies @ Trail Blazers) (BetMGM)",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T19:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Jaylen Wells",
+      "ou": "U",
+      "line": 9.5,
+      "label": "Jaylen Wells U 9.5",
+      "unverified": true
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1236,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Memphis Grizzlies @ Portland Trail Blazers",
+   "pick": "Jaylen Wells Under 1.5 Threes (Grizzlies @ Trail Blazers) (BetMGM)",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T19:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Jaylen Wells",
+      "ou": "U",
+      "line": 1.5,
+      "label": "Jaylen Wells U 1.5",
       "unverified": true
      }
     ],
@@ -1179,7 +1176,36 @@
       "label": "New England Patriots +13.5",
       "path": "football/nfl",
       "event": "401873105",
-      "date": "20261206"
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 4:25 PM EST",
+       "start": "2026-12-06T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -1267,7 +1293,36 @@
       "label": "Ty Johnson longest reception O 10.5 -111",
       "path": "football/nfl",
       "event": "401873105",
-      "date": "20261206"
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 4:25 PM EST",
+       "start": "2026-12-06T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -1297,7 +1352,36 @@
       "label": "Khalil Shakir longest reception O 16.5 -140",
       "path": "football/nfl",
       "event": "401873105",
-      "date": "20261206"
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 4:25 PM EST",
+       "start": "2026-12-06T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -1325,7 +1409,36 @@
       "label": "Buffalo Bills -8.5",
       "path": "football/nfl",
       "event": "401873105",
-      "date": "20261206"
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 4:25 PM EST",
+       "start": "2026-12-06T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -1784,16 +1897,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:03 - 1st",
+       "detail": "8:02 - 1st",
        "start": "2026-12-05T21:45Z",
        "period": 1,
-       "clock": "9:03",
+       "clock": "8:02",
        "teams": [
         {
          "name": "Temple Owls",
          "short": "Owls",
          "abbr": "TEM",
-         "score": 32,
+         "score": 34,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1804,12 +1917,69 @@
          "name": "Pennsylvania Quakers",
          "short": "Quakers",
          "abbr": "PENN",
-         "score": 29,
+         "score": 33,
          "ha": "home",
          "winner": null,
          "linescores": [
           0
          ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1213,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "UAB Blazers @ Troy Trojans",
+   "pick": "Troy Trojans +2.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T14:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Troy Trojans",
+      "line": 2.5,
+      "label": "Troy Trojans +2.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401919023",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 5:15 PM EST",
+       "start": "2026-12-05T22:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "UAB Blazers",
+         "short": "Blazers",
+         "abbr": "UAB",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Troy Trojans",
+         "short": "Trojans",
+         "abbr": "TROY",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
         }
        ]
       },
@@ -2433,16 +2603,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:45 - 1st",
+       "detail": "15:15 - 1st",
        "start": "2026-12-05T22:00Z",
        "period": 1,
-       "clock": "15:45",
+       "clock": "15:15",
        "teams": [
         {
          "name": "Cal State Northridge Matadors",
          "short": "Matadors",
          "abbr": "CSUN",
-         "score": 12,
+         "score": 14,
          "ha": "away",
          "winner": null,
          "linescores": [
