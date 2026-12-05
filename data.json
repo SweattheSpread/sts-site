@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 1:59 PM PT",
+ "updated": "Dec 5, 2026, 2:02 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1227,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "CSU Northridge Matadors @ CSU Bakersfield Roadrunners",
-   "pick": "CSU Bakersfield +1.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-05T14:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "CSU Bakersfield",
-      "line": 1.5,
-      "label": "CSU Bakersfield +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401917385",
-      "date": "20261205",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/5 - 5:00 PM EST",
-       "start": "2026-12-05T22:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Cal State Northridge Matadors",
-         "short": "Matadors",
-         "abbr": "CSUN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Cal State Bakersfield Roadrunners",
-         "short": "Roadrunners",
-         "abbr": "CSUB",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1213,
    "league": "NCAAB",
@@ -521,10 +464,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "13:17 - 2nd",
        "start": "2026-12-05T21:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "13:17",
        "teams": [
         {
          "name": "Texas Longhorns",
@@ -534,6 +477,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -545,6 +489,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1892,10 +1837,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:53 - 2nd",
+       "detail": "1:25 - 2nd",
        "start": "2026-12-05T20:00Z",
        "period": 2,
-       "clock": "1:53",
+       "clock": "1:25",
        "teams": [
         {
          "name": "Washington Huskies",
@@ -1955,16 +1900,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:48 - 1st",
+       "detail": "13:38 - 1st",
        "start": "2026-12-05T21:45Z",
        "period": 1,
-       "clock": "15:48",
+       "clock": "13:38",
        "teams": [
         {
          "name": "Temple Owls",
          "short": "Owls",
          "abbr": "TEM",
-         "score": 10,
+         "score": 16,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1975,7 +1920,7 @@
          "name": "Pennsylvania Quakers",
          "short": "Quakers",
          "abbr": "PENN",
-         "score": 12,
+         "score": 22,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2576,6 +2521,67 @@
      }
     ],
     "sport": "NCAAF",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1227,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "CSU Northridge Matadors @ CSU Bakersfield Roadrunners",
+   "pick": "CSU Bakersfield +1.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T14:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "CSU Bakersfield",
+      "line": 1.5,
+      "label": "CSU Bakersfield +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401917385",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "19:32 - 1st",
+       "start": "2026-12-05T22:00Z",
+       "period": 1,
+       "clock": "19:32",
+       "teams": [
+        {
+         "name": "Cal State Northridge Matadors",
+         "short": "Matadors",
+         "abbr": "CSUN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Cal State Bakersfield Roadrunners",
+         "short": "Roadrunners",
+         "abbr": "CSUB",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
     "ticket": "single"
    }
   }
