@@ -1,5 +1,5 @@
 {
- "updated": "Dec 4, 2026, 6:05 PM PT",
+ "updated": "Dec 4, 2026, 6:07 PM PT",
  "record": {
   "w": 356,
   "l": 354,
@@ -1076,10 +1076,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:22 - 2nd",
+       "detail": "0:18 - 2nd",
        "start": "2026-12-05T00:00Z",
        "period": 2,
-       "clock": "0:22",
+       "clock": "0:18",
        "teams": [
         {
          "name": "Lafayette Leopards",
@@ -1138,10 +1138,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 18:35",
+       "detail": "P2 17:48",
        "start": "2026-12-05T01:00:00Z",
        "period": 2,
-       "clock": "18:35",
+       "clock": "17:48",
        "teams": [
         {
          "name": "Blackhawks",
@@ -1261,16 +1261,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:18 - 1st",
+       "detail": "6:21 - 1st",
        "start": "2026-12-05T01:30Z",
        "period": 1,
-       "clock": "7:18",
+       "clock": "6:21",
        "teams": [
         {
          "name": "Florida A&M Rattlers",
          "short": "Rattlers",
          "abbr": "FAMU",
-         "score": 9,
+         "score": 13,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1281,7 +1281,7 @@
          "name": "Norfolk State Spartans",
          "short": "Spartans",
          "abbr": "NORF",
-         "score": 25,
+         "score": 28,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1337,7 +1337,7 @@
          "name": "Atlanta Hawks",
          "short": "Atlanta Hawks",
          "abbr": "",
-         "score": 77,
+         "score": 79,
          "ha": "home",
          "winner": null,
          "linescores": []
