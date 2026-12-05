@@ -1,5 +1,5 @@
 {
- "updated": "Dec 4, 2026, 9:09 PM PT",
+ "updated": "Dec 4, 2026, 9:11 PM PT",
  "record": {
   "w": 356,
   "l": 354,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-03"
  },
- "pending": 29,
+ "pending": 32,
  "latest": [
   {
    "n": 1197,
@@ -127,6 +127,152 @@
   }
  ],
  "picks": [
+  {
+   "n": 1216,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Hersonissos 7: Ryan Peniston vs Oleksii Krutykh",
+   "pick": "Oleksii Krutykh ML",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T01:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Oleksii Krutykh",
+      "label": "Oleksii Krutykh ML",
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3396021",
+       "state": "pre",
+       "detail": "Scheduled",
+       "tennis": [
+        {
+         "name": "Peniston R.",
+         "winner": false,
+         "sets": []
+        },
+        {
+         "name": "Krutykh O.",
+         "winner": false,
+         "sets": []
+        }
+       ],
+       "tour": "Hersonissos 7 challenger"
+      },
+      "path": "tennis/explorer",
+      "event": "3396021",
+      "source": "tennis-explorer",
+      "date": "20261205"
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1217,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Soma Bay 2: Peter Makk vs Filip Misolic",
+   "pick": "Peter Makk ML",
+   "odds": 181,
+   "units": 0.5,
+   "gap": null,
+   "start": "2026-12-05T02:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Peter Makk",
+      "label": "Peter Makk ML",
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3395941",
+       "state": "pre",
+       "detail": "Scheduled",
+       "tennis": [
+        {
+         "name": "Makk P.",
+         "winner": false,
+         "sets": []
+        },
+        {
+         "name": "Misolic F.",
+         "winner": false,
+         "sets": []
+        }
+       ],
+       "tour": "Soma Bay 2 challenger"
+      },
+      "path": "tennis/explorer",
+      "event": "3395941",
+      "source": "tennis-explorer",
+      "date": "20261205"
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1218,
+   "league": "Tennis",
+   "type": "Spread",
+   "matchup": "Challenger Soma Bay 2: Peter Makk vs Filip Misolic",
+   "pick": "Peter Makk +1.5 sets",
+   "odds": -139,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-05T02:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Peter Makk",
+      "line": 1.5,
+      "unit": "set",
+      "label": "Peter Makk +1.5 sets",
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3395941",
+       "state": "pre",
+       "detail": "Scheduled",
+       "tennis": [
+        {
+         "name": "Makk P.",
+         "winner": false,
+         "sets": []
+        },
+        {
+         "name": "Misolic F.",
+         "winner": false,
+         "sets": []
+        }
+       ],
+       "tour": "Soma Bay 2 challenger"
+      },
+      "path": "tennis/explorer",
+      "event": "3395941",
+      "source": "tennis-explorer",
+      "date": "20261205"
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1215,
    "league": "NCAAB",
