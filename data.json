@@ -1,5 +1,5 @@
 {
- "updated": "Dec 4, 2026, 4:07 PM PT",
+ "updated": "Dec 4, 2026, 4:12 PM PT",
  "record": {
   "w": 356,
   "l": 354,
@@ -127,33 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1207,
-   "league": "NBA",
-   "type": "Over/Under",
-   "matchup": "Philadelphia 76ers @ Atlanta Hawks",
-   "pick": "LeBron James Over 7.5 Rebounds (76ers @ Hawks) (Circa)",
-   "odds": 115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-04T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "LeBron James",
-      "ou": "O",
-      "line": 7.5,
-      "label": "LeBron James O 7.5",
-      "unverified": true
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1199,
    "league": "NHL",
@@ -1218,16 +1191,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "19:57 - 1st",
+       "detail": "16:45 - 1st",
        "start": "2026-12-05T00:00Z",
        "period": 1,
-       "clock": "19:57",
+       "clock": "16:45",
        "teams": [
         {
          "name": "Lafayette Leopards",
          "short": "Leopards",
          "abbr": "LAF",
-         "score": 0,
+         "score": 8,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1238,7 +1211,7 @@
          "name": "Fairleigh Dickinson Knights",
          "short": "Knights",
          "abbr": "FDU",
-         "score": 0,
+         "score": 10,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1280,16 +1253,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "16:17 - 2nd",
+       "detail": "14:47 - 2nd",
        "start": "2026-12-04T23:00Z",
        "period": 2,
-       "clock": "16:17",
+       "clock": "14:47",
        "teams": [
         {
          "name": "Brown Bears",
          "short": "Bears",
          "abbr": "BRWN",
-         "score": 51,
+         "score": 55,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1301,7 +1274,7 @@
          "name": "Bryant Bulldogs",
          "short": "Bulldogs",
          "abbr": "BRY",
-         "score": 39,
+         "score": 42,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1315,6 +1288,60 @@
      }
     ],
     "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1207,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Philadelphia 76ers @ Atlanta Hawks",
+   "pick": "LeBron James Over 7.5 Rebounds (76ers @ Hawks) (Circa)",
+   "odds": 115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-04T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "LeBron James",
+      "ou": "O",
+      "line": 7.5,
+      "label": "LeBron James O 7.5",
+      "unverified": true,
+      "snapshot": {
+       "source": "odds-api",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-05T00:13:00Z",
+       "teams": [
+        {
+         "name": "Philadelphia 76ers",
+         "short": "Philadelphia 76ers",
+         "abbr": "",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Atlanta Hawks",
+         "short": "Atlanta Hawks",
+         "abbr": "",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
+     }
+    ],
+    "sport": "NBA",
     "ticket": "single"
    }
   }
