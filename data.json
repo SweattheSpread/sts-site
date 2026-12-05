@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 11:59 AM PT",
+ "updated": "Dec 5, 2026, 12:02 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1211,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Washington Huskies @ Utah Utes",
-   "pick": "Washington Huskies +1.5",
-   "odds": -118,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-05T12:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Washington Huskies",
-      "line": 1.5,
-      "label": "Washington Huskies +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401921760",
-      "date": "20261205",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/5 - 3:00 PM EST",
-       "start": "2026-12-05T20:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Washington Huskies",
-         "short": "Huskies",
-         "abbr": "WASH",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Utah Utes",
-         "short": "Utes",
-         "abbr": "UTAH",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1212,
    "league": "NCAAB",
@@ -1716,6 +1659,67 @@
    }
   },
   {
+   "n": 1211,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Washington Huskies @ Utah Utes",
+   "pick": "Washington Huskies +1.5",
+   "odds": -118,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T12:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Washington Huskies",
+      "line": 1.5,
+      "label": "Washington Huskies +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401921760",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "19:43 - 1st",
+       "start": "2026-12-05T20:00Z",
+       "period": 1,
+       "clock": "19:43",
+       "teams": [
+        {
+         "name": "Washington Huskies",
+         "short": "Huskies",
+         "abbr": "WASH",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Utah Utes",
+         "short": "Utes",
+         "abbr": "UTAH",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1215,
    "league": "NCAAB",
    "type": "Spread",
@@ -2141,10 +2145,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 06:11",
+       "detail": "P2 03:26",
        "start": "2026-12-05T18:00:00Z",
        "period": 2,
-       "clock": "06:11",
+       "clock": "03:26",
        "teams": [
         {
          "name": "Red Wings",
@@ -2196,10 +2200,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 00:00",
+       "detail": "P3 20:00",
        "start": "2026-12-05T18:00:00Z",
-       "period": 2,
-       "clock": "00:00",
+       "period": 3,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Panthers",
@@ -2255,16 +2259,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 4th",
+       "detail": "1:49 - 4th",
        "start": "2026-12-05T17:00Z",
        "period": 4,
-       "clock": "2:00",
+       "clock": "1:49",
        "teams": [
         {
          "name": "Wake Forest Demon Deacons",
          "short": "Demon Deacons",
          "abbr": "WAKE",
-         "score": 31,
+         "score": 34,
          "ha": "away",
          "winner": null,
          "linescores": [
