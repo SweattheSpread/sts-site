@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 10:24 AM PT",
+ "updated": "Dec 5, 2026, 10:27 AM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-04"
  },
- "pending": 35,
+ "pending": 36,
  "latest": [
   {
    "n": 1207,
@@ -538,6 +538,63 @@
          "name": "Pennsylvania Quakers",
          "short": "Quakers",
          "abbr": "PENN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1227,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "CSU Northridge Matadors @ CSU Bakersfield Roadrunners",
+   "pick": "CSU Bakersfield +1.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T14:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "CSU Bakersfield",
+      "line": 1.5,
+      "label": "CSU Bakersfield +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401917385",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 5:00 PM EST",
+       "start": "2026-12-05T22:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Cal State Northridge Matadors",
+         "short": "Matadors",
+         "abbr": "CSUN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Cal State Bakersfield Roadrunners",
+         "short": "Roadrunners",
+         "abbr": "CSUB",
          "score": 0,
          "ha": "home",
          "winner": null,
@@ -1698,16 +1755,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:11 - 2nd",
+       "detail": "12:42 - 2nd",
        "start": "2026-12-05T17:00Z",
        "period": 2,
-       "clock": "13:11",
+       "clock": "12:42",
        "teams": [
         {
          "name": "Arizona State Sun Devils",
          "short": "Sun Devils",
          "abbr": "ASU",
-         "score": 38,
+         "score": 40,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1924,10 +1981,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 13:02",
+       "detail": "P1 11:17",
        "start": "2026-12-05T18:00:00Z",
        "period": 1,
-       "clock": "13:02",
+       "clock": "11:17",
        "teams": [
         {
          "name": "Red Wings",
@@ -1979,10 +2036,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 08:40",
+       "detail": "P1 07:42",
        "start": "2026-12-05T18:00:00Z",
        "period": 1,
-       "clock": "08:40",
+       "clock": "07:42",
        "teams": [
         {
          "name": "Panthers",
@@ -2038,10 +2095,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:29 - 2nd",
+       "detail": "2:00 - 2nd",
        "start": "2026-12-05T17:00Z",
        "period": 2,
-       "clock": "2:29",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Wake Forest Demon Deacons",
