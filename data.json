@@ -1,5 +1,5 @@
 {
- "updated": "Dec 4, 2026, 5:29 PM PT",
+ "updated": "Dec 4, 2026, 5:31 PM PT",
  "record": {
   "w": 356,
   "l": 354,
@@ -127,64 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1206,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Florida A&M Rattlers @ Norfolk St Spartans",
-   "pick": "Over 135.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-04T17:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 135.5,
-      "label": "O 135.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401925899",
-      "date": "20261204",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/4 - 8:30 PM EST",
-       "start": "2026-12-05T01:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Florida A&M Rattlers",
-         "short": "Rattlers",
-         "abbr": "FAMU",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Norfolk State Spartans",
-         "short": "Spartans",
-         "abbr": "NORF",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1165,
    "league": "NFL",
@@ -1134,10 +1076,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:17 - 2nd",
+       "detail": "10:51 - 2nd",
        "start": "2026-12-05T00:00Z",
        "period": 2,
-       "clock": "11:17",
+       "clock": "10:51",
        "teams": [
         {
          "name": "Lafayette Leopards",
@@ -1196,10 +1138,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 08:04",
+       "detail": "P1 05:35",
        "start": "2026-12-05T01:00:00Z",
        "period": 1,
-       "clock": "08:04",
+       "clock": "05:35",
        "teams": [
         {
          "name": "Blackhawks",
@@ -1294,6 +1236,64 @@
    }
   },
   {
+   "n": 1206,
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Florida A&M Rattlers @ Norfolk St Spartans",
+   "pick": "Over 135.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-04T17:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 135.5,
+      "label": "O 135.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401925899",
+      "date": "20261204",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/4 - 8:30 PM EST",
+       "start": "2026-12-05T01:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Florida A&M Rattlers",
+         "short": "Rattlers",
+         "abbr": "FAMU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Norfolk State Spartans",
+         "short": "Spartans",
+         "abbr": "NORF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1207,
    "league": "NBA",
    "type": "Over/Under",
@@ -1333,7 +1333,7 @@
          "name": "Atlanta Hawks",
          "short": "Atlanta Hawks",
          "abbr": "",
-         "score": 51,
+         "score": 53,
          "ha": "home",
          "winner": null,
          "linescores": []
