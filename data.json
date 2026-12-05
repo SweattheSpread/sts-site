@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 12:49 PM PT",
+ "updated": "Dec 5, 2026, 12:51 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -1671,19 +1671,19 @@
       "date": "20261205",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:00 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-05T19:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Yale Bulldogs",
          "short": "Bulldogs",
          "abbr": "YALE",
-         "score": 56,
+         "score": 58,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -1695,7 +1695,7 @@
          "abbr": "DEL",
          "score": 76,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1735,16 +1735,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:58 - 2nd",
+       "detail": "6:28 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "7:58",
+       "clock": "6:28",
        "teams": [
         {
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 57,
+         "score": 59,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1756,7 +1756,7 @@
          "name": "Drexel Dragons",
          "short": "Dragons",
          "abbr": "DREX",
-         "score": 48,
+         "score": 51,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1798,16 +1798,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:37 - 2nd",
+       "detail": "5:30 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "6:37",
+       "clock": "5:30",
        "teams": [
         {
          "name": "TCU Horned Frogs",
          "short": "Horned Frogs",
          "abbr": "TCU",
-         "score": 60,
+         "score": 63,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1819,7 +1819,7 @@
          "name": "Notre Dame Fighting Irish",
          "short": "Fighting Irish",
          "abbr": "ND",
-         "score": 58,
+         "score": 61,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2149,16 +2149,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:32 - 2nd",
+       "detail": "5:23 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "6:32",
+       "clock": "5:23",
        "teams": [
         {
          "name": "Western Michigan Broncos",
          "short": "Broncos",
          "abbr": "WMU",
-         "score": 39,
+         "score": 48,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2170,7 +2170,7 @@
          "name": "Bowling Green Falcons",
          "short": "Falcons",
          "abbr": "BGSU",
-         "score": 69,
+         "score": 70,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2226,7 +2226,7 @@
          "name": "IUPUI Jaguars",
          "short": "IUPUI Jaguars",
          "abbr": "",
-         "score": 83,
+         "score": 86,
          "ha": "home",
          "winner": null,
          "linescores": []
