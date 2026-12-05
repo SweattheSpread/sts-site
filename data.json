@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 12:22 AM PT",
+ "updated": "Dec 5, 2026, 1:04 AM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-04"
  },
- "pending": 27,
+ "pending": 31,
  "latest": [
   {
    "n": 1207,
@@ -127,54 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1216,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger Hersonissos 7: Ryan Peniston vs Oleksii Krutykh",
-   "pick": "Oleksii Krutykh ML",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-05T01:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Oleksii Krutykh",
-      "label": "Oleksii Krutykh ML",
-      "snapshot": {
-       "source": "tennis-explorer",
-       "path": "tennis/explorer",
-       "event": "3396021",
-       "state": "pre",
-       "detail": "Scheduled",
-       "tennis": [
-        {
-         "name": "Peniston R.",
-         "winner": false,
-         "sets": []
-        },
-        {
-         "name": "Krutykh O.",
-         "winner": false,
-         "sets": []
-        }
-       ],
-       "tour": "Hersonissos 7 challenger"
-      },
-      "path": "tennis/explorer",
-      "event": "3396021",
-      "source": "tennis-explorer",
-      "date": "20261205"
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1217,
    "league": "Tennis",
@@ -502,6 +454,146 @@
    }
   },
   {
+   "n": 1219,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Western Michigan Broncos @ Bowling Green Falcons",
+   "pick": "Western Michigan +1.5",
+   "odds": -120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T11:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Western Michigan",
+      "line": 1.5,
+      "label": "Western Michigan +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401911040",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 2:00 PM EST",
+       "start": "2026-12-05T19:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Western Michigan Broncos",
+         "short": "Broncos",
+         "abbr": "WMU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Bowling Green Falcons",
+         "short": "Falcons",
+         "abbr": "BGSU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1220,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Oakland Golden Grizzlies @ IUPUI Jaguars",
+   "pick": "IUPUI Jaguars +1",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T11:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "IUPUI Jaguars",
+      "line": 1.0,
+      "label": "IUPUI Jaguars +1",
+      "unverified": true
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1221,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Monmouth Hawks @ Lehigh Mountain Hawks",
+   "pick": "Lehigh Mountain Hawks +1.5",
+   "odds": -125,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T11:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Lehigh Mountain Hawks",
+      "line": 1.5,
+      "label": "Lehigh Mountain Hawks +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401926759",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 2:00 PM EST",
+       "start": "2026-12-05T19:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Monmouth Hawks",
+         "short": "Hawks",
+         "abbr": "MONM",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Lehigh Mountain Hawks",
+         "short": "Mountain Hawks",
+         "abbr": "LEH",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1211,
    "league": "NCAAB",
    "type": "Spread",
@@ -658,6 +750,62 @@
          "name": "Troy Trojans",
          "short": "Trojans",
          "abbr": "TROY",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1222,
+   "league": "NCAAB",
+   "type": "Moneyline",
+   "matchup": "Seattle Redhawks @ San Jose St Spartans",
+   "pick": "Seattle Redhawks ML",
+   "odds": -140,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T18:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Seattle Redhawks",
+      "label": "Seattle Redhawks ML",
+      "path": "basketball/mens-college-basketball",
+      "event": "401911474",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 9:00 PM EST",
+       "start": "2026-12-06T02:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Seattle U Redhawks",
+         "short": "Redhawks",
+         "abbr": "SEA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "San Jos\u00e9 State Spartans",
+         "short": "Spartans",
+         "abbr": "SJSU",
          "score": 0,
          "ha": "home",
          "winner": null,
@@ -1652,7 +1800,56 @@
    }
   }
  ],
- "awaiting": [],
+ "awaiting": [
+  {
+   "n": 1216,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Hersonissos 7: Ryan Peniston vs Oleksii Krutykh",
+   "pick": "Oleksii Krutykh ML",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T01:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Oleksii Krutykh",
+      "label": "Oleksii Krutykh ML",
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3396021",
+       "state": "pre",
+       "detail": "Scheduled",
+       "tennis": [
+        {
+         "name": "Peniston R.",
+         "winner": false,
+         "sets": []
+        },
+        {
+         "name": "Krutykh O.",
+         "winner": false,
+         "sets": []
+        }
+       ],
+       "tour": "Hersonissos 7 challenger"
+      },
+      "path": "tennis/explorer",
+      "event": "3396021",
+      "source": "tennis-explorer",
+      "date": "20261205"
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  }
+ ],
  "daily": {
   "2026-10-12": {
    "u": 5.67,

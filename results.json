@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 12:22 AM PT",
+ "updated": "Dec 5, 2026, 1:04 AM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-04"
  },
- "pending": 27,
+ "pending": 31,
  "plays": [
   {
    "n": 334,
@@ -11833,6 +11833,70 @@
    "pick": "Peter Makk +1.5 sets",
    "odds": -139,
    "units": 2.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1219,
+   "date": "2026-12-05",
+   "day": "2026-12-05",
+   "league": "NCAAB",
+   "market": "spread",
+   "market_label": "Spread",
+   "ticket": "single",
+   "matchup": "Western Michigan Broncos @ Bowling Green Falcons",
+   "pick": "Western Michigan +1.5",
+   "odds": -120,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1220,
+   "date": "2026-12-05",
+   "day": "2026-12-05",
+   "league": "NCAAB",
+   "market": "spread",
+   "market_label": "Spread",
+   "ticket": "single",
+   "matchup": "Oakland Golden Grizzlies @ IUPUI Jaguars",
+   "pick": "IUPUI Jaguars +1",
+   "odds": -110,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1221,
+   "date": "2026-12-05",
+   "day": "2026-12-05",
+   "league": "NCAAB",
+   "market": "spread",
+   "market_label": "Spread",
+   "ticket": "single",
+   "matchup": "Monmouth Hawks @ Lehigh Mountain Hawks",
+   "pick": "Lehigh Mountain Hawks +1.5",
+   "odds": -125,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1222,
+   "date": "2026-12-05",
+   "day": "2026-12-05",
+   "league": "NCAAB",
+   "market": "ml",
+   "market_label": "Moneyline",
+   "ticket": "single",
+   "matchup": "Seattle Redhawks @ San Jose St Spartans",
+   "pick": "Seattle Redhawks ML",
+   "odds": -140,
+   "units": 1.0,
    "result": null,
    "pl": null,
    "pending": true
