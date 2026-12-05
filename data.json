@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 12:07 PM PT",
+ "updated": "Dec 5, 2026, 12:09 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -1500,16 +1500,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "17:26 - 2nd",
+       "detail": "15:51 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "17:26",
+       "clock": "15:51",
        "teams": [
         {
          "name": "Yale Bulldogs",
          "short": "Bulldogs",
          "abbr": "YALE",
-         "score": 34,
+         "score": 37,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1521,7 +1521,7 @@
          "name": "Delaware Blue Hens",
          "short": "Blue Hens",
          "abbr": "DEL",
-         "score": 44,
+         "score": 51,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1685,10 +1685,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "16:39 - 1st",
+       "detail": "15:59 - 1st",
        "start": "2026-12-05T20:00Z",
        "period": 1,
-       "clock": "16:39",
+       "clock": "15:59",
        "teams": [
         {
          "name": "Washington Huskies",
@@ -1705,7 +1705,7 @@
          "name": "Utah Utes",
          "short": "Utes",
          "abbr": "UTAH",
-         "score": 7,
+         "score": 9,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2087,19 +2087,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "18:11 - 2nd",
        "start": "2026-12-05T19:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "18:11",
        "teams": [
         {
          "name": "Monmouth Hawks",
          "short": "Hawks",
          "abbr": "MONM",
-         "score": 27,
+         "score": 29,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -2107,10 +2108,11 @@
          "name": "Lehigh Mountain Hawks",
          "short": "Mountain Hawks",
          "abbr": "LEH",
-         "score": 28,
+         "score": 32,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -2147,10 +2149,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 20:00",
+       "detail": "P3 17:48",
        "start": "2026-12-05T18:00:00Z",
        "period": 3,
-       "clock": "20:00",
+       "clock": "17:48",
        "teams": [
         {
          "name": "Red Wings",
@@ -2165,7 +2167,7 @@
          "name": "Bruins",
          "short": "BOS",
          "abbr": "BOS",
-         "score": 4,
+         "score": 5,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2202,10 +2204,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 18:12",
+       "detail": "P3 16:38",
        "start": "2026-12-05T18:00:00Z",
        "period": 3,
-       "clock": "18:12",
+       "clock": "16:38",
        "teams": [
         {
          "name": "Panthers",
