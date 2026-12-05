@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 1:13 PM PT",
+ "updated": "Dec 5, 2026, 1:15 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -1818,19 +1818,19 @@
       "date": "20261205",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:10 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-05T19:00Z",
-       "period": 2,
-       "clock": "0:10",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 73,
+         "score": 74,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1842,7 +1842,7 @@
          "abbr": "DREX",
          "score": 64,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -1881,8 +1881,8 @@
       "date": "20261205",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "End of 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-05T19:00Z",
        "period": null,
        "clock": null,
@@ -1945,10 +1945,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:46 - 2nd",
+       "detail": "15:02 - 2nd",
        "start": "2026-12-05T20:00Z",
        "period": 2,
-       "clock": "15:46",
+       "clock": "15:02",
        "teams": [
         {
          "name": "Washington Huskies",
@@ -2234,11 +2234,11 @@
       "date": "20261205",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "End of 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-05T19:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Western Michigan Broncos",
@@ -2246,7 +2246,7 @@
          "abbr": "WMU",
          "score": 64,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -2258,7 +2258,7 @@
          "abbr": "BGSU",
          "score": 84,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -2295,8 +2295,8 @@
       "unverified": true,
       "snapshot": {
        "source": "odds-api",
-       "state": "in",
-       "detail": "Live",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-05T19:02:32Z",
        "teams": [
         {
@@ -2305,16 +2305,16 @@
          "abbr": "",
          "score": 101,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "IUPUI Jaguars",
          "short": "IUPUI Jaguars",
          "abbr": "",
-         "score": 102,
+         "score": 104,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ]
@@ -2351,19 +2351,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:13 - 2nd",
+       "detail": "1:44 - OT",
        "start": "2026-12-05T19:00Z",
-       "period": 2,
-       "clock": "0:13",
+       "period": 3,
+       "clock": "1:44",
        "teams": [
         {
          "name": "Monmouth Hawks",
          "short": "Hawks",
          "abbr": "MONM",
-         "score": 58,
+         "score": 62,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -2372,10 +2373,11 @@
          "name": "Lehigh Mountain Hawks",
          "short": "Mountain Hawks",
          "abbr": "LEH",
-         "score": 58,
+         "score": 64,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
