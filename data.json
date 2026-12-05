@@ -1,5 +1,5 @@
 {
- "updated": "Dec 4, 2026, 6:37 PM PT",
+ "updated": "Dec 4, 2026, 6:39 PM PT",
  "record": {
   "w": 356,
   "l": 354,
@@ -1138,10 +1138,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 00:00",
+       "detail": "P2 14:44",
        "start": "2026-12-05T01:00:00Z",
        "period": 2,
-       "clock": "00:00",
+       "clock": "14:44",
        "teams": [
         {
          "name": "Blackhawks",
@@ -1261,19 +1261,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "19:00 - 2nd",
        "start": "2026-12-05T01:30Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "19:00",
        "teams": [
         {
          "name": "Florida A&M Rattlers",
          "short": "Rattlers",
          "abbr": "FAMU",
-         "score": 25,
+         "score": 28,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1285,6 +1286,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1320,8 +1322,8 @@
       "unverified": true,
       "snapshot": {
        "source": "odds-api",
-       "state": "in",
-       "detail": "Live",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-05T00:13:00Z",
        "teams": [
         {
@@ -1330,16 +1332,16 @@
          "abbr": "",
          "score": 98,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Atlanta Hawks",
          "short": "Atlanta Hawks",
          "abbr": "",
-         "score": 105,
+         "score": 107,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ]
