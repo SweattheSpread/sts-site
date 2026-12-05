@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 2:11 PM PT",
+ "updated": "Dec 5, 2026, 2:13 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -464,10 +464,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:54 - 2nd",
+       "detail": "10:51 - 2nd",
        "start": "2026-12-05T21:00Z",
        "period": 2,
-       "clock": "10:54",
+       "clock": "10:51",
        "teams": [
         {
          "name": "Texas Longhorns",
@@ -485,7 +485,7 @@
          "name": "Georgia Bulldogs",
          "short": "Bulldogs",
          "abbr": "UGA",
-         "score": 17,
+         "score": 24,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1179,36 +1179,7 @@
       "label": "New England Patriots +13.5",
       "path": "football/nfl",
       "event": "401873105",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:25 PM EST",
-       "start": "2026-12-06T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "date": "20261206"
      }
     ],
     "sport": "NFL",
@@ -1296,36 +1267,7 @@
       "label": "Ty Johnson longest reception O 10.5 -111",
       "path": "football/nfl",
       "event": "401873105",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:25 PM EST",
-       "start": "2026-12-06T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "date": "20261206"
      }
     ],
     "sport": "NFL",
@@ -1355,36 +1297,7 @@
       "label": "Khalil Shakir longest reception O 16.5 -140",
       "path": "football/nfl",
       "event": "401873105",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:25 PM EST",
-       "start": "2026-12-06T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "date": "20261206"
      }
     ],
     "sport": "NFL",
@@ -1412,36 +1325,7 @@
       "label": "Buffalo Bills -8.5",
       "path": "football/nfl",
       "event": "401873105",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:25 PM EST",
-       "start": "2026-12-06T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "date": "20261206"
      }
     ],
     "sport": "NFL",
@@ -1836,11 +1720,11 @@
       "date": "20261205",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:45 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-05T20:00Z",
-       "period": 2,
-       "clock": "0:45",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Washington Huskies",
@@ -1848,7 +1732,7 @@
          "abbr": "WASH",
          "score": 67,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -1858,9 +1742,9 @@
          "name": "Utah Utes",
          "short": "Utes",
          "abbr": "UTAH",
-         "score": 73,
+         "score": 76,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1900,16 +1784,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:01 - 1st",
+       "detail": "9:03 - 1st",
        "start": "2026-12-05T21:45Z",
        "period": 1,
-       "clock": "11:01",
+       "clock": "9:03",
        "teams": [
         {
          "name": "Temple Owls",
          "short": "Owls",
          "abbr": "TEM",
-         "score": 21,
+         "score": 32,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1920,7 +1804,7 @@
          "name": "Pennsylvania Quakers",
          "short": "Quakers",
          "abbr": "PENN",
-         "score": 27,
+         "score": 29,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2549,16 +2433,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "17:58 - 1st",
+       "detail": "15:45 - 1st",
        "start": "2026-12-05T22:00Z",
        "period": 1,
-       "clock": "17:58",
+       "clock": "15:45",
        "teams": [
         {
          "name": "Cal State Northridge Matadors",
          "short": "Matadors",
          "abbr": "CSUN",
-         "score": 5,
+         "score": 12,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2569,7 +2453,7 @@
          "name": "Cal State Bakersfield Roadrunners",
          "short": "Roadrunners",
          "abbr": "CSUB",
-         "score": 3,
+         "score": 5,
          "ha": "home",
          "winner": null,
          "linescores": [
