@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 1:04 PM PT",
+ "updated": "Dec 5, 2026, 1:13 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -1819,16 +1819,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:50 - 2nd",
+       "detail": "0:10 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "1:50",
+       "clock": "0:10",
        "teams": [
         {
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 70,
+         "score": 73,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1840,7 +1840,7 @@
          "name": "Drexel Dragons",
          "short": "Dragons",
          "abbr": "DREX",
-         "score": 61,
+         "score": 64,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1882,18 +1882,18 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:14 - 2nd",
+       "detail": "End of 2nd",
        "start": "2026-12-05T19:00Z",
-       "period": 2,
-       "clock": "0:14",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "TCU Horned Frogs",
          "short": "Horned Frogs",
          "abbr": "TCU",
-         "score": 75,
+         "score": 76,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1903,9 +1903,9 @@
          "name": "Notre Dame Fighting Irish",
          "short": "Fighting Irish",
          "abbr": "ND",
-         "score": 72,
+         "score": 73,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -1945,16 +1945,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "19:54 - 2nd",
+       "detail": "15:46 - 2nd",
        "start": "2026-12-05T20:00Z",
        "period": 2,
-       "clock": "19:54",
+       "clock": "15:46",
        "teams": [
         {
          "name": "Washington Huskies",
          "short": "Huskies",
          "abbr": "WASH",
-         "score": 32,
+         "score": 36,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1966,7 +1966,7 @@
          "name": "Utah Utes",
          "short": "Utes",
          "abbr": "UTAH",
-         "score": 34,
+         "score": 47,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2235,16 +2235,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:08 - 2nd",
+       "detail": "End of 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "1:08",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Western Michigan Broncos",
          "short": "Broncos",
          "abbr": "WMU",
-         "score": 60,
+         "score": 64,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2256,7 +2256,7 @@
          "name": "Bowling Green Falcons",
          "short": "Falcons",
          "abbr": "BGSU",
-         "score": 81,
+         "score": 84,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2303,7 +2303,7 @@
          "name": "Oakland Golden Grizzlies",
          "short": "Oakland Golden Grizzlies",
          "abbr": "",
-         "score": 98,
+         "score": 101,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2312,7 +2312,7 @@
          "name": "IUPUI Jaguars",
          "short": "IUPUI Jaguars",
          "abbr": "",
-         "score": 94,
+         "score": 102,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2351,16 +2351,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:33 - 2nd",
+       "detail": "0:13 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "2:33",
+       "clock": "0:13",
        "teams": [
         {
          "name": "Monmouth Hawks",
          "short": "Hawks",
          "abbr": "MONM",
-         "score": 54,
+         "score": 58,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2372,7 +2372,7 @@
          "name": "Lehigh Mountain Hawks",
          "short": "Mountain Hawks",
          "abbr": "LEH",
-         "score": 57,
+         "score": 58,
          "ha": "home",
          "winner": null,
          "linescores": [
