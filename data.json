@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 12:43 PM PT",
+ "updated": "Dec 5, 2026, 12:46 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-04"
  },
- "pending": 40,
+ "pending": 41,
  "latest": [
   {
    "n": 1207,
@@ -405,6 +405,63 @@
         }
        ],
        "nhl_id": 2026020471
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1232,
+   "league": "NHL",
+   "type": "Total",
+   "matchup": "Winnipeg Jets @ Vegas Golden Knights",
+   "pick": "Jets @ Golden Knights Over 6 goals",
+   "odds": -139,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-05T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": "Jets @ Golden Knights",
+      "ou": "O",
+      "line": 6.0,
+      "label": "Jets @ Golden Knights O 6.0",
+      "unverified": true,
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-06T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Jets",
+         "short": "WPG",
+         "abbr": "WPG",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Golden Knights",
+         "short": "VGK",
+         "abbr": "VGK",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020472
       },
       "source": "nhl"
      }
@@ -1615,16 +1672,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:09 - 2nd",
+       "detail": "0:54 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "3:09",
+       "clock": "0:54",
        "teams": [
         {
          "name": "Yale Bulldogs",
          "short": "Bulldogs",
          "abbr": "YALE",
-         "score": 50,
+         "score": 53,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1636,7 +1693,7 @@
          "name": "Delaware Blue Hens",
          "short": "Blue Hens",
          "abbr": "DEL",
-         "score": 72,
+         "score": 74,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1678,16 +1735,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:14 - 2nd",
+       "detail": "7:58 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "9:14",
+       "clock": "7:58",
        "teams": [
         {
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 50,
+         "score": 57,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1699,7 +1756,7 @@
          "name": "Drexel Dragons",
          "short": "Dragons",
          "abbr": "DREX",
-         "score": 46,
+         "score": 48,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1741,10 +1798,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:34 - 2nd",
+       "detail": "6:37 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "7:34",
+       "clock": "6:37",
        "teams": [
         {
          "name": "TCU Horned Frogs",
@@ -1762,7 +1819,7 @@
          "name": "Notre Dame Fighting Irish",
          "short": "Fighting Irish",
          "abbr": "ND",
-         "score": 56,
+         "score": 58,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1804,16 +1861,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:20 - 1st",
+       "detail": "0:02 - 1st",
        "start": "2026-12-05T20:00Z",
        "period": 1,
-       "clock": "1:20",
+       "clock": "0:02",
        "teams": [
         {
          "name": "Washington Huskies",
          "short": "Huskies",
          "abbr": "WASH",
-         "score": 28,
+         "score": 32,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2092,16 +2149,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:34 - 2nd",
+       "detail": "7:00 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "7:34",
+       "clock": "7:00",
        "teams": [
         {
          "name": "Western Michigan Broncos",
          "short": "Broncos",
          "abbr": "WMU",
-         "score": 37,
+         "score": 39,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2113,7 +2170,7 @@
          "name": "Bowling Green Falcons",
          "short": "Falcons",
          "abbr": "BGSU",
-         "score": 67,
+         "score": 69,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2160,7 +2217,7 @@
          "name": "Oakland Golden Grizzlies",
          "short": "Oakland Golden Grizzlies",
          "abbr": "",
-         "score": 83,
+         "score": 87,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2169,7 +2226,7 @@
          "name": "IUPUI Jaguars",
          "short": "IUPUI Jaguars",
          "abbr": "",
-         "score": 81,
+         "score": 83,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2269,8 +2326,8 @@
       "date": "20261205",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 00:00",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-05T18:00:00Z",
        "period": 3,
        "clock": "00:00",
@@ -2281,7 +2338,7 @@
          "abbr": "DET",
          "score": 3,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
@@ -2290,7 +2347,7 @@
          "abbr": "BOS",
          "score": 6,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
