@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 8:46 AM PT",
+ "updated": "Dec 5, 2026, 9:09 AM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1215,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Arizona St Sun Devils @ Oklahoma Sooners",
-   "pick": "Oklahoma Sooners +2",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-05T09:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Oklahoma Sooners",
-      "line": 2.0,
-      "label": "Oklahoma Sooners +2",
-      "path": "basketball/mens-college-basketball",
-      "event": "401906809",
-      "date": "20261205",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/5 - 12:00 PM EST",
-       "start": "2026-12-05T17:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Arizona State Sun Devils",
-         "short": "Sun Devils",
-         "abbr": "ASU",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Oklahoma Sooners",
-         "short": "Sooners",
-         "abbr": "OU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1208,
    "league": "NCAAB",
@@ -1703,6 +1646,67 @@
   }
  ],
  "awaiting": [
+  {
+   "n": 1215,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Arizona St Sun Devils @ Oklahoma Sooners",
+   "pick": "Oklahoma Sooners +2",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T09:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Oklahoma Sooners",
+      "line": 2.0,
+      "label": "Oklahoma Sooners +2",
+      "path": "basketball/mens-college-basketball",
+      "event": "401906809",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "19:21 - 1st",
+       "start": "2026-12-05T17:00Z",
+       "period": 1,
+       "clock": "19:21",
+       "teams": [
+        {
+         "name": "Arizona State Sun Devils",
+         "short": "Sun Devils",
+         "abbr": "ASU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Oklahoma Sooners",
+         "short": "Sooners",
+         "abbr": "OU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1216,
    "league": "Tennis",
