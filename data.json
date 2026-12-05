@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 11:35 AM PT",
+ "updated": "Dec 5, 2026, 11:37 AM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-04"
  },
- "pending": 37,
+ "pending": 38,
  "latest": [
   {
    "n": 1207,
@@ -491,6 +491,63 @@
      }
     ],
     "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1229,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Dallas Stars @ Vancouver Canucks",
+   "pick": "Marco Rossi Over 1.5 Shots on Goal (Stars @ Canucks) (BetMGM)",
+   "odds": 110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T19:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Marco Rossi",
+      "ou": "O",
+      "line": 1.5,
+      "label": "Marco Rossi O 1.5",
+      "unverified": true,
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-06T03:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Stars",
+         "short": "DAL",
+         "abbr": "DAL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Canucks",
+         "short": "VAN",
+         "abbr": "VAN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020475
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   },
@@ -1500,10 +1557,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:15 - 1st",
+       "detail": "3:52 - 1st",
        "start": "2026-12-05T19:00Z",
        "period": 1,
-       "clock": "4:15",
+       "clock": "3:52",
        "teams": [
         {
          "name": "Yale Bulldogs",
@@ -1561,16 +1618,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:56 - 1st",
+       "detail": "7:21 - 1st",
        "start": "2026-12-05T19:00Z",
        "period": 1,
-       "clock": "7:56",
+       "clock": "7:21",
        "teams": [
         {
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 25,
+         "score": 28,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1622,16 +1679,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:25 - 1st",
+       "detail": "5:37 - 1st",
        "start": "2026-12-05T19:00Z",
        "period": 1,
-       "clock": "7:25",
+       "clock": "5:37",
        "teams": [
         {
          "name": "TCU Horned Frogs",
          "short": "Horned Frogs",
          "abbr": "TCU",
-         "score": 27,
+         "score": 32,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1910,16 +1967,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:48 - 1st",
+       "detail": "5:46 - 1st",
        "start": "2026-12-05T19:00Z",
        "period": 1,
-       "clock": "6:48",
+       "clock": "5:46",
        "teams": [
         {
          "name": "Western Michigan Broncos",
          "short": "Broncos",
          "abbr": "WMU",
-         "score": 18,
+         "score": 20,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1976,7 +2033,7 @@
          "name": "Oakland Golden Grizzlies",
          "short": "Oakland Golden Grizzlies",
          "abbr": "",
-         "score": 38,
+         "score": 39,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1985,7 +2042,7 @@
          "name": "IUPUI Jaguars",
          "short": "IUPUI Jaguars",
          "abbr": "",
-         "score": 26,
+         "score": 27,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2024,16 +2081,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:33 - 1st",
+       "detail": "5:37 - 1st",
        "start": "2026-12-05T19:00Z",
        "period": 1,
-       "clock": "7:33",
+       "clock": "5:37",
        "teams": [
         {
          "name": "Monmouth Hawks",
          "short": "Hawks",
          "abbr": "MONM",
-         "score": 16,
+         "score": 20,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2084,10 +2141,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 05:25",
+       "detail": "P2 04:53",
        "start": "2026-12-05T18:00:00Z",
        "period": 2,
-       "clock": "05:25",
+       "clock": "04:53",
        "teams": [
         {
          "name": "Red Wings",
@@ -2139,10 +2196,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 01:52",
+       "detail": "P2 00:21",
        "start": "2026-12-05T18:00:00Z",
        "period": 2,
-       "clock": "01:52",
+       "clock": "00:21",
        "teams": [
         {
          "name": "Panthers",
@@ -2198,16 +2255,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:30 - 4th",
+       "detail": "12:56 - 4th",
        "start": "2026-12-05T17:00Z",
        "period": 4,
-       "clock": "14:30",
+       "clock": "12:56",
        "teams": [
         {
          "name": "Wake Forest Demon Deacons",
          "short": "Demon Deacons",
          "abbr": "WAKE",
-         "score": 24,
+         "score": 30,
          "ha": "away",
          "winner": null,
          "linescores": [
