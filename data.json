@@ -1,5 +1,5 @@
 {
- "updated": "Dec 4, 2026, 5:00 PM PT",
+ "updated": "Dec 4, 2026, 5:20 PM PT",
  "record": {
   "w": 356,
   "l": 354,
@@ -1134,19 +1134,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "15:32 - 2nd",
        "start": "2026-12-05T00:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "15:32",
        "teams": [
         {
          "name": "Lafayette Leopards",
          "short": "Leopards",
          "abbr": "LAF",
-         "score": 39,
+         "score": 44,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1154,10 +1155,11 @@
          "name": "Fairleigh Dickinson Knights",
          "short": "Knights",
          "abbr": "FDU",
-         "score": 41,
+         "score": 50,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1193,11 +1195,11 @@
       "date": "20261204",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 13:24",
        "start": "2026-12-05T01:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "13:24",
        "teams": [
         {
          "name": "Blackhawks",
@@ -1322,7 +1324,7 @@
          "name": "Philadelphia 76ers",
          "short": "Philadelphia 76ers",
          "abbr": "",
-         "score": 42,
+         "score": 59,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1331,7 +1333,7 @@
          "name": "Atlanta Hawks",
          "short": "Atlanta Hawks",
          "abbr": "",
-         "score": 35,
+         "score": 51,
          "ha": "home",
          "winner": null,
          "linescores": []
