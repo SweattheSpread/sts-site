@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 3:26 PM PT",
+ "updated": "Dec 5, 2026, 3:29 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -407,10 +407,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:10 - 3rd",
+       "detail": "10:57 - 3rd",
        "start": "2026-12-05T21:00Z",
        "period": 3,
-       "clock": "12:10",
+       "clock": "10:57",
        "teams": [
         {
          "name": "Texas Longhorns",
@@ -1899,10 +1899,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:10 - 2nd",
+       "detail": "10:31 - 2nd",
        "start": "2026-12-05T21:45Z",
        "period": 2,
-       "clock": "11:10",
+       "clock": "10:31",
        "teams": [
         {
          "name": "Temple Owls",
@@ -1920,7 +1920,7 @@
          "name": "Pennsylvania Quakers",
          "short": "Quakers",
          "abbr": "PENN",
-         "score": 65,
+         "score": 66,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1962,16 +1962,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:59 - 1st",
+       "detail": "0:38 - 1st",
        "start": "2026-12-05T22:47Z",
        "period": 1,
-       "clock": "1:59",
+       "clock": "0:38",
        "teams": [
         {
          "name": "UAB Blazers",
          "short": "Blazers",
          "abbr": "UAB",
-         "score": 39,
+         "score": 43,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1982,7 +1982,7 @@
          "name": "Troy Trojans",
          "short": "Trojans",
          "abbr": "TROY",
-         "score": 30,
+         "score": 32,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2611,19 +2611,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "18:12 - 2nd",
        "start": "2026-12-05T22:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "18:12",
        "teams": [
         {
          "name": "Cal State Northridge Matadors",
          "short": "Matadors",
          "abbr": "CSUN",
-         "score": 43,
+         "score": 48,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -2631,10 +2632,11 @@
          "name": "Cal State Bakersfield Roadrunners",
          "short": "Roadrunners",
          "abbr": "CSUB",
-         "score": 32,
+         "score": 38,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
