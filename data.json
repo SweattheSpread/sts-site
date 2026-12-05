@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 9:56 AM PT",
+ "updated": "Dec 5, 2026, 9:59 AM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-04"
  },
- "pending": 31,
+ "pending": 32,
  "latest": [
   {
    "n": 1207,
@@ -606,6 +606,33 @@
      }
     ],
     "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1223,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Boston Celtics @ Detroit Pistons",
+   "pick": "Mitchell Robinson Over 4.5 Points (Celtics @ Pistons) (BetMGM)",
+   "odds": 105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T16:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Mitchell Robinson",
+      "ou": "O",
+      "line": 4.5,
+      "label": "Mitchell Robinson O 4.5",
+      "unverified": true
+     }
+    ],
+    "sport": "NBA",
     "ticket": "single"
    }
   },
