@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 10:19 AM PT",
+ "updated": "Dec 5, 2026, 10:22 AM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-04"
  },
- "pending": 34,
+ "pending": 35,
  "latest": [
   {
    "n": 1207,
@@ -1924,16 +1924,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 13:46",
+       "detail": "P1 13:12",
        "start": "2026-12-05T18:00:00Z",
        "period": 1,
-       "clock": "13:46",
+       "clock": "13:12",
        "teams": [
         {
          "name": "Red Wings",
          "short": "DET",
          "abbr": "DET",
-         "score": 0,
+         "score": 1,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1979,10 +1979,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 13:27",
+       "detail": "P1 11:24",
        "start": "2026-12-05T18:00:00Z",
        "period": 1,
-       "clock": "13:27",
+       "clock": "11:24",
        "teams": [
         {
          "name": "Panthers",
@@ -2009,6 +2009,70 @@
      }
     ],
     "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1226,
+   "league": "NCAAF",
+   "type": "Total",
+   "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes",
+   "pick": "Miami/Wake Forest 2nd half Over 28.5 LIVE",
+   "odds": -112,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-05T09:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": "Miami/Wake Forest 2nd half",
+      "ou": "O",
+      "line": 28.5,
+      "label": "Miami/Wake Forest 2nd half O 28.5",
+      "path": "football/college-football",
+      "event": "401858318",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "4:57 - 2nd",
+       "start": "2026-12-05T17:00Z",
+       "period": 2,
+       "clock": "4:57",
+       "teams": [
+        {
+         "name": "Wake Forest Demon Deacons",
+         "short": "Demon Deacons",
+         "abbr": "WAKE",
+         "score": 17,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        },
+        {
+         "name": "Miami Hurricanes",
+         "short": "Hurricanes",
+         "abbr": "MIA",
+         "score": 21,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAF",
     "ticket": "single"
    }
   }
