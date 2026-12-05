@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 9:59 AM PT",
+ "updated": "Dec 5, 2026, 10:06 AM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-04"
  },
- "pending": 32,
+ "pending": 34,
  "plays": [
   {
    "n": 334,
@@ -11912,6 +11912,38 @@
    "matchup": "Boston Celtics @ Detroit Pistons",
    "pick": "Mitchell Robinson Over 4.5 Points (Celtics @ Pistons) (BetMGM)",
    "odds": 105,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1224,
+   "date": "2026-12-05",
+   "day": "2026-12-05",
+   "league": "NHL",
+   "market": "ml",
+   "market_label": "Moneyline",
+   "ticket": "single",
+   "matchup": "Detroit Red Wings @ Boston Bruins",
+   "pick": "Boston Bruins to win in REGULATION (60-minute 3-way result; tie after regulation LOSES; not OT-inclusive ML, not draw-no-bet)",
+   "odds": -101,
+   "units": 1.5,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1225,
+   "date": "2026-12-05",
+   "day": "2026-12-05",
+   "league": "NHL",
+   "market": "ml",
+   "market_label": "Moneyline",
+   "ticket": "single",
+   "matchup": "Florida Panthers @ Montr\u00e9al Canadiens",
+   "pick": "Montr\u00e9al Canadiens ML",
+   "odds": -107,
    "units": 1.0,
    "result": null,
    "pl": null,
