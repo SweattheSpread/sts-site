@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 12:09 PM PT",
+ "updated": "Dec 5, 2026, 12:12 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -1500,16 +1500,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:51 - 2nd",
+       "detail": "15:29 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "15:51",
+       "clock": "15:29",
        "teams": [
         {
          "name": "Yale Bulldogs",
          "short": "Bulldogs",
          "abbr": "YALE",
-         "score": 37,
+         "score": 38,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1521,7 +1521,7 @@
          "name": "Delaware Blue Hens",
          "short": "Blue Hens",
          "abbr": "DEL",
-         "score": 51,
+         "score": 53,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1624,10 +1624,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "18:20 - 2nd",
        "start": "2026-12-05T19:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "18:20",
        "teams": [
         {
          "name": "TCU Horned Frogs",
@@ -1637,6 +1637,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1648,6 +1649,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1685,10 +1687,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:59 - 1st",
+       "detail": "14:31 - 1st",
        "start": "2026-12-05T20:00Z",
        "period": 1,
-       "clock": "15:59",
+       "clock": "14:31",
        "teams": [
         {
          "name": "Washington Huskies",
@@ -1705,7 +1707,7 @@
          "name": "Utah Utes",
          "short": "Utes",
          "abbr": "UTAH",
-         "score": 9,
+         "score": 11,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2039,7 +2041,7 @@
          "name": "Oakland Golden Grizzlies",
          "short": "Oakland Golden Grizzlies",
          "abbr": "",
-         "score": 58,
+         "score": 63,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2048,7 +2050,7 @@
          "name": "IUPUI Jaguars",
          "short": "IUPUI Jaguars",
          "abbr": "",
-         "score": 44,
+         "score": 50,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2087,16 +2089,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "18:11 - 2nd",
+       "detail": "17:16 - 2nd",
        "start": "2026-12-05T19:00Z",
        "period": 2,
-       "clock": "18:11",
+       "clock": "17:16",
        "teams": [
         {
          "name": "Monmouth Hawks",
          "short": "Hawks",
          "abbr": "MONM",
-         "score": 29,
+         "score": 31,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2108,7 +2110,7 @@
          "name": "Lehigh Mountain Hawks",
          "short": "Mountain Hawks",
          "abbr": "LEH",
-         "score": 32,
+         "score": 35,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2149,10 +2151,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 17:48",
+       "detail": "P3 16:26",
        "start": "2026-12-05T18:00:00Z",
        "period": 3,
-       "clock": "17:48",
+       "clock": "16:26",
        "teams": [
         {
          "name": "Red Wings",
@@ -2204,10 +2206,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 16:38",
+       "detail": "P3 15:07",
        "start": "2026-12-05T18:00:00Z",
        "period": 3,
-       "clock": "16:38",
+       "clock": "15:07",
        "teams": [
         {
          "name": "Panthers",
@@ -2263,10 +2265,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:54 - 4th",
+       "detail": "0:29 - 4th",
        "start": "2026-12-05T17:00Z",
        "period": 4,
-       "clock": "0:54",
+       "clock": "0:29",
        "teams": [
         {
          "name": "Wake Forest Demon Deacons",
