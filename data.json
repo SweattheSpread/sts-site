@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 1:48 PM PT",
+ "updated": "Dec 5, 2026, 1:50 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -521,10 +521,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:40 - 1st",
+       "detail": "2:06 - 1st",
        "start": "2026-12-05T21:00Z",
        "period": 1,
-       "clock": "3:40",
+       "clock": "2:06",
        "teams": [
         {
          "name": "Texas Longhorns",
@@ -1177,36 +1177,7 @@
       "label": "Miami Dolphins +16.5",
       "path": "football/nfl",
       "event": "401873103",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:05 PM EST",
-       "start": "2026-12-06T21:05Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Miami Dolphins",
-         "short": "Dolphins",
-         "abbr": "MIA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "date": "20261206"
      }
     ],
     "sport": "NFL",
@@ -1892,16 +1863,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:19 - 2nd",
+       "detail": "2:11 - 2nd",
        "start": "2026-12-05T20:00Z",
        "period": 2,
-       "clock": "5:19",
+       "clock": "2:11",
        "teams": [
         {
          "name": "Washington Huskies",
          "short": "Huskies",
          "abbr": "WASH",
-         "score": 55,
+         "score": 61,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1913,7 +1884,7 @@
          "name": "Utah Utes",
          "short": "Utes",
          "abbr": "UTAH",
-         "score": 63,
+         "score": 70,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1954,29 +1925,33 @@
       "date": "20261205",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/5 - 4:45 PM EST",
+       "state": "in",
+       "detail": "17:25 - 1st",
        "start": "2026-12-05T21:45Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "17:25",
        "teams": [
         {
          "name": "Temple Owls",
          "short": "Owls",
          "abbr": "TEM",
-         "score": 0,
+         "score": 7,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Pennsylvania Quakers",
          "short": "Quakers",
          "abbr": "PENN",
-         "score": 0,
+         "score": 8,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
