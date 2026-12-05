@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 1:42 PM PT",
+ "updated": "Dec 5, 2026, 1:48 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1212,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Temple Owls @ Pennsylvania Quakers",
-   "pick": "Pennsylvania Quakers +1.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-05T13:45:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Pennsylvania Quakers",
-      "line": 1.5,
-      "label": "Pennsylvania Quakers +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401929279",
-      "date": "20261205",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/5 - 4:45 PM EST",
-       "start": "2026-12-05T21:45Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Temple Owls",
-         "short": "Owls",
-         "abbr": "TEM",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Pennsylvania Quakers",
-         "short": "Quakers",
-         "abbr": "PENN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1227,
    "league": "NCAAB",
@@ -578,10 +521,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:13 - 1st",
+       "detail": "3:40 - 1st",
        "start": "2026-12-05T21:00Z",
        "period": 1,
-       "clock": "4:13",
+       "clock": "3:40",
        "teams": [
         {
          "name": "Texas Longhorns",
@@ -598,7 +541,7 @@
          "name": "Georgia Bulldogs",
          "short": "Bulldogs",
          "abbr": "UGA",
-         "score": 7,
+         "score": 10,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1949,16 +1892,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:43 - 2nd",
+       "detail": "5:19 - 2nd",
        "start": "2026-12-05T20:00Z",
        "period": 2,
-       "clock": "6:43",
+       "clock": "5:19",
        "teams": [
         {
          "name": "Washington Huskies",
          "short": "Huskies",
          "abbr": "WASH",
-         "score": 52,
+         "score": 55,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1970,13 +1913,70 @@
          "name": "Utah Utes",
          "short": "Utes",
          "abbr": "UTAH",
-         "score": 60,
+         "score": 63,
          "ha": "home",
          "winner": null,
          "linescores": [
           0,
           0
          ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1212,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Temple Owls @ Pennsylvania Quakers",
+   "pick": "Pennsylvania Quakers +1.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T13:45:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Pennsylvania Quakers",
+      "line": 1.5,
+      "label": "Pennsylvania Quakers +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401929279",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 4:45 PM EST",
+       "start": "2026-12-05T21:45Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Temple Owls",
+         "short": "Owls",
+         "abbr": "TEM",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Pennsylvania Quakers",
+         "short": "Quakers",
+         "abbr": "PENN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
         }
        ]
       },
