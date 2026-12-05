@@ -1,5 +1,5 @@
 {
- "updated": "Dec 4, 2026, 6:19 PM PT",
+ "updated": "Dec 4, 2026, 6:22 PM PT",
  "record": {
   "w": 356,
   "l": 354,
@@ -1075,11 +1075,11 @@
       "date": "20261204",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:00 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-05T00:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Lafayette Leopards",
@@ -1087,7 +1087,7 @@
          "abbr": "LAF",
          "score": 74,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -1099,7 +1099,7 @@
          "abbr": "FDU",
          "score": 78,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1138,10 +1138,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 09:22",
+       "detail": "P2 06:52",
        "start": "2026-12-05T01:00:00Z",
        "period": 2,
-       "clock": "09:22",
+       "clock": "06:52",
        "teams": [
         {
          "name": "Blackhawks",
@@ -1261,16 +1261,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:48 - 1st",
+       "detail": "Halftime",
        "start": "2026-12-05T01:30Z",
        "period": 1,
-       "clock": "0:48",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Florida A&M Rattlers",
          "short": "Rattlers",
          "abbr": "FAMU",
-         "score": 22,
+         "score": 25,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1328,7 +1328,7 @@
          "name": "Philadelphia 76ers",
          "short": "Philadelphia 76ers",
          "abbr": "",
-         "score": 86,
+         "score": 89,
          "ha": "away",
          "winner": null,
          "linescores": []
