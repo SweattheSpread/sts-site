@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 6:48 PM PT",
+ "updated": "Dec 5, 2026, 7:02 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -2123,7 +2123,7 @@
          "name": "Boston Celtics",
          "short": "Boston Celtics",
          "abbr": "",
-         "score": 111,
+         "score": 113,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2132,7 +2132,7 @@
          "name": "Detroit Pistons",
          "short": "Detroit Pistons",
          "abbr": "",
-         "score": 100,
+         "score": 103,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2164,7 +2164,9 @@
       "kind": "ml",
       "side": "Boston Bruins",
       "label": "Boston Bruins ML",
-      "unverified": true,
+      "path": "hockey/nhl",
+      "event": "401892859",
+      "date": "20261205",
       "snapshot": {
        "source": "nhl",
        "state": "post",
@@ -2471,7 +2473,9 @@
       "kind": "ml",
       "side": "Carolina Hurricanes",
       "label": "Carolina Hurricanes ML",
-      "unverified": true,
+      "path": "hockey/nhl",
+      "event": "401892866",
+      "date": "20261205",
       "snapshot": {
        "source": "nhl",
        "state": "post",
@@ -2527,7 +2531,9 @@
       "side": "Carolina Hurricanes",
       "line": -1.5,
       "label": "Carolina Hurricanes -1.5",
-      "unverified": true,
+      "path": "hockey/nhl",
+      "event": "401892866",
+      "date": "20261205",
       "snapshot": {
        "source": "nhl",
        "state": "post",
