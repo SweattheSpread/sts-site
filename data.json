@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 5:58 PM PT",
+ "updated": "Dec 5, 2026, 6:01 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -127,62 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1222,
-   "league": "NCAAB",
-   "type": "Moneyline",
-   "matchup": "Seattle Redhawks @ San Jose St Spartans",
-   "pick": "Seattle Redhawks ML",
-   "odds": -140,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-05T18:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Seattle Redhawks",
-      "label": "Seattle Redhawks ML",
-      "path": "basketball/mens-college-basketball",
-      "event": "401911474",
-      "date": "20261205",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/5 - 9:00 PM EST",
-       "start": "2026-12-06T02:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Seattle U Redhawks",
-         "short": "Redhawks",
-         "abbr": "SEA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "San Jos\u00e9 State Spartans",
-         "short": "Spartans",
-         "abbr": "SJSU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1229,
    "league": "NHL",
@@ -2089,6 +2033,62 @@
    }
   },
   {
+   "n": 1222,
+   "league": "NCAAB",
+   "type": "Moneyline",
+   "matchup": "Seattle Redhawks @ San Jose St Spartans",
+   "pick": "Seattle Redhawks ML",
+   "odds": -140,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T18:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Seattle Redhawks",
+      "label": "Seattle Redhawks ML",
+      "path": "basketball/mens-college-basketball",
+      "event": "401911474",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 9:00 PM EST",
+       "start": "2026-12-06T02:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Seattle U Redhawks",
+         "short": "Redhawks",
+         "abbr": "SEA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "San Jos\u00e9 State Spartans",
+         "short": "Spartans",
+         "abbr": "SJSU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1223,
    "league": "NBA",
    "type": "Over/Under",
@@ -2108,7 +2108,34 @@
       "ou": "O",
       "line": 4.5,
       "label": "Mitchell Robinson O 4.5",
-      "unverified": true
+      "unverified": true,
+      "snapshot": {
+       "source": "odds-api",
+       "state": "in",
+       "detail": "Live",
+       "start": "2026-12-06T00:44:00Z",
+       "teams": [
+        {
+         "name": "Boston Celtics",
+         "short": "Boston Celtics",
+         "abbr": "",
+         "score": 55,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Detroit Pistons",
+         "short": "Detroit Pistons",
+         "abbr": "",
+         "score": 59,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
      }
     ],
     "sport": "NBA",
@@ -2448,10 +2475,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 07:35",
+       "detail": "P2 04:41",
        "start": "2026-12-06T00:00:00Z",
        "period": 2,
-       "clock": "07:35",
+       "clock": "04:41",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -2506,10 +2533,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 07:35",
+       "detail": "P2 04:41",
        "start": "2026-12-06T00:00:00Z",
        "period": 2,
-       "clock": "07:35",
+       "clock": "04:41",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -2563,10 +2590,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 03:15",
+       "detail": "P3 20:00",
        "start": "2026-12-06T00:00:00Z",
-       "period": 2,
-       "clock": "03:15",
+       "period": 3,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Jets",
@@ -2620,10 +2647,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 01:57",
+       "detail": "P3 20:00",
        "start": "2026-12-06T00:00:00Z",
-       "period": 2,
-       "clock": "01:57",
+       "period": 3,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Avalanche",
