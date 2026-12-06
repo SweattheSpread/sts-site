@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 1:40 PM PT",
+ "updated": "Dec 6, 2026, 1:52 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -614,16 +614,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:25 - 1st",
+       "detail": "3:39 - 1st",
        "start": "2026-12-06T21:25Z",
        "period": 1,
-       "clock": "10:25",
+       "clock": "3:39",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 6,
+         "score": 7,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -675,10 +675,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "12:10 - 2nd",
        "start": "2026-12-06T21:05Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "12:10",
        "teams": [
         {
          "name": "Miami Dolphins",
@@ -688,6 +688,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -699,6 +700,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -939,10 +941,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:40 - 1st",
+       "detail": "2:38 - 1st",
        "start": "2026-12-06T21:25Z",
        "period": 1,
-       "clock": "7:40",
+       "clock": "2:38",
        "teams": [
         {
          "name": "Carolina Panthers",
@@ -959,7 +961,7 @@
          "name": "Minnesota Vikings",
          "short": "Vikings",
          "abbr": "MIN",
-         "score": 3,
+         "score": 10,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1136,16 +1138,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:25 - 1st",
+       "detail": "3:39 - 1st",
        "start": "2026-12-06T21:25Z",
        "period": 1,
-       "clock": "10:25",
+       "clock": "3:39",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 6,
+         "score": 7,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1200,16 +1202,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:25 - 1st",
+       "detail": "3:39 - 1st",
        "start": "2026-12-06T21:25Z",
        "period": 1,
-       "clock": "10:25",
+       "clock": "3:39",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 6,
+         "score": 7,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1262,16 +1264,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:25 - 1st",
+       "detail": "3:39 - 1st",
        "start": "2026-12-06T21:25Z",
        "period": 1,
-       "clock": "10:25",
+       "clock": "3:39",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 6,
+         "score": 7,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1390,10 +1392,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 14:57",
+       "detail": "P2 02:58",
        "start": "2026-12-06T20:00:00Z",
        "period": 2,
-       "clock": "14:57",
+       "clock": "02:58",
        "teams": [
         {
          "name": "Sharks",
@@ -1506,10 +1508,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 14:57",
+       "detail": "P2 02:58",
        "start": "2026-12-06T20:00:00Z",
        "period": 2,
-       "clock": "14:57",
+       "clock": "02:58",
        "teams": [
         {
          "name": "Sharks",
@@ -1962,7 +1964,7 @@
          "name": "Arizona Cardinals",
          "short": "Arizona Cardinals",
          "abbr": "",
-         "score": 7,
+         "score": 14,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1982,10 +1984,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:27 - 1st",
+       "detail": "11:54 - 2nd",
        "start": "2026-12-06T21:05Z",
-       "period": 1,
-       "clock": "1:27",
+       "period": 2,
+       "clock": "11:54",
        "teams": [
         {
          "name": "Philadelphia Eagles",
@@ -1995,6 +1997,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -2002,10 +2005,11 @@
          "name": "Arizona Cardinals",
          "short": "Cardinals",
          "abbr": "ARI",
-         "score": 7,
+         "score": 14,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
