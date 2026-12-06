@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 1:07 PM PT",
+ "updated": "Dec 6, 2026, 1:09 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -904,10 +904,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:57 - 1st",
+       "detail": "13:16 - 1st",
        "start": "2026-12-06T21:05Z",
        "period": 1,
-       "clock": "14:57",
+       "clock": "13:16",
        "teams": [
         {
          "name": "Miami Dolphins",
@@ -1032,11 +1032,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:37 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T18:00Z",
-       "period": 4,
-       "clock": "0:37",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "San Francisco 49ers",
@@ -1044,7 +1044,7 @@
          "abbr": "SF",
          "score": 33,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1058,7 +1058,7 @@
          "abbr": "NYG",
          "score": 23,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1100,10 +1100,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:26 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "2:26",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Detroit Lions",
@@ -1167,10 +1167,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:29 - 4th",
+       "detail": "4:59 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "5:29",
+       "clock": "4:59",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1234,10 +1234,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 4th",
+       "detail": "1:19 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "2:00",
+       "clock": "1:19",
        "teams": [
         {
          "name": "Green Bay Packers",
@@ -1302,10 +1302,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 4th",
+       "detail": "1:19 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "2:00",
+       "clock": "1:19",
        "teams": [
         {
          "name": "Green Bay Packers",
@@ -1368,10 +1368,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 15:38",
+       "detail": "P2 14:09",
        "start": "2026-12-06T20:00:00Z",
        "period": 2,
-       "clock": "15:38",
+       "clock": "14:09",
        "teams": [
         {
          "name": "Sharks",
@@ -1428,10 +1428,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:26 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "2:26",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Detroit Lions",
@@ -1497,10 +1497,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 15:38",
+       "detail": "P2 14:09",
        "start": "2026-12-06T20:00:00Z",
        "period": 2,
-       "clock": "15:38",
+       "clock": "14:09",
        "teams": [
         {
          "name": "Sharks",
@@ -1556,10 +1556,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:29 - 4th",
+       "detail": "4:59 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "5:29",
+       "clock": "4:59",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1624,10 +1624,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:26 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "2:26",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Detroit Lions",
@@ -1691,10 +1691,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:26 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "2:26",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Detroit Lions",
@@ -1758,10 +1758,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:26 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "2:26",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Detroit Lions",
@@ -1973,10 +1973,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:21 - 1st",
+       "detail": "13:01 - 1st",
        "start": "2026-12-06T21:05Z",
        "period": 1,
-       "clock": "14:21",
+       "clock": "13:01",
        "teams": [
         {
          "name": "Philadelphia Eagles",
@@ -2036,10 +2036,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:16 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "2:16",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Jacksonville Jaguars",
@@ -2085,10 +2085,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:16 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "2:16",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Jacksonville Jaguars",
