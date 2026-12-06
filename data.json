@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 6:45 PM PT",
+ "updated": "Dec 5, 2026, 6:48 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -2056,16 +2056,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:35 - 1st",
+       "detail": "Halftime",
        "start": "2026-12-06T02:00Z",
        "period": 1,
-       "clock": "2:35",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Seattle U Redhawks",
          "short": "Redhawks",
          "abbr": "SEA",
-         "score": 24,
+         "score": 31,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2076,7 +2076,7 @@
          "name": "San Jos\u00e9 State Spartans",
          "short": "Spartans",
          "abbr": "SJSU",
-         "score": 27,
+         "score": 31,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2123,7 +2123,7 @@
          "name": "Boston Celtics",
          "short": "Boston Celtics",
          "abbr": "",
-         "score": 104,
+         "score": 111,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2132,7 +2132,7 @@
          "name": "Detroit Pistons",
          "short": "Detroit Pistons",
          "abbr": "",
-         "score": 95,
+         "score": 100,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2164,9 +2164,7 @@
       "kind": "ml",
       "side": "Boston Bruins",
       "label": "Boston Bruins ML",
-      "path": "hockey/nhl",
-      "event": "401892859",
-      "date": "20261205",
+      "unverified": true,
       "snapshot": {
        "source": "nhl",
        "state": "post",
@@ -2473,16 +2471,14 @@
       "kind": "ml",
       "side": "Carolina Hurricanes",
       "label": "Carolina Hurricanes ML",
-      "path": "hockey/nhl",
-      "event": "401892866",
-      "date": "20261205",
+      "unverified": true,
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 00:19",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T00:00:00Z",
-       "period": 3,
-       "clock": "00:19",
+       "period": 4,
+       "clock": "03:11",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -2490,16 +2486,16 @@
          "abbr": "TOR",
          "score": 3,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 3,
+         "score": 4,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
@@ -2531,16 +2527,14 @@
       "side": "Carolina Hurricanes",
       "line": -1.5,
       "label": "Carolina Hurricanes -1.5",
-      "path": "hockey/nhl",
-      "event": "401892866",
-      "date": "20261205",
+      "unverified": true,
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 00:19",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T00:00:00Z",
-       "period": 3,
-       "clock": "00:19",
+       "period": 4,
+       "clock": "03:11",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -2548,16 +2542,16 @@
          "abbr": "TOR",
          "score": 3,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 3,
+         "score": 4,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
