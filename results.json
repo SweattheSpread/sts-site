@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-05"
  },
- "pending": 25,
+ "pending": 26,
  "plays": [
   {
    "n": 334,
@@ -12520,6 +12520,22 @@
    "matchup": "Los Angeles Clippers @ Minnesota Timberwolves",
    "pick": "Brandon Ingram Under 18.5 points",
    "odds": 100,
+   "units": 3.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1248,
+   "date": "2026-12-06",
+   "day": "2026-12-06",
+   "league": "NFL",
+   "market": "team_total",
+   "market_label": "Team Total",
+   "ticket": "single",
+   "matchup": "Detroit Lions @ Atlanta Falcons",
+   "pick": "Detroit Lions team total Over 30.5",
+   "odds": -120,
    "units": 3.0,
    "result": null,
    "pl": null,

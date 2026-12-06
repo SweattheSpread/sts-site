@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-05"
  },
- "pending": 24,
+ "pending": 25,
  "latest": [
   {
    "n": 1237,
@@ -574,6 +574,64 @@
          "name": "Cleveland Browns",
          "short": "Browns",
          "abbr": "CLE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1248,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Detroit Lions @ Atlanta Falcons",
+   "pick": "Detroit Lions team total Over 30.5",
+   "odds": -120,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Detroit Lions",
+      "ou": "O",
+      "line": 30.5,
+      "label": "Detroit Lions O 30.5",
+      "path": "football/nfl",
+      "event": "401873098",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 1:00 PM EST",
+       "start": "2026-12-06T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Detroit Lions",
+         "short": "Lions",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Atlanta Falcons",
+         "short": "Falcons",
+         "abbr": "ATL",
          "score": 0,
          "ha": "home",
          "winner": null,
