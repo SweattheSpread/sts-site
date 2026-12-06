@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 10:01 PM PT",
+ "updated": "Dec 5, 2026, 11:14 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -1510,20 +1510,21 @@
       "date": "20261205",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "17:01 - 2nd",
+       "state": "post",
+       "detail": "Final/OT",
        "start": "2026-12-06T04:30Z",
-       "period": 2,
-       "clock": "17:01",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Gonzaga Bulldogs",
          "short": "Bulldogs",
          "abbr": "GONZ",
-         "score": 36,
+         "score": 81,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1532,10 +1533,11 @@
          "name": "UCLA Bruins",
          "short": "Bruins",
          "abbr": "UCLA",
-         "score": 39,
+         "score": 89,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
+          0,
           0,
           0
          ]
