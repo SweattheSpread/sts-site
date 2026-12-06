@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 2:35 PM PT",
+ "updated": "Dec 6, 2026, 2:38 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -614,10 +614,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:27 - 2nd",
+       "detail": "3:43 - 2nd",
        "start": "2026-12-06T21:25Z",
        "period": 2,
-       "clock": "4:27",
+       "clock": "3:43",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1142,10 +1142,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:27 - 2nd",
+       "detail": "3:43 - 2nd",
        "start": "2026-12-06T21:25Z",
        "period": 2,
-       "clock": "4:27",
+       "clock": "3:43",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1208,10 +1208,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:27 - 2nd",
+       "detail": "3:43 - 2nd",
        "start": "2026-12-06T21:25Z",
        "period": 2,
-       "clock": "4:27",
+       "clock": "3:43",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1272,10 +1272,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:27 - 2nd",
+       "detail": "3:43 - 2nd",
        "start": "2026-12-06T21:25Z",
        "period": 2,
-       "clock": "4:27",
+       "clock": "3:43",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1401,8 +1401,8 @@
       "date": "20261206",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P4 01:55",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T20:00:00Z",
        "period": 4,
        "clock": "01:55",
@@ -1413,7 +1413,7 @@
          "abbr": "SJS",
          "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
@@ -1422,7 +1422,7 @@
          "abbr": "PIT",
          "score": 3,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
@@ -1517,8 +1517,8 @@
       "date": "20261206",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P4 01:55",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T20:00:00Z",
        "period": 4,
        "clock": "01:55",
@@ -1529,7 +1529,7 @@
          "abbr": "SJS",
          "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
@@ -1538,7 +1538,7 @@
          "abbr": "PIT",
          "score": 3,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
