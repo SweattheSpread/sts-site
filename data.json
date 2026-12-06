@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 5:14 PM PT",
+ "updated": "Dec 5, 2026, 5:37 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -342,7 +342,36 @@
       "label": "Gonzaga Bulldogs +1.5",
       "path": "basketball/mens-college-basketball",
       "event": "401926138",
-      "date": "20261205"
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 11:30 PM EST",
+       "start": "2026-12-06T04:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Gonzaga Bulldogs",
+         "short": "Bulldogs",
+         "abbr": "GONZ",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "UCLA Bruins",
+         "short": "Bruins",
+         "abbr": "UCLA",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NCAAB",
@@ -2090,7 +2119,7 @@
          "name": "Boston Celtics",
          "short": "Boston Celtics",
          "abbr": "",
-         "score": 33,
+         "score": 47,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2099,7 +2128,7 @@
          "name": "Detroit Pistons",
          "short": "Detroit Pistons",
          "abbr": "",
-         "score": 40,
+         "score": 56,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2446,10 +2475,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 17:25",
+       "detail": "P2 05:27",
        "start": "2026-12-06T00:00:00Z",
        "period": 2,
-       "clock": "17:25",
+       "clock": "05:27",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -2464,7 +2493,7 @@
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 1,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2504,10 +2533,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 17:25",
+       "detail": "P2 05:27",
        "start": "2026-12-06T00:00:00Z",
        "period": 2,
-       "clock": "17:25",
+       "clock": "05:27",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -2522,7 +2551,7 @@
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 1,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2561,16 +2590,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 16:42",
+       "detail": "P2 02:27",
        "start": "2026-12-06T00:00:00Z",
        "period": 2,
-       "clock": "16:42",
+       "clock": "02:27",
        "teams": [
         {
          "name": "Jets",
          "short": "WPG",
          "abbr": "WPG",
-         "score": 0,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2579,7 +2608,7 @@
          "name": "Golden Knights",
          "short": "VGK",
          "abbr": "VGK",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2618,16 +2647,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 12:29",
+       "detail": "P2 02:39",
        "start": "2026-12-06T00:00:00Z",
        "period": 2,
-       "clock": "12:29",
+       "clock": "02:39",
        "teams": [
         {
          "name": "Avalanche",
          "short": "COL",
          "abbr": "COL",
-         "score": 1,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2636,7 +2665,7 @@
          "name": "Rangers",
          "short": "NYR",
          "abbr": "NYR",
-         "score": 0,
+         "score": 3,
          "ha": "home",
          "winner": null,
          "linescores": []
