@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 9:26 AM PT",
+ "updated": "Dec 6, 2026, 9:30 AM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-05"
  },
- "pending": 30,
+ "pending": 31,
  "plays": [
   {
    "n": 334,
@@ -12601,6 +12601,22 @@
    "pick": "same-game parlay DeVonta Smith (PHI) Over Receiving Yards (72.5 at most books) + DeVonta Smith Anytime TD",
    "odds": 280,
    "units": 1.5,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1253,
+   "date": "2026-12-06",
+   "day": "2026-12-06",
+   "league": "NFL",
+   "market": "parlay",
+   "market_label": "SGP",
+   "ticket": "sgp",
+   "matchup": "Jacksonville Jaguars @ Chicago Bears",
+   "pick": "PLAY OF THE DAY #2 \u2014 same-game parlay Kyle Monangai (CHI) Anytime TD + D'Andre Swift (CHI) Anytime TD",
+   "odds": 525,
+   "units": 5.0,
    "result": null,
    "pl": null,
    "pending": true

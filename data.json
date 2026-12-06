@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 9:26 AM PT",
+ "updated": "Dec 6, 2026, 9:30 AM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-05"
  },
- "pending": 29,
+ "pending": 30,
  "latest": [
   {
    "n": 1237,
@@ -842,6 +842,103 @@
          "name": "Tampa Bay Buccaneers",
          "short": "Buccaneers",
          "abbr": "TB",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "sgp"
+   }
+  },
+  {
+   "n": 1253,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "Jacksonville Jaguars @ Chicago Bears",
+   "pick": "PLAY OF THE DAY #2 \u2014 same-game parlay Kyle Monangai (CHI) Anytime TD + D'Andre Swift (CHI) Anytime TD",
+   "odds": 525,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "sgp",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "PLAY OF THE DAY #2 \u2014 same-game parlay Kyle Monangai",
+      "ou": "O",
+      "line": 0.5,
+      "stat": "anytime td",
+      "label": "PLAY OF THE DAY #2 \u2014 same-game parlay Kyle Monangai O 0.5 anytime td",
+      "path": "football/nfl",
+      "event": "401873100",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 1:00 PM EST",
+       "start": "2026-12-06T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Chicago Bears",
+         "short": "Bears",
+         "abbr": "CHI",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "spread",
+      "side": "D'Andre Swift Anytime TD",
+      "line": 525.0,
+      "label": "D'Andre Swift Anytime TD +525",
+      "path": "football/nfl",
+      "event": "401873100",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 1:00 PM EST",
+       "start": "2026-12-06T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Chicago Bears",
+         "short": "Bears",
+         "abbr": "CHI",
          "score": 0,
          "ha": "home",
          "winner": null,
