@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 8:02 PM PT",
+ "updated": "Dec 5, 2026, 8:04 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -1917,19 +1917,19 @@
       "date": "20261205",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:40 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T02:00Z",
-       "period": 2,
-       "clock": "0:40",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Seattle U Redhawks",
          "short": "Redhawks",
          "abbr": "SEA",
-         "score": 71,
+         "score": 73,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1941,7 +1941,7 @@
          "abbr": "SJSU",
          "score": 62,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -2343,10 +2343,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 20:00",
+       "detail": "P2 18:57",
        "start": "2026-12-06T03:00:00Z",
        "period": 2,
-       "clock": "20:00",
+       "clock": "18:57",
        "teams": [
         {
          "name": "Stars",
@@ -2636,7 +2636,7 @@
          "name": "Memphis Grizzlies",
          "short": "Memphis Grizzlies",
          "abbr": "",
-         "score": 37,
+         "score": 44,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2690,7 +2690,7 @@
          "name": "Memphis Grizzlies",
          "short": "Memphis Grizzlies",
          "abbr": "",
-         "score": 37,
+         "score": 44,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2744,7 +2744,7 @@
          "name": "Memphis Grizzlies",
          "short": "Memphis Grizzlies",
          "abbr": "",
-         "score": 37,
+         "score": 44,
          "ha": "away",
          "winner": null,
          "linescores": []
