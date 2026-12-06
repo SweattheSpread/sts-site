@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 8:38 PM PT",
+ "updated": "Dec 5, 2026, 8:41 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -1453,11 +1453,11 @@
       "date": "20261205",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/5 - 11:30 PM EST",
+       "state": "in",
+       "detail": "Delayed",
        "start": "2026-12-06T04:30Z",
-       "period": null,
-       "clock": null,
+       "period": 0,
+       "clock": "0:00",
        "teams": [
         {
          "name": "Gonzaga Bulldogs",
@@ -2343,10 +2343,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 02:04",
+       "detail": "P2 16:35",
        "start": "2026-12-06T03:00:00Z",
        "period": 2,
-       "clock": "02:04",
+       "clock": "16:35",
        "teams": [
         {
          "name": "Stars",
@@ -2636,7 +2636,7 @@
          "name": "Memphis Grizzlies",
          "short": "Memphis Grizzlies",
          "abbr": "",
-         "score": 62,
+         "score": 68,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2645,7 +2645,7 @@
          "name": "Portland Trail Blazers",
          "short": "Portland Trail Blazers",
          "abbr": "",
-         "score": 52,
+         "score": 58,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2690,7 +2690,7 @@
          "name": "Memphis Grizzlies",
          "short": "Memphis Grizzlies",
          "abbr": "",
-         "score": 62,
+         "score": 68,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2699,7 +2699,7 @@
          "name": "Portland Trail Blazers",
          "short": "Portland Trail Blazers",
          "abbr": "",
-         "score": 52,
+         "score": 58,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2744,7 +2744,7 @@
          "name": "Memphis Grizzlies",
          "short": "Memphis Grizzlies",
          "abbr": "",
-         "score": 62,
+         "score": 68,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2753,7 +2753,7 @@
          "name": "Portland Trail Blazers",
          "short": "Portland Trail Blazers",
          "abbr": "",
-         "score": 52,
+         "score": 58,
          "ha": "home",
          "winner": null,
          "linescores": []
