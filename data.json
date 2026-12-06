@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 7:24 AM PT",
+ "updated": "Dec 6, 2026, 8:06 AM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -1056,7 +1056,7 @@
    "league": "NBA",
    "type": "Over/Under",
    "matchup": "Washington Wizards @ New York Knicks",
-   "pick": "AJ Dybantsa Over 1.5 Threes (BetMGM; bet +155 or better)",
+   "pick": "AJ Dybantsa Over 1.5 Threes (Wizards @ Knicks) (BetMGM)",
    "odds": 155,
    "units": 1.0,
    "gap": null,
@@ -1071,38 +1071,7 @@
       "ou": "O",
       "line": 1.5,
       "label": "AJ Dybantsa O 1.5",
-      "path": "basketball/nba",
-      "event": "401937099",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 6:00 PM EST",
-       "start": "2026-12-06T23:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Washington Wizards",
-         "short": "Wizards",
-         "abbr": "WSH",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New York Knicks",
-         "short": "Knicks",
-         "abbr": "NY",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "unverified": true
      }
     ],
     "sport": "NBA",
