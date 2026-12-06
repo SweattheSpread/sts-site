@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 9:46 AM PT",
+ "updated": "Dec 6, 2026, 10:03 AM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -127,832 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1165,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Washington Commanders @ Tennessee Titans",
-   "pick": "Washington Commanders -4",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Washington Commanders",
-      "line": -4.0,
-      "label": "Washington Commanders -4",
-      "path": "football/nfl",
-      "event": "401873102",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 1:00 PM EST",
-       "start": "2026-12-06T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Washington Commanders",
-         "short": "Commanders",
-         "abbr": "WSH",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Tennessee Titans",
-         "short": "Titans",
-         "abbr": "TEN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1166,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "San Francisco 49ers @ New York Giants",
-   "pick": "Over 46",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 46.0,
-      "label": "O 46.0",
-      "path": "football/nfl",
-      "event": "401873095",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 1:00 PM EST",
-       "start": "2026-12-06T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "San Francisco 49ers",
-         "short": "49ers",
-         "abbr": "SF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New York Giants",
-         "short": "Giants",
-         "abbr": "NYG",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1167,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Detroit Lions @ Atlanta Falcons",
-   "pick": "Detroit Lions -5.5",
-   "odds": -106,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Detroit Lions",
-      "line": -5.5,
-      "label": "Detroit Lions -5.5",
-      "path": "football/nfl",
-      "event": "401873098",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 1:00 PM EST",
-       "start": "2026-12-06T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Detroit Lions",
-         "short": "Lions",
-         "abbr": "DET",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Atlanta Falcons",
-         "short": "Falcons",
-         "abbr": "ATL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1170,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Cincinnati Bengals @ Cleveland Browns",
-   "pick": "Cincinnati Bengals -6.5",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Cincinnati Bengals",
-      "line": -6.5,
-      "label": "Cincinnati Bengals -6.5",
-      "path": "football/nfl",
-      "event": "401873097",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 1:00 PM EST",
-       "start": "2026-12-06T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Cleveland Browns",
-         "short": "Browns",
-         "abbr": "CLE",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1171,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Green Bay Packers @ New Orleans Saints",
-   "pick": "Green Bay Packers -6.5",
-   "odds": -112,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Green Bay Packers",
-      "line": -6.5,
-      "label": "Green Bay Packers -6.5",
-      "path": "football/nfl",
-      "event": "401873099",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 1:00 PM EST",
-       "start": "2026-12-06T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Green Bay Packers",
-         "short": "Packers",
-         "abbr": "GB",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New Orleans Saints",
-         "short": "Saints",
-         "abbr": "NO",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1203,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Green Bay Packers @ New Orleans Saints",
-   "pick": "Over 43.5",
-   "odds": -106,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 43.5,
-      "label": "O 43.5",
-      "path": "football/nfl",
-      "event": "401873099",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 1:00 PM EST",
-       "start": "2026-12-06T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Green Bay Packers",
-         "short": "Packers",
-         "abbr": "GB",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New Orleans Saints",
-         "short": "Saints",
-         "abbr": "NO",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1239,
-   "league": "NFL",
-   "type": "Prop",
-   "matchup": "Detroit Lions @ Atlanta Falcons",
-   "pick": "Isaac TeSlaa longest reception Over 11.5",
-   "odds": 100,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Isaac TeSlaa longest reception",
-      "ou": "O",
-      "line": 11.5,
-      "stat": "+100",
-      "label": "Isaac TeSlaa longest reception O 11.5 +100",
-      "path": "football/nfl",
-      "event": "401873098",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 1:00 PM EST",
-       "start": "2026-12-06T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Detroit Lions",
-         "short": "Lions",
-         "abbr": "DET",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Atlanta Falcons",
-         "short": "Falcons",
-         "abbr": "ATL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1245,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Cincinnati Bengals @ Cleveland Browns",
-   "pick": "PLAY OF THE DAY \u2014 Ja'Marr Chase (CIN) Under 6.5 Receptions",
-   "odds": -112,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-06T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "PLAY OF THE DAY \u2014 Ja'Marr Chase",
-      "ou": "U",
-      "line": 6.5,
-      "label": "PLAY OF THE DAY \u2014 Ja'Marr Chase U 6.5",
-      "path": "football/nfl",
-      "event": "401873097",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 1:00 PM EST",
-       "start": "2026-12-06T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Cleveland Browns",
-         "short": "Browns",
-         "abbr": "CLE",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1248,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Detroit Lions @ Atlanta Falcons",
-   "pick": "Detroit Lions team total Over 30.5",
-   "odds": -120,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-06T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Detroit Lions",
-      "ou": "O",
-      "line": 30.5,
-      "label": "Detroit Lions O 30.5",
-      "path": "football/nfl",
-      "event": "401873098",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 1:00 PM EST",
-       "start": "2026-12-06T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Detroit Lions",
-         "short": "Lions",
-         "abbr": "DET",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Atlanta Falcons",
-         "short": "Falcons",
-         "abbr": "ATL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1249,
-   "league": "NFL",
-   "type": "Prop",
-   "matchup": "Detroit Lions @ Atlanta Falcons",
-   "pick": "Jahmyr Gibbs (DET) First TD Scorer",
-   "odds": 255,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Jahmyr Gibbs First TD Scorer",
-      "line": 255.0,
-      "label": "Jahmyr Gibbs First TD Scorer +255",
-      "path": "football/nfl",
-      "event": "401873098",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 1:00 PM EST",
-       "start": "2026-12-06T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Detroit Lions",
-         "short": "Lions",
-         "abbr": "DET",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Atlanta Falcons",
-         "short": "Falcons",
-         "abbr": "ATL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1250,
-   "league": "NFL",
-   "type": "Prop",
-   "matchup": "Detroit Lions @ Atlanta Falcons",
-   "pick": "Jahmyr Gibbs (DET) 2+ Touchdowns",
-   "odds": 120,
-   "units": 2.5,
-   "gap": null,
-   "start": "2026-12-06T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Jahmyr Gibbs 2+ Touchdowns",
-      "line": 120.0,
-      "label": "Jahmyr Gibbs 2+ Touchdowns +120",
-      "path": "football/nfl",
-      "event": "401873098",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 1:00 PM EST",
-       "start": "2026-12-06T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Detroit Lions",
-         "short": "Lions",
-         "abbr": "DET",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Atlanta Falcons",
-         "short": "Falcons",
-         "abbr": "ATL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1251,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "Los Angeles Chargers @ Tampa Bay Buccaneers",
-   "pick": "same-game parlay Bucky Irving (TB) Over 90 Rushing Yards + Bucky Irving Anytime TD",
-   "odds": 120,
-   "units": 3.5,
-   "gap": null,
-   "start": "2026-12-06T10:00:00",
-   "timed": true,
-   "ticket": "sgp",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "same-game parlay Bucky Irving",
-      "ou": "O",
-      "line": 90.0,
-      "label": "same-game parlay Bucky Irving O 90.0",
-      "path": "football/nfl",
-      "event": "401873101",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 1:00 PM EST",
-       "start": "2026-12-06T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Los Angeles Chargers",
-         "short": "Chargers",
-         "abbr": "LAC",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Tampa Bay Buccaneers",
-         "short": "Buccaneers",
-         "abbr": "TB",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "spread",
-      "side": "Bucky Irving Anytime TD",
-      "line": 120.0,
-      "label": "Bucky Irving Anytime TD +120",
-      "path": "football/nfl",
-      "event": "401873101",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 1:00 PM EST",
-       "start": "2026-12-06T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Los Angeles Chargers",
-         "short": "Chargers",
-         "abbr": "LAC",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Tampa Bay Buccaneers",
-         "short": "Buccaneers",
-         "abbr": "TB",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "sgp"
-   }
-  },
-  {
-   "n": 1253,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "Jacksonville Jaguars @ Chicago Bears",
-   "pick": "PLAY OF THE DAY #2 \u2014 same-game parlay Kyle Monangai (CHI) Anytime TD + D'Andre Swift (CHI) Anytime TD",
-   "odds": 525,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-12-06T10:00:00",
-   "timed": true,
-   "ticket": "sgp",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "PLAY OF THE DAY #2 \u2014 same-game parlay Kyle Monangai",
-      "ou": "O",
-      "line": 0.5,
-      "stat": "anytime td",
-      "label": "PLAY OF THE DAY #2 \u2014 same-game parlay Kyle Monangai O 0.5 anytime td",
-      "path": "football/nfl",
-      "event": "401873100",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 1:00 PM EST",
-       "start": "2026-12-06T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Jacksonville Jaguars",
-         "short": "Jaguars",
-         "abbr": "JAX",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Chicago Bears",
-         "short": "Bears",
-         "abbr": "CHI",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "spread",
-      "side": "D'Andre Swift Anytime TD",
-      "line": 525.0,
-      "label": "D'Andre Swift Anytime TD +525",
-      "path": "football/nfl",
-      "event": "401873100",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 1:00 PM EST",
-       "start": "2026-12-06T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Jacksonville Jaguars",
-         "short": "Jaguars",
-         "abbr": "JAX",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Chicago Bears",
-         "short": "Bears",
-         "abbr": "CHI",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "sgp"
-   }
-  },
   {
    "n": 1238,
    "league": "NHL",
@@ -1912,7 +1086,896 @@
    }
   }
  ],
- "awaiting": [],
+ "awaiting": [
+  {
+   "n": 1165,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Washington Commanders @ Tennessee Titans",
+   "pick": "Washington Commanders -4",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Washington Commanders",
+      "line": -4.0,
+      "label": "Washington Commanders -4",
+      "path": "football/nfl",
+      "event": "401873102",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-06T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Washington Commanders",
+         "short": "Commanders",
+         "abbr": "WSH",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1166,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "San Francisco 49ers @ New York Giants",
+   "pick": "Over 46",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 46.0,
+      "label": "O 46.0",
+      "path": "football/nfl",
+      "event": "401873095",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-06T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "New York Giants",
+         "short": "Giants",
+         "abbr": "NYG",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1167,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Detroit Lions @ Atlanta Falcons",
+   "pick": "Detroit Lions -5.5",
+   "odds": -106,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Detroit Lions",
+      "line": -5.5,
+      "label": "Detroit Lions -5.5",
+      "path": "football/nfl",
+      "event": "401873098",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-06T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Detroit Lions",
+         "short": "Lions",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Atlanta Falcons",
+         "short": "Falcons",
+         "abbr": "ATL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1170,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Cincinnati Bengals @ Cleveland Browns",
+   "pick": "Cincinnati Bengals -6.5",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Cincinnati Bengals",
+      "line": -6.5,
+      "label": "Cincinnati Bengals -6.5",
+      "path": "football/nfl",
+      "event": "401873097",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-06T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Cleveland Browns",
+         "short": "Browns",
+         "abbr": "CLE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1171,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Green Bay Packers @ New Orleans Saints",
+   "pick": "Green Bay Packers -6.5",
+   "odds": -112,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Green Bay Packers",
+      "line": -6.5,
+      "label": "Green Bay Packers -6.5",
+      "path": "football/nfl",
+      "event": "401873099",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 1:00 PM EST",
+       "start": "2026-12-06T18:00Z",
+       "period": 0,
+       "clock": "0:00",
+       "teams": [
+        {
+         "name": "Green Bay Packers",
+         "short": "Packers",
+         "abbr": "GB",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "New Orleans Saints",
+         "short": "Saints",
+         "abbr": "NO",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1203,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Green Bay Packers @ New Orleans Saints",
+   "pick": "Over 43.5",
+   "odds": -106,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 43.5,
+      "label": "O 43.5",
+      "path": "football/nfl",
+      "event": "401873099",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 1:00 PM EST",
+       "start": "2026-12-06T18:00Z",
+       "period": 0,
+       "clock": "0:00",
+       "teams": [
+        {
+         "name": "Green Bay Packers",
+         "short": "Packers",
+         "abbr": "GB",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "New Orleans Saints",
+         "short": "Saints",
+         "abbr": "NO",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1239,
+   "league": "NFL",
+   "type": "Prop",
+   "matchup": "Detroit Lions @ Atlanta Falcons",
+   "pick": "Isaac TeSlaa longest reception Over 11.5",
+   "odds": 100,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Isaac TeSlaa longest reception",
+      "ou": "O",
+      "line": 11.5,
+      "stat": "+100",
+      "label": "Isaac TeSlaa longest reception O 11.5 +100",
+      "path": "football/nfl",
+      "event": "401873098",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-06T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Detroit Lions",
+         "short": "Lions",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Atlanta Falcons",
+         "short": "Falcons",
+         "abbr": "ATL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1245,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Cincinnati Bengals @ Cleveland Browns",
+   "pick": "PLAY OF THE DAY \u2014 Ja'Marr Chase (CIN) Under 6.5 Receptions",
+   "odds": -112,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "PLAY OF THE DAY \u2014 Ja'Marr Chase",
+      "ou": "U",
+      "line": 6.5,
+      "label": "PLAY OF THE DAY \u2014 Ja'Marr Chase U 6.5",
+      "path": "football/nfl",
+      "event": "401873097",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-06T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Cleveland Browns",
+         "short": "Browns",
+         "abbr": "CLE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1248,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Detroit Lions @ Atlanta Falcons",
+   "pick": "Detroit Lions team total Over 30.5",
+   "odds": -120,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Detroit Lions",
+      "ou": "O",
+      "line": 30.5,
+      "label": "Detroit Lions O 30.5",
+      "path": "football/nfl",
+      "event": "401873098",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-06T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Detroit Lions",
+         "short": "Lions",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Atlanta Falcons",
+         "short": "Falcons",
+         "abbr": "ATL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1249,
+   "league": "NFL",
+   "type": "Prop",
+   "matchup": "Detroit Lions @ Atlanta Falcons",
+   "pick": "Jahmyr Gibbs (DET) First TD Scorer",
+   "odds": 255,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Jahmyr Gibbs First TD Scorer",
+      "line": 255.0,
+      "label": "Jahmyr Gibbs First TD Scorer +255",
+      "path": "football/nfl",
+      "event": "401873098",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-06T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Detroit Lions",
+         "short": "Lions",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Atlanta Falcons",
+         "short": "Falcons",
+         "abbr": "ATL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1250,
+   "league": "NFL",
+   "type": "Prop",
+   "matchup": "Detroit Lions @ Atlanta Falcons",
+   "pick": "Jahmyr Gibbs (DET) 2+ Touchdowns",
+   "odds": 120,
+   "units": 2.5,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Jahmyr Gibbs 2+ Touchdowns",
+      "line": 120.0,
+      "label": "Jahmyr Gibbs 2+ Touchdowns +120",
+      "path": "football/nfl",
+      "event": "401873098",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-06T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Detroit Lions",
+         "short": "Lions",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Atlanta Falcons",
+         "short": "Falcons",
+         "abbr": "ATL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1251,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+   "pick": "same-game parlay Bucky Irving (TB) Over 90 Rushing Yards + Bucky Irving Anytime TD",
+   "odds": 120,
+   "units": 3.5,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "sgp",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "same-game parlay Bucky Irving",
+      "ou": "O",
+      "line": 90.0,
+      "label": "same-game parlay Bucky Irving O 90.0",
+      "path": "football/nfl",
+      "event": "401873101",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-06T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Los Angeles Chargers",
+         "short": "Chargers",
+         "abbr": "LAC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "short": "Buccaneers",
+         "abbr": "TB",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "spread",
+      "side": "Bucky Irving Anytime TD",
+      "line": 120.0,
+      "label": "Bucky Irving Anytime TD +120",
+      "path": "football/nfl",
+      "event": "401873101",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-06T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Los Angeles Chargers",
+         "short": "Chargers",
+         "abbr": "LAC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "short": "Buccaneers",
+         "abbr": "TB",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "sgp"
+   }
+  },
+  {
+   "n": 1253,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "Jacksonville Jaguars @ Chicago Bears",
+   "pick": "PLAY OF THE DAY #2 \u2014 same-game parlay Kyle Monangai (CHI) Anytime TD + D'Andre Swift (CHI) Anytime TD",
+   "odds": 525,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "sgp",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "PLAY OF THE DAY #2 \u2014 same-game parlay Kyle Monangai",
+      "ou": "O",
+      "line": 0.5,
+      "stat": "anytime td",
+      "label": "PLAY OF THE DAY #2 \u2014 same-game parlay Kyle Monangai O 0.5 anytime td",
+      "path": "football/nfl",
+      "event": "401873100",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-06T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Chicago Bears",
+         "short": "Bears",
+         "abbr": "CHI",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "spread",
+      "side": "D'Andre Swift Anytime TD",
+      "line": 525.0,
+      "label": "D'Andre Swift Anytime TD +525",
+      "path": "football/nfl",
+      "event": "401873100",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-06T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Chicago Bears",
+         "short": "Bears",
+         "abbr": "CHI",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "sgp"
+   }
+  }
+ ],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
