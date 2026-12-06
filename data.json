@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 7:02 PM PT",
+ "updated": "Dec 5, 2026, 7:50 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -127,144 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1229,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Dallas Stars @ Vancouver Canucks",
-   "pick": "Marco Rossi Over 1.5 Shots on Goal (Stars @ Canucks) (BetMGM)",
-   "odds": 110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-05T19:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Marco Rossi",
-      "ou": "O",
-      "line": 1.5,
-      "label": "Marco Rossi O 1.5",
-      "unverified": true,
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-06T03:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Stars",
-         "short": "DAL",
-         "abbr": "DAL",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Canucks",
-         "short": "VAN",
-         "abbr": "VAN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020475
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1234,
-   "league": "NBA",
-   "type": "Over/Under",
-   "matchup": "Memphis Grizzlies @ Portland Trail Blazers",
-   "pick": "Scoot Henderson Under 1.5 Threes (Grizzlies @ Trail Blazers) (BetMGM)",
-   "odds": 120,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-05T19:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Scoot Henderson",
-      "ou": "U",
-      "line": 1.5,
-      "label": "Scoot Henderson U 1.5",
-      "unverified": true
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1235,
-   "league": "NBA",
-   "type": "Over/Under",
-   "matchup": "Memphis Grizzlies @ Portland Trail Blazers",
-   "pick": "Jaylen Wells Under 9.5 Points (Grizzlies @ Trail Blazers) (BetMGM)",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-05T19:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Jaylen Wells",
-      "ou": "U",
-      "line": 9.5,
-      "label": "Jaylen Wells U 9.5",
-      "unverified": true
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1236,
-   "league": "NBA",
-   "type": "Over/Under",
-   "matchup": "Memphis Grizzlies @ Portland Trail Blazers",
-   "pick": "Jaylen Wells Under 1.5 Threes (Grizzlies @ Trail Blazers) (BetMGM)",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-05T19:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Jaylen Wells",
-      "ou": "U",
-      "line": 1.5,
-      "label": "Jaylen Wells U 1.5",
-      "unverified": true
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1214,
    "league": "NCAAB",
@@ -2056,19 +1918,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "3:36 - 2nd",
        "start": "2026-12-06T02:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "3:36",
        "teams": [
         {
          "name": "Seattle U Redhawks",
          "short": "Redhawks",
          "abbr": "SEA",
-         "score": 31,
+         "score": 64,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -2076,10 +1939,11 @@
          "name": "San Jos\u00e9 State Spartans",
          "short": "Spartans",
          "abbr": "SJSU",
-         "score": 31,
+         "score": 53,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -2115,17 +1979,17 @@
       "unverified": true,
       "snapshot": {
        "source": "odds-api",
-       "state": "in",
-       "detail": "Live",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T00:44:00Z",
        "teams": [
         {
          "name": "Boston Celtics",
          "short": "Boston Celtics",
          "abbr": "",
-         "score": 113,
+         "score": 117,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -2134,7 +1998,7 @@
          "abbr": "",
          "score": 103,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ]
@@ -2456,6 +2320,63 @@
    }
   },
   {
+   "n": 1229,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Dallas Stars @ Vancouver Canucks",
+   "pick": "Marco Rossi Over 1.5 Shots on Goal (Stars @ Canucks) (BetMGM)",
+   "odds": 110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T19:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Marco Rossi",
+      "ou": "O",
+      "line": 1.5,
+      "label": "Marco Rossi O 1.5",
+      "unverified": true,
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 10:05",
+       "start": "2026-12-06T03:00:00Z",
+       "period": 1,
+       "clock": "10:05",
+       "teams": [
+        {
+         "name": "Stars",
+         "short": "DAL",
+         "abbr": "DAL",
+         "score": 2,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Canucks",
+         "short": "VAN",
+         "abbr": "VAN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020475
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1230,
    "league": "NHL",
    "type": "Moneyline",
@@ -2681,6 +2602,168 @@
      }
     ],
     "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1234,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Memphis Grizzlies @ Portland Trail Blazers",
+   "pick": "Scoot Henderson Under 1.5 Threes (Grizzlies @ Trail Blazers) (BetMGM)",
+   "odds": 120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T19:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Scoot Henderson",
+      "ou": "U",
+      "line": 1.5,
+      "label": "Scoot Henderson U 1.5",
+      "unverified": true,
+      "snapshot": {
+       "source": "odds-api",
+       "state": "in",
+       "detail": "Live",
+       "start": "2026-12-06T03:13:00Z",
+       "teams": [
+        {
+         "name": "Memphis Grizzlies",
+         "short": "Memphis Grizzlies",
+         "abbr": "",
+         "score": 34,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Portland Trail Blazers",
+         "short": "Portland Trail Blazers",
+         "abbr": "",
+         "score": 28,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1235,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Memphis Grizzlies @ Portland Trail Blazers",
+   "pick": "Jaylen Wells Under 9.5 Points (Grizzlies @ Trail Blazers) (BetMGM)",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T19:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Jaylen Wells",
+      "ou": "U",
+      "line": 9.5,
+      "label": "Jaylen Wells U 9.5",
+      "unverified": true,
+      "snapshot": {
+       "source": "odds-api",
+       "state": "in",
+       "detail": "Live",
+       "start": "2026-12-06T03:13:00Z",
+       "teams": [
+        {
+         "name": "Memphis Grizzlies",
+         "short": "Memphis Grizzlies",
+         "abbr": "",
+         "score": 34,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Portland Trail Blazers",
+         "short": "Portland Trail Blazers",
+         "abbr": "",
+         "score": 28,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1236,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Memphis Grizzlies @ Portland Trail Blazers",
+   "pick": "Jaylen Wells Under 1.5 Threes (Grizzlies @ Trail Blazers) (BetMGM)",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T19:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Jaylen Wells",
+      "ou": "U",
+      "line": 1.5,
+      "label": "Jaylen Wells U 1.5",
+      "unverified": true,
+      "snapshot": {
+       "source": "odds-api",
+       "state": "in",
+       "detail": "Live",
+       "start": "2026-12-06T03:13:00Z",
+       "teams": [
+        {
+         "name": "Memphis Grizzlies",
+         "short": "Memphis Grizzlies",
+         "abbr": "",
+         "score": 34,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Portland Trail Blazers",
+         "short": "Portland Trail Blazers",
+         "abbr": "",
+         "score": 28,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
+     }
+    ],
+    "sport": "NBA",
     "ticket": "single"
    }
   }
