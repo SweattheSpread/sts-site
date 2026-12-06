@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 3:10 PM PT",
+ "updated": "Dec 6, 2026, 3:15 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -556,10 +556,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "12:45 - 3rd",
        "start": "2026-12-06T21:25Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "12:45",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -569,6 +569,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -581,6 +582,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -619,10 +621,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:32 - 3rd",
+       "detail": "3:58 - 3rd",
        "start": "2026-12-06T21:05Z",
        "period": 3,
-       "clock": "5:32",
+       "clock": "3:58",
        "teams": [
         {
          "name": "Miami Dolphins",
@@ -887,16 +889,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:51 - 3rd",
+       "detail": "11:43 - 3rd",
        "start": "2026-12-06T21:25Z",
        "period": 3,
-       "clock": "11:51",
+       "clock": "11:43",
        "teams": [
         {
          "name": "Carolina Panthers",
          "short": "Panthers",
          "abbr": "CAR",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1088,10 +1090,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "12:45 - 3rd",
        "start": "2026-12-06T21:25Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "12:45",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1101,6 +1103,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1113,6 +1116,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1154,10 +1158,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "12:45 - 3rd",
        "start": "2026-12-06T21:25Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "12:45",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1167,6 +1171,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1179,6 +1184,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1218,10 +1224,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "12:45 - 3rd",
        "start": "2026-12-06T21:25Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "12:45",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1231,6 +1237,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1243,6 +1250,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1522,29 +1530,33 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 6:00 PM EST",
+       "state": "in",
+       "detail": "10:28 - 1st",
        "start": "2026-12-06T23:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "10:28",
        "teams": [
         {
          "name": "Washington Wizards",
          "short": "Wizards",
          "abbr": "WSH",
-         "score": 0,
+         "score": 2,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "New York Knicks",
          "short": "Knicks",
          "abbr": "NY",
-         "score": 0,
+         "score": 5,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -1998,10 +2010,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:57 - 3rd",
+       "detail": "2:23 - 3rd",
        "start": "2026-12-06T21:05Z",
        "period": 3,
-       "clock": "4:57",
+       "clock": "2:23",
        "teams": [
         {
          "name": "Philadelphia Eagles",
