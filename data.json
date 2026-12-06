@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 9:14 AM PT",
+ "updated": "Dec 6, 2026, 9:15 AM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-05"
  },
- "pending": 23,
+ "pending": 24,
  "latest": [
   {
    "n": 1237,
@@ -1222,6 +1222,33 @@
      }
     ],
     "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1247,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Los Angeles Clippers @ Minnesota Timberwolves",
+   "pick": "Brandon Ingram Under 18.5 points",
+   "odds": 100,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-06T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Brandon Ingram",
+      "ou": "U",
+      "line": 18.5,
+      "label": "Brandon Ingram U 18.5",
+      "unverified": true
+     }
+    ],
+    "sport": "NBA",
     "ticket": "single"
    }
   },
