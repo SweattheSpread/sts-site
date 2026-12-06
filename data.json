@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 9:44 PM PT",
+ "updated": "Dec 5, 2026, 9:59 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -1511,19 +1511,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "17:36 - 2nd",
        "start": "2026-12-06T04:30Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "17:36",
        "teams": [
         {
          "name": "Gonzaga Bulldogs",
          "short": "Bulldogs",
          "abbr": "GONZ",
-         "score": 25,
+         "score": 33,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1535,6 +1536,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
