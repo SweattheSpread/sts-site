@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 12:31 AM PT",
+ "updated": "Dec 6, 2026, 4:50 AM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-05"
  },
- "pending": 17,
+ "pending": 19,
  "latest": [
   {
    "n": 1237,
@@ -530,6 +530,65 @@
    }
   },
   {
+   "n": 1239,
+   "league": "NFL",
+   "type": "Prop",
+   "matchup": "Detroit Lions @ Atlanta Falcons",
+   "pick": "Isaac TeSlaa longest reception Over 11.5",
+   "odds": 100,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Isaac TeSlaa longest reception",
+      "ou": "O",
+      "line": 11.5,
+      "stat": "+100",
+      "label": "Isaac TeSlaa longest reception O 11.5 +100",
+      "path": "football/nfl",
+      "event": "401873098",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 1:00 PM EST",
+       "start": "2026-12-06T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Detroit Lions",
+         "short": "Lions",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Atlanta Falcons",
+         "short": "Falcons",
+         "abbr": "ATL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1238,
    "league": "NHL",
    "type": "Moneyline",
@@ -930,6 +989,63 @@
      }
     ],
     "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1240,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Ottawa Senators @ Montr\u00e9al Canadiens",
+   "pick": "Jake Sanderson (OTT) Under 1.5 shots on goal",
+   "odds": 140,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Jake Sanderson",
+      "ou": "U",
+      "line": 1.5,
+      "label": "Jake Sanderson U 1.5",
+      "unverified": true,
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-07T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Senators",
+         "short": "OTT",
+         "abbr": "OTT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Canadiens",
+         "short": "MTL",
+         "abbr": "MTL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020478
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   },
