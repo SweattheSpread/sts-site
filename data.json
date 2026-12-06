@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 8:29 PM PT",
+ "updated": "Dec 5, 2026, 8:35 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1214,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Gonzaga Bulldogs @ UCLA Bruins",
-   "pick": "Gonzaga Bulldogs +1.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-05T20:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Gonzaga Bulldogs",
-      "line": 1.5,
-      "label": "Gonzaga Bulldogs +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401926138",
-      "date": "20261205",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/5 - 11:30 PM EST",
-       "start": "2026-12-06T04:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Gonzaga Bulldogs",
-         "short": "Bulldogs",
-         "abbr": "GONZ",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "UCLA Bruins",
-         "short": "Bruins",
-         "abbr": "UCLA",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1165,
    "league": "NFL",
@@ -1487,6 +1430,63 @@
    }
   },
   {
+   "n": 1214,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Gonzaga Bulldogs @ UCLA Bruins",
+   "pick": "Gonzaga Bulldogs +1.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T20:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Gonzaga Bulldogs",
+      "line": 1.5,
+      "label": "Gonzaga Bulldogs +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401926138",
+      "date": "20261205",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/5 - 11:30 PM EST",
+       "start": "2026-12-06T04:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Gonzaga Bulldogs",
+         "short": "Bulldogs",
+         "abbr": "GONZ",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "UCLA Bruins",
+         "short": "Bruins",
+         "abbr": "UCLA",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1215,
    "league": "NCAAB",
    "type": "Spread",
@@ -2343,16 +2343,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 06:22",
+       "detail": "P2 04:24",
        "start": "2026-12-06T03:00:00Z",
        "period": 2,
-       "clock": "06:22",
+       "clock": "04:24",
        "teams": [
         {
          "name": "Stars",
          "short": "DAL",
          "abbr": "DAL",
-         "score": 3,
+         "score": 4,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2636,7 +2636,7 @@
          "name": "Memphis Grizzlies",
          "short": "Memphis Grizzlies",
          "abbr": "",
-         "score": 57,
+         "score": 62,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2645,7 +2645,7 @@
          "name": "Portland Trail Blazers",
          "short": "Portland Trail Blazers",
          "abbr": "",
-         "score": 45,
+         "score": 50,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2690,7 +2690,7 @@
          "name": "Memphis Grizzlies",
          "short": "Memphis Grizzlies",
          "abbr": "",
-         "score": 57,
+         "score": 62,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2699,7 +2699,7 @@
          "name": "Portland Trail Blazers",
          "short": "Portland Trail Blazers",
          "abbr": "",
-         "score": 45,
+         "score": 50,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2744,7 +2744,7 @@
          "name": "Memphis Grizzlies",
          "short": "Memphis Grizzlies",
          "abbr": "",
-         "score": 57,
+         "score": 62,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2753,7 +2753,7 @@
          "name": "Portland Trail Blazers",
          "short": "Portland Trail Blazers",
          "abbr": "",
-         "score": 45,
+         "score": 50,
          "ha": "home",
          "winner": null,
          "linescores": []
