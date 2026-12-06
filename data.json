@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 3:07 PM PT",
+ "updated": "Dec 6, 2026, 3:10 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -127,64 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1242,
-   "league": "NBA",
-   "type": "Over/Under",
-   "matchup": "Washington Wizards @ New York Knicks",
-   "pick": "AJ Dybantsa (WAS) Over 1.5 Threes",
-   "odds": 155,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T15:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "AJ Dybantsa",
-      "ou": "O",
-      "line": 1.5,
-      "label": "AJ Dybantsa O 1.5",
-      "path": "basketball/nba",
-      "event": "401937099",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 6:00 PM EST",
-       "start": "2026-12-06T23:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Washington Wizards",
-         "short": "Wizards",
-         "abbr": "WSH",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New York Knicks",
-         "short": "Knicks",
-         "abbr": "NY",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1240,
    "league": "NHL",
@@ -699,7 +641,7 @@
          "name": "Denver Broncos",
          "short": "Broncos",
          "abbr": "DEN",
-         "score": 33,
+         "score": 34,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -945,10 +887,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:48 - 3rd",
+       "detail": "11:51 - 3rd",
        "start": "2026-12-06T21:25Z",
        "period": 3,
-       "clock": "13:48",
+       "clock": "11:51",
        "teams": [
         {
          "name": "Carolina Panthers",
@@ -1556,6 +1498,64 @@
    }
   },
   {
+   "n": 1242,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Washington Wizards @ New York Knicks",
+   "pick": "AJ Dybantsa (WAS) Over 1.5 Threes",
+   "odds": 155,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T15:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "AJ Dybantsa",
+      "ou": "O",
+      "line": 1.5,
+      "label": "AJ Dybantsa O 1.5",
+      "path": "basketball/nba",
+      "event": "401937099",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 6:00 PM EST",
+       "start": "2026-12-06T23:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Washington Wizards",
+         "short": "Wizards",
+         "abbr": "WSH",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New York Knicks",
+         "short": "Knicks",
+         "abbr": "NY",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1245,
    "league": "NFL",
    "type": "Over/Under",
@@ -1969,7 +1969,7 @@
          "name": "Philadelphia Eagles",
          "short": "Philadelphia Eagles",
          "abbr": "",
-         "score": 28,
+         "score": 35,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2007,7 +2007,7 @@
          "name": "Philadelphia Eagles",
          "short": "Eagles",
          "abbr": "PHI",
-         "score": 34,
+         "score": 35,
          "ha": "away",
          "winner": null,
          "linescores": [
