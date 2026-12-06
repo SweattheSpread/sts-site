@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 3:57 PM PT",
+ "updated": "Dec 5, 2026, 4:04 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -407,10 +407,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "12:15 - 4th",
        "start": "2026-12-05T21:00Z",
-       "period": 3,
-       "clock": "0:00",
+       "period": 4,
+       "clock": "12:15",
        "teams": [
         {
          "name": "Texas Longhorns",
@@ -420,6 +420,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -433,6 +434,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -662,36 +664,7 @@
       "label": "Gonzaga Bulldogs +1.5",
       "path": "basketball/mens-college-basketball",
       "event": "401926138",
-      "date": "20261205",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/5 - 11:30 PM EST",
-       "start": "2026-12-06T04:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Gonzaga Bulldogs",
-         "short": "Bulldogs",
-         "abbr": "GONZ",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "UCLA Bruins",
-         "short": "Bruins",
-         "abbr": "UCLA",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "date": "20261205"
      }
     ],
     "sport": "NCAAB",
@@ -1468,36 +1441,7 @@
       "label": "Pittsburgh Steelers +2.5",
       "path": "football/nfl",
       "event": "401873107",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 8:20 PM EST",
-       "start": "2026-12-07T01:20Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Houston Texans",
-         "short": "Texans",
-         "abbr": "HOU",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Pittsburgh Steelers",
-         "short": "Steelers",
-         "abbr": "PIT",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "date": "20261206"
      }
     ],
     "sport": "NFL",
@@ -1527,36 +1471,7 @@
       "label": "Tank Dell longest reception O 16.5 -120",
       "path": "football/nfl",
       "event": "401873107",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 8:20 PM EST",
-       "start": "2026-12-07T01:20Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Houston Texans",
-         "short": "Texans",
-         "abbr": "HOU",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Pittsburgh Steelers",
-         "short": "Steelers",
-         "abbr": "PIT",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "date": "20261206"
      }
     ],
     "sport": "NFL",
@@ -1899,10 +1814,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:05 - 2nd",
+       "detail": "0:05 - 2nd",
        "start": "2026-12-05T21:45Z",
        "period": 2,
-       "clock": "1:05",
+       "clock": "0:05",
        "teams": [
         {
          "name": "Temple Owls",
@@ -1920,7 +1835,7 @@
          "name": "Pennsylvania Quakers",
          "short": "Quakers",
          "abbr": "PENN",
-         "score": 89,
+         "score": 92,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1962,16 +1877,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:13 - 2nd",
+       "detail": "11:29 - 2nd",
        "start": "2026-12-05T22:47Z",
        "period": 2,
-       "clock": "15:13",
+       "clock": "11:29",
        "teams": [
         {
          "name": "UAB Blazers",
          "short": "Blazers",
          "abbr": "UAB",
-         "score": 54,
+         "score": 60,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1983,7 +1898,7 @@
          "name": "Troy Trojans",
          "short": "Trojans",
          "abbr": "TROY",
-         "score": 43,
+         "score": 49,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2023,40 +1938,32 @@
       "event": "401906809",
       "date": "20261205",
       "snapshot": {
-       "source": "espn",
+       "source": "odds-api",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-05T17:00Z",
-       "period": null,
-       "clock": null,
+       "start": "2026-12-05T17:00:00Z",
        "teams": [
         {
-         "name": "Arizona State Sun Devils",
-         "short": "Sun Devils",
-         "abbr": "ASU",
+         "name": "Arizona St Sun Devils",
+         "short": "Arizona St Sun Devils",
+         "abbr": "",
          "score": 59,
          "ha": "away",
          "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
          "name": "Oklahoma Sooners",
-         "short": "Sooners",
-         "abbr": "OU",
+         "short": "Oklahoma Sooners",
+         "abbr": "",
          "score": 54,
          "ha": "home",
          "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
+         "linescores": []
         }
        ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NCAAB",
@@ -2613,16 +2520,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:23 - 2nd",
+       "detail": "7:17 - 2nd",
        "start": "2026-12-05T22:00Z",
        "period": 2,
-       "clock": "9:23",
+       "clock": "7:17",
        "teams": [
         {
          "name": "Cal State Northridge Matadors",
          "short": "Matadors",
          "abbr": "CSUN",
-         "score": 64,
+         "score": 66,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2634,7 +2541,7 @@
          "name": "Cal State Bakersfield Roadrunners",
          "short": "Roadrunners",
          "abbr": "CSUB",
-         "score": 61,
+         "score": 65,
          "ha": "home",
          "winner": null,
          "linescores": [
