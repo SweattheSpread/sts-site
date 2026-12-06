@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 1:02 PM PT",
+ "updated": "Dec 6, 2026, 1:07 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -127,125 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1164,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Miami Dolphins @ Denver Broncos",
-   "pick": "Miami Dolphins +16.5",
-   "odds": -108,
-   "units": 1.0,
-   "gap": 4.8,
-   "start": "2026-12-06T13:05:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Miami Dolphins",
-      "line": 16.5,
-      "label": "Miami Dolphins +16.5",
-      "path": "football/nfl",
-      "event": "401873103",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:05 PM EST",
-       "start": "2026-12-06T21:05Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Miami Dolphins",
-         "short": "Dolphins",
-         "abbr": "MIA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1252,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "Philadelphia Eagles @ Arizona Cardinals",
-   "pick": "same-game parlay DeVonta Smith (PHI) Over Receiving Yards (72.5 at most books) + DeVonta Smith Anytime TD",
-   "odds": 280,
-   "units": 1.5,
-   "gap": null,
-   "start": "2026-12-06T13:05:00",
-   "timed": true,
-   "ticket": "sgp",
-   "espn": {
-    "legs": [
-     {
-      "kind": "unknown",
-      "label": "same-game parlay DeVonta Smith Over Receiving Yards",
-      "unverified": true
-     },
-     {
-      "kind": "spread",
-      "side": "DeVonta Smith Anytime TD",
-      "line": 280.0,
-      "label": "DeVonta Smith Anytime TD +280",
-      "path": "football/nfl",
-      "event": "401873104",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:05 PM EST",
-       "start": "2026-12-06T21:05Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Philadelphia Eagles",
-         "short": "Eagles",
-         "abbr": "PHI",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Arizona Cardinals",
-         "short": "Cardinals",
-         "abbr": "ARI",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "sgp"
-   }
-  },
   {
    "n": 1089,
    "league": "NFL",
@@ -999,6 +880,67 @@
  ],
  "awaiting": [
   {
+   "n": 1164,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Miami Dolphins @ Denver Broncos",
+   "pick": "Miami Dolphins +16.5",
+   "odds": -108,
+   "units": 1.0,
+   "gap": 4.8,
+   "start": "2026-12-06T13:05:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Miami Dolphins",
+      "line": 16.5,
+      "label": "Miami Dolphins +16.5",
+      "path": "football/nfl",
+      "event": "401873103",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "14:57 - 1st",
+       "start": "2026-12-06T21:05Z",
+       "period": 1,
+       "clock": "14:57",
+       "teams": [
+        {
+         "name": "Miami Dolphins",
+         "short": "Dolphins",
+         "abbr": "MIA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Denver Broncos",
+         "short": "Broncos",
+         "abbr": "DEN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1165,
    "league": "NFL",
    "type": "Spread",
@@ -1091,10 +1033,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:24 - 4th",
+       "detail": "0:37 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "2:24",
+       "clock": "0:37",
        "teams": [
         {
          "name": "San Francisco 49ers",
@@ -1158,10 +1100,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:00 - 4th",
+       "detail": "2:26 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "3:00",
+       "clock": "2:26",
        "teams": [
         {
          "name": "Detroit Lions",
@@ -1181,7 +1123,7 @@
          "name": "Atlanta Falcons",
          "short": "Falcons",
          "abbr": "ATL",
-         "score": 9,
+         "score": 12,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1225,10 +1167,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:59 - 4th",
+       "detail": "5:29 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "5:59",
+       "clock": "5:29",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1292,10 +1234,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:05 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "3:05",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Green Bay Packers",
@@ -1360,10 +1302,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:05 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "3:05",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Green Bay Packers",
@@ -1426,10 +1368,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 19:40",
+       "detail": "P2 15:38",
        "start": "2026-12-06T20:00:00Z",
        "period": 2,
-       "clock": "19:40",
+       "clock": "15:38",
        "teams": [
         {
          "name": "Sharks",
@@ -1486,10 +1428,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:00 - 4th",
+       "detail": "2:26 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "3:00",
+       "clock": "2:26",
        "teams": [
         {
          "name": "Detroit Lions",
@@ -1509,7 +1451,7 @@
          "name": "Atlanta Falcons",
          "short": "Falcons",
          "abbr": "ATL",
-         "score": 9,
+         "score": 12,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1555,10 +1497,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 19:40",
+       "detail": "P2 15:38",
        "start": "2026-12-06T20:00:00Z",
        "period": 2,
-       "clock": "19:40",
+       "clock": "15:38",
        "teams": [
         {
          "name": "Sharks",
@@ -1614,10 +1556,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:59 - 4th",
+       "detail": "5:29 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "5:59",
+       "clock": "5:29",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1682,10 +1624,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:00 - 4th",
+       "detail": "2:26 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "3:00",
+       "clock": "2:26",
        "teams": [
         {
          "name": "Detroit Lions",
@@ -1705,7 +1647,7 @@
          "name": "Atlanta Falcons",
          "short": "Falcons",
          "abbr": "ATL",
-         "score": 9,
+         "score": 12,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1749,10 +1691,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:00 - 4th",
+       "detail": "2:26 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "3:00",
+       "clock": "2:26",
        "teams": [
         {
          "name": "Detroit Lions",
@@ -1772,7 +1714,7 @@
          "name": "Atlanta Falcons",
          "short": "Falcons",
          "abbr": "ATL",
-         "score": 9,
+         "score": 12,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1816,10 +1758,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:00 - 4th",
+       "detail": "2:26 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "3:00",
+       "clock": "2:26",
        "teams": [
         {
          "name": "Detroit Lions",
@@ -1839,7 +1781,7 @@
          "name": "Atlanta Falcons",
          "short": "Falcons",
          "abbr": "ATL",
-         "score": 9,
+         "score": 12,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1975,6 +1917,99 @@
    }
   },
   {
+   "n": 1252,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "Philadelphia Eagles @ Arizona Cardinals",
+   "pick": "same-game parlay DeVonta Smith (PHI) Over Receiving Yards (72.5 at most books) + DeVonta Smith Anytime TD",
+   "odds": 280,
+   "units": 1.5,
+   "gap": null,
+   "start": "2026-12-06T13:05:00",
+   "timed": true,
+   "ticket": "sgp",
+   "espn": {
+    "legs": [
+     {
+      "kind": "unknown",
+      "label": "same-game parlay DeVonta Smith Over Receiving Yards",
+      "unverified": true,
+      "snapshot": {
+       "source": "odds-api",
+       "state": "in",
+       "detail": "Live",
+       "start": "2026-12-06T21:05:28Z",
+       "teams": [
+        {
+         "name": "Philadelphia Eagles",
+         "short": "Philadelphia Eagles",
+         "abbr": "",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Arizona Cardinals",
+         "short": "Arizona Cardinals",
+         "abbr": "",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
+     },
+     {
+      "kind": "spread",
+      "side": "DeVonta Smith Anytime TD",
+      "line": 280.0,
+      "label": "DeVonta Smith Anytime TD +280",
+      "path": "football/nfl",
+      "event": "401873104",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "14:21 - 1st",
+       "start": "2026-12-06T21:05Z",
+       "period": 1,
+       "clock": "14:21",
+       "teams": [
+        {
+         "name": "Philadelphia Eagles",
+         "short": "Eagles",
+         "abbr": "PHI",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Arizona Cardinals",
+         "short": "Cardinals",
+         "abbr": "ARI",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "sgp"
+   }
+  },
+  {
    "n": 1253,
    "league": "NFL",
    "type": "Parlay",
@@ -2001,10 +2036,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:21 - 4th",
+       "detail": "2:16 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "3:21",
+       "clock": "2:16",
        "teams": [
         {
          "name": "Jacksonville Jaguars",
@@ -2024,7 +2059,7 @@
          "name": "Chicago Bears",
          "short": "Bears",
          "abbr": "CHI",
-         "score": 20,
+         "score": 27,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2050,10 +2085,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:21 - 4th",
+       "detail": "2:16 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "3:21",
+       "clock": "2:16",
        "teams": [
         {
          "name": "Jacksonville Jaguars",
@@ -2073,7 +2108,7 @@
          "name": "Chicago Bears",
          "short": "Bears",
          "abbr": "CHI",
-         "score": 20,
+         "score": 27,
          "ha": "home",
          "winner": null,
          "linescores": [
