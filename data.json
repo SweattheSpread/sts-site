@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 9:07 AM PT",
+ "updated": "Dec 6, 2026, 9:09 AM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-05"
  },
- "pending": 24,
+ "pending": 23,
  "latest": [
   {
    "n": 1237,
@@ -285,64 +285,6 @@
          "name": "Atlanta Falcons",
          "short": "Falcons",
          "abbr": "ATL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1168,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Jacksonville Jaguars @ Chicago Bears",
-   "pick": "Over 45.5",
-   "odds": -115,
-   "units": 10.0,
-   "gap": null,
-   "start": "2026-12-06T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 45.5,
-      "label": "O 45.5",
-      "path": "football/nfl",
-      "event": "401873100",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 1:00 PM EST",
-       "start": "2026-12-06T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Jacksonville Jaguars",
-         "short": "Jaguars",
-         "abbr": "JAX",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Chicago Bears",
-         "short": "Bears",
-         "abbr": "CHI",
          "score": 0,
          "ha": "home",
          "winner": null,
