@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 1:25 PM PT",
+ "updated": "Dec 6, 2026, 1:28 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -613,11 +613,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:25 PM EST",
+       "state": "in",
+       "detail": "14:01 - 1st",
        "start": "2026-12-06T21:25Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "14:01",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -626,7 +626,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "New England Patriots",
@@ -635,7 +637,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -671,10 +675,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:12 - 1st",
+       "detail": "3:33 - 1st",
        "start": "2026-12-06T21:05Z",
        "period": 1,
-       "clock": "4:12",
+       "clock": "3:33",
        "teams": [
         {
          "name": "Miami Dolphins",
@@ -934,11 +938,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:25 PM EST",
+       "state": "in",
+       "detail": "13:52 - 1st",
        "start": "2026-12-06T21:25Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "13:52",
        "teams": [
         {
          "name": "Carolina Panthers",
@@ -947,7 +951,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Minnesota Vikings",
@@ -956,7 +962,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -1127,11 +1135,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:25 PM EST",
+       "state": "in",
+       "detail": "14:01 - 1st",
        "start": "2026-12-06T21:25Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "14:01",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1140,7 +1148,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "New England Patriots",
@@ -1149,9 +1159,12 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
-       ]
+       ],
+       "stat": null
       },
       "source": "espn"
      }
@@ -1186,11 +1199,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:25 PM EST",
+       "state": "in",
+       "detail": "14:01 - 1st",
        "start": "2026-12-06T21:25Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "14:01",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1199,7 +1212,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "New England Patriots",
@@ -1208,9 +1223,12 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
-       ]
+       ],
+       "stat": null
       },
       "source": "espn"
      }
@@ -1243,11 +1261,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:25 PM EST",
+       "state": "in",
+       "detail": "14:01 - 1st",
        "start": "2026-12-06T21:25Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "14:01",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1256,7 +1274,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "New England Patriots",
@@ -1265,7 +1285,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -1368,10 +1390,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 06:53",
+       "detail": "P2 05:23",
        "start": "2026-12-06T20:00:00Z",
        "period": 2,
-       "clock": "06:53",
+       "clock": "05:23",
        "teams": [
         {
          "name": "Sharks",
@@ -1484,10 +1506,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 06:53",
+       "detail": "P2 05:23",
        "start": "2026-12-06T20:00:00Z",
        "period": 2,
-       "clock": "06:53",
+       "clock": "05:23",
        "teams": [
         {
          "name": "Sharks",
@@ -1931,7 +1953,7 @@
          "name": "Philadelphia Eagles",
          "short": "Philadelphia Eagles",
          "abbr": "",
-         "score": 0,
+         "score": 7,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1960,16 +1982,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:58 - 1st",
+       "detail": "4:52 - 1st",
        "start": "2026-12-06T21:05Z",
        "period": 1,
-       "clock": "4:58",
+       "clock": "4:52",
        "teams": [
         {
          "name": "Philadelphia Eagles",
          "short": "Eagles",
          "abbr": "PHI",
-         "score": 0,
+         "score": 7,
          "ha": "away",
          "winner": null,
          "linescores": [
