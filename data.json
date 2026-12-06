@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 6:03 PM PT",
+ "updated": "Dec 5, 2026, 6:06 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -2055,20 +2055,22 @@
       "date": "20261205",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/5 - 9:00 PM EST",
+       "state": "in",
+       "detail": "18:45 - 1st",
        "start": "2026-12-06T02:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "18:45",
        "teams": [
         {
          "name": "Seattle U Redhawks",
          "short": "Redhawks",
          "abbr": "SEA",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "San Jos\u00e9 State Spartans",
@@ -2077,7 +2079,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -2119,7 +2123,7 @@
          "name": "Boston Celtics",
          "short": "Boston Celtics",
          "abbr": "",
-         "score": 57,
+         "score": 64,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2128,7 +2132,7 @@
          "name": "Detroit Pistons",
          "short": "Detroit Pistons",
          "abbr": "",
-         "score": 62,
+         "score": 68,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2475,10 +2479,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 01:51",
+       "detail": "P3 20:00",
        "start": "2026-12-06T00:00:00Z",
-       "period": 2,
-       "clock": "01:51",
+       "period": 3,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -2533,10 +2537,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 01:51",
+       "detail": "P3 20:00",
        "start": "2026-12-06T00:00:00Z",
-       "period": 2,
-       "clock": "01:51",
+       "period": 3,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -2590,10 +2594,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 19:42",
+       "detail": "P3 17:44",
        "start": "2026-12-06T00:00:00Z",
        "period": 3,
-       "clock": "19:42",
+       "clock": "17:44",
        "teams": [
         {
          "name": "Jets",
@@ -2647,10 +2651,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 19:03",
+       "detail": "P3 16:52",
        "start": "2026-12-06T00:00:00Z",
        "period": 3,
-       "clock": "19:03",
+       "clock": "16:52",
        "teams": [
         {
          "name": "Avalanche",
