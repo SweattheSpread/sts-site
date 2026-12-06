@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 9:36 PM PT",
+ "updated": "Dec 5, 2026, 9:44 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-04"
  },
- "pending": 45,
+ "pending": 46,
  "latest": [
   {
    "n": 1207,
@@ -526,6 +526,63 @@
      }
     ],
     "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1238,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "San Jose Sharks @ Pittsburgh Penguins",
+   "pick": "Pittsburgh Penguins ML",
+   "odds": -141,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T12:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Pittsburgh Penguins",
+      "label": "Pittsburgh Penguins ML",
+      "path": "hockey/nhl",
+      "event": "401892871",
+      "date": "20261206",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-06T20:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Sharks",
+         "short": "SJS",
+         "abbr": "SJS",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Penguins",
+         "short": "PIT",
+         "abbr": "PIT",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020476
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   },
