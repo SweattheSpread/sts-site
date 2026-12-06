@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 6:28 PM PT",
+ "updated": "Dec 5, 2026, 6:31 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -1933,34 +1933,7 @@
       "side": "IUPUI Jaguars",
       "line": 1.0,
       "label": "IUPUI Jaguars +1",
-      "unverified": true,
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-05T19:02:32Z",
-       "teams": [
-        {
-         "name": "Oakland Golden Grizzlies",
-         "short": "Oakland Golden Grizzlies",
-         "abbr": "",
-         "score": 101,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "IUPUI Jaguars",
-         "short": "IUPUI Jaguars",
-         "abbr": "",
-         "score": 104,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
+      "unverified": true
      }
     ],
     "sport": "NCAAB",
@@ -2056,16 +2029,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:22 - 1st",
+       "detail": "7:09 - 1st",
        "start": "2026-12-06T02:00Z",
        "period": 1,
-       "clock": "8:22",
+       "clock": "7:09",
        "teams": [
         {
          "name": "Seattle U Redhawks",
          "short": "Redhawks",
          "abbr": "SEA",
-         "score": 12,
+         "score": 15,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2076,7 +2049,7 @@
          "name": "San Jos\u00e9 State Spartans",
          "short": "Spartans",
          "abbr": "SJSU",
-         "score": 14,
+         "score": 16,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2123,7 +2096,7 @@
          "name": "Boston Celtics",
          "short": "Boston Celtics",
          "abbr": "",
-         "score": 89,
+         "score": 93,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2132,7 +2105,7 @@
          "name": "Detroit Pistons",
          "short": "Detroit Pistons",
          "abbr": "",
-         "score": 82,
+         "score": 84,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2479,10 +2452,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 08:28",
+       "detail": "P3 07:55",
        "start": "2026-12-06T00:00:00Z",
        "period": 3,
-       "clock": "08:28",
+       "clock": "07:55",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -2537,10 +2510,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 08:28",
+       "detail": "P3 07:55",
        "start": "2026-12-06T00:00:00Z",
        "period": 3,
-       "clock": "08:28",
+       "clock": "07:55",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -2594,10 +2567,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 06:33",
+       "detail": "P3 05:22",
        "start": "2026-12-06T00:00:00Z",
        "period": 3,
-       "clock": "06:33",
+       "clock": "05:22",
        "teams": [
         {
          "name": "Jets",
@@ -2651,10 +2624,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 04:47",
+       "detail": "P3 03:07",
        "start": "2026-12-06T00:00:00Z",
        "period": 3,
-       "clock": "04:47",
+       "clock": "03:07",
        "teams": [
         {
          "name": "Avalanche",
