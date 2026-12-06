@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 4:08 PM PT",
+ "updated": "Dec 5, 2026, 4:18 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -128,235 +128,6 @@
  ],
  "picks": [
   {
-   "n": 1230,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Toronto Maple Leafs @ Carolina Hurricanes",
-   "pick": "Carolina Hurricanes to win in REGULATION (60-minute 3-way result; tie after regulation LOSES; not OT-inclusive ML, not draw-no-bet)",
-   "odds": -159,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-05T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Carolina Hurricanes",
-      "label": "Carolina Hurricanes ML",
-      "path": "hockey/nhl",
-      "event": "401892866",
-      "date": "20261205",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-06T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Maple Leafs",
-         "short": "TOR",
-         "abbr": "TOR",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020471
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1231,
-   "league": "NHL",
-   "type": "Spread",
-   "matchup": "Toronto Maple Leafs @ Carolina Hurricanes",
-   "pick": "Carolina Hurricanes -1.5 (full-game puck line)",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-05T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Carolina Hurricanes",
-      "line": -1.5,
-      "label": "Carolina Hurricanes -1.5",
-      "path": "hockey/nhl",
-      "event": "401892866",
-      "date": "20261205",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-06T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Maple Leafs",
-         "short": "TOR",
-         "abbr": "TOR",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020471
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1232,
-   "league": "NHL",
-   "type": "Total",
-   "matchup": "Winnipeg Jets @ Vegas Golden Knights",
-   "pick": "Jets @ Golden Knights Over 6 goals",
-   "odds": -139,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-05T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": "Jets @ Golden Knights",
-      "ou": "O",
-      "line": 6.0,
-      "label": "Jets @ Golden Knights O 6.0",
-      "unverified": true,
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-06T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Jets",
-         "short": "WPG",
-         "abbr": "WPG",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Golden Knights",
-         "short": "VGK",
-         "abbr": "VGK",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020472
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1233,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Colorado Avalanche @ New York Rangers",
-   "pick": "Will Cuylle Under 2.5 Shots on Goal (Avalanche @ Rangers) (BetMGM)",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-05T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Will Cuylle",
-      "ou": "U",
-      "line": 2.5,
-      "label": "Will Cuylle U 2.5",
-      "unverified": true,
-      "snapshot": {
-       "source": "nhl",
-       "state": "in",
-       "detail": "P1 20:00",
-       "start": "2026-12-06T00:00:00Z",
-       "period": 1,
-       "clock": "20:00",
-       "teams": [
-        {
-         "name": "Avalanche",
-         "short": "COL",
-         "abbr": "COL",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Rangers",
-         "short": "NYR",
-         "abbr": "NYR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020470
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
    "n": 1223,
    "league": "NBA",
    "type": "Over/Under",
@@ -407,16 +178,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:58 - 4th",
+       "detail": "8:20 - 4th",
        "start": "2026-12-05T21:00Z",
        "period": 4,
-       "clock": "11:58",
+       "clock": "8:20",
        "teams": [
         {
          "name": "Texas Longhorns",
          "short": "Longhorns",
          "abbr": "TEX",
-         "score": 10,
+         "score": 17,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1964,16 +1735,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:05 - 2nd",
+       "detail": "7:54 - 2nd",
        "start": "2026-12-05T22:47Z",
        "period": 2,
-       "clock": "11:05",
+       "clock": "7:54",
        "teams": [
         {
          "name": "UAB Blazers",
          "short": "Blazers",
          "abbr": "UAB",
-         "score": 61,
+         "score": 65,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1985,7 +1756,7 @@
          "name": "Troy Trojans",
          "short": "Trojans",
          "abbr": "TROY",
-         "score": 49,
+         "score": 54,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2615,16 +2386,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:13 - 2nd",
+       "detail": "3:20 - 2nd",
        "start": "2026-12-05T22:00Z",
        "period": 2,
-       "clock": "6:13",
+       "clock": "3:20",
        "teams": [
         {
          "name": "Cal State Northridge Matadors",
          "short": "Matadors",
          "abbr": "CSUN",
-         "score": 68,
+         "score": 77,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -2636,7 +2407,7 @@
          "name": "Cal State Bakersfield Roadrunners",
          "short": "Roadrunners",
          "abbr": "CSUB",
-         "score": 69,
+         "score": 72,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2650,6 +2421,235 @@
      }
     ],
     "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1230,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Toronto Maple Leafs @ Carolina Hurricanes",
+   "pick": "Carolina Hurricanes to win in REGULATION (60-minute 3-way result; tie after regulation LOSES; not OT-inclusive ML, not draw-no-bet)",
+   "odds": -159,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-05T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Carolina Hurricanes",
+      "label": "Carolina Hurricanes ML",
+      "path": "hockey/nhl",
+      "event": "401892866",
+      "date": "20261205",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 17:36",
+       "start": "2026-12-06T00:00:00Z",
+       "period": 1,
+       "clock": "17:36",
+       "teams": [
+        {
+         "name": "Maple Leafs",
+         "short": "TOR",
+         "abbr": "TOR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020471
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1231,
+   "league": "NHL",
+   "type": "Spread",
+   "matchup": "Toronto Maple Leafs @ Carolina Hurricanes",
+   "pick": "Carolina Hurricanes -1.5 (full-game puck line)",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Carolina Hurricanes",
+      "line": -1.5,
+      "label": "Carolina Hurricanes -1.5",
+      "path": "hockey/nhl",
+      "event": "401892866",
+      "date": "20261205",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 17:36",
+       "start": "2026-12-06T00:00:00Z",
+       "period": 1,
+       "clock": "17:36",
+       "teams": [
+        {
+         "name": "Maple Leafs",
+         "short": "TOR",
+         "abbr": "TOR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020471
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1232,
+   "league": "NHL",
+   "type": "Total",
+   "matchup": "Winnipeg Jets @ Vegas Golden Knights",
+   "pick": "Jets @ Golden Knights Over 6 goals",
+   "odds": -139,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-05T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": "Jets @ Golden Knights",
+      "ou": "O",
+      "line": 6.0,
+      "label": "Jets @ Golden Knights O 6.0",
+      "unverified": true,
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:11",
+       "start": "2026-12-06T00:00:00Z",
+       "period": 1,
+       "clock": "18:11",
+       "teams": [
+        {
+         "name": "Jets",
+         "short": "WPG",
+         "abbr": "WPG",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Golden Knights",
+         "short": "VGK",
+         "abbr": "VGK",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020472
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1233,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Colorado Avalanche @ New York Rangers",
+   "pick": "Will Cuylle Under 2.5 Shots on Goal (Avalanche @ Rangers) (BetMGM)",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Will Cuylle",
+      "ou": "U",
+      "line": 2.5,
+      "label": "Will Cuylle U 2.5",
+      "unverified": true,
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 12:05",
+       "start": "2026-12-06T00:00:00Z",
+       "period": 1,
+       "clock": "12:05",
+       "teams": [
+        {
+         "name": "Avalanche",
+         "short": "COL",
+         "abbr": "COL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Rangers",
+         "short": "NYR",
+         "abbr": "NYR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020470
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   }
