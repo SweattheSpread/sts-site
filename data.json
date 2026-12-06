@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 9:18 AM PT",
+ "updated": "Dec 6, 2026, 9:22 AM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-05"
  },
- "pending": 25,
+ "pending": 28,
  "latest": [
   {
    "n": 1237,
@@ -644,6 +644,216 @@
     ],
     "sport": "NFL",
     "ticket": "single"
+   }
+  },
+  {
+   "n": 1249,
+   "league": "NFL",
+   "type": "Prop",
+   "matchup": "Detroit Lions @ Atlanta Falcons",
+   "pick": "Jahmyr Gibbs (DET) First TD Scorer",
+   "odds": 255,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Jahmyr Gibbs First TD Scorer",
+      "line": 255.0,
+      "label": "Jahmyr Gibbs First TD Scorer +255",
+      "path": "football/nfl",
+      "event": "401873098",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 1:00 PM EST",
+       "start": "2026-12-06T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Detroit Lions",
+         "short": "Lions",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Atlanta Falcons",
+         "short": "Falcons",
+         "abbr": "ATL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1250,
+   "league": "NFL",
+   "type": "Prop",
+   "matchup": "Detroit Lions @ Atlanta Falcons",
+   "pick": "Jahmyr Gibbs (DET) 2+ Touchdowns",
+   "odds": 120,
+   "units": 2.5,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Jahmyr Gibbs 2+ Touchdowns",
+      "line": 120.0,
+      "label": "Jahmyr Gibbs 2+ Touchdowns +120",
+      "path": "football/nfl",
+      "event": "401873098",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 1:00 PM EST",
+       "start": "2026-12-06T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Detroit Lions",
+         "short": "Lions",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Atlanta Falcons",
+         "short": "Falcons",
+         "abbr": "ATL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1251,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+   "pick": "same-game parlay Bucky Irving (TB) Over 90 Rushing Yards + Bucky Irving Anytime TD",
+   "odds": 120,
+   "units": 3.5,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "sgp",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "same-game parlay Bucky Irving",
+      "ou": "O",
+      "line": 90.0,
+      "label": "same-game parlay Bucky Irving O 90.0",
+      "path": "football/nfl",
+      "event": "401873101",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 1:00 PM EST",
+       "start": "2026-12-06T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Los Angeles Chargers",
+         "short": "Chargers",
+         "abbr": "LAC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "short": "Buccaneers",
+         "abbr": "TB",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "spread",
+      "side": "Bucky Irving Anytime TD",
+      "line": 120.0,
+      "label": "Bucky Irving Anytime TD +120",
+      "path": "football/nfl",
+      "event": "401873101",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 1:00 PM EST",
+       "start": "2026-12-06T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Los Angeles Chargers",
+         "short": "Chargers",
+         "abbr": "LAC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "short": "Buccaneers",
+         "abbr": "TB",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "sgp"
    }
   },
   {
@@ -1290,7 +1500,7 @@
    "matchup": "Los Angeles Clippers @ Minnesota Timberwolves",
    "pick": "Brandon Ingram Under 18.5 points",
    "odds": 100,
-   "units": 3.0,
+   "units": 1.0,
    "gap": null,
    "start": "2026-12-06T16:10:00",
    "timed": true,
