@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 9:31 PM PT",
+ "updated": "Dec 5, 2026, 9:34 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -1454,16 +1454,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:52 - 1st",
+       "detail": "0:25 - 1st",
        "start": "2026-12-06T04:30Z",
        "period": 1,
-       "clock": "1:52",
+       "clock": "0:25",
        "teams": [
         {
          "name": "Gonzaga Bulldogs",
          "short": "Bulldogs",
          "abbr": "GONZ",
-         "score": 22,
+         "score": 23,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1474,7 +1474,7 @@
          "name": "UCLA Bruins",
          "short": "Bruins",
          "abbr": "UCLA",
-         "score": 32,
+         "score": 39,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2346,11 +2346,11 @@
       "unverified": true,
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 00:39",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T03:00:00Z",
        "period": 3,
-       "clock": "00:39",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Stars",
@@ -2358,7 +2358,7 @@
          "abbr": "DAL",
          "score": 5,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -2367,7 +2367,7 @@
          "abbr": "VAN",
          "score": 2,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ],
