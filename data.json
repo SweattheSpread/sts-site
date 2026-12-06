@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 1:09 PM PT",
+ "updated": "Dec 6, 2026, 1:25 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -127,296 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1089,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Buffalo Bills @ New England Patriots",
-   "pick": "New England Patriots +13.5",
-   "odds": -110,
-   "units": 1.5,
-   "gap": null,
-   "start": "2026-12-06T13:25:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "New England Patriots",
-      "line": 13.5,
-      "label": "New England Patriots +13.5",
-      "path": "football/nfl",
-      "event": "401873105",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:25 PM EST",
-       "start": "2026-12-06T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1169,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Carolina Panthers @ Minnesota Vikings",
-   "pick": "Over 43.5",
-   "odds": -118,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T13:25:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 43.5,
-      "label": "O 43.5",
-      "path": "football/nfl",
-      "event": "401873106",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:25 PM EST",
-       "start": "2026-12-06T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Carolina Panthers",
-         "short": "Panthers",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Minnesota Vikings",
-         "short": "Vikings",
-         "abbr": "MIN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1200,
-   "league": "NFL",
-   "type": "Prop",
-   "matchup": "Buffalo Bills @ New England Patriots",
-   "pick": "Ty Johnson longest reception Over 10.5",
-   "odds": -111,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T13:25:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Ty Johnson longest reception",
-      "ou": "O",
-      "line": 10.5,
-      "stat": "-111",
-      "label": "Ty Johnson longest reception O 10.5 -111",
-      "path": "football/nfl",
-      "event": "401873105",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:25 PM EST",
-       "start": "2026-12-06T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1201,
-   "league": "NFL",
-   "type": "Prop",
-   "matchup": "Buffalo Bills @ New England Patriots",
-   "pick": "Khalil Shakir longest reception Over 16.5",
-   "odds": -140,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T13:25:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Khalil Shakir longest reception",
-      "ou": "O",
-      "line": 16.5,
-      "stat": "-140",
-      "label": "Khalil Shakir longest reception O 16.5 -140",
-      "path": "football/nfl",
-      "event": "401873105",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:25 PM EST",
-       "start": "2026-12-06T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1202,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Buffalo Bills @ New England Patriots",
-   "pick": "Buffalo Bills -8.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T13:25:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Buffalo Bills",
-      "line": -8.5,
-      "label": "Buffalo Bills -8.5",
-      "path": "football/nfl",
-      "event": "401873105",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 4:25 PM EST",
-       "start": "2026-12-06T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1242,
    "league": "NBA",
@@ -880,6 +590,63 @@
  ],
  "awaiting": [
   {
+   "n": 1089,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Buffalo Bills @ New England Patriots",
+   "pick": "New England Patriots +13.5",
+   "odds": -110,
+   "units": 1.5,
+   "gap": null,
+   "start": "2026-12-06T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "New England Patriots",
+      "line": 13.5,
+      "label": "New England Patriots +13.5",
+      "path": "football/nfl",
+      "event": "401873105",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 4:25 PM EST",
+       "start": "2026-12-06T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1164,
    "league": "NFL",
    "type": "Spread",
@@ -904,16 +671,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:16 - 1st",
+       "detail": "4:12 - 1st",
        "start": "2026-12-06T21:05Z",
        "period": 1,
-       "clock": "13:16",
+       "clock": "4:12",
        "teams": [
         {
          "name": "Miami Dolphins",
          "short": "Dolphins",
          "abbr": "MIA",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -924,7 +691,7 @@
          "name": "Denver Broncos",
          "short": "Broncos",
          "abbr": "DEN",
-         "score": 0,
+         "score": 3,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1099,11 +866,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Detroit Lions",
@@ -1111,7 +878,7 @@
          "abbr": "DET",
          "score": 20,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1125,13 +892,71 @@
          "abbr": "ATL",
          "score": 12,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
           0,
           0
          ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1169,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Carolina Panthers @ Minnesota Vikings",
+   "pick": "Over 43.5",
+   "odds": -118,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 43.5,
+      "label": "O 43.5",
+      "path": "football/nfl",
+      "event": "401873106",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 4:25 PM EST",
+       "start": "2026-12-06T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Minnesota Vikings",
+         "short": "Vikings",
+         "abbr": "MIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
         }
        ]
       },
@@ -1166,11 +991,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "4:59 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T18:00Z",
-       "period": 4,
-       "clock": "4:59",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1178,7 +1003,7 @@
          "abbr": "CIN",
          "score": 10,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1190,9 +1015,9 @@
          "name": "Cleveland Browns",
          "short": "Browns",
          "abbr": "CLE",
-         "score": 24,
+         "score": 27,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1233,11 +1058,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:19 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T18:00Z",
-       "period": 4,
-       "clock": "1:19",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Green Bay Packers",
@@ -1245,7 +1070,7 @@
          "abbr": "GB",
          "score": 33,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1259,13 +1084,188 @@
          "abbr": "NO",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
           0,
           0
          ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1200,
+   "league": "NFL",
+   "type": "Prop",
+   "matchup": "Buffalo Bills @ New England Patriots",
+   "pick": "Ty Johnson longest reception Over 10.5",
+   "odds": -111,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Ty Johnson longest reception",
+      "ou": "O",
+      "line": 10.5,
+      "stat": "-111",
+      "label": "Ty Johnson longest reception O 10.5 -111",
+      "path": "football/nfl",
+      "event": "401873105",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 4:25 PM EST",
+       "start": "2026-12-06T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1201,
+   "league": "NFL",
+   "type": "Prop",
+   "matchup": "Buffalo Bills @ New England Patriots",
+   "pick": "Khalil Shakir longest reception Over 16.5",
+   "odds": -140,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Khalil Shakir longest reception",
+      "ou": "O",
+      "line": 16.5,
+      "stat": "-140",
+      "label": "Khalil Shakir longest reception O 16.5 -140",
+      "path": "football/nfl",
+      "event": "401873105",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 4:25 PM EST",
+       "start": "2026-12-06T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1202,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Buffalo Bills @ New England Patriots",
+   "pick": "Buffalo Bills -8.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Buffalo Bills",
+      "line": -8.5,
+      "label": "Buffalo Bills -8.5",
+      "path": "football/nfl",
+      "event": "401873105",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 4:25 PM EST",
+       "start": "2026-12-06T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
         }
        ]
       },
@@ -1301,11 +1301,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:19 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T18:00Z",
-       "period": 4,
-       "clock": "1:19",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Green Bay Packers",
@@ -1313,7 +1313,7 @@
          "abbr": "GB",
          "score": 33,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1327,7 +1327,7 @@
          "abbr": "NO",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1368,16 +1368,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 14:09",
+       "detail": "P2 06:53",
        "start": "2026-12-06T20:00:00Z",
        "period": 2,
-       "clock": "14:09",
+       "clock": "06:53",
        "teams": [
         {
          "name": "Sharks",
          "short": "SJS",
          "abbr": "SJS",
-         "score": 1,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1422,49 +1422,36 @@
       "line": 11.5,
       "stat": "+100",
       "label": "Isaac TeSlaa longest reception O 11.5 +100",
-      "path": "football/nfl",
-      "event": "401873098",
       "date": "20261206",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
-       "start": "2026-12-06T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-06T18:02:28Z",
        "teams": [
         {
          "name": "Detroit Lions",
-         "short": "Lions",
-         "abbr": "DET",
+         "short": "Detroit Lions",
+         "abbr": "",
          "score": 20,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         },
         {
          "name": "Atlanta Falcons",
-         "short": "Falcons",
-         "abbr": "ATL",
+         "short": "Atlanta Falcons",
+         "abbr": "",
          "score": 12,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -1497,16 +1484,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 14:09",
+       "detail": "P2 06:53",
        "start": "2026-12-06T20:00:00Z",
        "period": 2,
-       "clock": "14:09",
+       "clock": "06:53",
        "teams": [
         {
          "name": "Sharks",
          "short": "SJS",
          "abbr": "SJS",
-         "score": 1,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1555,11 +1542,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "4:59 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T18:00Z",
-       "period": 4,
-       "clock": "4:59",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1567,7 +1554,7 @@
          "abbr": "CIN",
          "score": 10,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1579,9 +1566,9 @@
          "name": "Cleveland Browns",
          "short": "Browns",
          "abbr": "CLE",
-         "score": 24,
+         "score": 27,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1623,11 +1610,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Detroit Lions",
@@ -1635,7 +1622,7 @@
          "abbr": "DET",
          "score": 20,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1649,7 +1636,7 @@
          "abbr": "ATL",
          "score": 12,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1690,11 +1677,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Detroit Lions",
@@ -1702,7 +1689,7 @@
          "abbr": "DET",
          "score": 20,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1716,7 +1703,7 @@
          "abbr": "ATL",
          "score": 12,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1757,11 +1744,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Detroit Lions",
@@ -1769,7 +1756,7 @@
          "abbr": "DET",
          "score": 20,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1783,7 +1770,7 @@
          "abbr": "ATL",
          "score": 12,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1953,7 +1940,7 @@
          "name": "Arizona Cardinals",
          "short": "Arizona Cardinals",
          "abbr": "",
-         "score": 0,
+         "score": 7,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1973,10 +1960,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:01 - 1st",
+       "detail": "4:58 - 1st",
        "start": "2026-12-06T21:05Z",
        "period": 1,
-       "clock": "13:01",
+       "clock": "4:58",
        "teams": [
         {
          "name": "Philadelphia Eagles",
@@ -1993,7 +1980,7 @@
          "name": "Arizona Cardinals",
          "short": "Cardinals",
          "abbr": "ARI",
-         "score": 0,
+         "score": 7,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2030,49 +2017,36 @@
       "line": 0.5,
       "stat": "anytime td",
       "label": "PLAY OF THE DAY #2 \u2014 same-game parlay Kyle Monangai O 0.5 anytime td",
-      "path": "football/nfl",
-      "event": "401873100",
       "date": "20261206",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
-       "start": "2026-12-06T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-06T18:02:38Z",
        "teams": [
         {
          "name": "Jacksonville Jaguars",
-         "short": "Jaguars",
-         "abbr": "JAX",
+         "short": "Jacksonville Jaguars",
+         "abbr": "",
          "score": 9,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "Chicago Bears",
-         "short": "Bears",
-         "abbr": "CHI",
+         "short": "Chicago Bears",
+         "abbr": "",
          "score": 27,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      },
      {
       "kind": "spread",
@@ -2084,11 +2058,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Jacksonville Jaguars",
@@ -2096,7 +2070,7 @@
          "abbr": "JAX",
          "score": 9,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -2110,7 +2084,7 @@
          "abbr": "CHI",
          "score": 27,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
