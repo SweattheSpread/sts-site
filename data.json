@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 4:20 PM PT",
+ "updated": "Dec 5, 2026, 4:44 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -128,33 +128,6 @@
  ],
  "picks": [
   {
-   "n": 1223,
-   "league": "NBA",
-   "type": "Over/Under",
-   "matchup": "Boston Celtics @ Detroit Pistons",
-   "pick": "Mitchell Robinson Over 4.5 Points (Celtics @ Pistons) (BetMGM)",
-   "odds": 105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-05T16:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Mitchell Robinson",
-      "ou": "O",
-      "line": 4.5,
-      "label": "Mitchell Robinson O 4.5",
-      "unverified": true
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
    "n": 1228,
    "league": "NCAAF",
    "type": "Parlay",
@@ -178,10 +151,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:38 - 4th",
+       "detail": "1:23 - 4th",
        "start": "2026-12-05T21:00Z",
        "period": 4,
-       "clock": "3:38",
+       "clock": "1:23",
        "teams": [
         {
          "name": "Texas Longhorns",
@@ -201,7 +174,7 @@
          "name": "Georgia Bulldogs",
          "short": "Bulldogs",
          "abbr": "UGA",
-         "score": 27,
+         "score": 34,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1734,19 +1707,19 @@
       "date": "20261205",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "3:44 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-05T22:47Z",
-       "period": 2,
-       "clock": "3:44",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "UAB Blazers",
          "short": "Blazers",
          "abbr": "UAB",
-         "score": 72,
+         "score": 84,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1756,9 +1729,9 @@
          "name": "Troy Trojans",
          "short": "Trojans",
          "abbr": "TROY",
-         "score": 63,
+         "score": 75,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -2182,6 +2155,60 @@
    }
   },
   {
+   "n": 1223,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Boston Celtics @ Detroit Pistons",
+   "pick": "Mitchell Robinson Over 4.5 Points (Celtics @ Pistons) (BetMGM)",
+   "odds": 105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-05T16:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Mitchell Robinson",
+      "ou": "O",
+      "line": 4.5,
+      "label": "Mitchell Robinson O 4.5",
+      "unverified": true,
+      "snapshot": {
+       "source": "odds-api",
+       "state": "in",
+       "detail": "Live",
+       "start": "2026-12-06T00:44:00Z",
+       "teams": [
+        {
+         "name": "Boston Celtics",
+         "short": "Boston Celtics",
+         "abbr": "",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Detroit Pistons",
+         "short": "Detroit Pistons",
+         "abbr": "",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1224,
    "league": "NHL",
    "type": "Moneyline",
@@ -2385,19 +2412,19 @@
       "date": "20261205",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:25 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-05T22:00Z",
-       "period": 2,
-       "clock": "0:25",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cal State Northridge Matadors",
          "short": "Matadors",
          "abbr": "CSUN",
-         "score": 85,
+         "score": 90,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -2407,9 +2434,9 @@
          "name": "Cal State Bakersfield Roadrunners",
          "short": "Roadrunners",
          "abbr": "CSUB",
-         "score": 79,
+         "score": 84,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -2448,10 +2475,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 10:21",
+       "detail": "P1 05:46",
        "start": "2026-12-06T00:00:00Z",
        "period": 1,
-       "clock": "10:21",
+       "clock": "05:46",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -2466,7 +2493,7 @@
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2506,10 +2533,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 10:21",
+       "detail": "P1 05:46",
        "start": "2026-12-06T00:00:00Z",
        "period": 1,
-       "clock": "10:21",
+       "clock": "05:46",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -2524,7 +2551,7 @@
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2563,10 +2590,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 09:42",
+       "detail": "P1 04:07",
        "start": "2026-12-06T00:00:00Z",
        "period": 1,
-       "clock": "09:42",
+       "clock": "04:07",
        "teams": [
         {
          "name": "Jets",
@@ -2620,16 +2647,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 06:40",
+       "detail": "P1 15:53",
        "start": "2026-12-06T00:00:00Z",
        "period": 1,
-       "clock": "06:40",
+       "clock": "15:53",
        "teams": [
         {
          "name": "Avalanche",
          "short": "COL",
          "abbr": "COL",
-         "score": 0,
+         "score": 1,
          "ha": "away",
          "winner": null,
          "linescores": []
