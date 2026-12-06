@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 12:26 PM PT",
+ "updated": "Dec 6, 2026, 12:29 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -1023,10 +1023,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:30 - 4th",
+       "detail": "9:34 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "10:30",
+       "clock": "9:34",
        "teams": [
         {
          "name": "Washington Commanders",
@@ -1091,10 +1091,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "15:00 - 4th",
        "start": "2026-12-06T18:00Z",
-       "period": 3,
-       "clock": "0:00",
+       "period": 4,
+       "clock": "15:00",
        "teams": [
         {
          "name": "San Francisco 49ers",
@@ -1104,6 +1104,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1117,6 +1118,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1223,10 +1225,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:21 - 3rd",
+       "detail": "1:15 - 3rd",
        "start": "2026-12-06T18:00Z",
        "period": 3,
-       "clock": "1:21",
+       "clock": "1:15",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1288,10 +1290,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:35 - 4th",
+       "detail": "12:59 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "13:35",
+       "clock": "12:59",
        "teams": [
         {
          "name": "Green Bay Packers",
@@ -1311,7 +1313,7 @@
          "name": "New Orleans Saints",
          "short": "Saints",
          "abbr": "NO",
-         "score": 13,
+         "score": 20,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1356,10 +1358,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:35 - 4th",
+       "detail": "12:59 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "13:35",
+       "clock": "12:59",
        "teams": [
         {
          "name": "Green Bay Packers",
@@ -1379,7 +1381,7 @@
          "name": "New Orleans Saints",
          "short": "Saints",
          "abbr": "NO",
-         "score": 13,
+         "score": 20,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1422,10 +1424,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 09:13",
+       "detail": "P1 08:01",
        "start": "2026-12-06T20:00:00Z",
        "period": 1,
-       "clock": "09:13",
+       "clock": "08:01",
        "teams": [
         {
          "name": "Sharks",
@@ -1440,7 +1442,7 @@
          "name": "Penguins",
          "short": "PIT",
          "abbr": "PIT",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1551,10 +1553,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 09:13",
+       "detail": "P1 08:01",
        "start": "2026-12-06T20:00:00Z",
        "period": 1,
-       "clock": "09:13",
+       "clock": "08:01",
        "teams": [
         {
          "name": "Sharks",
@@ -1569,7 +1571,7 @@
          "name": "Penguins",
          "short": "PIT",
          "abbr": "PIT",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1610,10 +1612,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:21 - 3rd",
+       "detail": "1:15 - 3rd",
        "start": "2026-12-06T18:00Z",
        "period": 3,
-       "clock": "1:21",
+       "clock": "1:15",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1878,10 +1880,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:39 - 4th",
+       "detail": "6:58 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "7:39",
+       "clock": "6:58",
        "teams": [
         {
          "name": "Los Angeles Chargers",
@@ -1926,10 +1928,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:39 - 4th",
+       "detail": "6:58 - 4th",
        "start": "2026-12-06T18:00Z",
        "period": 4,
-       "clock": "7:39",
+       "clock": "6:58",
        "teams": [
         {
          "name": "Los Angeles Chargers",
