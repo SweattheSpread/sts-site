@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 2026, 5:40 PM PT",
+ "updated": "Dec 5, 2026, 5:58 PM PT",
  "record": {
   "w": 357,
   "l": 358,
@@ -2108,34 +2108,7 @@
       "ou": "O",
       "line": 4.5,
       "label": "Mitchell Robinson O 4.5",
-      "unverified": true,
-      "snapshot": {
-       "source": "odds-api",
-       "state": "in",
-       "detail": "Live",
-       "start": "2026-12-06T00:44:00Z",
-       "teams": [
-        {
-         "name": "Boston Celtics",
-         "short": "Boston Celtics",
-         "abbr": "",
-         "score": 51,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Detroit Pistons",
-         "short": "Detroit Pistons",
-         "abbr": "",
-         "score": 59,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
+      "unverified": true
      }
     ],
     "sport": "NBA",
@@ -2475,10 +2448,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 10:35",
+       "detail": "P2 07:35",
        "start": "2026-12-06T00:00:00Z",
        "period": 2,
-       "clock": "10:35",
+       "clock": "07:35",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -2533,10 +2506,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 10:35",
+       "detail": "P2 07:35",
        "start": "2026-12-06T00:00:00Z",
        "period": 2,
-       "clock": "10:35",
+       "clock": "07:35",
        "teams": [
         {
          "name": "Maple Leafs",
@@ -2590,10 +2563,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 06:15",
+       "detail": "P2 03:15",
        "start": "2026-12-06T00:00:00Z",
        "period": 2,
-       "clock": "06:15",
+       "clock": "03:15",
        "teams": [
         {
          "name": "Jets",
@@ -2647,10 +2620,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 04:56",
+       "detail": "P2 01:57",
        "start": "2026-12-06T00:00:00Z",
        "period": 2,
-       "clock": "04:56",
+       "clock": "01:57",
        "teams": [
         {
          "name": "Avalanche",
