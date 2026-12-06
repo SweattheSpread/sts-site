@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 2:43 PM PT",
+ "updated": "Dec 6, 2026, 2:56 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -614,16 +614,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "0:30 - 2nd",
        "start": "2026-12-06T21:25Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "0:30",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 7,
+         "score": 10,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -677,10 +677,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "12:17 - 3rd",
        "start": "2026-12-06T21:05Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "12:17",
        "teams": [
         {
          "name": "Miami Dolphins",
@@ -691,6 +691,7 @@
          "winner": null,
          "linescores": [
           0,
+          0,
           0
          ]
         },
@@ -698,10 +699,11 @@
          "name": "Denver Broncos",
          "short": "Broncos",
          "abbr": "DEN",
-         "score": 20,
+         "score": 27,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -943,10 +945,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "Halftime",
        "start": "2026-12-06T21:25Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Carolina Panthers",
@@ -964,7 +966,7 @@
          "name": "Minnesota Vikings",
          "short": "Vikings",
          "abbr": "MIN",
-         "score": 17,
+         "score": 20,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1142,16 +1144,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "0:30 - 2nd",
        "start": "2026-12-06T21:25Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "0:30",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 7,
+         "score": 10,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1208,16 +1210,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "0:30 - 2nd",
        "start": "2026-12-06T21:25Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "0:30",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 7,
+         "score": 10,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1272,16 +1274,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "0:30 - 2nd",
        "start": "2026-12-06T21:25Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "0:30",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 7,
+         "score": 10,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1994,10 +1996,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "9:53 - 3rd",
        "start": "2026-12-06T21:05Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "9:53",
        "teams": [
         {
          "name": "Philadelphia Eagles",
@@ -2007,6 +2009,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -2019,6 +2022,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
