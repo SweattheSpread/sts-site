@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 9:22 AM PT",
+ "updated": "Dec 6, 2026, 9:26 AM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-05"
  },
- "pending": 29,
+ "pending": 30,
  "plays": [
   {
    "n": 334,
@@ -12585,6 +12585,22 @@
    "pick": "same-game parlay Bucky Irving (TB) Over 90 Rushing Yards + Bucky Irving Anytime TD",
    "odds": 120,
    "units": 3.5,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1252,
+   "date": "2026-12-06",
+   "day": "2026-12-06",
+   "league": "NFL",
+   "market": "parlay",
+   "market_label": "SGP",
+   "ticket": "sgp",
+   "matchup": "Philadelphia Eagles @ Arizona Cardinals",
+   "pick": "same-game parlay DeVonta Smith (PHI) Over Receiving Yards (72.5 at most books) + DeVonta Smith Anytime TD",
+   "odds": 280,
+   "units": 1.5,
    "result": null,
    "pl": null,
    "pending": true

@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 9:22 AM PT",
+ "updated": "Dec 6, 2026, 9:26 AM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-05"
  },
- "pending": 28,
+ "pending": 29,
  "latest": [
   {
    "n": 1237,
@@ -1027,6 +1027,68 @@
     ],
     "sport": "NFL",
     "ticket": "single"
+   }
+  },
+  {
+   "n": 1252,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "Philadelphia Eagles @ Arizona Cardinals",
+   "pick": "same-game parlay DeVonta Smith (PHI) Over Receiving Yards (72.5 at most books) + DeVonta Smith Anytime TD",
+   "odds": 280,
+   "units": 1.5,
+   "gap": null,
+   "start": "2026-12-06T13:05:00",
+   "timed": true,
+   "ticket": "sgp",
+   "espn": {
+    "legs": [
+     {
+      "kind": "unknown",
+      "label": "same-game parlay DeVonta Smith Over Receiving Yards",
+      "unverified": true
+     },
+     {
+      "kind": "spread",
+      "side": "DeVonta Smith Anytime TD",
+      "line": 280.0,
+      "label": "DeVonta Smith Anytime TD +280",
+      "path": "football/nfl",
+      "event": "401873104",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 4:05 PM EST",
+       "start": "2026-12-06T21:05Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Philadelphia Eagles",
+         "short": "Eagles",
+         "abbr": "PHI",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Arizona Cardinals",
+         "short": "Cardinals",
+         "abbr": "ARI",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "sgp"
    }
   },
   {
