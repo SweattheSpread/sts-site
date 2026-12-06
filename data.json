@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 8:09 AM PT",
+ "updated": "Dec 6, 2026, 9:06 AM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-05"
  },
- "pending": 23,
+ "pending": 24,
  "latest": [
   {
    "n": 1237,
@@ -574,6 +574,64 @@
          "name": "Atlanta Falcons",
          "short": "Falcons",
          "abbr": "ATL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1245,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Cincinnati Bengals @ Cleveland Browns",
+   "pick": "PLAY OF THE DAY \u2014 Ja'Marr Chase (CIN) Under 6.5 Receptions",
+   "odds": -112,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-06T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "PLAY OF THE DAY \u2014 Ja'Marr Chase",
+      "ou": "U",
+      "line": 6.5,
+      "label": "PLAY OF THE DAY \u2014 Ja'Marr Chase U 6.5",
+      "path": "football/nfl",
+      "event": "401873097",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/6 - 1:00 PM EST",
+       "start": "2026-12-06T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Cleveland Browns",
+         "short": "Browns",
+         "abbr": "CLE",
          "score": 0,
          "ha": "home",
          "winner": null,
