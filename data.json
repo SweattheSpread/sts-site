@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 6:30 PM PT",
+ "updated": "Dec 6, 2026, 6:33 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -749,16 +749,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:12 - 2nd",
+       "detail": "0:54 - 2nd",
        "start": "2026-12-07T01:20Z",
        "period": 2,
-       "clock": "1:12",
+       "clock": "0:54",
        "teams": [
         {
          "name": "Houston Texans",
          "short": "Texans",
          "abbr": "HOU",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -814,16 +814,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:12 - 2nd",
+       "detail": "0:54 - 2nd",
        "start": "2026-12-07T01:20Z",
        "period": 2,
-       "clock": "1:12",
+       "clock": "0:54",
        "teams": [
         {
          "name": "Houston Texans",
          "short": "Texans",
          "abbr": "HOU",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1240,10 +1240,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 06:40",
+       "detail": "P3 05:49",
        "start": "2026-12-07T00:00:00Z",
        "period": 3,
-       "clock": "06:40",
+       "clock": "05:49",
        "teams": [
         {
          "name": "Senators",
@@ -1426,10 +1426,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 02:53",
+       "detail": "P3 02:36",
        "start": "2026-12-07T00:00:00Z",
        "period": 3,
-       "clock": "02:53",
+       "clock": "02:36",
        "teams": [
         {
          "name": "Oilers",
@@ -1485,10 +1485,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 07:42",
+       "detail": "P2 07:23",
        "start": "2026-12-07T01:00:00Z",
        "period": 2,
-       "clock": "07:42",
+       "clock": "07:23",
        "teams": [
         {
          "name": "Sabres",
@@ -1617,7 +1617,7 @@
          "name": "Los Angeles Clippers",
          "short": "Los Angeles Clippers",
          "abbr": "",
-         "score": 102,
+         "score": 104,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2193,7 +2193,7 @@
          "name": "Los Angeles Clippers",
          "short": "Los Angeles Clippers",
          "abbr": "",
-         "score": 102,
+         "score": 104,
          "ha": "away",
          "winner": null,
          "linescores": []
