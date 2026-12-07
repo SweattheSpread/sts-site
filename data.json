@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 5:07 PM PT",
+ "updated": "Dec 6, 2026, 5:10 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -127,65 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1244,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Buffalo Sabres @ Seattle Kraken",
-   "pick": "Josh Doan (BUF) Under 0.5 points",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T17:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Josh Doan",
-      "ou": "U",
-      "line": 0.5,
-      "label": "Josh Doan U 0.5",
-      "path": "hockey/nhl",
-      "event": "401892876",
-      "date": "20261206",
-      "snapshot": {
-       "source": "nhl",
-       "state": "in",
-       "detail": "P1 20:00",
-       "start": "2026-12-07T01:00:00Z",
-       "period": 1,
-       "clock": "20:00",
-       "teams": [
-        {
-         "name": "Sabres",
-         "short": "BUF",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Kraken",
-         "short": "SEA",
-         "abbr": "SEA",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020481
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1172,
    "league": "NFL",
@@ -1286,10 +1227,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 16:56",
+       "detail": "P2 15:19",
        "start": "2026-12-07T00:00:00Z",
        "period": 2,
-       "clock": "16:56",
+       "clock": "15:19",
        "teams": [
         {
          "name": "Senators",
@@ -1404,16 +1345,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:50 - 4th",
+       "detail": "7:11 - 4th",
        "start": "2026-12-06T23:00Z",
        "period": 4,
-       "clock": "7:50",
+       "clock": "7:11",
        "teams": [
         {
          "name": "Washington Wizards",
          "short": "Wizards",
          "abbr": "WSH",
-         "score": 95,
+         "score": 96,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1472,16 +1413,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 18:48",
+       "detail": "P2 17:49",
        "start": "2026-12-07T00:00:00Z",
        "period": 2,
-       "clock": "18:48",
+       "clock": "17:49",
        "teams": [
         {
          "name": "Oilers",
          "short": "EDM",
          "abbr": "EDM",
-         "score": 0,
+         "score": 1,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1497,6 +1438,65 @@
         }
        ],
        "nhl_id": 2026020479
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1244,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Buffalo Sabres @ Seattle Kraken",
+   "pick": "Josh Doan (BUF) Under 0.5 points",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T17:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Josh Doan",
+      "ou": "U",
+      "line": 0.5,
+      "label": "Josh Doan U 0.5",
+      "path": "hockey/nhl",
+      "event": "401892876",
+      "date": "20261206",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 19:13",
+       "start": "2026-12-07T01:00:00Z",
+       "period": 1,
+       "clock": "19:13",
+       "teams": [
+        {
+         "name": "Sabres",
+         "short": "BUF",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Kraken",
+         "short": "SEA",
+         "abbr": "SEA",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020481
       },
       "source": "nhl"
      }
@@ -1604,7 +1604,7 @@
          "name": "Los Angeles Clippers",
          "short": "Los Angeles Clippers",
          "abbr": "",
-         "score": 37,
+         "score": 41,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1613,7 +1613,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Minnesota Timberwolves",
          "abbr": "",
-         "score": 47,
+         "score": 49,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2180,7 +2180,7 @@
          "name": "Los Angeles Clippers",
          "short": "Los Angeles Clippers",
          "abbr": "",
-         "score": 37,
+         "score": 41,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2189,7 +2189,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Minnesota Timberwolves",
          "abbr": "",
-         "score": 47,
+         "score": 49,
          "ha": "home",
          "winner": null,
          "linescores": []
