@@ -1,5 +1,5 @@
 {
- "updated": "Dec 7, 2026, 9:11 AM PT",
+ "updated": "Dec 7, 2026, 9:56 AM PT",
  "record": {
   "w": 383,
   "l": 397,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-06"
  },
- "pending": 2,
+ "pending": 3,
  "latest": [
   {
    "n": 1258,
@@ -184,6 +184,63 @@
      }
     ],
     "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1262,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Incarnate Word @ McNeese",
+   "pick": "McNeese -17.5",
+   "odds": -114,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-07T16:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "McNeese",
+      "line": -17.5,
+      "label": "McNeese -17.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401924994",
+      "date": "20261207",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/7 - 7:30 PM EST",
+       "start": "2026-12-08T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Incarnate Word Cardinals",
+         "short": "Cardinals",
+         "abbr": "UIW",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "McNeese Cowboys",
+         "short": "Cowboys",
+         "abbr": "MCN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
     "ticket": "single"
    }
   },
