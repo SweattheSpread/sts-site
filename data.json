@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 5:10 PM PT",
+ "updated": "Dec 6, 2026, 5:12 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -1227,10 +1227,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 15:19",
+       "detail": "P2 13:21",
        "start": "2026-12-07T00:00:00Z",
        "period": 2,
-       "clock": "15:19",
+       "clock": "13:21",
        "teams": [
         {
          "name": "Senators",
@@ -1345,10 +1345,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:11 - 4th",
+       "detail": "6:51 - 4th",
        "start": "2026-12-06T23:00Z",
        "period": 4,
-       "clock": "7:11",
+       "clock": "6:51",
        "teams": [
         {
          "name": "Washington Wizards",
@@ -1368,7 +1368,7 @@
          "name": "New York Knicks",
          "short": "Knicks",
          "abbr": "NY",
-         "score": 87,
+         "score": 89,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1413,16 +1413,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 17:49",
+       "detail": "P2 16:18",
        "start": "2026-12-07T00:00:00Z",
        "period": 2,
-       "clock": "17:49",
+       "clock": "16:18",
        "teams": [
         {
          "name": "Oilers",
          "short": "EDM",
          "abbr": "EDM",
-         "score": 1,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1472,10 +1472,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 19:13",
+       "detail": "P1 17:08",
        "start": "2026-12-07T01:00:00Z",
        "period": 1,
-       "clock": "19:13",
+       "clock": "17:08",
        "teams": [
         {
          "name": "Sabres",
@@ -1604,7 +1604,7 @@
          "name": "Los Angeles Clippers",
          "short": "Los Angeles Clippers",
          "abbr": "",
-         "score": 41,
+         "score": 44,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1613,7 +1613,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Minnesota Timberwolves",
          "abbr": "",
-         "score": 49,
+         "score": 50,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2180,7 +2180,7 @@
          "name": "Los Angeles Clippers",
          "short": "Los Angeles Clippers",
          "abbr": "",
-         "score": 41,
+         "score": 44,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2189,7 +2189,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Minnesota Timberwolves",
          "abbr": "",
-         "score": 49,
+         "score": 50,
          "ha": "home",
          "winner": null,
          "linescores": []
