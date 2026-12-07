@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 6:45 PM PT",
+ "updated": "Dec 6, 2026, 6:49 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -1239,11 +1239,11 @@
       "unverified": true,
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 00:20",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-07T00:00:00Z",
        "period": 3,
-       "clock": "00:20",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Senators",
@@ -1251,7 +1251,7 @@
          "abbr": "OTT",
          "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -1260,7 +1260,7 @@
          "abbr": "MTL",
          "score": 1,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ],
@@ -1485,10 +1485,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 01:29",
+       "detail": "P2 15:47",
        "start": "2026-12-07T01:00:00Z",
        "period": 2,
-       "clock": "01:29",
+       "clock": "15:47",
        "teams": [
         {
          "name": "Sabres",
