@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 5:15 PM PT",
+ "updated": "Dec 6, 2026, 5:26 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -127,122 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1172,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Houston Texans @ Pittsburgh Steelers",
-   "pick": "Pittsburgh Steelers +2.5",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T17:20:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Pittsburgh Steelers",
-      "line": 2.5,
-      "label": "Pittsburgh Steelers +2.5",
-      "path": "football/nfl",
-      "event": "401873107",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 8:20 PM EST",
-       "start": "2026-12-07T01:20Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Houston Texans",
-         "short": "Texans",
-         "abbr": "HOU",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Pittsburgh Steelers",
-         "short": "Steelers",
-         "abbr": "PIT",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1183,
-   "league": "NFL",
-   "type": "Prop",
-   "matchup": "Houston Texans @ Pittsburgh Steelers",
-   "pick": "Tank Dell longest reception Over 16.5",
-   "odds": -120,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T17:20:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Tank Dell longest reception",
-      "ou": "O",
-      "line": 16.5,
-      "stat": "-120",
-      "label": "Tank Dell longest reception O 16.5 -120",
-      "path": "football/nfl",
-      "event": "401873107",
-      "date": "20261206",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/6 - 8:20 PM EST",
-       "start": "2026-12-07T01:20Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Houston Texans",
-         "short": "Texans",
-         "abbr": "HOU",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Pittsburgh Steelers",
-         "short": "Steelers",
-         "abbr": "PIT",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1161,
    "league": "NFL",
@@ -841,6 +725,131 @@
    }
   },
   {
+   "n": 1172,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Houston Texans @ Pittsburgh Steelers",
+   "pick": "Pittsburgh Steelers +2.5",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T17:20:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Pittsburgh Steelers",
+      "line": 2.5,
+      "label": "Pittsburgh Steelers +2.5",
+      "path": "football/nfl",
+      "event": "401873107",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "13:38 - 1st",
+       "start": "2026-12-07T01:20Z",
+       "period": 1,
+       "clock": "13:38",
+       "teams": [
+        {
+         "name": "Houston Texans",
+         "short": "Texans",
+         "abbr": "HOU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Pittsburgh Steelers",
+         "short": "Steelers",
+         "abbr": "PIT",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1183,
+   "league": "NFL",
+   "type": "Prop",
+   "matchup": "Houston Texans @ Pittsburgh Steelers",
+   "pick": "Tank Dell longest reception Over 16.5",
+   "odds": -120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T17:20:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Tank Dell longest reception",
+      "ou": "O",
+      "line": 16.5,
+      "stat": "-120",
+      "label": "Tank Dell longest reception O 16.5 -120",
+      "path": "football/nfl",
+      "event": "401873107",
+      "date": "20261206",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "13:38 - 1st",
+       "start": "2026-12-07T01:20Z",
+       "period": 1,
+       "clock": "13:38",
+       "teams": [
+        {
+         "name": "Houston Texans",
+         "short": "Texans",
+         "abbr": "HOU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Pittsburgh Steelers",
+         "short": "Steelers",
+         "abbr": "PIT",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1200,
    "league": "NFL",
    "type": "Prop",
@@ -1227,10 +1236,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 13:05",
+       "detail": "P2 07:00",
        "start": "2026-12-07T00:00:00Z",
        "period": 2,
-       "clock": "13:05",
+       "clock": "07:00",
        "teams": [
         {
          "name": "Senators",
@@ -1345,16 +1354,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:07 - 4th",
+       "detail": "1:48 - 4th",
        "start": "2026-12-06T23:00Z",
        "period": 4,
-       "clock": "6:07",
+       "clock": "1:48",
        "teams": [
         {
          "name": "Washington Wizards",
          "short": "Wizards",
          "abbr": "WSH",
-         "score": 96,
+         "score": 105,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1368,7 +1377,7 @@
          "name": "New York Knicks",
          "short": "Knicks",
          "abbr": "NY",
-         "score": 91,
+         "score": 98,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1413,16 +1422,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 13:54",
+       "detail": "P2 08:47",
        "start": "2026-12-07T00:00:00Z",
        "period": 2,
-       "clock": "13:54",
+       "clock": "08:47",
        "teams": [
         {
          "name": "Oilers",
          "short": "EDM",
          "abbr": "EDM",
-         "score": 2,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1472,10 +1481,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 15:24",
+       "detail": "P1 09:32",
        "start": "2026-12-07T01:00:00Z",
        "period": 1,
-       "clock": "15:24",
+       "clock": "09:32",
        "teams": [
         {
          "name": "Sabres",
