@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 4:10 PM PT",
+ "updated": "Dec 6, 2026, 4:14 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -386,10 +386,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:48 - 4th",
+       "detail": "5:15 - 4th",
        "start": "2026-12-06T21:25Z",
        "period": 4,
-       "clock": "6:48",
+       "clock": "5:15",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -926,10 +926,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:48 - 4th",
+       "detail": "5:15 - 4th",
        "start": "2026-12-06T21:25Z",
        "period": 4,
-       "clock": "6:48",
+       "clock": "5:15",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -996,10 +996,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:48 - 4th",
+       "detail": "5:15 - 4th",
        "start": "2026-12-06T21:25Z",
        "period": 4,
-       "clock": "6:48",
+       "clock": "5:15",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1064,10 +1064,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:48 - 4th",
+       "detail": "5:15 - 4th",
        "start": "2026-12-06T21:25Z",
        "period": 4,
-       "clock": "6:48",
+       "clock": "5:15",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1312,10 +1312,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 20:00",
+       "detail": "P1 18:45",
        "start": "2026-12-07T00:00:00Z",
        "period": 1,
-       "clock": "20:00",
+       "clock": "18:45",
        "teams": [
         {
          "name": "Senators",
@@ -1430,16 +1430,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:39 - 2nd",
+       "detail": "Halftime",
        "start": "2026-12-06T23:00Z",
        "period": 2,
-       "clock": "1:39",
+       "clock": "0.0",
        "teams": [
         {
          "name": "Washington Wizards",
          "short": "Wizards",
          "abbr": "WSH",
-         "score": 51,
+         "score": 55,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1451,7 +1451,7 @@
          "name": "New York Knicks",
          "short": "Knicks",
          "abbr": "NY",
-         "score": 47,
+         "score": 56,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1494,10 +1494,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 18:09",
+       "detail": "P1 16:22",
        "start": "2026-12-07T00:00:00Z",
        "period": 1,
-       "clock": "18:09",
+       "clock": "16:22",
        "teams": [
         {
          "name": "Oilers",
@@ -1618,15 +1618,15 @@
       "unverified": true,
       "snapshot": {
        "source": "odds-api",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "Live",
        "start": "2026-12-07T00:12:00Z",
        "teams": [
         {
          "name": "Los Angeles Clippers",
          "short": "Los Angeles Clippers",
          "abbr": "",
-         "score": 0,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1635,7 +1635,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Minnesota Timberwolves",
          "abbr": "",
-         "score": 0,
+         "score": 5,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2194,15 +2194,15 @@
       "unverified": true,
       "snapshot": {
        "source": "odds-api",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "Live",
        "start": "2026-12-07T00:12:00Z",
        "teams": [
         {
          "name": "Los Angeles Clippers",
          "short": "Los Angeles Clippers",
          "abbr": "",
-         "score": 0,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2211,7 +2211,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Minnesota Timberwolves",
          "abbr": "",
-         "score": 0,
+         "score": 5,
          "ha": "home",
          "winner": null,
          "linescores": []
