@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 4:14 PM PT",
+ "updated": "Dec 6, 2026, 5:06 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -385,11 +385,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "5:15 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T21:25Z",
-       "period": 4,
-       "clock": "5:15",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -397,7 +397,7 @@
          "abbr": "BUF",
          "score": 24,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -411,7 +411,7 @@
          "abbr": "NE",
          "score": 26,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -722,11 +722,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "6:34 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T21:25Z",
-       "period": 4,
-       "clock": "6:34",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Carolina Panthers",
@@ -734,7 +734,7 @@
          "abbr": "CAR",
          "score": 17,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -748,7 +748,7 @@
          "abbr": "MIN",
          "score": 30,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -920,49 +920,36 @@
       "line": 10.5,
       "stat": "-111",
       "label": "Ty Johnson longest reception O 10.5 -111",
-      "path": "football/nfl",
-      "event": "401873105",
       "date": "20261206",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "5:15 - 4th",
-       "start": "2026-12-06T21:25Z",
-       "period": 4,
-       "clock": "5:15",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-06T21:25:30Z",
        "teams": [
         {
          "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
+         "short": "Buffalo Bills",
+         "abbr": "",
          "score": 24,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
+         "short": "New England Patriots",
+         "abbr": "",
          "score": 26,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -990,49 +977,36 @@
       "line": 16.5,
       "stat": "-140",
       "label": "Khalil Shakir longest reception O 16.5 -140",
-      "path": "football/nfl",
-      "event": "401873105",
       "date": "20261206",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "5:15 - 4th",
-       "start": "2026-12-06T21:25Z",
-       "period": 4,
-       "clock": "5:15",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-06T21:25:30Z",
        "teams": [
         {
          "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
+         "short": "Buffalo Bills",
+         "abbr": "",
          "score": 24,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
+         "short": "New England Patriots",
+         "abbr": "",
          "score": 26,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -1063,11 +1037,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "5:15 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T21:25Z",
-       "period": 4,
-       "clock": "5:15",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1075,7 +1049,7 @@
          "abbr": "BUF",
          "score": 24,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1089,7 +1063,7 @@
          "abbr": "NE",
          "score": 26,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1312,10 +1286,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 18:45",
+       "detail": "P2 18:12",
        "start": "2026-12-07T00:00:00Z",
-       "period": 1,
-       "clock": "18:45",
+       "period": 2,
+       "clock": "18:12",
        "teams": [
         {
          "name": "Senators",
@@ -1330,7 +1304,7 @@
          "name": "Canadiens",
          "short": "MTL",
          "abbr": "MTL",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1430,19 +1404,21 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "8:33 - 4th",
        "start": "2026-12-06T23:00Z",
-       "period": 2,
-       "clock": "0.0",
+       "period": 4,
+       "clock": "8:33",
        "teams": [
         {
          "name": "Washington Wizards",
          "short": "Wizards",
          "abbr": "WSH",
-         "score": 55,
+         "score": 95,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
+          0,
           0,
           0
          ]
@@ -1451,10 +1427,12 @@
          "name": "New York Knicks",
          "short": "Knicks",
          "abbr": "NY",
-         "score": 56,
+         "score": 87,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
+          0,
           0,
           0
          ]
@@ -1494,10 +1472,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 16:22",
+       "detail": "P2 20:00",
        "start": "2026-12-07T00:00:00Z",
-       "period": 1,
-       "clock": "16:22",
+       "period": 2,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Oilers",
@@ -1512,7 +1490,7 @@
          "name": "Blackhawks",
          "short": "CHI",
          "abbr": "CHI",
-         "score": 0,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1626,7 +1604,7 @@
          "name": "Los Angeles Clippers",
          "short": "Los Angeles Clippers",
          "abbr": "",
-         "score": 2,
+         "score": 34,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1635,7 +1613,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Minnesota Timberwolves",
          "abbr": "",
-         "score": 5,
+         "score": 47,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2202,7 +2180,7 @@
          "name": "Los Angeles Clippers",
          "short": "Los Angeles Clippers",
          "abbr": "",
-         "score": 2,
+         "score": 34,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2211,7 +2189,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Minnesota Timberwolves",
          "abbr": "",
-         "score": 5,
+         "score": 47,
          "ha": "home",
          "winner": null,
          "linescores": []
