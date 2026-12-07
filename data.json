@@ -1,5 +1,5 @@
 {
- "updated": "Dec 7, 2026, 12:38 PM PT",
+ "updated": "Dec 7, 2026, 12:40 PM PT",
  "record": {
   "w": 383,
   "l": 397,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-06"
  },
- "pending": 4,
+ "pending": 5,
  "latest": [
   {
    "n": 1258,
@@ -243,6 +243,63 @@
    }
   },
   {
+   "n": 1264,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "Dallas Cowboys @ Seattle Seahawks",
+   "pick": "5-leg same-game parlay +850 \u2014 Jaxon Smith-Njigba anytime TD; Jaxon Smith-Njigba 35+ yds longest reception; AJ Barner 20+ receiving yds; Ryan Flournoy 20+ receiving yds; Cooper Kupp 25+ receiving yds. Straight",
+   "odds": 850,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-07T17:15:00",
+   "timed": true,
+   "ticket": "sgp",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "5-leg same-game parlay",
+      "line": 850.0,
+      "label": "5-leg same-game parlay +850",
+      "path": "football/nfl",
+      "event": "401873108",
+      "date": "20261207",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/7 - 8:15 PM EST",
+       "start": "2026-12-08T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Dallas Cowboys",
+         "short": "Cowboys",
+         "abbr": "DAL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Seattle Seahawks",
+         "short": "Seahawks",
+         "abbr": "SEA",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "sgp"
+   }
+  },
+  {
    "n": 1161,
    "league": "NFL",
    "type": "Spread",
@@ -328,10 +385,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 01:40",
+       "detail": "P4 05:00",
        "start": "2026-12-07T18:00:00Z",
-       "period": 3,
-       "clock": "01:40",
+       "period": 4,
+       "clock": "05:00",
        "teams": [
         {
          "name": "Avalanche",
