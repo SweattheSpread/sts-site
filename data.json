@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 8:13 PM PT",
+ "updated": "Dec 6, 2026, 9:38 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-05"
  },
- "pending": 31,
+ "pending": 33,
  "latest": [
   {
    "n": 1237,
@@ -127,6 +127,120 @@
   }
  ],
  "picks": [
+  {
+   "n": 1259,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Colorado Avalanche @ New York Islanders",
+   "pick": "Colorado Avalanche ML",
+   "odds": -147,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-07T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Colorado Avalanche",
+      "label": "Colorado Avalanche ML",
+      "path": "hockey/nhl",
+      "event": "401892877",
+      "date": "20261207",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-07T18:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Avalanche",
+         "short": "COL",
+         "abbr": "COL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Islanders",
+         "short": "NYI",
+         "abbr": "NYI",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020482
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1260,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Columbus Blue Jackets @ Tampa Bay Lightning",
+   "pick": "Tampa Bay Lightning ML",
+   "odds": -147,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-07T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Tampa Bay Lightning",
+      "label": "Tampa Bay Lightning ML",
+      "path": "hockey/nhl",
+      "event": "401892878",
+      "date": "20261207",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-08T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Blue Jackets",
+         "short": "CBJ",
+         "abbr": "CBJ",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Lightning",
+         "short": "TBL",
+         "abbr": "TBL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020483
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1161,
    "league": "NFL",
