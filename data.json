@@ -1,5 +1,5 @@
 {
- "updated": "Dec 7, 2026, 3:42 AM PT",
+ "updated": "Dec 7, 2026, 9:11 AM PT",
  "record": {
   "w": 383,
   "l": 397,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-06"
  },
- "pending": 1,
+ "pending": 2,
  "latest": [
   {
    "n": 1258,
@@ -127,6 +127,66 @@
   }
  ],
  "picks": [
+  {
+   "n": 1261,
+   "league": "NHL",
+   "type": "Player Prop",
+   "matchup": "Colorado Avalanche @ New York Islanders",
+   "pick": "Artturi Lehkonen (COL) Over 0.5 points",
+   "odds": -115,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-07T10:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Artturi Lehkonen",
+      "ou": "O",
+      "line": 0.5,
+      "stat": "points -115",
+      "label": "Artturi Lehkonen O 0.5 points -115",
+      "path": "hockey/nhl",
+      "event": "401892877",
+      "date": "20261207",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-07T18:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Avalanche",
+         "short": "COL",
+         "abbr": "COL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Islanders",
+         "short": "NYI",
+         "abbr": "NYI",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020482
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1161,
    "league": "NFL",
