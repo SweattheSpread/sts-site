@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 4:08 PM PT",
+ "updated": "Dec 6, 2026, 4:10 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -127,119 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1243,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Edmonton Oilers @ Chicago Blackhawks",
-   "pick": "Ryan Nugent-Hopkins (EDM) Under 0.5 points",
-   "odds": 125,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Ryan Nugent-Hopkins",
-      "ou": "U",
-      "line": 0.5,
-      "label": "Ryan Nugent-Hopkins U 0.5",
-      "path": "hockey/nhl",
-      "event": "401892874",
-      "date": "20261206",
-      "snapshot": {
-       "source": "nhl",
-       "state": "in",
-       "detail": "P1 20:00",
-       "start": "2026-12-07T00:00:00Z",
-       "period": 1,
-       "clock": "20:00",
-       "teams": [
-        {
-         "name": "Oilers",
-         "short": "EDM",
-         "abbr": "EDM",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Blackhawks",
-         "short": "CHI",
-         "abbr": "CHI",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020479
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1247,
-   "league": "NBA",
-   "type": "Over/Under",
-   "matchup": "Los Angeles Clippers @ Minnesota Timberwolves",
-   "pick": "Brandon Ingram Under 18.5 points",
-   "odds": 100,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Brandon Ingram",
-      "ou": "U",
-      "line": 18.5,
-      "label": "Brandon Ingram U 18.5",
-      "unverified": true
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1257,
-   "league": "NBA",
-   "type": "Over/Under",
-   "matchup": "Los Angeles Clippers @ Minnesota Timberwolves",
-   "pick": "Terrence Shannon Jr. (MIN) Over 3.5 Assists",
-   "odds": 125,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Terrence Shannon Jr.",
-      "ou": "O",
-      "line": 3.5,
-      "label": "Terrence Shannon Jr. O 3.5",
-      "unverified": true
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1244,
    "league": "NHL",
@@ -499,10 +386,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:13 - 4th",
+       "detail": "6:48 - 4th",
        "start": "2026-12-06T21:25Z",
        "period": 4,
-       "clock": "7:13",
+       "clock": "6:48",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -836,16 +723,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:07 - 4th",
+       "detail": "6:34 - 4th",
        "start": "2026-12-06T21:25Z",
        "period": 4,
-       "clock": "7:07",
+       "clock": "6:34",
        "teams": [
         {
          "name": "Carolina Panthers",
          "short": "Panthers",
          "abbr": "CAR",
-         "score": 11,
+         "score": 17,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1039,10 +926,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:13 - 4th",
+       "detail": "6:48 - 4th",
        "start": "2026-12-06T21:25Z",
        "period": 4,
-       "clock": "7:13",
+       "clock": "6:48",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1109,10 +996,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:13 - 4th",
+       "detail": "6:48 - 4th",
        "start": "2026-12-06T21:25Z",
        "period": 4,
-       "clock": "7:13",
+       "clock": "6:48",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1177,10 +1064,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:13 - 4th",
+       "detail": "6:48 - 4th",
        "start": "2026-12-06T21:25Z",
        "period": 4,
-       "clock": "7:13",
+       "clock": "6:48",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1424,11 +1311,11 @@
       "unverified": true,
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-12-07T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Senators",
@@ -1543,16 +1430,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:17 - 2nd",
+       "detail": "1:39 - 2nd",
        "start": "2026-12-06T23:00Z",
        "period": 2,
-       "clock": "3:17",
+       "clock": "1:39",
        "teams": [
         {
          "name": "Washington Wizards",
          "short": "Wizards",
          "abbr": "WSH",
-         "score": 48,
+         "score": 51,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1564,7 +1451,7 @@
          "name": "New York Knicks",
          "short": "Knicks",
          "abbr": "NY",
-         "score": 42,
+         "score": 47,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1578,6 +1465,65 @@
      }
     ],
     "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1243,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Edmonton Oilers @ Chicago Blackhawks",
+   "pick": "Ryan Nugent-Hopkins (EDM) Under 0.5 points",
+   "odds": 125,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Ryan Nugent-Hopkins",
+      "ou": "U",
+      "line": 0.5,
+      "label": "Ryan Nugent-Hopkins U 0.5",
+      "path": "hockey/nhl",
+      "event": "401892874",
+      "date": "20261206",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:09",
+       "start": "2026-12-07T00:00:00Z",
+       "period": 1,
+       "clock": "18:09",
+       "teams": [
+        {
+         "name": "Oilers",
+         "short": "EDM",
+         "abbr": "EDM",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Blackhawks",
+         "short": "CHI",
+         "abbr": "CHI",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020479
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   },
@@ -1646,6 +1592,60 @@
      }
     ],
     "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1247,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Los Angeles Clippers @ Minnesota Timberwolves",
+   "pick": "Brandon Ingram Under 18.5 points",
+   "odds": 100,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Brandon Ingram",
+      "ou": "U",
+      "line": 18.5,
+      "label": "Brandon Ingram U 18.5",
+      "unverified": true,
+      "snapshot": {
+       "source": "odds-api",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-07T00:12:00Z",
+       "teams": [
+        {
+         "name": "Los Angeles Clippers",
+         "short": "Los Angeles Clippers",
+         "abbr": "",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Minnesota Timberwolves",
+         "short": "Minnesota Timberwolves",
+         "abbr": "",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
+     }
+    ],
+    "sport": "NBA",
     "ticket": "single"
    }
   },
@@ -1987,8 +1987,8 @@
       "unverified": true,
       "snapshot": {
        "source": "odds-api",
-       "state": "in",
-       "detail": "Live",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T21:05:28Z",
        "teams": [
         {
@@ -1997,7 +1997,7 @@
          "abbr": "",
          "score": 38,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
@@ -2006,7 +2006,7 @@
          "abbr": "",
          "score": 39,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ]
@@ -2023,11 +2023,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:52 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T21:05Z",
-       "period": 4,
-       "clock": "0:52",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Philadelphia Eagles",
@@ -2035,7 +2035,7 @@
          "abbr": "PHI",
          "score": 38,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -2049,7 +2049,7 @@
          "abbr": "ARI",
          "score": 39,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -2169,6 +2169,60 @@
     ],
     "sport": "NFL",
     "ticket": "sgp"
+   }
+  },
+  {
+   "n": 1257,
+   "league": "NBA",
+   "type": "Over/Under",
+   "matchup": "Los Angeles Clippers @ Minnesota Timberwolves",
+   "pick": "Terrence Shannon Jr. (MIN) Over 3.5 Assists",
+   "odds": 125,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Terrence Shannon Jr.",
+      "ou": "O",
+      "line": 3.5,
+      "label": "Terrence Shannon Jr. O 3.5",
+      "unverified": true,
+      "snapshot": {
+       "source": "odds-api",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-07T00:12:00Z",
+       "teams": [
+        {
+         "name": "Los Angeles Clippers",
+         "short": "Los Angeles Clippers",
+         "abbr": "",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Minnesota Timberwolves",
+         "short": "Minnesota Timberwolves",
+         "abbr": "",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
    }
   }
  ],
