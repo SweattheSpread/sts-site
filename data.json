@@ -1,5 +1,5 @@
 {
- "updated": "Dec 7, 2026, 12:51 PM PT",
+ "updated": "Dec 7, 2026, 12:57 PM PT",
  "record": {
   "w": 383,
   "l": 397,
@@ -384,8 +384,8 @@
       "date": "20261207",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P5 00:00",
+       "state": "post",
+       "detail": "Final/SO",
        "start": "2026-12-07T18:00:00Z",
        "period": 5,
        "clock": "00:00",
@@ -394,9 +394,9 @@
          "name": "Avalanche",
          "short": "COL",
          "abbr": "COL",
-         "score": 1,
+         "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -405,7 +405,7 @@
          "abbr": "NYI",
          "score": 1,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ],
