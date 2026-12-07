@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 8:09 PM PT",
+ "updated": "Dec 6, 2026, 8:13 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -748,8 +748,8 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "End of 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-07T01:20Z",
        "period": null,
        "clock": null,
@@ -760,7 +760,7 @@
          "abbr": "HOU",
          "score": 10,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -774,7 +774,7 @@
          "abbr": "PIT",
          "score": 13,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -812,49 +812,36 @@
       "line": 16.5,
       "stat": "-120",
       "label": "Tank Dell longest reception O 16.5 -120",
-      "path": "football/nfl",
-      "event": "401873107",
       "date": "20261206",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "End of 4th",
-       "start": "2026-12-07T01:20Z",
-       "period": null,
-       "clock": null,
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-07T01:22:45Z",
        "teams": [
         {
          "name": "Houston Texans",
-         "short": "Texans",
-         "abbr": "HOU",
+         "short": "Houston Texans",
+         "abbr": "",
          "score": 10,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "Pittsburgh Steelers",
-         "short": "Steelers",
-         "abbr": "PIT",
+         "short": "Pittsburgh Steelers",
+         "abbr": "",
          "score": 13,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
