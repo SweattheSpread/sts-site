@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 6:38 PM PT",
+ "updated": "Dec 6, 2026, 6:43 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -749,10 +749,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:23 - 2nd",
+       "detail": "0:05 - 2nd",
        "start": "2026-12-07T01:20Z",
        "period": 2,
-       "clock": "0:23",
+       "clock": "0:05",
        "teams": [
         {
          "name": "Houston Texans",
@@ -770,7 +770,7 @@
          "name": "Pittsburgh Steelers",
          "short": "Steelers",
          "abbr": "PIT",
-         "score": 0,
+         "score": 7,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -814,10 +814,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:23 - 2nd",
+       "detail": "0:05 - 2nd",
        "start": "2026-12-07T01:20Z",
        "period": 2,
-       "clock": "0:23",
+       "clock": "0:05",
        "teams": [
         {
          "name": "Houston Texans",
@@ -835,7 +835,7 @@
          "name": "Pittsburgh Steelers",
          "short": "Steelers",
          "abbr": "PIT",
-         "score": 0,
+         "score": 7,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1240,10 +1240,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 03:24",
+       "detail": "P3 00:54",
        "start": "2026-12-07T00:00:00Z",
        "period": 3,
-       "clock": "03:24",
+       "clock": "00:54",
        "teams": [
         {
          "name": "Senators",
@@ -1425,11 +1425,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 00:24",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-07T00:00:00Z",
        "period": 3,
-       "clock": "00:24",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Oilers",
@@ -1437,7 +1437,7 @@
          "abbr": "EDM",
          "score": 4,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -1446,7 +1446,7 @@
          "abbr": "CHI",
          "score": 2,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ],
@@ -1485,10 +1485,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 05:05",
+       "detail": "P2 02:04",
        "start": "2026-12-07T01:00:00Z",
        "period": 2,
-       "clock": "05:05",
+       "clock": "02:04",
        "teams": [
         {
          "name": "Sabres",
