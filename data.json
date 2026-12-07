@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 6:27 PM PT",
+ "updated": "Dec 6, 2026, 6:30 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -749,10 +749,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "1:12 - 2nd",
        "start": "2026-12-07T01:20Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "1:12",
        "teams": [
         {
          "name": "Houston Texans",
@@ -814,10 +814,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "1:12 - 2nd",
        "start": "2026-12-07T01:20Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "1:12",
        "teams": [
         {
          "name": "Houston Texans",
@@ -1240,16 +1240,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 07:19",
+       "detail": "P3 06:40",
        "start": "2026-12-07T00:00:00Z",
        "period": 3,
-       "clock": "07:19",
+       "clock": "06:40",
        "teams": [
         {
          "name": "Senators",
          "short": "OTT",
          "abbr": "OTT",
-         "score": 0,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1426,10 +1426,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 05:06",
+       "detail": "P3 02:53",
        "start": "2026-12-07T00:00:00Z",
        "period": 3,
-       "clock": "05:06",
+       "clock": "02:53",
        "teams": [
         {
          "name": "Oilers",
@@ -1485,10 +1485,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 09:18",
+       "detail": "P2 07:42",
        "start": "2026-12-07T01:00:00Z",
        "period": 2,
-       "clock": "09:18",
+       "clock": "07:42",
        "teams": [
         {
          "name": "Sabres",
@@ -1626,7 +1626,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Minnesota Timberwolves",
          "abbr": "",
-         "score": 99,
+         "score": 101,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2202,7 +2202,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Minnesota Timberwolves",
          "abbr": "",
-         "score": 99,
+         "score": 101,
          "ha": "home",
          "winner": null,
          "linescores": []
