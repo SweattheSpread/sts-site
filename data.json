@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 6:33 PM PT",
+ "updated": "Dec 6, 2026, 6:38 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -749,10 +749,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:54 - 2nd",
+       "detail": "0:23 - 2nd",
        "start": "2026-12-07T01:20Z",
        "period": 2,
-       "clock": "0:54",
+       "clock": "0:23",
        "teams": [
         {
          "name": "Houston Texans",
@@ -814,10 +814,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:54 - 2nd",
+       "detail": "0:23 - 2nd",
        "start": "2026-12-07T01:20Z",
        "period": 2,
-       "clock": "0:54",
+       "clock": "0:23",
        "teams": [
         {
          "name": "Houston Texans",
@@ -1240,10 +1240,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 05:49",
+       "detail": "P3 03:24",
        "start": "2026-12-07T00:00:00Z",
        "period": 3,
-       "clock": "05:49",
+       "clock": "03:24",
        "teams": [
         {
          "name": "Senators",
@@ -1426,16 +1426,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 02:36",
+       "detail": "P3 00:24",
        "start": "2026-12-07T00:00:00Z",
        "period": 3,
-       "clock": "02:36",
+       "clock": "00:24",
        "teams": [
         {
          "name": "Oilers",
          "short": "EDM",
          "abbr": "EDM",
-         "score": 3,
+         "score": 4,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1485,10 +1485,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 07:23",
+       "detail": "P2 05:05",
        "start": "2026-12-07T01:00:00Z",
        "period": 2,
-       "clock": "07:23",
+       "clock": "05:05",
        "teams": [
         {
          "name": "Sabres",
@@ -1609,8 +1609,8 @@
       "unverified": true,
       "snapshot": {
        "source": "odds-api",
-       "state": "in",
-       "detail": "Live",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-07T00:12:00Z",
        "teams": [
         {
@@ -1619,16 +1619,16 @@
          "abbr": "",
          "score": 104,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Minnesota Timberwolves",
          "short": "Minnesota Timberwolves",
          "abbr": "",
-         "score": 101,
+         "score": 105,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ]
@@ -2185,8 +2185,8 @@
       "unverified": true,
       "snapshot": {
        "source": "odds-api",
-       "state": "in",
-       "detail": "Live",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-07T00:12:00Z",
        "teams": [
         {
@@ -2195,16 +2195,16 @@
          "abbr": "",
          "score": 104,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Minnesota Timberwolves",
          "short": "Minnesota Timberwolves",
          "abbr": "",
-         "score": 101,
+         "score": 105,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ]
