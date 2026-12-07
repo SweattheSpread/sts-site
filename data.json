@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 3:57 PM PT",
+ "updated": "Dec 6, 2026, 4:03 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1240,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Ottawa Senators @ Montr\u00e9al Canadiens",
-   "pick": "Jake Sanderson (OTT) Under 1.5 shots on goal",
-   "odds": 140,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-06T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Jake Sanderson",
-      "ou": "U",
-      "line": 1.5,
-      "label": "Jake Sanderson U 1.5",
-      "unverified": true,
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-07T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Canadiens",
-         "short": "MTL",
-         "abbr": "MTL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020478
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1243,
    "league": "NHL",
@@ -556,10 +499,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:27 - 4th",
+       "detail": "10:10 - 4th",
        "start": "2026-12-06T21:25Z",
        "period": 4,
-       "clock": "11:27",
+       "clock": "10:10",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -622,11 +565,11 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:57 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T21:05Z",
-       "period": 4,
-       "clock": "1:57",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Miami Dolphins",
@@ -634,7 +577,7 @@
          "abbr": "MIA",
          "score": 10,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -648,7 +591,7 @@
          "abbr": "DEN",
          "score": 41,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -893,10 +836,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:29 - 4th",
+       "detail": "9:14 - 4th",
        "start": "2026-12-06T21:25Z",
        "period": 4,
-       "clock": "11:29",
+       "clock": "9:14",
        "teams": [
         {
          "name": "Carolina Panthers",
@@ -916,7 +859,7 @@
          "name": "Minnesota Vikings",
          "short": "Vikings",
          "abbr": "MIN",
-         "score": 27,
+         "score": 30,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1096,10 +1039,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:27 - 4th",
+       "detail": "10:10 - 4th",
        "start": "2026-12-06T21:25Z",
        "period": 4,
-       "clock": "11:27",
+       "clock": "10:10",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1166,10 +1109,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:27 - 4th",
+       "detail": "10:10 - 4th",
        "start": "2026-12-06T21:25Z",
        "period": 4,
-       "clock": "11:27",
+       "clock": "10:10",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1234,10 +1177,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:27 - 4th",
+       "detail": "10:10 - 4th",
        "start": "2026-12-06T21:25Z",
        "period": 4,
-       "clock": "11:27",
+       "clock": "10:10",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -1459,6 +1402,63 @@
    }
   },
   {
+   "n": 1240,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Ottawa Senators @ Montr\u00e9al Canadiens",
+   "pick": "Jake Sanderson (OTT) Under 1.5 shots on goal",
+   "odds": 140,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-06T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Jake Sanderson",
+      "ou": "U",
+      "line": 1.5,
+      "label": "Jake Sanderson U 1.5",
+      "unverified": true,
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-07T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Senators",
+         "short": "OTT",
+         "abbr": "OTT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Canadiens",
+         "short": "MTL",
+         "abbr": "MTL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020478
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1241,
    "league": "NHL",
    "type": "Over/Under",
@@ -1543,16 +1543,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:41 - 2nd",
+       "detail": "5:23 - 2nd",
        "start": "2026-12-06T23:00Z",
        "period": 2,
-       "clock": "7:41",
+       "clock": "5:23",
        "teams": [
         {
          "name": "Washington Wizards",
          "short": "Wizards",
          "abbr": "WSH",
-         "score": 39,
+         "score": 44,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1564,7 +1564,7 @@
          "name": "New York Knicks",
          "short": "Knicks",
          "abbr": "NY",
-         "score": 33,
+         "score": 40,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -2024,10 +2024,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:35 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-06T21:05Z",
        "period": 4,
-       "clock": "2:35",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Philadelphia Eagles",
