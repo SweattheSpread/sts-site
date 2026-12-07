@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 2026, 5:32 PM PT",
+ "updated": "Dec 6, 2026, 5:54 PM PT",
  "record": {
   "w": 367,
   "l": 378,
@@ -749,10 +749,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:54 - 1st",
+       "detail": "0:58 - 1st",
        "start": "2026-12-07T01:20Z",
        "period": 1,
-       "clock": "10:54",
+       "clock": "0:58",
        "teams": [
         {
          "name": "Houston Texans",
@@ -812,10 +812,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:54 - 1st",
+       "detail": "0:58 - 1st",
        "start": "2026-12-07T01:20Z",
        "period": 1,
-       "clock": "10:54",
+       "clock": "0:58",
        "teams": [
         {
          "name": "Houston Texans",
@@ -1236,10 +1236,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 03:05",
+       "detail": "P2 04:54",
        "start": "2026-12-07T00:00:00Z",
        "period": 2,
-       "clock": "03:05",
+       "clock": "04:54",
        "teams": [
         {
          "name": "Senators",
@@ -1353,19 +1353,19 @@
       "date": "20261206",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "19.0 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-06T23:00Z",
-       "period": 4,
-       "clock": "19.0",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Washington Wizards",
          "short": "Wizards",
          "abbr": "WSH",
-         "score": 111,
+         "score": 115,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1377,9 +1377,9 @@
          "name": "New York Knicks",
          "short": "Knicks",
          "abbr": "NY",
-         "score": 105,
+         "score": 112,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1422,10 +1422,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 03:46",
+       "detail": "P2 04:34",
        "start": "2026-12-07T00:00:00Z",
        "period": 2,
-       "clock": "03:46",
+       "clock": "04:34",
        "teams": [
         {
          "name": "Oilers",
@@ -1481,10 +1481,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 07:49",
+       "detail": "P1 10:28",
        "start": "2026-12-07T01:00:00Z",
        "period": 1,
-       "clock": "07:49",
+       "clock": "10:28",
        "teams": [
         {
          "name": "Sabres",
@@ -1499,7 +1499,7 @@
          "name": "Kraken",
          "short": "SEA",
          "abbr": "SEA",
-         "score": 1,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1613,7 +1613,7 @@
          "name": "Los Angeles Clippers",
          "short": "Los Angeles Clippers",
          "abbr": "",
-         "score": 53,
+         "score": 77,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1622,7 +1622,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Minnesota Timberwolves",
          "abbr": "",
-         "score": 52,
+         "score": 80,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -2189,7 +2189,7 @@
          "name": "Los Angeles Clippers",
          "short": "Los Angeles Clippers",
          "abbr": "",
-         "score": 53,
+         "score": 77,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -2198,7 +2198,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Minnesota Timberwolves",
          "abbr": "",
-         "score": 52,
+         "score": 80,
          "ha": "home",
          "winner": null,
          "linescores": []
