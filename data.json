@@ -1,5 +1,5 @@
 {
- "updated": "Dec 7, 2026, 10:47 AM PT",
+ "updated": "Dec 7, 2026, 10:49 AM PT",
  "record": {
   "w": 383,
   "l": 397,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-06"
  },
- "pending": 3,
+ "pending": 4,
  "latest": [
   {
    "n": 1258,
@@ -127,6 +127,64 @@
   }
  ],
  "picks": [
+  {
+   "n": 1263,
+   "league": "NCAAB",
+   "type": "Total",
+   "matchup": "North Carolina Central @ VCU",
+   "pick": "Over 140",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-07T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 140.0,
+      "label": "O 140.0",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920204",
+      "date": "20261207",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/7 - 7:00 PM EST",
+       "start": "2026-12-08T00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "North Carolina Central Eagles",
+         "short": "Eagles",
+         "abbr": "NCCU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "VCU Rams",
+         "short": "Rams",
+         "abbr": "VCU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1262,
    "league": "NCAAB",
@@ -270,10 +328,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 00:00",
+       "detail": "P1 14:25",
        "start": "2026-12-07T18:00:00Z",
        "period": 1,
-       "clock": "00:00",
+       "clock": "14:25",
        "teams": [
         {
          "name": "Avalanche",
