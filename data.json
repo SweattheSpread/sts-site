@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 12:03 PM PT",
+ "updated": "Dec 8, 2026, 12:51 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-07"
  },
- "pending": 7,
+ "pending": 8,
  "latest": [
   {
    "n": 1269,
@@ -127,6 +127,65 @@
   }
  ],
  "picks": [
+  {
+   "n": 1277,
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "Boston Celtics @ Atlanta Hawks",
+   "pick": "Jayson Tatum (BOS) Under 2.5 Threes",
+   "odds": 100,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-08T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Jayson Tatum",
+      "ou": "U",
+      "line": 2.5,
+      "stat": "threes +100",
+      "label": "Jayson Tatum U 2.5 threes +100",
+      "path": "basketball/nba",
+      "event": "401937079",
+      "date": "20261208",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/8 - 7:00 PM EST",
+       "start": "2026-12-09T00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Boston Celtics",
+         "short": "Celtics",
+         "abbr": "BOS",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Atlanta Hawks",
+         "short": "Hawks",
+         "abbr": "ATL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1271,
    "league": "NCAAB",
