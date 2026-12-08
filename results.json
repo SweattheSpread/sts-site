@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 5:22 AM PT",
+ "updated": "Dec 8, 2026, 10:15 AM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-07"
  },
- "pending": 3,
+ "pending": 6,
  "plays": [
   {
    "n": 334,
@@ -12872,6 +12872,54 @@
    "matchup": "Binghamton Bearcats @ Delaware St Hornets",
    "pick": "Binghamton Bearcats +1.5",
    "odds": -120,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1272,
+   "date": "2026-12-08",
+   "day": "2026-12-08",
+   "league": "NHL",
+   "market": "player_prop",
+   "market_label": "Player Prop",
+   "ticket": "single",
+   "matchup": "Chicago Blackhawks @ Pittsburgh Penguins",
+   "pick": "PLAY OF THE DAY \u2014 Kris Letang (PIT) Over 1.5 Shots on Goal",
+   "odds": -111,
+   "units": 3.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1273,
+   "date": "2026-12-08",
+   "day": "2026-12-08",
+   "league": "NHL",
+   "market": "player_prop",
+   "market_label": "Player Prop",
+   "ticket": "single",
+   "matchup": "Edmonton Oilers @ Minnesota Wild",
+   "pick": "Vasily Podkolzin (EDM) Over 0.5 Points",
+   "odds": 115,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1274,
+   "date": "2026-12-08",
+   "day": "2026-12-08",
+   "league": "NCAAB",
+   "market": "total",
+   "market_label": "Total",
+   "ticket": "single",
+   "matchup": "Alabama St Hornets @ TCU Horned Frogs",
+   "pick": "Over 145",
+   "odds": -110,
    "units": 1.0,
    "result": null,
    "pl": null,

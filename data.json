@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 5:22 AM PT",
+ "updated": "Dec 8, 2026, 10:15 AM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-07"
  },
- "pending": 3,
+ "pending": 6,
  "latest": [
   {
    "n": 1269,
@@ -185,6 +185,66 @@
    }
   },
   {
+   "n": 1272,
+   "league": "NHL",
+   "type": "Player Prop",
+   "matchup": "Chicago Blackhawks @ Pittsburgh Penguins",
+   "pick": "PLAY OF THE DAY \u2014 Kris Letang (PIT) Over 1.5 Shots on Goal",
+   "odds": -111,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-08T16:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "PLAY OF THE DAY \u2014 Kris Letang",
+      "ou": "O",
+      "line": 1.5,
+      "stat": "shots on goal -111",
+      "label": "PLAY OF THE DAY \u2014 Kris Letang O 1.5 shots on goal -111",
+      "path": "hockey/nhl",
+      "event": "401892884",
+      "date": "20261208",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-09T00:30:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Blackhawks",
+         "short": "CHI",
+         "abbr": "CHI",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Penguins",
+         "short": "PIT",
+         "abbr": "PIT",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020489
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1270,
    "league": "NHL",
    "type": "Moneyline",
@@ -233,6 +293,124 @@
         }
        ],
        "nhl_id": 2026020491
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1274,
+   "league": "NCAAB",
+   "type": "Total",
+   "matchup": "Alabama St Hornets @ TCU Horned Frogs",
+   "pick": "Over 145",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-08T17:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 145.0,
+      "label": "O 145.0",
+      "path": "basketball/mens-college-basketball",
+      "event": "401919052",
+      "date": "20261208",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/8 - 8:00 PM EST",
+       "start": "2026-12-09T01:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Alabama State Hornets",
+         "short": "Hornets",
+         "abbr": "ALST",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "TCU Horned Frogs",
+         "short": "Horned Frogs",
+         "abbr": "TCU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1273,
+   "league": "NHL",
+   "type": "Player Prop",
+   "matchup": "Edmonton Oilers @ Minnesota Wild",
+   "pick": "Vasily Podkolzin (EDM) Over 0.5 Points",
+   "odds": 115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-08T17:08:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Vasily Podkolzin",
+      "ou": "O",
+      "line": 0.5,
+      "stat": "points +115",
+      "label": "Vasily Podkolzin O 0.5 points +115",
+      "path": "hockey/nhl",
+      "event": "401892889",
+      "date": "20261208",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-09T01:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Oilers",
+         "short": "EDM",
+         "abbr": "EDM",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Wild",
+         "short": "MIN",
+         "abbr": "MIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020494
       },
       "source": "nhl"
      }
