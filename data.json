@@ -1,5 +1,5 @@
 {
- "updated": "Dec 7, 2026, 5:33 PM PT",
+ "updated": "Dec 7, 2026, 5:35 PM PT",
  "record": {
   "w": 383,
   "l": 397,
@@ -335,19 +335,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "19:45 - 2nd",
        "start": "2026-12-08T00:30Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "19:45",
        "teams": [
         {
          "name": "Incarnate Word Cardinals",
          "short": "Cardinals",
          "abbr": "UIW",
-         "score": 29,
+         "score": 32,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -359,6 +360,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -397,10 +399,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:29 - 2nd",
+       "detail": "8:13 - 2nd",
        "start": "2026-12-08T00:00Z",
        "period": 2,
-       "clock": "9:29",
+       "clock": "8:13",
        "teams": [
         {
          "name": "North Carolina Central Eagles",
@@ -418,7 +420,7 @@
          "name": "VCU Rams",
          "short": "Rams",
          "abbr": "VCU",
-         "score": 70,
+         "score": 73,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -460,10 +462,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:20 - 1st",
+       "detail": "7:54 - 1st",
        "start": "2026-12-08T01:15Z",
        "period": 1,
-       "clock": "10:20",
+       "clock": "7:54",
        "teams": [
         {
          "name": "Dallas Cowboys",
@@ -523,16 +525,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:42 - 1st",
+       "detail": "1:09 - 1st",
        "start": "2026-12-08T01:00Z",
        "period": 1,
-       "clock": "2:42",
+       "clock": "1:09",
        "teams": [
         {
          "name": "Golden State Warriors",
          "short": "Warriors",
          "abbr": "GS",
-         "score": 18,
+         "score": 23,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -543,7 +545,7 @@
          "name": "New Orleans Pelicans",
          "short": "Pelicans",
          "abbr": "NO",
-         "score": 15,
+         "score": 18,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -585,10 +587,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:20 - 1st",
+       "detail": "7:54 - 1st",
        "start": "2026-12-08T01:15Z",
        "period": 1,
-       "clock": "10:20",
+       "clock": "7:54",
        "teams": [
         {
          "name": "Dallas Cowboys",
@@ -648,10 +650,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:20 - 1st",
+       "detail": "7:54 - 1st",
        "start": "2026-12-08T01:15Z",
        "period": 1,
-       "clock": "10:20",
+       "clock": "7:54",
        "teams": [
         {
          "name": "Dallas Cowboys",
