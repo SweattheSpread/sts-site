@@ -1,5 +1,5 @@
 {
- "updated": "Dec 7, 2026, 3:51 PM PT",
+ "updated": "Dec 7, 2026, 4:07 PM PT",
  "record": {
   "w": 383,
   "l": 397,
@@ -127,64 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1263,
-   "league": "NCAAB",
-   "type": "Total",
-   "matchup": "North Carolina Central @ VCU",
-   "pick": "Over 140",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-07T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 140.0,
-      "label": "O 140.0",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920204",
-      "date": "20261207",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/7 - 7:00 PM EST",
-       "start": "2026-12-08T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "North Carolina Central Eagles",
-         "short": "Eagles",
-         "abbr": "NCCU",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "VCU Rams",
-         "short": "Rams",
-         "abbr": "VCU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1262,
    "league": "NCAAB",
@@ -538,6 +480,68 @@
      }
     ],
     "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1263,
+   "league": "NCAAB",
+   "type": "Total",
+   "matchup": "North Carolina Central @ VCU",
+   "pick": "Over 140",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-07T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 140.0,
+      "label": "O 140.0",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920204",
+      "date": "20261207",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "19:06 - 1st",
+       "start": "2026-12-08T00:00Z",
+       "period": 1,
+       "clock": "19:06",
+       "teams": [
+        {
+         "name": "North Carolina Central Eagles",
+         "short": "Eagles",
+         "abbr": "NCCU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "VCU Rams",
+         "short": "Rams",
+         "abbr": "VCU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
     "ticket": "single"
    }
   }
