@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 10:15 AM PT",
+ "updated": "Dec 8, 2026, 12:03 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-07"
  },
- "pending": 6,
+ "pending": 7,
  "plays": [
   {
    "n": 334,
@@ -12921,6 +12921,22 @@
    "pick": "Over 145",
    "odds": -110,
    "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1276,
+   "date": "2026-12-08",
+   "day": "2026-12-08",
+   "league": "Multi",
+   "market": "parlay",
+   "market_label": "Parlay",
+   "ticket": "parlay",
+   "matchup": "NHL/NBA/NCAAB \u2014 OFFICIAL 0.5u record of the same 8-leg parlay (unofficial 1u copy is #1275). 8-leg parlay +3791",
+   "pick": "(1) Carolina Hurricanes ML -355 (NY Rangers @ Carolina, NHL, 4:07 PM PT); (2) Vegas Golden Knights ML -115 (Vegas @ Montreal, NHL, 4:09 PM PT); (3) Pittsburgh Penguins ML -215 (Chicago @ Pittsburgh, NHL, 4:40 PM PT); (4) Memphis Grizzlies +9.5 -110 (San Antonio @ Memphis, NBA, 6:40 PM PT); (5) Under 140.0 -110 (Evansville @ Ball State, NCAAB, 4:00 PM PT); (6) East Tennessee St ML -268 (Presbyterian @ ETSU, NCAAB, 4:00 PM PT); (7) Cornell ML -625 (Albany @ Cornell, NCAAB, 4:00 PM PT); (8) TCU -31.5 -110 (Alabama St @ TCU, NCAAB, 5:00 PM PT). 0.5u at (; price from slip)",
+   "odds": 3791,
+   "units": 0.5,
    "result": null,
    "pl": null,
    "pending": true
