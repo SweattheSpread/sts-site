@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 12:51 PM PT",
+ "updated": "Dec 8, 2026, 2:28 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-07"
  },
- "pending": 8,
+ "pending": 9,
  "latest": [
   {
    "n": 1269,
@@ -127,6 +127,63 @@
   }
  ],
  "picks": [
+  {
+   "n": 1278,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Wagner Seahawks @ St. John's Red Storm",
+   "pick": "Wagner +38",
+   "odds": -110,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-08T15:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Wagner",
+      "line": 38.0,
+      "label": "Wagner +38",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920684",
+      "date": "20261208",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/8 - 6:30 PM EST",
+       "start": "2026-12-08T23:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Wagner Seahawks",
+         "short": "Seahawks",
+         "abbr": "WAG",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "St. John's Red Storm",
+         "short": "Red Storm",
+         "abbr": "SJU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1277,
    "league": "NBA",
