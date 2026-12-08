@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 2:28 PM PT",
+ "updated": "Dec 8, 2026, 2:38 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-07"
  },
- "pending": 9,
+ "pending": 10,
  "latest": [
   {
    "n": 1269,
@@ -181,6 +181,66 @@
      }
     ],
     "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1279,
+   "league": "NHL",
+   "type": "Player Prop",
+   "matchup": "New York Rangers @ Carolina Hurricanes",
+   "pick": "Jackson Blake (CAR) Over 0.5 Assists",
+   "odds": 120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-08T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Jackson Blake",
+      "ou": "O",
+      "line": 0.5,
+      "stat": "assists +120",
+      "label": "Jackson Blake O 0.5 assists +120",
+      "path": "hockey/nhl",
+      "event": "401892885",
+      "date": "20261208",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-09T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Rangers",
+         "short": "NYR",
+         "abbr": "NYR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020490
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   },
