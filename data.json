@@ -1,5 +1,5 @@
 {
- "updated": "Dec 7, 2026, 8:32 PM PT",
+ "updated": "Dec 7, 2026, 8:46 PM PT",
  "record": {
   "w": 383,
   "l": 397,
@@ -465,24 +465,24 @@
       "line": 1.5,
       "stat": "shots on goal -140",
       "label": "Boone Jenner O 1.5 shots on goal -140",
-      "path": "hockey/nhl",
-      "event": "401892880",
       "date": "20261207",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 04:20",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-08T02:00:00Z",
        "period": 3,
-       "clock": "04:20",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Capitals",
          "short": "WSH",
          "abbr": "WSH",
-         "score": 3,
+         "score": 4,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -491,7 +491,7 @@
          "abbr": "VAN",
          "score": 2,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ],
