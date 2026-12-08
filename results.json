@@ -1,5 +1,5 @@
 {
- "updated": "Dec 7, 2026, 8:46 PM PT",
+ "updated": "Dec 7, 2026, 9:37 PM PT",
  "record": {
   "w": 383,
   "l": 397,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-06"
  },
- "pending": 10,
+ "pending": 11,
  "plays": [
   {
    "n": 334,
@@ -12841,6 +12841,22 @@
    "pick": "BetMGM | call | Tracker record only; no sportsbook wager execution by us. Ungraded.",
    "odds": 100,
    "units": 3.75,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1270,
+   "date": "2026-12-08",
+   "day": "2026-12-08",
+   "league": "NHL",
+   "market": "ml",
+   "market_label": "Moneyline",
+   "ticket": "single",
+   "matchup": "Colorado Avalanche @ St. Louis Blues",
+   "pick": "Colorado Avalanche ML",
+   "odds": -105,
+   "units": 1.0,
    "result": null,
    "pl": null,
    "pending": true

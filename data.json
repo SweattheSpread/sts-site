@@ -1,5 +1,5 @@
 {
- "updated": "Dec 7, 2026, 8:46 PM PT",
+ "updated": "Dec 7, 2026, 9:37 PM PT",
  "record": {
   "w": 383,
   "l": 397,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-06"
  },
- "pending": 9,
+ "pending": 10,
  "latest": [
   {
    "n": 1258,
@@ -127,6 +127,63 @@
   }
  ],
  "picks": [
+  {
+   "n": 1270,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Colorado Avalanche @ St. Louis Blues",
+   "pick": "Colorado Avalanche ML",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-08T17:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Colorado Avalanche",
+      "label": "Colorado Avalanche ML",
+      "path": "hockey/nhl",
+      "event": "401892886",
+      "date": "20261208",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-09T01:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Avalanche",
+         "short": "COL",
+         "abbr": "COL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Blues",
+         "short": "STL",
+         "abbr": "STL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020491
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1161,
    "league": "NFL",
