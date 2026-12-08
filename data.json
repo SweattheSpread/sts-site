@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 12:28 AM PT",
+ "updated": "Dec 8, 2026, 5:22 AM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-07"
  },
- "pending": 2,
+ "pending": 3,
  "latest": [
   {
    "n": 1269,
@@ -127,6 +127,63 @@
   }
  ],
  "picks": [
+  {
+   "n": 1271,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Binghamton Bearcats @ Delaware St Hornets",
+   "pick": "Binghamton Bearcats +1.5",
+   "odds": -120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-08T16:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Binghamton Bearcats",
+      "line": 1.5,
+      "label": "Binghamton Bearcats +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401911283",
+      "date": "20261208",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/8 - 7:30 PM EST",
+       "start": "2026-12-09T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Binghamton Bearcats",
+         "short": "Bearcats",
+         "abbr": "BING",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Delaware State Hornets",
+         "short": "Hornets",
+         "abbr": "DSU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1270,
    "league": "NHL",
