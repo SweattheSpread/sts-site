@@ -1,5 +1,5 @@
 {
- "updated": "Dec 7, 2026, 5:22 PM PT",
+ "updated": "Dec 7, 2026, 5:24 PM PT",
  "record": {
   "w": 383,
   "l": 397,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-06"
  },
- "pending": 7,
+ "pending": 9,
  "plays": [
   {
    "n": 334,
@@ -12792,6 +12792,38 @@
    "matchup": "Golden State Warriors @ New Orleans Pelicans",
    "pick": "Yves Missi (NOP) Under 5.5 points",
    "odds": 115,
+   "units": 2.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1267,
+   "date": "2026-12-07",
+   "day": "2026-12-07",
+   "league": "NFL",
+   "market": "player_prop",
+   "market_label": "Player Prop",
+   "ticket": "single",
+   "matchup": "Dallas Cowboys @ Seattle Seahawks",
+   "pick": "AJ Barner (SEA) Anytime TD",
+   "odds": 185,
+   "units": 2.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1268,
+   "date": "2026-12-07",
+   "day": "2026-12-07",
+   "league": "NFL",
+   "market": "player_prop",
+   "market_label": "Player Prop",
+   "ticket": "single",
+   "matchup": "Dallas Cowboys @ Seattle Seahawks",
+   "pick": "Jaxon Smith-Njigba (SEA) Over 112.5 Receiving Yards",
+   "odds": -110,
    "units": 2.0,
    "result": null,
    "pl": null,
