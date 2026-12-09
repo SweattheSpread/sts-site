@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 5:45 PM PT",
+ "updated": "Dec 8, 2026, 5:48 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -328,10 +328,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 01:19",
+       "detail": "P1 16:19",
        "start": "2026-12-09T01:00:00Z",
        "period": 1,
-       "clock": "01:19",
+       "clock": "16:19",
        "teams": [
         {
          "name": "Avalanche",
@@ -451,10 +451,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 13:04",
+       "detail": "P2 11:23",
        "start": "2026-12-09T00:30:00Z",
        "period": 2,
-       "clock": "13:04",
+       "clock": "11:23",
        "teams": [
         {
          "name": "Blackhawks",
@@ -515,10 +515,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 15:07",
+       "detail": "P1 13:07",
        "start": "2026-12-09T01:00:00Z",
        "period": 1,
-       "clock": "15:07",
+       "clock": "13:07",
        "teams": [
         {
          "name": "Oilers",
@@ -641,16 +641,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:49 - 3rd",
+       "detail": "5:11 - 3rd",
        "start": "2026-12-09T00:00Z",
        "period": 3,
-       "clock": "5:49",
+       "clock": "5:11",
        "teams": [
         {
          "name": "Boston Celtics",
          "short": "Celtics",
          "abbr": "BOS",
-         "score": 76,
+         "score": 78,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -663,7 +663,7 @@
          "name": "Atlanta Hawks",
          "short": "Hawks",
          "abbr": "ATL",
-         "score": 64,
+         "score": 66,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -706,11 +706,11 @@
       "date": "20261208",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:00 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-08T23:30Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Wagner Seahawks",
@@ -718,7 +718,7 @@
          "abbr": "WAG",
          "score": 55,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -730,7 +730,7 @@
          "abbr": "SJU",
          "score": 85,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -772,10 +772,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 02:29",
+       "detail": "P2 01:40",
        "start": "2026-12-09T00:00:00Z",
        "period": 2,
-       "clock": "02:29",
+       "clock": "01:40",
        "teams": [
         {
          "name": "Rangers",
@@ -834,16 +834,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:32 - 2nd",
+       "detail": "5:15 - 2nd",
        "start": "2026-12-09T00:00Z",
        "period": 2,
-       "clock": "5:32",
+       "clock": "5:15",
        "teams": [
         {
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 62,
+         "score": 64,
          "ha": "away",
          "winner": null,
          "linescores": [
