@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 6:48 PM PT",
+ "updated": "Dec 8, 2026, 6:52 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -328,10 +328,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 15:59",
+       "detail": "P2 12:19",
        "start": "2026-12-09T01:00:00Z",
        "period": 2,
-       "clock": "15:59",
+       "clock": "12:19",
        "teams": [
         {
          "name": "Avalanche",
@@ -451,10 +451,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 07:00",
+       "detail": "P3 05:53",
        "start": "2026-12-09T00:30:00Z",
        "period": 3,
-       "clock": "07:00",
+       "clock": "05:53",
        "teams": [
         {
          "name": "Blackhawks",
@@ -515,10 +515,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 09:42",
+       "detail": "P2 06:03",
        "start": "2026-12-09T01:00:00Z",
        "period": 2,
-       "clock": "09:42",
+       "clock": "06:03",
        "teams": [
         {
          "name": "Oilers",
@@ -578,16 +578,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:56 - 2nd",
+       "detail": "5:01 - 2nd",
        "start": "2026-12-09T01:00Z",
        "period": 2,
-       "clock": "5:56",
+       "clock": "5:01",
        "teams": [
         {
          "name": "Alabama State Hornets",
          "short": "Hornets",
          "abbr": "ALST",
-         "score": 38,
+         "score": 43,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -599,7 +599,7 @@
          "name": "TCU Horned Frogs",
          "short": "Horned Frogs",
          "abbr": "TCU",
-         "score": 72,
+         "score": 77,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -757,16 +757,16 @@
       "line": 0.5,
       "stat": "assists +120",
       "label": "Jackson Blake O 0.5 assists +120",
-      "path": "hockey/nhl",
-      "event": "401892885",
       "date": "20261208",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 00:43",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-09T00:00:00Z",
        "period": 3,
-       "clock": "00:43",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Rangers",
@@ -774,7 +774,7 @@
          "abbr": "NYR",
          "score": 0,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
@@ -783,7 +783,7 @@
          "abbr": "CAR",
          "score": 6,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
