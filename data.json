@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 4:41 PM PT",
+ "updated": "Dec 8, 2026, 4:44 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -504,16 +504,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "16:21 - 1st",
+       "detail": "15:17 - 1st",
        "start": "2026-12-09T00:30Z",
        "period": 1,
-       "clock": "16:21",
+       "clock": "15:17",
        "teams": [
         {
          "name": "Binghamton Bearcats",
          "short": "Bearcats",
          "abbr": "BING",
-         "score": 4,
+         "score": 7,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -567,10 +567,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 16:46",
+       "detail": "P1 15:25",
        "start": "2026-12-09T00:30:00Z",
        "period": 1,
-       "clock": "16:46",
+       "clock": "15:25",
        "teams": [
         {
          "name": "Blackhawks",
@@ -631,10 +631,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "11:07 - 2nd",
        "start": "2026-12-09T00:00Z",
-       "period": 1,
-       "clock": "0.0",
+       "period": 2,
+       "clock": "11:07",
        "teams": [
         {
          "name": "Boston Celtics",
@@ -644,6 +644,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -651,10 +652,11 @@
          "name": "Atlanta Hawks",
          "short": "Hawks",
          "abbr": "ATL",
-         "score": 23,
+         "score": 25,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -693,16 +695,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "18:24 - 2nd",
+       "detail": "17:39 - 2nd",
        "start": "2026-12-08T23:30Z",
        "period": 2,
-       "clock": "18:24",
+       "clock": "17:39",
        "teams": [
         {
          "name": "Wagner Seahawks",
          "short": "Seahawks",
          "abbr": "WAG",
-         "score": 25,
+         "score": 28,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -714,7 +716,7 @@
          "name": "St. John's Red Storm",
          "short": "Red Storm",
          "abbr": "SJU",
-         "score": 48,
+         "score": 52,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -758,10 +760,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 02:41",
+       "detail": "P1 01:51",
        "start": "2026-12-09T00:00:00Z",
        "period": 1,
-       "clock": "02:41",
+       "clock": "01:51",
        "teams": [
         {
          "name": "Rangers",
@@ -820,16 +822,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:11 - 1st",
+       "detail": "1:07 - 1st",
        "start": "2026-12-09T00:00Z",
        "period": 1,
-       "clock": "2:11",
+       "clock": "1:07",
        "teams": [
         {
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 23,
+         "score": 28,
          "ha": "away",
          "winner": null,
          "linescores": [
