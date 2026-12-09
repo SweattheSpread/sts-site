@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 4:29 PM PT",
+ "updated": "Dec 8, 2026, 4:41 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -127,123 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1271,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Binghamton Bearcats @ Delaware St Hornets",
-   "pick": "Binghamton Bearcats +1.5",
-   "odds": -120,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-08T16:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Binghamton Bearcats",
-      "line": 1.5,
-      "label": "Binghamton Bearcats +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401911283",
-      "date": "20261208",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/8 - 7:30 PM EST",
-       "start": "2026-12-09T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Binghamton Bearcats",
-         "short": "Bearcats",
-         "abbr": "BING",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Delaware State Hornets",
-         "short": "Hornets",
-         "abbr": "DSU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1272,
-   "league": "NHL",
-   "type": "Player Prop",
-   "matchup": "Chicago Blackhawks @ Pittsburgh Penguins",
-   "pick": "PLAY OF THE DAY \u2014 Kris Letang (PIT) Over 1.5 Shots on Goal",
-   "odds": -111,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-08T16:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "PLAY OF THE DAY \u2014 Kris Letang",
-      "ou": "O",
-      "line": 1.5,
-      "stat": "shots on goal -111",
-      "label": "PLAY OF THE DAY \u2014 Kris Letang O 1.5 shots on goal -111",
-      "path": "hockey/nhl",
-      "event": "401892884",
-      "date": "20261208",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-09T00:30:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Blackhawks",
-         "short": "CHI",
-         "abbr": "CHI",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Penguins",
-         "short": "PIT",
-         "abbr": "PIT",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020489
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1270,
    "league": "NHL",
@@ -597,6 +480,131 @@
  ],
  "awaiting": [
   {
+   "n": 1271,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Binghamton Bearcats @ Delaware St Hornets",
+   "pick": "Binghamton Bearcats +1.5",
+   "odds": -120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-08T16:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Binghamton Bearcats",
+      "line": 1.5,
+      "label": "Binghamton Bearcats +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401911283",
+      "date": "20261208",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "16:21 - 1st",
+       "start": "2026-12-09T00:30Z",
+       "period": 1,
+       "clock": "16:21",
+       "teams": [
+        {
+         "name": "Binghamton Bearcats",
+         "short": "Bearcats",
+         "abbr": "BING",
+         "score": 4,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Delaware State Hornets",
+         "short": "Hornets",
+         "abbr": "DSU",
+         "score": 2,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1272,
+   "league": "NHL",
+   "type": "Player Prop",
+   "matchup": "Chicago Blackhawks @ Pittsburgh Penguins",
+   "pick": "PLAY OF THE DAY \u2014 Kris Letang (PIT) Over 1.5 Shots on Goal",
+   "odds": -111,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-08T16:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "PLAY OF THE DAY \u2014 Kris Letang",
+      "ou": "O",
+      "line": 1.5,
+      "stat": "shots on goal -111",
+      "label": "PLAY OF THE DAY \u2014 Kris Letang O 1.5 shots on goal -111",
+      "path": "hockey/nhl",
+      "event": "401892884",
+      "date": "20261208",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 16:46",
+       "start": "2026-12-09T00:30:00Z",
+       "period": 1,
+       "clock": "16:46",
+       "teams": [
+        {
+         "name": "Blackhawks",
+         "short": "CHI",
+         "abbr": "CHI",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Penguins",
+         "short": "PIT",
+         "abbr": "PIT",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020489,
+       "stat": {
+        "v": 0,
+        "name": "K. Letang"
+       }
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1277,
    "league": "NBA",
    "type": "Player Prop",
@@ -623,16 +631,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:14 - 1st",
+       "detail": "End of 1st",
        "start": "2026-12-09T00:00Z",
        "period": 1,
-       "clock": "5:14",
+       "clock": "0.0",
        "teams": [
         {
          "name": "Boston Celtics",
          "short": "Celtics",
          "abbr": "BOS",
-         "score": 19,
+         "score": 32,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -643,7 +651,7 @@
          "name": "Atlanta Hawks",
          "short": "Hawks",
          "abbr": "ATL",
-         "score": 13,
+         "score": 23,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -685,10 +693,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "18:24 - 2nd",
        "start": "2026-12-08T23:30Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "18:24",
        "teams": [
         {
          "name": "Wagner Seahawks",
@@ -698,6 +706,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -705,10 +714,11 @@
          "name": "St. John's Red Storm",
          "short": "Red Storm",
          "abbr": "SJU",
-         "score": 46,
+         "score": 48,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -748,10 +758,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 08:21",
+       "detail": "P1 02:41",
        "start": "2026-12-09T00:00:00Z",
        "period": 1,
-       "clock": "08:21",
+       "clock": "02:41",
        "teams": [
         {
          "name": "Rangers",
@@ -810,16 +820,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:15 - 1st",
+       "detail": "2:11 - 1st",
        "start": "2026-12-09T00:00Z",
        "period": 1,
-       "clock": "7:15",
+       "clock": "2:11",
        "teams": [
         {
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 20,
+         "score": 23,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -830,7 +840,7 @@
          "name": "Monmouth Hawks",
          "short": "Hawks",
          "abbr": "MONM",
-         "score": 20,
+         "score": 26,
          "ha": "home",
          "winner": null,
          "linescores": [
