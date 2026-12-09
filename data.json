@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 4:22 PM PT",
+ "updated": "Dec 8, 2026, 4:24 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -623,16 +623,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:58 - 1st",
+       "detail": "6:37 - 1st",
        "start": "2026-12-09T00:00Z",
        "period": 1,
-       "clock": "6:58",
+       "clock": "6:37",
        "teams": [
         {
          "name": "Boston Celtics",
          "short": "Celtics",
          "abbr": "BOS",
-         "score": 15,
+         "score": 16,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -685,10 +685,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:25 - 1st",
+       "detail": "Halftime",
        "start": "2026-12-08T23:30Z",
        "period": 1,
-       "clock": "0:25",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Wagner Seahawks",
@@ -705,7 +705,7 @@
          "name": "St. John's Red Storm",
          "short": "Red Storm",
          "abbr": "SJU",
-         "score": 43,
+         "score": 46,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -748,10 +748,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 11:47",
+       "detail": "P1 10:32",
        "start": "2026-12-09T00:00:00Z",
        "period": 1,
-       "clock": "11:47",
+       "clock": "10:32",
        "teams": [
         {
          "name": "Rangers",
@@ -810,16 +810,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:43 - 1st",
+       "detail": "10:27 - 1st",
        "start": "2026-12-09T00:00Z",
        "period": 1,
-       "clock": "11:43",
+       "clock": "10:27",
        "teams": [
         {
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 13,
+         "score": 16,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -830,7 +830,7 @@
          "name": "Monmouth Hawks",
          "short": "Hawks",
          "abbr": "MONM",
-         "score": 15,
+         "score": 18,
          "ha": "home",
          "winner": null,
          "linescores": [
