@@ -1,5 +1,5 @@
 {
- "updated": "Dec 9, 2026, 10:16 AM PT",
+ "updated": "Dec 9, 2026, 12:24 PM PT",
  "record": {
   "w": 389,
   "l": 410,
@@ -127,55 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1282,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "ATP Next Gen Finals: Federico Cina vs Darwin Blanch",
-   "pick": "Darwin Blanch ML",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-09T10:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Darwin Blanch",
-      "label": "Darwin Blanch ML",
-      "path": "tennis/atp",
-      "event": "865-2026",
-      "comp": "187753",
-      "date": "20261209",
-      "opp": "Federico Cina",
-      "snapshot": {
-       "source": "tennis-explorer",
-       "path": "tennis/explorer",
-       "event": "3398664",
-       "state": "pre",
-       "detail": "Scheduled",
-       "tennis": [
-        {
-         "name": "Cina F.",
-         "winner": false,
-         "sets": []
-        },
-        {
-         "name": "Blanch D.",
-         "winner": false,
-         "sets": []
-        }
-       ],
-       "tour": "Next Gen ATP Finals"
-      }
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1289,
    "league": "NHL",
@@ -774,6 +725,65 @@
       "line": 24.5,
       "label": "O 24.5",
       "unverified": true
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1282,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "ATP Next Gen Finals: Federico Cina vs Darwin Blanch",
+   "pick": "Darwin Blanch ML",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-09T10:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Darwin Blanch",
+      "label": "Darwin Blanch ML",
+      "path": "tennis/atp",
+      "event": "865-2026",
+      "comp": "187753",
+      "date": "20261209",
+      "opp": "Federico Cina",
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3398664",
+       "state": "post",
+       "detail": "Final \u00b7 3-1 sets",
+       "tennis": [
+        {
+         "name": "Blanch D.",
+         "winner": true,
+         "sets": [
+          2,
+          4,
+          4,
+          4
+         ]
+        },
+        {
+         "name": "Cina F.",
+         "winner": false,
+         "sets": [
+          4,
+          2,
+          2,
+          35
+         ]
+        }
+       ],
+       "tour": "Next Gen ATP Finals"
+      }
      }
     ],
     "sport": "Tennis",
