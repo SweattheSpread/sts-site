@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 7:23 PM PT",
+ "updated": "Dec 8, 2026, 7:25 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -328,10 +328,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 11:08",
+       "detail": "P3 09:34",
        "start": "2026-12-09T01:00:00Z",
        "period": 3,
-       "clock": "11:08",
+       "clock": "09:34",
        "teams": [
         {
          "name": "Avalanche",
@@ -515,10 +515,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 06:02",
+       "detail": "P3 03:46",
        "start": "2026-12-09T01:00:00Z",
        "period": 3,
-       "clock": "06:02",
+       "clock": "03:46",
        "teams": [
         {
          "name": "Oilers",
@@ -788,10 +788,7 @@
         }
        ],
        "nhl_id": 2026020490,
-       "stat": {
-        "v": 0,
-        "name": "J. Blake"
-       }
+       "player_missing": true
       },
       "source": "nhl"
      }
