@@ -1,5 +1,5 @@
 {
- "updated": "Dec 9, 2026, 7:42 AM PT",
+ "updated": "Dec 9, 2026, 7:49 AM PT",
  "record": {
   "w": 389,
   "l": 410,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-08"
  },
- "pending": 10,
+ "pending": 12,
  "latest": [
   {
    "n": 1280,
@@ -427,6 +427,120 @@
       "ou": "O",
       "line": 47.0,
       "label": "O 47.0",
+      "path": "football/nfl",
+      "event": "401873119",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/13 - 1:00 PM EST",
+       "start": "2026-12-13T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1290,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Tennessee Titans @ Detroit Lions",
+   "pick": "Detroit Lions -8",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Detroit Lions",
+      "line": -8.0,
+      "label": "Detroit Lions -8",
+      "path": "football/nfl",
+      "event": "401873117",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/13 - 1:00 PM EST",
+       "start": "2026-12-13T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Detroit Lions",
+         "short": "Lions",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1291,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Kansas City Chiefs @ Cincinnati Bengals",
+   "pick": "Cincinnati Bengals +2.5",
+   "odds": 100,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Cincinnati Bengals",
+      "line": 2.5,
+      "label": "Cincinnati Bengals +2.5",
       "path": "football/nfl",
       "event": "401873119",
       "date": "20261213",
