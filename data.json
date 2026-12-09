@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 4:57 PM PT",
+ "updated": "Dec 8, 2026, 5:00 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -127,121 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1270,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Colorado Avalanche @ St. Louis Blues",
-   "pick": "Colorado Avalanche ML",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-08T17:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Colorado Avalanche",
-      "label": "Colorado Avalanche ML",
-      "path": "hockey/nhl",
-      "event": "401892886",
-      "date": "20261208",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-09T01:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Avalanche",
-         "short": "COL",
-         "abbr": "COL",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Blues",
-         "short": "STL",
-         "abbr": "STL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020491
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1274,
-   "league": "NCAAB",
-   "type": "Total",
-   "matchup": "Alabama St Hornets @ TCU Horned Frogs",
-   "pick": "Over 145",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-08T17:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 145.0,
-      "label": "O 145.0",
-      "path": "basketball/mens-college-basketball",
-      "event": "401919052",
-      "date": "20261208",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/8 - 8:00 PM EST",
-       "start": "2026-12-09T01:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Alabama State Hornets",
-         "short": "Hornets",
-         "abbr": "ALST",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "TCU Horned Frogs",
-         "short": "Horned Frogs",
-         "abbr": "TCU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1273,
    "league": "NHL",
@@ -480,6 +365,63 @@
  ],
  "awaiting": [
   {
+   "n": 1270,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Colorado Avalanche @ St. Louis Blues",
+   "pick": "Colorado Avalanche ML",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-08T17:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Colorado Avalanche",
+      "label": "Colorado Avalanche ML",
+      "path": "hockey/nhl",
+      "event": "401892886",
+      "date": "20261208",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-09T01:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Avalanche",
+         "short": "COL",
+         "abbr": "COL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Blues",
+         "short": "STL",
+         "abbr": "STL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020491
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1271,
    "league": "NCAAB",
    "type": "Spread",
@@ -504,10 +446,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:45 - 1st",
+       "detail": "8:43 - 1st",
        "start": "2026-12-09T00:30Z",
        "period": 1,
-       "clock": "9:45",
+       "clock": "8:43",
        "teams": [
         {
          "name": "Binghamton Bearcats",
@@ -524,7 +466,7 @@
          "name": "Delaware State Hornets",
          "short": "Hornets",
          "abbr": "DSU",
-         "score": 16,
+         "score": 19,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -567,10 +509,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 07:39",
+       "detail": "P1 06:53",
        "start": "2026-12-09T00:30:00Z",
        "period": 1,
-       "clock": "07:39",
+       "clock": "06:53",
        "teams": [
         {
          "name": "Blackhawks",
@@ -605,6 +547,64 @@
    }
   },
   {
+   "n": 1274,
+   "league": "NCAAB",
+   "type": "Total",
+   "matchup": "Alabama St Hornets @ TCU Horned Frogs",
+   "pick": "Over 145",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-08T17:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 145.0,
+      "label": "O 145.0",
+      "path": "basketball/mens-college-basketball",
+      "event": "401919052",
+      "date": "20261208",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/8 - 8:00 PM EST",
+       "start": "2026-12-09T01:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Alabama State Hornets",
+         "short": "Hornets",
+         "abbr": "ALST",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "TCU Horned Frogs",
+         "short": "Horned Frogs",
+         "abbr": "TCU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1277,
    "league": "NBA",
    "type": "Player Prop",
@@ -631,16 +631,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:36 - 2nd",
+       "detail": "4:37 - 2nd",
        "start": "2026-12-09T00:00Z",
        "period": 2,
-       "clock": "6:36",
+       "clock": "4:37",
        "teams": [
         {
          "name": "Boston Celtics",
          "short": "Celtics",
          "abbr": "BOS",
-         "score": 41,
+         "score": 45,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -652,7 +652,7 @@
          "name": "Atlanta Hawks",
          "short": "Hawks",
          "abbr": "ATL",
-         "score": 33,
+         "score": 37,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -695,16 +695,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:20 - 2nd",
+       "detail": "13:49 - 2nd",
        "start": "2026-12-08T23:30Z",
        "period": 2,
-       "clock": "15:20",
+       "clock": "13:49",
        "teams": [
         {
          "name": "Wagner Seahawks",
          "short": "Seahawks",
          "abbr": "WAG",
-         "score": 31,
+         "score": 33,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -760,10 +760,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 08:36",
+       "detail": "P1 05:38",
        "start": "2026-12-09T00:00:00Z",
        "period": 1,
-       "clock": "08:36",
+       "clock": "05:38",
        "teams": [
         {
          "name": "Rangers",
