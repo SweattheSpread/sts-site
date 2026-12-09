@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 7:51 PM PT",
+ "updated": "Dec 8, 2026, 9:18 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-07"
  },
- "pending": 11,
+ "pending": 13,
  "latest": [
   {
    "n": 1269,
@@ -243,6 +243,82 @@
     ],
     "sport": "Multi",
     "ticket": "parlay"
+   }
+  },
+  {
+   "n": 1281,
+   "league": "Tennis",
+   "type": "Over/Under",
+   "matchup": "ATP Next Gen Finals: Rei Sakamoto vs Jan Kumstat",
+   "pick": "Over 24.5 games",
+   "odds": -119,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-09T06:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 24.5,
+      "label": "O 24.5",
+      "unverified": true
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1282,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "ATP Next Gen Finals: Federico Cina vs Darwin Blanch",
+   "pick": "Darwin Blanch ML",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-09T10:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Darwin Blanch",
+      "label": "Darwin Blanch ML",
+      "path": "tennis/atp",
+      "event": "865-2026",
+      "comp": "187753",
+      "date": "20261209",
+      "opp": "Federico Cina",
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3398664",
+       "state": "pre",
+       "detail": "Scheduled",
+       "tennis": [
+        {
+         "name": "Cina F.",
+         "winner": false,
+         "sets": []
+        },
+        {
+         "name": "Blanch D.",
+         "winner": false,
+         "sets": []
+        }
+       ],
+       "tour": "Next Gen ATP Finals"
+      }
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
    }
   },
   {
