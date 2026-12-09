@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 5:30 PM PT",
+ "updated": "Dec 8, 2026, 5:33 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -328,10 +328,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 08:58",
+       "detail": "P1 07:52",
        "start": "2026-12-09T01:00:00Z",
        "period": 1,
-       "clock": "08:58",
+       "clock": "07:52",
        "teams": [
         {
          "name": "Avalanche",
@@ -346,7 +346,7 @@
          "name": "Blues",
          "short": "STL",
          "abbr": "STL",
-         "score": 1,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -451,10 +451,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 00:47",
+       "detail": "P2 20:00",
        "start": "2026-12-09T00:30:00Z",
-       "period": 1,
-       "clock": "00:47",
+       "period": 2,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Blackhawks",
@@ -515,10 +515,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 09:13",
+       "detail": "P1 07:33",
        "start": "2026-12-09T01:00:00Z",
        "period": 1,
-       "clock": "09:13",
+       "clock": "07:33",
        "teams": [
         {
          "name": "Oilers",
@@ -578,16 +578,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:22 - 1st",
+       "detail": "6:28 - 1st",
        "start": "2026-12-09T01:00Z",
        "period": 1,
-       "clock": "8:22",
+       "clock": "6:28",
        "teams": [
         {
          "name": "Alabama State Hornets",
          "short": "Hornets",
          "abbr": "ALST",
-         "score": 17,
+         "score": 19,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -598,7 +598,7 @@
          "name": "TCU Horned Frogs",
          "short": "Horned Frogs",
          "abbr": "TCU",
-         "score": 18,
+         "score": 24,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -641,16 +641,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:29 - 3rd",
+       "detail": "9:30 - 3rd",
        "start": "2026-12-09T00:00Z",
        "period": 3,
-       "clock": "10:29",
+       "clock": "9:30",
        "teams": [
         {
          "name": "Boston Celtics",
          "short": "Celtics",
          "abbr": "BOS",
-         "score": 69,
+         "score": 71,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -663,7 +663,7 @@
          "name": "Atlanta Hawks",
          "short": "Hawks",
          "abbr": "ATL",
-         "score": 48,
+         "score": 53,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -707,10 +707,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:52 - 2nd",
+       "detail": "1:22 - 2nd",
        "start": "2026-12-08T23:30Z",
        "period": 2,
-       "clock": "2:52",
+       "clock": "1:22",
        "teams": [
         {
          "name": "Wagner Seahawks",
@@ -728,7 +728,7 @@
          "name": "St. John's Red Storm",
          "short": "Red Storm",
          "abbr": "SJU",
-         "score": 78,
+         "score": 81,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -772,10 +772,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 08:56",
+       "detail": "P2 07:00",
        "start": "2026-12-09T00:00:00Z",
        "period": 2,
-       "clock": "08:56",
+       "clock": "07:00",
        "teams": [
         {
          "name": "Rangers",
@@ -834,16 +834,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:41 - 2nd",
+       "detail": "8:27 - 2nd",
        "start": "2026-12-09T00:00Z",
        "period": 2,
-       "clock": "8:41",
+       "clock": "8:27",
        "teams": [
         {
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 56,
+         "score": 58,
          "ha": "away",
          "winner": null,
          "linescores": [
