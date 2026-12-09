@@ -1,5 +1,5 @@
 {
- "updated": "Dec 9, 2026, 6:16 AM PT",
+ "updated": "Dec 9, 2026, 7:42 AM PT",
  "record": {
   "w": 389,
   "l": 410,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-08"
  },
- "pending": 3,
+ "pending": 10,
  "latest": [
   {
    "n": 1280,
@@ -128,33 +128,6 @@
  ],
  "picks": [
   {
-   "n": 1281,
-   "league": "Tennis",
-   "type": "Over/Under",
-   "matchup": "ATP Next Gen Finals: Rei Sakamoto vs Jan Kumstat",
-   "pick": "Over 24.5 games",
-   "odds": -119,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-09T06:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 24.5,
-      "label": "O 24.5",
-      "unverified": true
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
-  {
    "n": 1282,
    "league": "Tennis",
    "type": "Moneyline",
@@ -200,6 +173,65 @@
      }
     ],
     "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1289,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "San Jose Sharks @ Los Angeles Kings",
+   "pick": "Under 6.5",
+   "odds": -125,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-09T18:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 6.5,
+      "label": "U 6.5",
+      "path": "hockey/nhl",
+      "event": "401892893",
+      "date": "20261209",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-10T02:30:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Sharks",
+         "short": "SJS",
+         "abbr": "SJS",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Kings",
+         "short": "LAK",
+         "abbr": "LAK",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020498
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   },
@@ -259,9 +291,382 @@
     "sport": "NFL",
     "ticket": "single"
    }
+  },
+  {
+   "n": 1283,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Tampa Bay Buccaneers @ Baltimore Ravens",
+   "pick": "Baltimore Ravens -2.5",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Baltimore Ravens",
+      "line": -2.5,
+      "label": "Baltimore Ravens -2.5",
+      "path": "football/nfl",
+      "event": "401873116",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/13 - 1:00 PM EST",
+       "start": "2026-12-13T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Tampa Bay Buccaneers",
+         "short": "Buccaneers",
+         "abbr": "TB",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Baltimore Ravens",
+         "short": "Ravens",
+         "abbr": "BAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1286,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "New Orleans Saints @ Carolina Panthers",
+   "pick": "Over 46",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 46.0,
+      "label": "O 46.0",
+      "path": "football/nfl",
+      "event": "401873115",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/13 - 1:00 PM EST",
+       "start": "2026-12-13T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New Orleans Saints",
+         "short": "Saints",
+         "abbr": "NO",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1288,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Kansas City Chiefs @ Cincinnati Bengals",
+   "pick": "Over 47",
+   "odds": -109,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 47.0,
+      "label": "O 47.0",
+      "path": "football/nfl",
+      "event": "401873119",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/13 - 1:00 PM EST",
+       "start": "2026-12-13T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1284,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Los Angeles Chargers @ Las Vegas Raiders",
+   "pick": "Las Vegas Raiders -3",
+   "odds": -102,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T13:05:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Las Vegas Raiders",
+      "line": -3.0,
+      "label": "Las Vegas Raiders -3",
+      "path": "football/nfl",
+      "event": "401873118",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/13 - 4:05 PM EST",
+       "start": "2026-12-13T21:05Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Los Angeles Chargers",
+         "short": "Chargers",
+         "abbr": "LAC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Las Vegas Raiders",
+         "short": "Raiders",
+         "abbr": "LV",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1285,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Los Angeles Rams @ San Francisco 49ers",
+   "pick": "Los Angeles Rams +6",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Los Angeles Rams",
+      "line": 6.0,
+      "label": "Los Angeles Rams +6",
+      "path": "football/nfl",
+      "event": "401873120",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/13 - 4:25 PM EST",
+       "start": "2026-12-13T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Los Angeles Rams",
+         "short": "Rams",
+         "abbr": "LAR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1287,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Los Angeles Rams @ San Francisco 49ers",
+   "pick": "Over 46.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 46.5,
+      "label": "O 46.5",
+      "path": "football/nfl",
+      "event": "401873120",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/13 - 4:25 PM EST",
+       "start": "2026-12-13T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Los Angeles Rams",
+         "short": "Rams",
+         "abbr": "LAR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
   }
  ],
- "awaiting": [],
+ "awaiting": [
+  {
+   "n": 1281,
+   "league": "Tennis",
+   "type": "Over/Under",
+   "matchup": "ATP Next Gen Finals: Rei Sakamoto vs Jan Kumstat",
+   "pick": "Over 24.5 games",
+   "odds": -119,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-09T06:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 24.5,
+      "label": "O 24.5",
+      "unverified": true
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  }
+ ],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
