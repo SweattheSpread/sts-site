@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 4:04 PM PT",
+ "updated": "Dec 8, 2026, 4:07 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -680,10 +680,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:50 - 1st",
+       "detail": "6:30 - 1st",
        "start": "2026-12-08T23:30Z",
        "period": 1,
-       "clock": "7:50",
+       "clock": "6:30",
        "teams": [
         {
          "name": "Wagner Seahawks",
@@ -742,11 +742,11 @@
       "date": "20261208",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-12-09T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Rangers",
@@ -767,7 +767,11 @@
          "linescores": []
         }
        ],
-       "nhl_id": 2026020490
+       "nhl_id": 2026020490,
+       "stat": {
+        "v": 0,
+        "name": "J. Blake"
+       }
       },
       "source": "nhl"
      }
@@ -800,29 +804,33 @@
       "date": "20261208",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/8 - 7:00 PM EST",
+       "state": "in",
+       "detail": "17:53 - 1st",
        "start": "2026-12-09T00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "17:53",
        "teams": [
         {
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Monmouth Hawks",
          "short": "Hawks",
          "abbr": "MONM",
-         "score": 0,
+         "score": 2,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
