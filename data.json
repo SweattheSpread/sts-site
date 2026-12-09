@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 5:59 PM PT",
+ "updated": "Dec 8, 2026, 6:01 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -328,10 +328,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 05:18",
+       "detail": "P1 02:45",
        "start": "2026-12-09T01:00:00Z",
        "period": 1,
-       "clock": "05:18",
+       "clock": "02:45",
        "teams": [
         {
          "name": "Avalanche",
@@ -386,16 +386,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:48 - 2nd",
+       "detail": "10:57 - 2nd",
        "start": "2026-12-09T00:30Z",
        "period": 2,
-       "clock": "11:48",
+       "clock": "10:57",
        "teams": [
         {
          "name": "Binghamton Bearcats",
          "short": "Bearcats",
          "abbr": "BING",
-         "score": 37,
+         "score": 39,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -451,10 +451,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 05:11",
+       "detail": "P2 04:16",
        "start": "2026-12-09T00:30:00Z",
        "period": 2,
-       "clock": "05:11",
+       "clock": "04:16",
        "teams": [
         {
          "name": "Blackhawks",
@@ -515,10 +515,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 02:09",
+       "detail": "P2 20:00",
        "start": "2026-12-09T01:00:00Z",
-       "period": 1,
-       "clock": "02:09",
+       "period": 2,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Oilers",
@@ -772,10 +772,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 09:50",
+       "detail": "P2 07:15",
        "start": "2026-12-09T00:00:00Z",
        "period": 2,
-       "clock": "09:50",
+       "clock": "07:15",
        "teams": [
         {
          "name": "Rangers",
@@ -834,16 +834,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:32 - 2nd",
+       "detail": "0:13 - 2nd",
        "start": "2026-12-09T00:00Z",
        "period": 2,
-       "clock": "0:32",
+       "clock": "0:13",
        "teams": [
         {
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 67,
+         "score": 71,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -855,7 +855,7 @@
          "name": "Monmouth Hawks",
          "short": "Hawks",
          "abbr": "MONM",
-         "score": 60,
+         "score": 65,
          "ha": "home",
          "winner": null,
          "linescores": [
