@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 5:00 PM PT",
+ "updated": "Dec 8, 2026, 5:02 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -446,16 +446,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:43 - 1st",
+       "detail": "7:13 - 1st",
        "start": "2026-12-09T00:30Z",
        "period": 1,
-       "clock": "8:43",
+       "clock": "7:13",
        "teams": [
         {
          "name": "Binghamton Bearcats",
          "short": "Bearcats",
          "abbr": "BING",
-         "score": 11,
+         "score": 15,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -466,7 +466,7 @@
          "name": "Delaware State Hornets",
          "short": "Hornets",
          "abbr": "DSU",
-         "score": 19,
+         "score": 22,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -509,10 +509,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 06:53",
+       "detail": "P1 05:10",
        "start": "2026-12-09T00:30:00Z",
        "period": 1,
-       "clock": "06:53",
+       "clock": "05:10",
        "teams": [
         {
          "name": "Blackhawks",
@@ -527,7 +527,7 @@
          "name": "Penguins",
          "short": "PIT",
          "abbr": "PIT",
-         "score": 1,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -571,11 +571,11 @@
       "date": "20261208",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/8 - 8:00 PM EST",
+       "state": "in",
+       "detail": "19:59 - 1st",
        "start": "2026-12-09T01:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "19:59",
        "teams": [
         {
          "name": "Alabama State Hornets",
@@ -584,7 +584,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "TCU Horned Frogs",
@@ -593,7 +595,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -631,10 +635,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:37 - 2nd",
+       "detail": "4:22 - 2nd",
        "start": "2026-12-09T00:00Z",
        "period": 2,
-       "clock": "4:37",
+       "clock": "4:22",
        "teams": [
         {
          "name": "Boston Celtics",
@@ -695,16 +699,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:49 - 2nd",
+       "detail": "13:33 - 2nd",
        "start": "2026-12-08T23:30Z",
        "period": 2,
-       "clock": "13:49",
+       "clock": "13:33",
        "teams": [
         {
          "name": "Wagner Seahawks",
          "short": "Seahawks",
          "abbr": "WAG",
-         "score": 33,
+         "score": 35,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -760,10 +764,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 05:38",
+       "detail": "P1 03:20",
        "start": "2026-12-09T00:00:00Z",
        "period": 1,
-       "clock": "05:38",
+       "clock": "03:20",
        "teams": [
         {
          "name": "Rangers",
