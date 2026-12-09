@@ -1,250 +1,132 @@
 {
- "updated": "Dec 8, 2026, 9:18 PM PT",
+ "updated": "Dec 8, 2026, 11:34 PM PT",
  "record": {
-  "w": 387,
-  "l": 402,
+  "w": 389,
+  "l": 410,
   "p": 5,
-  "n": 794,
-  "units": 13.87,
-  "risked": 1199.7,
-  "roi": 1.16,
+  "n": 804,
+  "units": 10.89,
+  "risked": 1212.2,
+  "roi": 0.9,
   "first": "2026-10-12",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
- "pending": 13,
+ "pending": 3,
  "latest": [
   {
-   "n": 1269,
-   "date": "2026-12-07",
-   "day": "2026-12-07",
-   "league": "NFL",
-   "type": "Team Total",
-   "matchup": "Seattle Seahawks Team Total Over 44.5 (LIVE, DAL @ SEA MNF, SEA 27-10 DAL, 1:02 left 2nd Q, ~6:39 PM PT) | Book",
-   "pick": "BetMGM | call | Tracker record only; no sportsbook wager execution by us. Ungraded.",
-   "odds": 100,
-   "units": 3.75,
-   "result": "L",
-   "pl": -3.75,
-   "ticket": "single"
-  },
-  {
-   "n": 1268,
-   "date": "2026-12-07",
-   "day": "2026-12-07",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Dallas Cowboys @ Seattle Seahawks",
-   "pick": "Jaxon Smith-Njigba (SEA) Over 112.5 Receiving Yards",
-   "odds": -110,
-   "units": 2.0,
-   "result": "L",
-   "pl": -2.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1267,
-   "date": "2026-12-07",
-   "day": "2026-12-07",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Dallas Cowboys @ Seattle Seahawks",
-   "pick": "AJ Barner (SEA) Anytime TD",
-   "odds": 185,
-   "units": 2.0,
-   "result": "W",
-   "pl": 3.7,
-   "ticket": "single"
-  },
-  {
-   "n": 1266,
-   "date": "2026-12-07",
-   "day": "2026-12-07",
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Golden State Warriors @ New Orleans Pelicans",
-   "pick": "Yves Missi (NOP) Under 5.5 points",
-   "odds": 115,
-   "units": 2.0,
-   "result": "W",
-   "pl": 2.3,
-   "ticket": "single"
-  },
-  {
-   "n": 1265,
-   "date": "2026-12-07",
-   "day": "2026-12-07",
-   "league": "NHL",
-   "type": "Player Prop",
-   "matchup": "Washington Capitals @ Vancouver Canucks",
-   "pick": "Boone Jenner (WSH) Over 1.5 shots on goal",
-   "odds": -140,
-   "units": 3.5,
-   "result": "W",
-   "pl": 2.5,
-   "ticket": "single"
-  },
-  {
-   "n": 1264,
-   "date": "2026-12-07",
-   "day": "2026-12-07",
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "Dallas Cowboys @ Seattle Seahawks",
-   "pick": "5-leg same-game parlay +850 \u2014 Jaxon Smith-Njigba anytime TD; Jaxon Smith-Njigba 35+ yds longest reception; AJ Barner 20+ receiving yds; Ryan Flournoy 20+ receiving yds; Cooper Kupp 25+ receiving yds. Straight",
-   "odds": 850,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "sgp"
-  },
-  {
-   "n": 1263,
-   "date": "2026-12-07",
-   "day": "2026-12-07",
-   "league": "NCAAB",
-   "type": "Total",
-   "matchup": "North Carolina Central @ VCU",
-   "pick": "Over 140",
-   "odds": -110,
-   "units": 1.0,
-   "result": "W",
-   "pl": 0.91,
-   "ticket": "single"
-  },
-  {
-   "n": 1262,
-   "date": "2026-12-07",
-   "day": "2026-12-07",
+   "n": 1280,
+   "date": "2026-12-08",
+   "day": "2026-12-08",
    "league": "NCAAB",
    "type": "Spread",
-   "matchup": "Incarnate Word @ McNeese",
-   "pick": "McNeese -17.5",
-   "odds": -114,
+   "matchup": "La Salle Explorers @ Monmouth Hawks",
+   "pick": "Monmouth Hawks +1.5",
+   "odds": -110,
    "units": 1.0,
    "result": "L",
    "pl": -1.0,
    "ticket": "single"
-  }
- ],
- "picks": [
+  },
+  {
+   "n": 1279,
+   "date": "2026-12-08",
+   "day": "2026-12-08",
+   "league": "NHL",
+   "type": "Player Prop",
+   "matchup": "New York Rangers @ Carolina Hurricanes",
+   "pick": "Jackson Blake (CAR) Over 0.5 Assists",
+   "odds": 120,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1278,
+   "date": "2026-12-08",
+   "day": "2026-12-08",
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Wagner Seahawks @ St. John's Red Storm",
+   "pick": "Wagner +38",
+   "odds": -110,
+   "units": 2.0,
+   "result": "W",
+   "pl": 1.82,
+   "ticket": "single"
+  },
+  {
+   "n": 1277,
+   "date": "2026-12-08",
+   "day": "2026-12-08",
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "Boston Celtics @ Atlanta Hawks",
+   "pick": "Jayson Tatum (BOS) Under 2.5 Threes",
+   "odds": 100,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
   {
    "n": 1276,
+   "date": "2026-12-08",
+   "day": "2026-12-08",
    "league": "Multi",
    "type": "Parlay",
    "matchup": "NHL/NBA/NCAAB \u2014 OFFICIAL 0.5u record of the same 8-leg parlay (unofficial 1u copy is #1275). 8-leg parlay +3791",
    "pick": "(1) Carolina Hurricanes ML -355 (NY Rangers @ Carolina, NHL, 4:07 PM PT); (2) Vegas Golden Knights ML -115 (Vegas @ Montreal, NHL, 4:09 PM PT); (3) Pittsburgh Penguins ML -215 (Chicago @ Pittsburgh, NHL, 4:40 PM PT); (4) Memphis Grizzlies +9.5 -110 (San Antonio @ Memphis, NBA, 6:40 PM PT); (5) Under 140.0 -110 (Evansville @ Ball State, NCAAB, 4:00 PM PT); (6) East Tennessee St ML -268 (Presbyterian @ ETSU, NCAAB, 4:00 PM PT); (7) Cornell ML -625 (Albany @ Cornell, NCAAB, 4:00 PM PT); (8) TCU -31.5 -110 (Alabama St @ TCU, NCAAB, 5:00 PM PT). 0.5u at (; price from slip)",
    "odds": 3791,
    "units": 0.5,
-   "gap": null,
-   "start": "2026-12-08T23:59:00",
-   "timed": false,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Carolina Hurricanes",
-      "label": "Carolina Hurricanes ML",
-      "unverified": true
-     },
-     {
-      "kind": "unknown",
-      "label": "NHL",
-      "unverified": true
-     },
-     {
-      "kind": "ml",
-      "side": "4:07 PM PT); Vegas Golden Knights",
-      "label": "4:07 PM PT); Vegas Golden Knights ML",
-      "unverified": true
-     },
-     {
-      "kind": "unknown",
-      "label": "NHL",
-      "unverified": true
-     },
-     {
-      "kind": "ml",
-      "side": "4:09 PM PT); Pittsburgh Penguins",
-      "label": "4:09 PM PT); Pittsburgh Penguins ML",
-      "unverified": true
-     },
-     {
-      "kind": "unknown",
-      "label": "NHL",
-      "unverified": true
-     },
-     {
-      "kind": "spread",
-      "side": "4:40 PM PT); Memphis Grizzlies",
-      "line": 9.5,
-      "label": "4:40 PM PT); Memphis Grizzlies +9.5",
-      "unverified": true
-     },
-     {
-      "kind": "unknown",
-      "label": "NBA",
-      "unverified": true
-     },
-     {
-      "kind": "team_total",
-      "side": "6:40 PM PT);",
-      "ou": "U",
-      "line": 140.0,
-      "label": "6:40 PM PT); U 140.0",
-      "unverified": true
-     },
-     {
-      "kind": "unknown",
-      "label": "NCAAB",
-      "unverified": true
-     },
-     {
-      "kind": "ml",
-      "side": "4:00 PM PT); East Tennessee St",
-      "label": "4:00 PM PT); East Tennessee St ML",
-      "unverified": true
-     },
-     {
-      "kind": "unknown",
-      "label": "NCAAB",
-      "unverified": true
-     },
-     {
-      "kind": "ml",
-      "side": "4:00 PM PT); Cornell",
-      "label": "4:00 PM PT); Cornell ML",
-      "unverified": true
-     },
-     {
-      "kind": "unknown",
-      "label": "NCAAB",
-      "unverified": true
-     },
-     {
-      "kind": "spread",
-      "side": "4:00 PM PT); TCU",
-      "line": -31.5,
-      "label": "4:00 PM PT); TCU -31.5",
-      "unverified": true
-     },
-     {
-      "kind": "unknown",
-      "label": "NCAAB",
-      "unverified": true
-     },
-     {
-      "kind": "spread",
-      "side": "5:00 PM PT). 0.5u at",
-      "line": 3791.0,
-      "label": "5:00 PM PT). 0.5u at +3791",
-      "unverified": true
-     }
-    ],
-    "sport": "Multi",
-    "ticket": "parlay"
-   }
+   "result": "L",
+   "pl": -0.5,
+   "ticket": "parlay"
   },
+  {
+   "n": 1274,
+   "date": "2026-12-08",
+   "day": "2026-12-08",
+   "league": "NCAAB",
+   "type": "Total",
+   "matchup": "Alabama St Hornets @ TCU Horned Frogs",
+   "pick": "Over 145",
+   "odds": -110,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1273,
+   "date": "2026-12-08",
+   "day": "2026-12-08",
+   "league": "NHL",
+   "type": "Player Prop",
+   "matchup": "Edmonton Oilers @ Minnesota Wild",
+   "pick": "Vasily Podkolzin (EDM) Over 0.5 Points",
+   "odds": 115,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1272,
+   "date": "2026-12-08",
+   "day": "2026-12-08",
+   "league": "NHL",
+   "type": "Player Prop",
+   "matchup": "Chicago Blackhawks @ Pittsburgh Penguins",
+   "pick": "PLAY OF THE DAY \u2014 Kris Letang (PIT) Over 1.5 Shots on Goal",
+   "odds": -111,
+   "units": 3.0,
+   "result": "W",
+   "pl": 2.7,
+   "ticket": "single"
+  }
+ ],
+ "picks": [
   {
    "n": 1281,
    "league": "Tennis",
@@ -379,567 +261,7 @@
    }
   }
  ],
- "awaiting": [
-  {
-   "n": 1270,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Colorado Avalanche @ St. Louis Blues",
-   "pick": "Colorado Avalanche ML",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-08T17:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Colorado Avalanche",
-      "label": "Colorado Avalanche ML",
-      "path": "hockey/nhl",
-      "event": "401892886",
-      "date": "20261208",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-09T01:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Avalanche",
-         "short": "COL",
-         "abbr": "COL",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Blues",
-         "short": "STL",
-         "abbr": "STL",
-         "score": 5,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020491
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1271,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Binghamton Bearcats @ Delaware St Hornets",
-   "pick": "Binghamton Bearcats +1.5",
-   "odds": -120,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-08T16:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Binghamton Bearcats",
-      "line": 1.5,
-      "label": "Binghamton Bearcats +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401911283",
-      "date": "20261208",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-09T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Binghamton Bearcats",
-         "short": "Bearcats",
-         "abbr": "BING",
-         "score": 57,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Delaware State Hornets",
-         "short": "Hornets",
-         "abbr": "DSU",
-         "score": 74,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1272,
-   "league": "NHL",
-   "type": "Player Prop",
-   "matchup": "Chicago Blackhawks @ Pittsburgh Penguins",
-   "pick": "PLAY OF THE DAY \u2014 Kris Letang (PIT) Over 1.5 Shots on Goal",
-   "odds": -111,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-08T16:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "PLAY OF THE DAY \u2014 Kris Letang",
-      "ou": "O",
-      "line": 1.5,
-      "stat": "shots on goal -111",
-      "label": "PLAY OF THE DAY \u2014 Kris Letang O 1.5 shots on goal -111",
-      "date": "20261208",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-09T00:30:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Blackhawks",
-         "short": "CHI",
-         "abbr": "CHI",
-         "score": 3,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Penguins",
-         "short": "PIT",
-         "abbr": "PIT",
-         "score": 5,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020489,
-       "stat": {
-        "v": 0,
-        "name": "K. Letang"
-       }
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1273,
-   "league": "NHL",
-   "type": "Player Prop",
-   "matchup": "Edmonton Oilers @ Minnesota Wild",
-   "pick": "Vasily Podkolzin (EDM) Over 0.5 Points",
-   "odds": 115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-08T17:08:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Vasily Podkolzin",
-      "ou": "O",
-      "line": 0.5,
-      "stat": "points +115",
-      "label": "Vasily Podkolzin O 0.5 points +115",
-      "path": "hockey/nhl",
-      "event": "401892889",
-      "date": "20261208",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-09T01:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Oilers",
-         "short": "EDM",
-         "abbr": "EDM",
-         "score": 5,
-         "ha": "away",
-         "winner": true,
-         "linescores": []
-        },
-        {
-         "name": "Wild",
-         "short": "MIN",
-         "abbr": "MIN",
-         "score": 1,
-         "ha": "home",
-         "winner": false,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020494,
-       "stat": {
-        "v": 0,
-        "name": "V. Podkolzin"
-       }
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1274,
-   "league": "NCAAB",
-   "type": "Total",
-   "matchup": "Alabama St Hornets @ TCU Horned Frogs",
-   "pick": "Over 145",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-08T17:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 145.0,
-      "label": "O 145.0",
-      "path": "basketball/mens-college-basketball",
-      "event": "401919052",
-      "date": "20261208",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-09T01:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Alabama State Hornets",
-         "short": "Hornets",
-         "abbr": "ALST",
-         "score": 51,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "TCU Horned Frogs",
-         "short": "Horned Frogs",
-         "abbr": "TCU",
-         "score": 88,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1277,
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Boston Celtics @ Atlanta Hawks",
-   "pick": "Jayson Tatum (BOS) Under 2.5 Threes",
-   "odds": 100,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-08T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Jayson Tatum",
-      "ou": "U",
-      "line": 2.5,
-      "stat": "threes +100",
-      "label": "Jayson Tatum U 2.5 threes +100",
-      "date": "20261208",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-09T00:12:45Z",
-       "teams": [
-        {
-         "name": "Boston Celtics",
-         "short": "Boston Celtics",
-         "abbr": "",
-         "score": 111,
-         "ha": "away",
-         "winner": true,
-         "linescores": []
-        },
-        {
-         "name": "Atlanta Hawks",
-         "short": "Atlanta Hawks",
-         "abbr": "",
-         "score": 97,
-         "ha": "home",
-         "winner": false,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1278,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Wagner Seahawks @ St. John's Red Storm",
-   "pick": "Wagner +38",
-   "odds": -110,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-08T15:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Wagner",
-      "line": 38.0,
-      "label": "Wagner +38",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920684",
-      "date": "20261208",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-08T23:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Wagner Seahawks",
-         "short": "Seahawks",
-         "abbr": "WAG",
-         "score": 55,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "St. John's Red Storm",
-         "short": "Red Storm",
-         "abbr": "SJU",
-         "score": 85,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1279,
-   "league": "NHL",
-   "type": "Player Prop",
-   "matchup": "New York Rangers @ Carolina Hurricanes",
-   "pick": "Jackson Blake (CAR) Over 0.5 Assists",
-   "odds": 120,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-08T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Jackson Blake",
-      "ou": "O",
-      "line": 0.5,
-      "stat": "assists +120",
-      "label": "Jackson Blake O 0.5 assists +120",
-      "date": "20261208",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-09T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Rangers",
-         "short": "NYR",
-         "abbr": "NYR",
-         "score": 0,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 6,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020490,
-       "stat": {
-        "v": 0,
-        "name": "J. Blake"
-       }
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1280,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "La Salle Explorers @ Monmouth Hawks",
-   "pick": "Monmouth Hawks +1.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-08T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Monmouth Hawks",
-      "line": 1.5,
-      "label": "Monmouth Hawks +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401925815",
-      "date": "20261208",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-09T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "La Salle Explorers",
-         "short": "Explorers",
-         "abbr": "LAS",
-         "score": 73,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Monmouth Hawks",
-         "short": "Hawks",
-         "abbr": "MONM",
-         "score": 68,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -1164,6 +486,10 @@
   "2026-12-07": {
    "u": -1.34,
    "n": 9
+  },
+  "2026-12-08": {
+   "u": -2.98,
+   "n": 10
   }
  }
 }
