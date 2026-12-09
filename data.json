@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 6:57 PM PT",
+ "updated": "Dec 8, 2026, 6:59 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -328,10 +328,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 07:30",
+       "detail": "P2 05:14",
        "start": "2026-12-09T01:00:00Z",
        "period": 2,
-       "clock": "07:30",
+       "clock": "05:14",
        "teams": [
         {
          "name": "Avalanche",
@@ -451,10 +451,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 02:31",
+       "detail": "P3 01:22",
        "start": "2026-12-09T00:30:00Z",
        "period": 3,
-       "clock": "02:31",
+       "clock": "01:22",
        "teams": [
         {
          "name": "Blackhawks",
@@ -469,7 +469,7 @@
          "name": "Penguins",
          "short": "PIT",
          "abbr": "PIT",
-         "score": 3,
+         "score": 4,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -515,10 +515,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 01:14",
+       "detail": "P3 20:00",
        "start": "2026-12-09T01:00:00Z",
-       "period": 2,
-       "clock": "01:14",
+       "period": 3,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Oilers",
@@ -578,16 +578,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:36 - 2nd",
+       "detail": "2:20 - 2nd",
        "start": "2026-12-09T01:00Z",
        "period": 2,
-       "clock": "3:36",
+       "clock": "2:20",
        "teams": [
         {
          "name": "Alabama State Hornets",
          "short": "Hornets",
          "abbr": "ALST",
-         "score": 45,
+         "score": 48,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -599,7 +599,7 @@
          "name": "TCU Horned Frogs",
          "short": "Horned Frogs",
          "abbr": "TCU",
-         "score": 79,
+         "score": 81,
          "ha": "home",
          "winner": null,
          "linescores": [
