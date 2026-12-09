@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 6:30 PM PT",
+ "updated": "Dec 8, 2026, 6:32 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -328,10 +328,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 08:03",
+       "detail": "P2 07:27",
        "start": "2026-12-09T01:00:00Z",
        "period": 2,
-       "clock": "08:03",
+       "clock": "07:27",
        "teams": [
         {
          "name": "Avalanche",
@@ -346,7 +346,7 @@
          "name": "Blues",
          "short": "STL",
          "abbr": "STL",
-         "score": 2,
+         "score": 3,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -451,10 +451,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 17:25",
+       "detail": "P3 15:06",
        "start": "2026-12-09T00:30:00Z",
        "period": 3,
-       "clock": "17:25",
+       "clock": "15:06",
        "teams": [
         {
          "name": "Blackhawks",
@@ -515,10 +515,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 05:58",
+       "detail": "P2 05:38",
        "start": "2026-12-09T01:00:00Z",
        "period": 2,
-       "clock": "05:58",
+       "clock": "05:38",
        "teams": [
         {
          "name": "Oilers",
@@ -578,10 +578,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:36 - 2nd",
+       "detail": "11:48 - 2nd",
        "start": "2026-12-09T01:00Z",
        "period": 2,
-       "clock": "12:36",
+       "clock": "11:48",
        "teams": [
         {
          "name": "Alabama State Hornets",
@@ -637,49 +637,36 @@
       "line": 2.5,
       "stat": "threes +100",
       "label": "Jayson Tatum U 2.5 threes +100",
-      "path": "basketball/nba",
-      "event": "401937079",
       "date": "20261208",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "3.6 - 4th",
-       "start": "2026-12-09T00:00Z",
-       "period": 4,
-       "clock": "3.6",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-09T00:12:45Z",
        "teams": [
         {
          "name": "Boston Celtics",
-         "short": "Celtics",
-         "abbr": "BOS",
+         "short": "Boston Celtics",
+         "abbr": "",
          "score": 111,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         },
         {
          "name": "Atlanta Hawks",
-         "short": "Hawks",
-         "abbr": "ATL",
+         "short": "Atlanta Hawks",
+         "abbr": "",
          "score": 97,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NBA",
@@ -776,10 +763,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 10:21",
+       "detail": "P3 09:51",
        "start": "2026-12-09T00:00:00Z",
        "period": 3,
-       "clock": "10:21",
+       "clock": "09:51",
        "teams": [
         {
          "name": "Rangers",
