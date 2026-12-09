@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 7:25 PM PT",
+ "updated": "Dec 8, 2026, 7:51 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -327,11 +327,11 @@
       "date": "20261208",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 09:34",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-09T01:00:00Z",
        "period": 3,
-       "clock": "09:34",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Avalanche",
@@ -339,16 +339,16 @@
          "abbr": "COL",
          "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Blues",
          "short": "STL",
          "abbr": "STL",
-         "score": 4,
+         "score": 5,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
@@ -514,11 +514,11 @@
       "date": "20261208",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 03:46",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-09T01:00:00Z",
        "period": 3,
-       "clock": "03:46",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Oilers",
@@ -526,7 +526,7 @@
          "abbr": "EDM",
          "score": 5,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -535,7 +535,7 @@
          "abbr": "MIN",
          "score": 1,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ],
@@ -788,7 +788,10 @@
         }
        ],
        "nhl_id": 2026020490,
-       "player_missing": true
+       "stat": {
+        "v": 0,
+        "name": "J. Blake"
+       }
       },
       "source": "nhl"
      }
