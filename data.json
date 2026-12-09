@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 5:02 PM PT",
+ "updated": "Dec 8, 2026, 5:17 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -127,66 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1273,
-   "league": "NHL",
-   "type": "Player Prop",
-   "matchup": "Edmonton Oilers @ Minnesota Wild",
-   "pick": "Vasily Podkolzin (EDM) Over 0.5 Points",
-   "odds": 115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-08T17:08:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Vasily Podkolzin",
-      "ou": "O",
-      "line": 0.5,
-      "stat": "points +115",
-      "label": "Vasily Podkolzin O 0.5 points +115",
-      "path": "hockey/nhl",
-      "event": "401892889",
-      "date": "20261208",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-09T01:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Oilers",
-         "short": "EDM",
-         "abbr": "EDM",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Wild",
-         "short": "MIN",
-         "abbr": "MIN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020494
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1276,
    "league": "Multi",
@@ -387,11 +327,11 @@
       "date": "20261208",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 13:55",
        "start": "2026-12-09T01:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "13:55",
        "teams": [
         {
          "name": "Avalanche",
@@ -406,7 +346,7 @@
          "name": "Blues",
          "short": "STL",
          "abbr": "STL",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -446,16 +386,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:13 - 1st",
+       "detail": "0:58 - 1st",
        "start": "2026-12-09T00:30Z",
        "period": 1,
-       "clock": "7:13",
+       "clock": "0:58",
        "teams": [
         {
          "name": "Binghamton Bearcats",
          "short": "Bearcats",
          "abbr": "BING",
-         "score": 15,
+         "score": 21,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -466,7 +406,7 @@
          "name": "Delaware State Hornets",
          "short": "Hornets",
          "abbr": "DSU",
-         "score": 22,
+         "score": 28,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -509,10 +449,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 05:10",
+       "detail": "P1 13:52",
        "start": "2026-12-09T00:30:00Z",
        "period": 1,
-       "clock": "05:10",
+       "clock": "13:52",
        "teams": [
         {
          "name": "Blackhawks",
@@ -527,7 +467,7 @@
          "name": "Penguins",
          "short": "PIT",
          "abbr": "PIT",
-         "score": 2,
+         "score": 3,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -537,6 +477,70 @@
        "stat": {
         "v": 0,
         "name": "K. Letang"
+       }
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1273,
+   "league": "NHL",
+   "type": "Player Prop",
+   "matchup": "Edmonton Oilers @ Minnesota Wild",
+   "pick": "Vasily Podkolzin (EDM) Over 0.5 Points",
+   "odds": 115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-08T17:08:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Vasily Podkolzin",
+      "ou": "O",
+      "line": 0.5,
+      "stat": "points +115",
+      "label": "Vasily Podkolzin O 0.5 points +115",
+      "path": "hockey/nhl",
+      "event": "401892889",
+      "date": "20261208",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 16:09",
+       "start": "2026-12-09T01:00:00Z",
+       "period": 1,
+       "clock": "16:09",
+       "teams": [
+        {
+         "name": "Oilers",
+         "short": "EDM",
+         "abbr": "EDM",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Wild",
+         "short": "MIN",
+         "abbr": "MIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020494,
+       "stat": {
+        "v": 0,
+        "name": "V. Podkolzin"
        }
       },
       "source": "nhl"
@@ -572,16 +576,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "19:59 - 1st",
+       "detail": "13:18 - 1st",
        "start": "2026-12-09T01:00Z",
        "period": 1,
-       "clock": "19:59",
+       "clock": "13:18",
        "teams": [
         {
          "name": "Alabama State Hornets",
          "short": "Hornets",
          "abbr": "ALST",
-         "score": 0,
+         "score": 15,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -592,7 +596,7 @@
          "name": "TCU Horned Frogs",
          "short": "Horned Frogs",
          "abbr": "TCU",
-         "score": 0,
+         "score": 13,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -635,16 +639,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:22 - 2nd",
+       "detail": "Halftime",
        "start": "2026-12-09T00:00Z",
        "period": 2,
-       "clock": "4:22",
+       "clock": "0.0",
        "teams": [
         {
          "name": "Boston Celtics",
          "short": "Celtics",
          "abbr": "BOS",
-         "score": 45,
+         "score": 62,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -656,7 +660,7 @@
          "name": "Atlanta Hawks",
          "short": "Hawks",
          "abbr": "ATL",
-         "score": 37,
+         "score": 45,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -699,16 +703,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:33 - 2nd",
+       "detail": "7:36 - 2nd",
        "start": "2026-12-08T23:30Z",
        "period": 2,
-       "clock": "13:33",
+       "clock": "7:36",
        "teams": [
         {
          "name": "Wagner Seahawks",
          "short": "Seahawks",
          "abbr": "WAG",
-         "score": 35,
+         "score": 46,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -720,7 +724,7 @@
          "name": "St. John's Red Storm",
          "short": "Red Storm",
          "abbr": "SJU",
-         "score": 59,
+         "score": 70,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -764,10 +768,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 03:20",
+       "detail": "P2 13:50",
        "start": "2026-12-09T00:00:00Z",
-       "period": 1,
-       "clock": "03:20",
+       "period": 2,
+       "clock": "13:50",
        "teams": [
         {
          "name": "Rangers",
@@ -826,19 +830,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "13:32 - 2nd",
        "start": "2026-12-09T00:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "13:32",
        "teams": [
         {
          "name": "La Salle Explorers",
          "short": "Explorers",
          "abbr": "LAS",
-         "score": 30,
+         "score": 44,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -846,10 +851,11 @@
          "name": "Monmouth Hawks",
          "short": "Hawks",
          "abbr": "MONM",
-         "score": 28,
+         "score": 40,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
