@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 2026, 6:28 PM PT",
+ "updated": "Dec 8, 2026, 6:30 PM PT",
  "record": {
   "w": 387,
   "l": 402,
@@ -328,10 +328,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 09:13",
+       "detail": "P2 08:03",
        "start": "2026-12-09T01:00:00Z",
        "period": 2,
-       "clock": "09:13",
+       "clock": "08:03",
        "teams": [
         {
          "name": "Avalanche",
@@ -385,19 +385,19 @@
       "date": "20261208",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:39 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-09T00:30Z",
-       "period": 2,
-       "clock": "0:39",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Binghamton Bearcats",
          "short": "Bearcats",
          "abbr": "BING",
-         "score": 55,
+         "score": 57,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -409,7 +409,7 @@
          "abbr": "DSU",
          "score": 74,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -451,10 +451,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 19:20",
+       "detail": "P3 17:25",
        "start": "2026-12-09T00:30:00Z",
        "period": 3,
-       "clock": "19:20",
+       "clock": "17:25",
        "teams": [
         {
          "name": "Blackhawks",
@@ -515,10 +515,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 06:50",
+       "detail": "P2 05:58",
        "start": "2026-12-09T01:00:00Z",
        "period": 2,
-       "clock": "06:50",
+       "clock": "05:58",
        "teams": [
         {
          "name": "Oilers",
@@ -578,16 +578,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:23 - 2nd",
+       "detail": "12:36 - 2nd",
        "start": "2026-12-09T01:00Z",
        "period": 2,
-       "clock": "13:23",
+       "clock": "12:36",
        "teams": [
         {
          "name": "Alabama State Hornets",
          "short": "Hornets",
          "abbr": "ALST",
-         "score": 31,
+         "score": 32,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -643,16 +643,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:29 - 4th",
+       "detail": "3.6 - 4th",
        "start": "2026-12-09T00:00Z",
        "period": 4,
-       "clock": "1:29",
+       "clock": "3.6",
        "teams": [
         {
          "name": "Boston Celtics",
          "short": "Celtics",
          "abbr": "BOS",
-         "score": 109,
+         "score": 111,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -776,10 +776,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 11:07",
+       "detail": "P3 10:21",
        "start": "2026-12-09T00:00:00Z",
        "period": 3,
-       "clock": "11:07",
+       "clock": "10:21",
        "teams": [
         {
          "name": "Rangers",
