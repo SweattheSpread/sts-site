@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 4:45 AM PT",
+ "updated": "Dec 10, 2026, 4:51 AM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-09"
  },
- "pending": 15,
+ "pending": 18,
  "latest": [
   {
    "n": 1292,
@@ -267,6 +267,125 @@
    }
   },
   {
+   "n": 1300,
+   "league": "NHL",
+   "type": "Prop",
+   "matchup": "Edmonton Oilers @ Buffalo Sabres",
+   "pick": "Evan Bouchard (EDM) Under 2.5 shots on goal",
+   "odds": -111,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Evan Bouchard",
+      "ou": "U",
+      "line": 2.5,
+      "stat": "shots on goal",
+      "label": "Evan Bouchard U 2.5 shots on goal",
+      "path": "hockey/nhl",
+      "event": "401892894",
+      "date": "20261210",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-11T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Oilers",
+         "short": "EDM",
+         "abbr": "EDM",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Sabres",
+         "short": "BUF",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020499
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1301,
+   "league": "NBA",
+   "type": "Prop",
+   "matchup": "Cleveland Cavaliers @ Miami Heat",
+   "pick": "Bam Adebayo (MIA) Under 9.5 rebounds",
+   "odds": 100,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T16:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Bam Adebayo",
+      "ou": "U",
+      "line": 9.5,
+      "stat": "rebounds",
+      "label": "Bam Adebayo U 9.5 rebounds",
+      "path": "basketball/nba",
+      "event": "401937111",
+      "date": "20261210",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/10 - 7:30 PM EST",
+       "start": "2026-12-11T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Cleveland Cavaliers",
+         "short": "Cavaliers",
+         "abbr": "CLE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Miami Heat",
+         "short": "Heat",
+         "abbr": "MIA",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1161,
    "league": "NFL",
    "type": "Spread",
@@ -320,6 +439,66 @@
      }
     ],
     "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1299,
+   "league": "NHL",
+   "type": "Prop",
+   "matchup": "Nashville Predators @ Vancouver Canucks",
+   "pick": "Roman Josi (NSH) Over 2.5 shots on goal",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T18:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Roman Josi",
+      "ou": "O",
+      "line": 2.5,
+      "stat": "shots on goal",
+      "label": "Roman Josi O 2.5 shots on goal",
+      "path": "hockey/nhl",
+      "event": "401892903",
+      "date": "20261210",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-11T02:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Predators",
+         "short": "NSH",
+         "abbr": "NSH",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Canucks",
+         "short": "VAN",
+         "abbr": "VAN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020508
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   },

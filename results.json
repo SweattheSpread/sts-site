@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 4:45 AM PT",
+ "updated": "Dec 10, 2026, 4:51 AM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-09"
  },
- "pending": 15,
+ "pending": 18,
  "plays": [
   {
    "n": 334,
@@ -13160,6 +13160,54 @@
    "matchup": "Challenger Copenhagen: Filip Pieczonka vs Elmer Moeller",
    "pick": "Filip Pieczonka ML",
    "odds": 110,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1299,
+   "date": "2026-12-10",
+   "day": "2026-12-10",
+   "league": "NHL",
+   "market": "player_prop",
+   "market_label": "Player Prop",
+   "ticket": "single",
+   "matchup": "Nashville Predators @ Vancouver Canucks",
+   "pick": "Roman Josi (NSH) Over 2.5 shots on goal",
+   "odds": -105,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1300,
+   "date": "2026-12-10",
+   "day": "2026-12-10",
+   "league": "NHL",
+   "market": "player_prop",
+   "market_label": "Player Prop",
+   "ticket": "single",
+   "matchup": "Edmonton Oilers @ Buffalo Sabres",
+   "pick": "Evan Bouchard (EDM) Under 2.5 shots on goal",
+   "odds": -111,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1301,
+   "date": "2026-12-10",
+   "day": "2026-12-10",
+   "league": "NBA",
+   "market": "player_prop",
+   "market_label": "Player Prop",
+   "ticket": "single",
+   "matchup": "Cleveland Cavaliers @ Miami Heat",
+   "pick": "Bam Adebayo (MIA) Under 9.5 rebounds",
+   "odds": 100,
    "units": 1.0,
    "result": null,
    "pl": null,
