@@ -1,18 +1,74 @@
 {
- "updated": "Dec 9, 2026, 9:35 PM PT",
+ "updated": "Dec 9, 2026, 11:30 PM PT",
  "record": {
-  "w": 389,
-  "l": 410,
+  "w": 391,
+  "l": 412,
   "p": 5,
-  "n": 804,
-  "units": 10.89,
-  "risked": 1212.2,
-  "roi": 0.9,
+  "n": 808,
+  "units": 12.64,
+  "risked": 1218.7,
+  "roi": 1.04,
   "first": "2026-10-12",
-  "last": "2026-12-08"
+  "last": "2026-12-09"
  },
- "pending": 19,
+ "pending": 15,
  "latest": [
+  {
+   "n": 1292,
+   "date": "2026-12-09",
+   "day": "2026-12-09",
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Kings to win in regulation (60-min ML) vs Sharks -125 (Circa). NHL \u2014 San Jose Sharks @ Los Angeles Kings",
+   "pick": "Los Angeles Kings to win in REGULATION (60-minute 3-way result; tie after regulation LOSES; not OT-inclusive ML, not draw-no-bet)",
+   "odds": -125,
+   "units": 3.5,
+   "result": "W",
+   "pl": 2.8,
+   "ticket": "single"
+  },
+  {
+   "n": 1289,
+   "date": "2026-12-09",
+   "day": "2026-12-09",
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "San Jose Sharks @ Los Angeles Kings",
+   "pick": "Under 6.5",
+   "odds": -125,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1282,
+   "date": "2026-12-09",
+   "day": "2026-12-09",
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "ATP Next Gen Finals: Federico Cina vs Darwin Blanch",
+   "pick": "Darwin Blanch ML",
+   "odds": -105,
+   "units": 1.0,
+   "result": "W",
+   "pl": 0.95,
+   "ticket": "single"
+  },
+  {
+   "n": 1281,
+   "date": "2026-12-09",
+   "day": "2026-12-09",
+   "league": "Tennis",
+   "type": "Over/Under",
+   "matchup": "ATP Next Gen Finals: Rei Sakamoto vs Jan Kumstat",
+   "pick": "Over 24.5 games",
+   "odds": -119,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
   {
    "n": 1280,
    "date": "2026-12-08",
@@ -67,62 +123,6 @@
    "units": 1.0,
    "result": "L",
    "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1276,
-   "date": "2026-12-08",
-   "day": "2026-12-08",
-   "league": "Multi",
-   "type": "Parlay",
-   "matchup": "NHL/NBA/NCAAB \u2014 OFFICIAL 0.5u record of the same 8-leg parlay (unofficial 1u copy is #1275). 8-leg parlay +3791",
-   "pick": "(1) Carolina Hurricanes ML -355 (NY Rangers @ Carolina, NHL, 4:07 PM PT); (2) Vegas Golden Knights ML -115 (Vegas @ Montreal, NHL, 4:09 PM PT); (3) Pittsburgh Penguins ML -215 (Chicago @ Pittsburgh, NHL, 4:40 PM PT); (4) Memphis Grizzlies +9.5 -110 (San Antonio @ Memphis, NBA, 6:40 PM PT); (5) Under 140.0 -110 (Evansville @ Ball State, NCAAB, 4:00 PM PT); (6) East Tennessee St ML -268 (Presbyterian @ ETSU, NCAAB, 4:00 PM PT); (7) Cornell ML -625 (Albany @ Cornell, NCAAB, 4:00 PM PT); (8) TCU -31.5 -110 (Alabama St @ TCU, NCAAB, 5:00 PM PT). 0.5u at (; price from slip)",
-   "odds": 3791,
-   "units": 0.5,
-   "result": "L",
-   "pl": -0.5,
-   "ticket": "parlay"
-  },
-  {
-   "n": 1274,
-   "date": "2026-12-08",
-   "day": "2026-12-08",
-   "league": "NCAAB",
-   "type": "Total",
-   "matchup": "Alabama St Hornets @ TCU Horned Frogs",
-   "pick": "Over 145",
-   "odds": -110,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1273,
-   "date": "2026-12-08",
-   "day": "2026-12-08",
-   "league": "NHL",
-   "type": "Player Prop",
-   "matchup": "Edmonton Oilers @ Minnesota Wild",
-   "pick": "Vasily Podkolzin (EDM) Over 0.5 Points",
-   "odds": 115,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1272,
-   "date": "2026-12-08",
-   "day": "2026-12-08",
-   "league": "NHL",
-   "type": "Player Prop",
-   "matchup": "Chicago Blackhawks @ Pittsburgh Penguins",
-   "pick": "PLAY OF THE DAY \u2014 Kris Letang (PIT) Over 1.5 Shots on Goal",
-   "odds": -111,
-   "units": 3.0,
-   "result": "W",
-   "pl": 2.7,
    "ticket": "single"
   }
  ],
@@ -927,210 +927,7 @@
    }
   }
  ],
- "awaiting": [
-  {
-   "n": 1281,
-   "league": "Tennis",
-   "type": "Over/Under",
-   "matchup": "ATP Next Gen Finals: Rei Sakamoto vs Jan Kumstat",
-   "pick": "Over 24.5 games",
-   "odds": -119,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-09T06:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 24.5,
-      "label": "O 24.5",
-      "unverified": true
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1282,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "ATP Next Gen Finals: Federico Cina vs Darwin Blanch",
-   "pick": "Darwin Blanch ML",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-09T10:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Darwin Blanch",
-      "label": "Darwin Blanch ML",
-      "path": "tennis/atp",
-      "event": "865-2026",
-      "comp": "187753",
-      "date": "20261209",
-      "opp": "Federico Cina",
-      "snapshot": {
-       "source": "tennis-explorer",
-       "path": "tennis/explorer",
-       "event": "3398664",
-       "state": "post",
-       "detail": "Final \u00b7 3-1 sets",
-       "tennis": [
-        {
-         "name": "Blanch D.",
-         "winner": true,
-         "sets": [
-          2,
-          4,
-          4,
-          4
-         ]
-        },
-        {
-         "name": "Cina F.",
-         "winner": false,
-         "sets": [
-          4,
-          2,
-          2,
-          35
-         ]
-        }
-       ],
-       "tour": "Next Gen ATP Finals"
-      }
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1289,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "San Jose Sharks @ Los Angeles Kings",
-   "pick": "Under 6.5",
-   "odds": -125,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-09T18:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 6.5,
-      "label": "U 6.5",
-      "path": "hockey/nhl",
-      "event": "401892893",
-      "date": "20261209",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-10T02:30:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Sharks",
-         "short": "SJS",
-         "abbr": "SJS",
-         "score": 3,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Kings",
-         "short": "LAK",
-         "abbr": "LAK",
-         "score": 6,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020498
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1292,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Kings to win in regulation (60-min ML) vs Sharks -125 (Circa). NHL \u2014 San Jose Sharks @ Los Angeles Kings",
-   "pick": "Los Angeles Kings to win in REGULATION (60-minute 3-way result; tie after regulation LOSES; not OT-inclusive ML, not draw-no-bet)",
-   "odds": -125,
-   "units": 3.5,
-   "gap": null,
-   "start": "2026-12-09T18:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Los Angeles Kings",
-      "label": "Los Angeles Kings ML",
-      "path": "hockey/nhl",
-      "event": "401892893",
-      "date": "20261209",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-10T02:30:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Sharks",
-         "short": "SJS",
-         "abbr": "SJS",
-         "score": 3,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Kings",
-         "short": "LAK",
-         "abbr": "LAK",
-         "score": 6,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020498
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -1359,6 +1156,10 @@
   "2026-12-08": {
    "u": -2.98,
    "n": 10
+  },
+  "2026-12-09": {
+   "u": 1.75,
+   "n": 4
   }
  }
 }
