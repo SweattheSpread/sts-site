@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 6:42 AM PT",
+ "updated": "Dec 10, 2026, 7:45 AM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-09"
  },
- "pending": 25,
+ "pending": 26,
  "latest": [
   {
    "n": 1292,
@@ -750,6 +750,64 @@
       "side": "New England Patriots",
       "line": 5.0,
       "label": "New England Patriots +5",
+      "path": "football/nfl",
+      "event": "401873109",
+      "date": "20261210",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/10 - 8:15 PM EST",
+       "start": "2026-12-11T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Minnesota Vikings",
+         "short": "Vikings",
+         "abbr": "MIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1310,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Minnesota Vikings @ New England Patriots",
+   "pick": "Over 40",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 40.0,
+      "label": "O 40.0",
       "path": "football/nfl",
       "event": "401873109",
       "date": "20261210",
