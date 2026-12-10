@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 7:45 AM PT",
+ "updated": "Dec 10, 2026, 3:27 PM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-09"
  },
- "pending": 26,
+ "pending": 27,
  "latest": [
   {
    "n": 1292,
@@ -127,31 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1297,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger Copenhagen: Filip Pieczonka vs Elmer Moeller",
-   "pick": "Filip Pieczonka ML",
-   "odds": 110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T08:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Filip Pieczonka",
-      "label": "Filip Pieczonka ML",
-      "unverified": true
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1293,
    "league": "NCAAB",
@@ -904,6 +879,63 @@
    }
   },
   {
+   "n": 1311,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Cal St. Fullerton @ Idaho St.",
+   "pick": "Cal St. Fullerton Titans +1",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T18:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Cal St. Fullerton Titans",
+      "line": 1.0,
+      "label": "Cal St. Fullerton Titans +1",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920161",
+      "date": "20261210",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/10 - 9:00 PM EST",
+       "start": "2026-12-11T02:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Cal State Fullerton Titans",
+         "short": "Titans",
+         "abbr": "CSUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Idaho State Bengals",
+         "short": "Bengals",
+         "abbr": "IDST",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1299,
    "league": "NHL",
    "type": "Prop",
@@ -1492,6 +1524,31 @@
       "kind": "ml",
       "side": "Johannus Monday",
       "label": "Johannus Monday ML",
+      "unverified": true
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1297,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Copenhagen: Filip Pieczonka vs Elmer Moeller",
+   "pick": "Filip Pieczonka ML",
+   "odds": 110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T08:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Filip Pieczonka",
+      "label": "Filip Pieczonka ML",
       "unverified": true
      }
     ],
