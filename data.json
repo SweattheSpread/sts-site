@@ -1,5 +1,5 @@
 {
- "updated": "Dec 9, 2026, 9:32 PM PT",
+ "updated": "Dec 9, 2026, 9:35 PM PT",
  "record": {
   "w": 389,
   "l": 410,
@@ -1039,11 +1039,11 @@
       "date": "20261209",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 00:34",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-10T02:30:00Z",
        "period": 3,
-       "clock": "00:34",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Sharks",
@@ -1051,7 +1051,7 @@
          "abbr": "SJS",
          "score": 3,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
@@ -1060,7 +1060,7 @@
          "abbr": "LAK",
          "score": 6,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
@@ -1096,11 +1096,11 @@
       "date": "20261209",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 00:34",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-10T02:30:00Z",
        "period": 3,
-       "clock": "00:34",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Sharks",
@@ -1108,7 +1108,7 @@
          "abbr": "SJS",
          "score": 3,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
@@ -1117,7 +1117,7 @@
          "abbr": "LAK",
          "score": 6,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
