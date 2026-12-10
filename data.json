@@ -1,5 +1,5 @@
 {
- "updated": "Dec 9, 2026, 9:12 PM PT",
+ "updated": "Dec 9, 2026, 9:16 PM PT",
  "record": {
   "w": 389,
   "l": 410,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-08"
  },
- "pending": 15,
+ "pending": 19,
  "latest": [
   {
    "n": 1280,
@@ -127,6 +127,127 @@
   }
  ],
  "picks": [
+  {
+   "n": 1295,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Copenhagen: Alec Deckers vs Georgii Kravchenko",
+   "pick": "Alec Deckers ML",
+   "odds": 105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T03:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Alec Deckers",
+      "label": "Alec Deckers ML",
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3400398",
+       "state": "pre",
+       "detail": "Scheduled",
+       "tennis": [
+        {
+         "name": "Kravchenko G.",
+         "winner": false,
+         "sets": []
+        },
+        {
+         "name": "Deckers A.",
+         "winner": false,
+         "sets": []
+        }
+       ],
+       "tour": "Copenhagen challenger"
+      },
+      "path": "tennis/explorer",
+      "event": "3400398",
+      "source": "tennis-explorer",
+      "date": "20261210"
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1296,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Copenhagen: Johannus Monday vs August Holmgren",
+   "pick": "Johannus Monday ML",
+   "odds": 105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T03:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Johannus Monday",
+      "label": "Johannus Monday ML",
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3399998",
+       "state": "pre",
+       "detail": "Scheduled",
+       "tennis": [
+        {
+         "name": "Monday J.",
+         "winner": false,
+         "sets": []
+        },
+        {
+         "name": "Holmgren A.",
+         "winner": false,
+         "sets": []
+        }
+       ],
+       "tour": "Copenhagen challenger"
+      },
+      "path": "tennis/explorer",
+      "event": "3399998",
+      "source": "tennis-explorer",
+      "date": "20261210"
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1297,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Copenhagen: Filip Pieczonka vs Elmer Moeller",
+   "pick": "Filip Pieczonka ML",
+   "odds": 110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T08:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Filip Pieczonka",
+      "label": "Filip Pieczonka ML",
+      "unverified": true
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1293,
    "league": "NCAAB",
@@ -295,6 +416,54 @@
      }
     ],
     "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1298,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger La Paz: Lucas Andrade Da Silva vs Juan Pablo Ficovich",
+   "pick": "Lucas Andrade Da Silva ML",
+   "odds": -175,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-11T08:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Lucas Andrade Da Silva",
+      "label": "Lucas Andrade Da Silva ML",
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3400524",
+       "state": "pre",
+       "detail": "Scheduled",
+       "tennis": [
+        {
+         "name": "Ficovich J.",
+         "winner": false,
+         "sets": []
+        },
+        {
+         "name": "Andrade Da Silva L.",
+         "winner": false,
+         "sets": []
+        }
+       ],
+       "tour": "La Paz challenger"
+      },
+      "path": "tennis/explorer",
+      "event": "3400524",
+      "source": "tennis-explorer",
+      "date": "20261211"
+     }
+    ],
+    "sport": "Tennis",
     "ticket": "single"
    }
   },
@@ -871,10 +1040,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 05:54",
+       "detail": "P3 05:40",
        "start": "2026-12-10T02:30:00Z",
        "period": 3,
-       "clock": "05:54",
+       "clock": "05:40",
        "teams": [
         {
          "name": "Sharks",
@@ -928,10 +1097,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 05:54",
+       "detail": "P3 05:40",
        "start": "2026-12-10T02:30:00Z",
        "period": 3,
-       "clock": "05:54",
+       "clock": "05:40",
        "teams": [
         {
          "name": "Sharks",
