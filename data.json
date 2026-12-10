@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 4:51 AM PT",
+ "updated": "Dec 10, 2026, 6:37 AM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-09"
  },
- "pending": 18,
+ "pending": 19,
  "latest": [
   {
    "n": 1292,
@@ -439,6 +439,63 @@
      }
     ],
     "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1302,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Nashville Predators @ Vancouver Canucks",
+   "pick": "Vancouver Canucks ML",
+   "odds": 260,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T18:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Vancouver Canucks",
+      "label": "Vancouver Canucks ML",
+      "path": "hockey/nhl",
+      "event": "401892903",
+      "date": "20261210",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-11T02:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Predators",
+         "short": "NSH",
+         "abbr": "NSH",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Canucks",
+         "short": "VAN",
+         "abbr": "VAN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020508
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   },
