@@ -1,5 +1,5 @@
 {
- "updated": "Dec 9, 2026, 12:26 PM PT",
+ "updated": "Dec 9, 2026, 4:49 PM PT",
  "record": {
   "w": 389,
   "l": 410,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-08"
  },
- "pending": 12,
+ "pending": 13,
  "latest": [
   {
    "n": 1280,
@@ -147,6 +147,63 @@
       "ou": "U",
       "line": 6.5,
       "label": "U 6.5",
+      "path": "hockey/nhl",
+      "event": "401892893",
+      "date": "20261209",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-10T02:30:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Sharks",
+         "short": "SJS",
+         "abbr": "SJS",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Kings",
+         "short": "LAK",
+         "abbr": "LAK",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020498
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1292,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "PLAY OF THE DAY Kings to win in regulation (60-min ML) vs Sharks -125 (Circa). NHL \u2014 San Jose Sharks @ Los Angeles Kings",
+   "pick": "Los Angeles Kings to win in REGULATION (60-minute 3-way result; tie after regulation LOSES; not OT-inclusive ML, not draw-no-bet)",
+   "odds": -125,
+   "units": 3.5,
+   "gap": null,
+   "start": "2026-12-09T18:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Los Angeles Kings",
+      "label": "Los Angeles Kings ML",
       "path": "hockey/nhl",
       "event": "401892893",
       "date": "20261209",
