@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 1:06 AM PT",
+ "updated": "Dec 10, 2026, 1:07 AM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-09"
  },
- "pending": 16,
+ "pending": 15,
  "latest": [
   {
    "n": 1292,
@@ -324,63 +324,6 @@
       "side": "Coppin St. Eagles",
       "line": 1.5,
       "label": "Coppin St. Eagles +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920926",
-      "date": "20261210",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/10 - 7:00 PM EST",
-       "start": "2026-12-11T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Mount St. Mary's Mountaineers",
-         "short": "Mountaineers",
-         "abbr": "MSM",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Coppin State Eagles",
-         "short": "Eagles",
-         "abbr": "COPP",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1299,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Mt. St. Mary's @ Coppin St",
-   "pick": "Coppin St Eagles +1.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Coppin St Eagles",
-      "line": 1.5,
-      "label": "Coppin St Eagles +1.5",
       "path": "basketball/mens-college-basketball",
       "event": "401920926",
       "date": "20261210",
