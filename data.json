@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 1:07 AM PT",
+ "updated": "Dec 10, 2026, 4:42 AM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -127,102 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1295,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger Copenhagen: Alec Deckers vs Georgii Kravchenko",
-   "pick": "Alec Deckers ML",
-   "odds": 105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T03:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Alec Deckers",
-      "label": "Alec Deckers ML",
-      "snapshot": {
-       "source": "tennis-explorer",
-       "path": "tennis/explorer",
-       "event": "3400398",
-       "state": "pre",
-       "detail": "Scheduled",
-       "tennis": [
-        {
-         "name": "Kravchenko G.",
-         "winner": false,
-         "sets": []
-        },
-        {
-         "name": "Deckers A.",
-         "winner": false,
-         "sets": []
-        }
-       ],
-       "tour": "Copenhagen challenger"
-      },
-      "path": "tennis/explorer",
-      "event": "3400398",
-      "source": "tennis-explorer",
-      "date": "20261210"
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1296,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger Copenhagen: Johannus Monday vs August Holmgren",
-   "pick": "Johannus Monday ML",
-   "odds": 105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T03:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Johannus Monday",
-      "label": "Johannus Monday ML",
-      "snapshot": {
-       "source": "tennis-explorer",
-       "path": "tennis/explorer",
-       "event": "3399998",
-       "state": "pre",
-       "detail": "Scheduled",
-       "tennis": [
-        {
-         "name": "Monday J.",
-         "winner": false,
-         "sets": []
-        },
-        {
-         "name": "Holmgren A.",
-         "winner": false,
-         "sets": []
-        }
-       ],
-       "tour": "Copenhagen challenger"
-      },
-      "path": "tennis/explorer",
-      "event": "3399998",
-      "source": "tennis-explorer",
-      "date": "20261210"
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1297,
    "league": "Tennis",
@@ -437,30 +341,7 @@
       "kind": "ml",
       "side": "Lucas Andrade Da Silva",
       "label": "Lucas Andrade Da Silva ML",
-      "snapshot": {
-       "source": "tennis-explorer",
-       "path": "tennis/explorer",
-       "event": "3400524",
-       "state": "pre",
-       "detail": "Scheduled",
-       "tennis": [
-        {
-         "name": "Ficovich J.",
-         "winner": false,
-         "sets": []
-        },
-        {
-         "name": "Andrade Da Silva L.",
-         "winner": false,
-         "sets": []
-        }
-       ],
-       "tour": "La Paz challenger"
-      },
-      "path": "tennis/explorer",
-      "event": "3400524",
-      "source": "tennis-explorer",
-      "date": "20261211"
+      "unverified": true
      }
     ],
     "sport": "Tennis",
@@ -927,7 +808,58 @@
    }
   }
  ],
- "awaiting": [],
+ "awaiting": [
+  {
+   "n": 1295,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Copenhagen: Alec Deckers vs Georgii Kravchenko",
+   "pick": "Alec Deckers ML",
+   "odds": 105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T03:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Alec Deckers",
+      "label": "Alec Deckers ML",
+      "unverified": true
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1296,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Copenhagen: Johannus Monday vs August Holmgren",
+   "pick": "Johannus Monday ML",
+   "odds": 105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T03:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Johannus Monday",
+      "label": "Johannus Monday ML",
+      "unverified": true
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  }
+ ],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
