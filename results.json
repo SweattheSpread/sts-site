@@ -1,5 +1,5 @@
 {
- "updated": "Dec 9, 2026, 9:04 PM PT",
+ "updated": "Dec 9, 2026, 9:07 PM PT",
  "record": {
   "w": 389,
   "l": 410,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-08"
  },
- "pending": 13,
+ "pending": 15,
  "plays": [
   {
    "n": 334,
@@ -13081,6 +13081,38 @@
    "pick": "New England Patriots +5",
    "odds": -109,
    "units": 1.5,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1293,
+   "date": "2026-12-10",
+   "day": "2026-12-10",
+   "league": "NCAAB",
+   "market": "spread",
+   "market_label": "Spread",
+   "ticket": "single",
+   "matchup": "William & Mary @ Delaware",
+   "pick": "Delaware Blue Hens +2",
+   "odds": -110,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1294,
+   "date": "2026-12-10",
+   "day": "2026-12-10",
+   "league": "NCAAB",
+   "market": "spread",
+   "market_label": "Spread",
+   "ticket": "single",
+   "matchup": "Mt. St. Mary's @ Coppin St.",
+   "pick": "Coppin St. Eagles +1.5",
+   "odds": -110,
+   "units": 1.0,
    "result": null,
    "pl": null,
    "pending": true
