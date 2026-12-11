@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 4:39 PM PT",
+ "updated": "Dec 10, 2026, 4:41 PM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -127,65 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1301,
-   "league": "NBA",
-   "type": "Prop",
-   "matchup": "Cleveland Cavaliers @ Miami Heat",
-   "pick": "Bam Adebayo (MIA) Under 9.5 rebounds",
-   "odds": 100,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Bam Adebayo",
-      "ou": "U",
-      "line": 9.5,
-      "stat": "rebounds",
-      "label": "Bam Adebayo U 9.5 rebounds",
-      "path": "basketball/nba",
-      "event": "401937111",
-      "date": "20261210",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/10 - 7:30 PM EST",
-       "start": "2026-12-11T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Cleveland Cavaliers",
-         "short": "Cavaliers",
-         "abbr": "CLE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Miami Heat",
-         "short": "Heat",
-         "abbr": "MIA",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1161,
    "league": "NFL",
@@ -986,16 +927,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:41 - 1st",
+       "detail": "2:32 - 1st",
        "start": "2026-12-11T00:00Z",
        "period": 1,
-       "clock": "3:41",
+       "clock": "2:32",
        "teams": [
         {
          "name": "William & Mary Tribe",
          "short": "Tribe",
          "abbr": "W&M",
-         "score": 32,
+         "score": 34,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1006,7 +947,7 @@
          "name": "Delaware Blue Hens",
          "short": "Blue Hens",
          "abbr": "DEL",
-         "score": 38,
+         "score": 40,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1047,10 +988,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:11 - 1st",
+       "detail": "2:27 - 1st",
        "start": "2026-12-11T00:00Z",
        "period": 1,
-       "clock": "3:11",
+       "clock": "2:27",
        "teams": [
         {
          "name": "Mount St. Mary's Mountaineers",
@@ -1185,10 +1126,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 03:59",
+       "detail": "P1 01:54",
        "start": "2026-12-11T00:00:00Z",
        "period": 1,
-       "clock": "03:59",
+       "clock": "01:54",
        "teams": [
         {
          "name": "Oilers",
@@ -1223,6 +1164,65 @@
    }
   },
   {
+   "n": 1301,
+   "league": "NBA",
+   "type": "Prop",
+   "matchup": "Cleveland Cavaliers @ Miami Heat",
+   "pick": "Bam Adebayo (MIA) Under 9.5 rebounds",
+   "odds": 100,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T16:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Bam Adebayo",
+      "ou": "U",
+      "line": 9.5,
+      "stat": "rebounds",
+      "label": "Bam Adebayo U 9.5 rebounds",
+      "path": "basketball/nba",
+      "event": "401937111",
+      "date": "20261210",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/10 - 7:30 PM EST",
+       "start": "2026-12-11T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Cleveland Cavaliers",
+         "short": "Cavaliers",
+         "abbr": "CLE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Miami Heat",
+         "short": "Heat",
+         "abbr": "MIA",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1303,
    "league": "NHL",
    "type": "Moneyline",
@@ -1246,10 +1246,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 01:18",
+       "detail": "P1 00:00",
        "start": "2026-12-11T00:00:00Z",
        "period": 1,
-       "clock": "01:18",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Golden Knights",
@@ -1264,7 +1264,7 @@
          "name": "Senators",
          "short": "OTT",
          "abbr": "OTT",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1303,10 +1303,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 06:17",
+       "detail": "P1 05:43",
        "start": "2026-12-11T00:00:00Z",
        "period": 1,
-       "clock": "06:17",
+       "clock": "05:43",
        "teams": [
         {
          "name": "Bruins",
@@ -1360,10 +1360,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 03:45",
+       "detail": "P1 02:28",
        "start": "2026-12-11T00:00:00Z",
        "period": 1,
-       "clock": "03:45",
+       "clock": "02:28",
        "teams": [
         {
          "name": "Wild",
@@ -1419,10 +1419,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 03:59",
+       "detail": "P1 01:54",
        "start": "2026-12-11T00:00:00Z",
        "period": 1,
-       "clock": "03:59",
+       "clock": "01:54",
        "teams": [
         {
          "name": "Oilers",
@@ -1478,16 +1478,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:37 - 1st",
+       "detail": "3:42 - 1st",
        "start": "2026-12-11T00:00Z",
        "period": 1,
-       "clock": "4:37",
+       "clock": "3:42",
        "teams": [
         {
          "name": "Iowa State Cyclones",
          "short": "Cyclones",
          "abbr": "ISU",
-         "score": 25,
+         "score": 27,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1540,10 +1540,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:16 - 1st",
+       "detail": "2:29 - 1st",
        "start": "2026-12-11T00:00Z",
        "period": 1,
-       "clock": "3:16",
+       "clock": "2:29",
        "teams": [
         {
          "name": "Vermont Catamounts",
@@ -1560,7 +1560,7 @@
          "name": "Merrimack Warriors",
          "short": "Warriors",
          "abbr": "MRMK",
-         "score": 27,
+         "score": 29,
          "ha": "home",
          "winner": null,
          "linescores": [
