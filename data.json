@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 4:05 PM PT",
+ "updated": "Dec 10, 2026, 4:10 PM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -127,296 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1300,
-   "league": "NHL",
-   "type": "Prop",
-   "matchup": "Edmonton Oilers @ Buffalo Sabres",
-   "pick": "Evan Bouchard (EDM) Under 2.5 shots on goal",
-   "odds": -111,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Evan Bouchard",
-      "ou": "U",
-      "line": 2.5,
-      "stat": "shots on goal",
-      "label": "Evan Bouchard U 2.5 shots on goal",
-      "path": "hockey/nhl",
-      "event": "401892894",
-      "date": "20261210",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-11T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Oilers",
-         "short": "EDM",
-         "abbr": "EDM",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Sabres",
-         "short": "BUF",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020499
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1303,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Vegas Golden Knights @ Ottawa Senators",
-   "pick": "Ottawa Senators ML",
-   "odds": -122,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Ottawa Senators",
-      "label": "Ottawa Senators ML",
-      "path": "hockey/nhl",
-      "event": "401892896",
-      "date": "20261210",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-11T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Golden Knights",
-         "short": "VGK",
-         "abbr": "VGK",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020501
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1304,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Boston Bruins @ Tampa Bay Lightning",
-   "pick": "Tampa Bay Lightning ML",
-   "odds": -150,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Tampa Bay Lightning",
-      "label": "Tampa Bay Lightning ML",
-      "path": "hockey/nhl",
-      "event": "401892897",
-      "date": "20261210",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-11T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Bruins",
-         "short": "BOS",
-         "abbr": "BOS",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Lightning",
-         "short": "TBL",
-         "abbr": "TBL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020502
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1305,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Minnesota Wild @ Columbus Blue Jackets",
-   "pick": "Minnesota Wild ML",
-   "odds": -145,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Minnesota Wild",
-      "label": "Minnesota Wild ML",
-      "path": "hockey/nhl",
-      "event": "401892900",
-      "date": "20261210",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-11T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Wild",
-         "short": "MIN",
-         "abbr": "MIN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Blue Jackets",
-         "short": "CBJ",
-         "abbr": "CBJ",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020505
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1306,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Edmonton Oilers @ Buffalo Sabres",
-   "pick": "Over 6.5",
-   "odds": -102,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 6.5,
-      "label": "O 6.5",
-      "path": "hockey/nhl",
-      "event": "401892894",
-      "date": "20261210",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-11T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Oilers",
-         "short": "EDM",
-         "abbr": "EDM",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Sabres",
-         "short": "BUF",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020499
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1301,
    "league": "NBA",
@@ -1276,16 +986,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "17:33 - 1st",
+       "detail": "14:42 - 1st",
        "start": "2026-12-11T00:00Z",
        "period": 1,
-       "clock": "17:33",
+       "clock": "14:42",
        "teams": [
         {
          "name": "William & Mary Tribe",
          "short": "Tribe",
          "abbr": "W&M",
-         "score": 3,
+         "score": 8,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1296,7 +1006,7 @@
          "name": "Delaware Blue Hens",
          "short": "Blue Hens",
          "abbr": "DEL",
-         "score": 5,
+         "score": 14,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1337,16 +1047,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "17:39 - 1st",
+       "detail": "15:11 - 1st",
        "start": "2026-12-11T00:00Z",
        "period": 1,
-       "clock": "17:39",
+       "clock": "15:11",
        "teams": [
         {
          "name": "Mount St. Mary's Mountaineers",
          "short": "Mountaineers",
          "abbr": "MSM",
-         "score": 5,
+         "score": 10,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1357,7 +1067,7 @@
          "name": "Coppin State Eagles",
          "short": "Eagles",
          "abbr": "COPP",
-         "score": 2,
+         "score": 9,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1449,6 +1159,300 @@
    }
   },
   {
+   "n": 1300,
+   "league": "NHL",
+   "type": "Prop",
+   "matchup": "Edmonton Oilers @ Buffalo Sabres",
+   "pick": "Evan Bouchard (EDM) Under 2.5 shots on goal",
+   "odds": -111,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Evan Bouchard",
+      "ou": "U",
+      "line": 2.5,
+      "stat": "shots on goal",
+      "label": "Evan Bouchard U 2.5 shots on goal",
+      "path": "hockey/nhl",
+      "event": "401892894",
+      "date": "20261210",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:36",
+       "start": "2026-12-11T00:00:00Z",
+       "period": 1,
+       "clock": "18:36",
+       "teams": [
+        {
+         "name": "Oilers",
+         "short": "EDM",
+         "abbr": "EDM",
+         "score": 1,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Sabres",
+         "short": "BUF",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020499,
+       "stat": {
+        "v": 0,
+        "name": "E. Bouchard"
+       }
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1303,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Vegas Golden Knights @ Ottawa Senators",
+   "pick": "Ottawa Senators ML",
+   "odds": -122,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Ottawa Senators",
+      "label": "Ottawa Senators ML",
+      "path": "hockey/nhl",
+      "event": "401892896",
+      "date": "20261210",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:34",
+       "start": "2026-12-11T00:00:00Z",
+       "period": 1,
+       "clock": "18:34",
+       "teams": [
+        {
+         "name": "Golden Knights",
+         "short": "VGK",
+         "abbr": "VGK",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Senators",
+         "short": "OTT",
+         "abbr": "OTT",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020501
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1304,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Boston Bruins @ Tampa Bay Lightning",
+   "pick": "Tampa Bay Lightning ML",
+   "odds": -150,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Tampa Bay Lightning",
+      "label": "Tampa Bay Lightning ML",
+      "path": "hockey/nhl",
+      "event": "401892897",
+      "date": "20261210",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:39",
+       "start": "2026-12-11T00:00:00Z",
+       "period": 1,
+       "clock": "18:39",
+       "teams": [
+        {
+         "name": "Bruins",
+         "short": "BOS",
+         "abbr": "BOS",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Lightning",
+         "short": "TBL",
+         "abbr": "TBL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020502
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1305,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Minnesota Wild @ Columbus Blue Jackets",
+   "pick": "Minnesota Wild ML",
+   "odds": -145,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Minnesota Wild",
+      "label": "Minnesota Wild ML",
+      "path": "hockey/nhl",
+      "event": "401892900",
+      "date": "20261210",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:43",
+       "start": "2026-12-11T00:00:00Z",
+       "period": 1,
+       "clock": "18:43",
+       "teams": [
+        {
+         "name": "Wild",
+         "short": "MIN",
+         "abbr": "MIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Blue Jackets",
+         "short": "CBJ",
+         "abbr": "CBJ",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020505
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1306,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Edmonton Oilers @ Buffalo Sabres",
+   "pick": "Over 6.5",
+   "odds": -102,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 6.5,
+      "label": "O 6.5",
+      "path": "hockey/nhl",
+      "event": "401892894",
+      "date": "20261210",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:36",
+       "start": "2026-12-11T00:00:00Z",
+       "period": 1,
+       "clock": "18:36",
+       "teams": [
+        {
+         "name": "Oilers",
+         "short": "EDM",
+         "abbr": "EDM",
+         "score": 1,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Sabres",
+         "short": "BUF",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020499
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1308,
    "league": "NCAAB",
    "type": "Over/Under",
@@ -1474,10 +1478,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "16:57 - 1st",
+       "detail": "15:55 - 1st",
        "start": "2026-12-11T00:00Z",
        "period": 1,
-       "clock": "16:57",
+       "clock": "15:55",
        "teams": [
         {
          "name": "Iowa State Cyclones",
@@ -1494,7 +1498,7 @@
          "name": "Iowa Hawkeyes",
          "short": "Hawkeyes",
          "abbr": "IOWA",
-         "score": 2,
+         "score": 4,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1536,16 +1540,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "17:52 - 1st",
+       "detail": "15:24 - 1st",
        "start": "2026-12-11T00:00Z",
        "period": 1,
-       "clock": "17:52",
+       "clock": "15:24",
        "teams": [
         {
          "name": "Vermont Catamounts",
          "short": "Catamounts",
          "abbr": "UVM",
-         "score": 3,
+         "score": 9,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1556,7 +1560,7 @@
          "name": "Merrimack Warriors",
          "short": "Warriors",
          "abbr": "MRMK",
-         "score": 5,
+         "score": 9,
          "ha": "home",
          "winner": null,
          "linescores": [
