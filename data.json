@@ -1,5 +1,5 @@
 {
- "updated": "Dec 11, 2026, 7:45 AM PT",
+ "updated": "Dec 11, 2026, 10:13 AM PT",
  "record": {
   "w": 399,
   "l": 423,
@@ -127,54 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1298,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger La Paz: Lucas Andrade Da Silva vs Juan Pablo Ficovich",
-   "pick": "Lucas Andrade Da Silva ML",
-   "odds": -175,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-11T08:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Lucas Andrade Da Silva",
-      "label": "Lucas Andrade Da Silva ML",
-      "snapshot": {
-       "source": "tennis-explorer",
-       "path": "tennis/explorer",
-       "event": "3400524",
-       "state": "pre",
-       "detail": "Scheduled",
-       "tennis": [
-        {
-         "name": "Ficovich J.",
-         "winner": false,
-         "sets": []
-        },
-        {
-         "name": "Andrade Da Silva L.",
-         "winner": false,
-         "sets": []
-        }
-       ],
-       "tour": "La Paz challenger"
-      },
-      "path": "tennis/explorer",
-      "event": "3400524",
-      "source": "tennis-explorer",
-      "date": "20261211"
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1283,
    "league": "NFL",
@@ -695,6 +647,54 @@
  ],
  "awaiting": [
   {
+   "n": 1298,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger La Paz: Lucas Andrade Da Silva vs Juan Pablo Ficovich",
+   "pick": "Lucas Andrade Da Silva ML",
+   "odds": -175,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-11T08:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Lucas Andrade Da Silva",
+      "label": "Lucas Andrade Da Silva ML",
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3400524",
+       "state": "pre",
+       "detail": "Scheduled",
+       "tennis": [
+        {
+         "name": "Ficovich J.",
+         "winner": false,
+         "sets": []
+        },
+        {
+         "name": "Andrade Da Silva L.",
+         "winner": false,
+         "sets": []
+        }
+       ],
+       "tour": "La Paz challenger"
+      },
+      "path": "tennis/explorer",
+      "event": "3400524",
+      "source": "tennis-explorer",
+      "date": "20261211"
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1312,
    "league": "Tennis",
    "type": "Moneyline",
@@ -716,18 +716,26 @@
        "source": "tennis-explorer",
        "path": "tennis/explorer",
        "event": "3400624",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "post",
+       "detail": "Final \u00b7 2-1 sets",
        "tennis": [
         {
          "name": "Gadamauri B.",
-         "winner": false,
-         "sets": []
+         "winner": true,
+         "sets": [
+          4,
+          6,
+          7
+         ]
         },
         {
          "name": "De Jonge D.",
          "winner": false,
-         "sets": []
+         "sets": [
+          6,
+          4,
+          65
+         ]
         }
        ],
        "tour": "Copenhagen challenger"
@@ -766,18 +774,26 @@
        "source": "tennis-explorer",
        "path": "tennis/explorer",
        "event": "3400624",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "post",
+       "detail": "Final \u00b7 2-1 sets",
        "tennis": [
         {
          "name": "Gadamauri B.",
-         "winner": false,
-         "sets": []
+         "winner": true,
+         "sets": [
+          4,
+          6,
+          7
+         ]
         },
         {
          "name": "De Jonge D.",
          "winner": false,
-         "sets": []
+         "sets": [
+          6,
+          4,
+          65
+         ]
         }
        ],
        "tour": "Copenhagen challenger"
