@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 5:58 PM PT",
+ "updated": "Dec 10, 2026, 6:01 PM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -127,120 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1302,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Nashville Predators @ Vancouver Canucks",
-   "pick": "Vancouver Canucks ML",
-   "odds": 260,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T18:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Vancouver Canucks",
-      "label": "Vancouver Canucks ML",
-      "path": "hockey/nhl",
-      "event": "401892903",
-      "date": "20261210",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-11T02:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Predators",
-         "short": "NSH",
-         "abbr": "NSH",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Canucks",
-         "short": "VAN",
-         "abbr": "VAN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020508
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1311,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Cal St. Fullerton @ Idaho St.",
-   "pick": "Cal St. Fullerton Titans +1",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T18:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Cal St. Fullerton Titans",
-      "line": 1.0,
-      "label": "Cal St. Fullerton Titans +1",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920161",
-      "date": "20261210",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/10 - 9:00 PM EST",
-       "start": "2026-12-11T02:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Cal State Fullerton Titans",
-         "short": "Titans",
-         "abbr": "CSUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Idaho State Bengals",
-         "short": "Bengals",
-         "abbr": "IDST",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1299,
    "league": "NHL",
@@ -812,10 +698,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:35 - 2nd",
+       "detail": "7:03 - 2nd",
        "start": "2026-12-11T01:15Z",
        "period": 2,
-       "clock": "8:35",
+       "clock": "7:03",
        "teams": [
         {
          "name": "Minnesota Vikings",
@@ -938,10 +824,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:35 - 2nd",
+       "detail": "0:04 - 2nd",
        "start": "2026-12-11T00:00Z",
        "period": 2,
-       "clock": "0:35",
+       "clock": "0:04",
        "teams": [
         {
          "name": "Mount St. Mary's Mountaineers",
@@ -959,7 +845,7 @@
          "name": "Coppin State Eagles",
          "short": "Eagles",
          "abbr": "COPP",
-         "score": 61,
+         "score": 63,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1078,10 +964,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 20:00",
+       "detail": "P3 18:54",
        "start": "2026-12-11T00:00:00Z",
        "period": 3,
-       "clock": "20:00",
+       "clock": "18:54",
        "teams": [
         {
          "name": "Oilers",
@@ -1142,16 +1028,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:23 - 3rd",
+       "detail": "7:36 - 3rd",
        "start": "2026-12-11T00:30Z",
        "period": 3,
-       "clock": "9:23",
+       "clock": "7:36",
        "teams": [
         {
          "name": "Cleveland Cavaliers",
          "short": "Cavaliers",
          "abbr": "CLE",
-         "score": 47,
+         "score": 51,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1164,7 +1050,7 @@
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 76,
+         "score": 82,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1175,7 +1061,7 @@
         }
        ],
        "stat": {
-        "v": 8,
+        "v": 9,
         "name": "Bam Adebayo"
        }
       },
@@ -1183,6 +1069,63 @@
      }
     ],
     "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1302,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Nashville Predators @ Vancouver Canucks",
+   "pick": "Vancouver Canucks ML",
+   "odds": 260,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T18:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Vancouver Canucks",
+      "label": "Vancouver Canucks ML",
+      "path": "hockey/nhl",
+      "event": "401892903",
+      "date": "20261210",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-11T02:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Predators",
+         "short": "NSH",
+         "abbr": "NSH",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Canucks",
+         "short": "VAN",
+         "abbr": "VAN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020508
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   },
@@ -1210,10 +1153,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 20:00",
+       "detail": "P3 18:40",
        "start": "2026-12-11T00:00:00Z",
        "period": 3,
-       "clock": "20:00",
+       "clock": "18:40",
        "teams": [
         {
          "name": "Golden Knights",
@@ -1267,10 +1210,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 12:00",
+       "detail": "P2 09:16",
        "start": "2026-12-11T00:00:00Z",
        "period": 2,
-       "clock": "12:00",
+       "clock": "09:16",
        "teams": [
         {
          "name": "Bruins",
@@ -1324,10 +1267,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 06:09",
+       "detail": "P2 03:23",
        "start": "2026-12-11T00:00:00Z",
        "period": 2,
-       "clock": "06:09",
+       "clock": "03:23",
        "teams": [
         {
          "name": "Wild",
@@ -1383,10 +1326,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 20:00",
+       "detail": "P3 18:54",
        "start": "2026-12-11T00:00:00Z",
        "period": 3,
-       "clock": "20:00",
+       "clock": "18:54",
        "teams": [
         {
          "name": "Oilers",
@@ -1442,10 +1385,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:17 - 2nd",
+       "detail": "3:54 - 2nd",
        "start": "2026-12-11T00:00Z",
        "period": 2,
-       "clock": "4:17",
+       "clock": "3:54",
        "teams": [
         {
          "name": "Iowa State Cyclones",
@@ -1570,10 +1513,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:35 - 2nd",
+       "detail": "7:03 - 2nd",
        "start": "2026-12-11T01:15Z",
        "period": 2,
-       "clock": "8:35",
+       "clock": "7:03",
        "teams": [
         {
          "name": "Minnesota Vikings",
@@ -1605,6 +1548,63 @@
      }
     ],
     "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1311,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Cal St. Fullerton @ Idaho St.",
+   "pick": "Cal St. Fullerton Titans +1",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T18:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Cal St. Fullerton Titans",
+      "line": 1.0,
+      "label": "Cal St. Fullerton Titans +1",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920161",
+      "date": "20261210",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/10 - 9:00 PM EST",
+       "start": "2026-12-11T02:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Cal State Fullerton Titans",
+         "short": "Titans",
+         "abbr": "CSUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Idaho State Bengals",
+         "short": "Bengals",
+         "abbr": "IDST",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
     "ticket": "single"
    }
   }
