@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 7:55 PM PT",
+ "updated": "Dec 10, 2026, 7:58 PM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -460,36 +460,7 @@
       "label": "Las Vegas Raiders -3",
       "path": "football/nfl",
       "event": "401873118",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 4:05 PM EST",
-       "start": "2026-12-13T21:05Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Los Angeles Chargers",
-         "short": "Chargers",
-         "abbr": "LAC",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Las Vegas Raiders",
-         "short": "Raiders",
-         "abbr": "LV",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "date": "20261213"
      }
     ],
     "sport": "NFL",
@@ -638,10 +609,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:49 - 4th",
+       "detail": "5:03 - 4th",
        "start": "2026-12-11T01:15Z",
        "period": 4,
-       "clock": "5:49",
+       "clock": "5:03",
        "teams": [
         {
          "name": "Minnesota Vikings",
@@ -908,10 +879,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 00:47",
+       "detail": "P3 19:43",
        "start": "2026-12-11T02:00:00Z",
-       "period": 2,
-       "clock": "00:47",
+       "period": 3,
+       "clock": "19:43",
        "teams": [
         {
          "name": "Predators",
@@ -1106,10 +1077,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 00:47",
+       "detail": "P3 19:43",
        "start": "2026-12-11T02:00:00Z",
-       "period": 2,
-       "clock": "00:47",
+       "period": 3,
+       "clock": "19:43",
        "teams": [
         {
          "name": "Predators",
@@ -1523,10 +1494,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:49 - 4th",
+       "detail": "5:03 - 4th",
        "start": "2026-12-11T01:15Z",
        "period": 4,
-       "clock": "5:49",
+       "clock": "5:03",
        "teams": [
         {
          "name": "Minnesota Vikings",
@@ -1589,19 +1560,19 @@
       "date": "20261210",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:40 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-11T02:00Z",
-       "period": 2,
-       "clock": "0:40",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cal State Fullerton Titans",
          "short": "Titans",
          "abbr": "CSUF",
-         "score": 79,
+         "score": 81,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1613,7 +1584,7 @@
          "abbr": "IDST",
          "score": 51,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
