@@ -1,5 +1,5 @@
 {
- "updated": "Dec 11, 2026, 12:30 AM PT",
+ "updated": "Dec 11, 2026, 1:01 AM PT",
  "record": {
   "w": 399,
   "l": 423,
@@ -127,58 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1312,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger Copenhagen: Buvaysar Gadamauri vs Daniel De Jonge",
-   "pick": "Daniel De Jonge ML",
-   "odds": 195,
-   "units": 0.5,
-   "gap": null,
-   "start": "2026-12-11T01:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Daniel De Jonge",
-      "label": "Daniel De Jonge ML",
-      "unverified": true
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1313,
-   "league": "Tennis",
-   "type": "Spread",
-   "matchup": "Challenger Copenhagen: Buvaysar Gadamauri vs Daniel De Jonge",
-   "pick": "Daniel De Jonge +1.5 sets",
-   "odds": -143,
-   "units": 1.5,
-   "gap": null,
-   "start": "2026-12-11T01:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Daniel De Jonge",
-      "line": 1.5,
-      "unit": "set",
-      "label": "Daniel De Jonge +1.5 sets",
-      "unverified": true
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1298,
    "league": "Tennis",
@@ -664,7 +612,60 @@
    }
   }
  ],
- "awaiting": [],
+ "awaiting": [
+  {
+   "n": 1312,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Copenhagen: Buvaysar Gadamauri vs Daniel De Jonge",
+   "pick": "Daniel De Jonge ML",
+   "odds": 195,
+   "units": 0.5,
+   "gap": null,
+   "start": "2026-12-11T01:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Daniel De Jonge",
+      "label": "Daniel De Jonge ML",
+      "unverified": true
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1313,
+   "league": "Tennis",
+   "type": "Spread",
+   "matchup": "Challenger Copenhagen: Buvaysar Gadamauri vs Daniel De Jonge",
+   "pick": "Daniel De Jonge +1.5 sets",
+   "odds": -143,
+   "units": 1.5,
+   "gap": null,
+   "start": "2026-12-11T01:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Daniel De Jonge",
+      "line": 1.5,
+      "unit": "set",
+      "label": "Daniel De Jonge +1.5 sets",
+      "unverified": true
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  }
+ ],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
