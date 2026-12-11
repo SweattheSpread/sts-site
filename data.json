@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 6:33 PM PT",
+ "updated": "Dec 10, 2026, 6:36 PM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -904,10 +904,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 05:26",
+       "detail": "P1 02:02",
        "start": "2026-12-11T02:00:00Z",
        "period": 1,
-       "clock": "05:26",
+       "clock": "02:02",
        "teams": [
         {
          "name": "Predators",
@@ -967,11 +967,11 @@
       "date": "20261210",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 02:22",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-11T00:00:00Z",
        "period": 3,
-       "clock": "02:22",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Oilers",
@@ -979,7 +979,7 @@
          "abbr": "EDM",
          "score": 3,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -988,7 +988,7 @@
          "abbr": "BUF",
          "score": 1,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ],
@@ -1032,16 +1032,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:45 - 4th",
+       "detail": "4:36 - 4th",
        "start": "2026-12-11T00:30Z",
        "period": 4,
-       "clock": "7:45",
+       "clock": "4:36",
        "teams": [
         {
          "name": "Cleveland Cavaliers",
          "short": "Cavaliers",
          "abbr": "CLE",
-         "score": 76,
+         "score": 82,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1055,7 +1055,7 @@
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 119,
+         "score": 124,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1102,10 +1102,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 05:26",
+       "detail": "P1 02:02",
        "start": "2026-12-11T02:00:00Z",
        "period": 1,
-       "clock": "05:26",
+       "clock": "02:02",
        "teams": [
         {
          "name": "Predators",
@@ -1216,16 +1216,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 08:18",
+       "detail": "P3 05:37",
        "start": "2026-12-11T00:00:00Z",
        "period": 3,
-       "clock": "08:18",
+       "clock": "05:37",
        "teams": [
         {
          "name": "Bruins",
          "short": "BOS",
          "abbr": "BOS",
-         "score": 3,
+         "score": 4,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1273,10 +1273,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 04:51",
+       "detail": "P3 01:04",
        "start": "2026-12-11T00:00:00Z",
        "period": 3,
-       "clock": "04:51",
+       "clock": "01:04",
        "teams": [
         {
          "name": "Wild",
@@ -1291,7 +1291,7 @@
          "name": "Blue Jackets",
          "short": "CBJ",
          "abbr": "CBJ",
-         "score": 6,
+         "score": 7,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1331,11 +1331,11 @@
       "date": "20261210",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 02:22",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-11T00:00:00Z",
        "period": 3,
-       "clock": "02:22",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Oilers",
@@ -1343,7 +1343,7 @@
          "abbr": "EDM",
          "score": 3,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -1352,7 +1352,7 @@
          "abbr": "BUF",
          "score": 1,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ],
@@ -1582,16 +1582,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:31 - 1st",
+       "detail": "3:52 - 1st",
        "start": "2026-12-11T02:00Z",
        "period": 1,
-       "clock": "5:31",
+       "clock": "3:52",
        "teams": [
         {
          "name": "Cal State Fullerton Titans",
          "short": "Titans",
          "abbr": "CSUF",
-         "score": 23,
+         "score": 25,
          "ha": "away",
          "winner": null,
          "linescores": [
