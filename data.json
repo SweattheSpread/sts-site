@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 6:22 PM PT",
+ "updated": "Dec 10, 2026, 6:24 PM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -638,10 +638,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:33 - 2nd",
+       "detail": "0:33 - 2nd",
        "start": "2026-12-11T01:15Z",
        "period": 2,
-       "clock": "1:33",
+       "clock": "0:33",
        "teams": [
         {
          "name": "Minnesota Vikings",
@@ -904,10 +904,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 11:56",
+       "detail": "P1 08:42",
        "start": "2026-12-11T02:00:00Z",
        "period": 1,
-       "clock": "11:56",
+       "clock": "08:42",
        "teams": [
         {
          "name": "Predators",
@@ -968,10 +968,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 08:39",
+       "detail": "P3 05:06",
        "start": "2026-12-11T00:00:00Z",
        "period": 3,
-       "clock": "08:39",
+       "clock": "05:06",
        "teams": [
         {
          "name": "Oilers",
@@ -1032,10 +1032,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11.3 - 3rd",
+       "detail": "12:00 - 4th",
        "start": "2026-12-11T00:30Z",
-       "period": 3,
-       "clock": "11.3",
+       "period": 4,
+       "clock": "12:00",
        "teams": [
         {
          "name": "Cleveland Cavaliers",
@@ -1045,6 +1045,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1058,6 +1059,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1100,10 +1102,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 11:56",
+       "detail": "P1 08:42",
        "start": "2026-12-11T02:00:00Z",
        "period": 1,
-       "clock": "11:56",
+       "clock": "08:42",
        "teams": [
         {
          "name": "Predators",
@@ -1157,10 +1159,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 06:00",
+       "detail": "P3 02:57",
        "start": "2026-12-11T00:00:00Z",
        "period": 3,
-       "clock": "06:00",
+       "clock": "02:57",
        "teams": [
         {
          "name": "Golden Knights",
@@ -1214,10 +1216,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 13:03",
+       "detail": "P3 11:54",
        "start": "2026-12-11T00:00:00Z",
        "period": 3,
-       "clock": "13:03",
+       "clock": "11:54",
        "teams": [
         {
          "name": "Bruins",
@@ -1271,10 +1273,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 10:43",
+       "detail": "P3 08:38",
        "start": "2026-12-11T00:00:00Z",
        "period": 3,
-       "clock": "10:43",
+       "clock": "08:38",
        "teams": [
         {
          "name": "Wild",
@@ -1330,10 +1332,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 08:39",
+       "detail": "P3 05:06",
        "start": "2026-12-11T00:00:00Z",
        "period": 3,
-       "clock": "08:39",
+       "clock": "05:06",
        "teams": [
         {
          "name": "Oilers",
@@ -1517,10 +1519,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:33 - 2nd",
+       "detail": "0:33 - 2nd",
        "start": "2026-12-11T01:15Z",
        "period": 2,
-       "clock": "1:33",
+       "clock": "0:33",
        "teams": [
         {
          "name": "Minnesota Vikings",
@@ -1580,16 +1582,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:55 - 1st",
+       "detail": "8:53 - 1st",
        "start": "2026-12-11T02:00Z",
        "period": 1,
-       "clock": "10:55",
+       "clock": "8:53",
        "teams": [
         {
          "name": "Cal State Fullerton Titans",
          "short": "Titans",
          "abbr": "CSUF",
-         "score": 15,
+         "score": 17,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1600,7 +1602,7 @@
          "name": "Idaho State Bengals",
          "short": "Bengals",
          "abbr": "IDST",
-         "score": 9,
+         "score": 14,
          "ha": "home",
          "winner": null,
          "linescores": [
