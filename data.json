@@ -1,82 +1,68 @@
 {
- "updated": "Dec 10, 2026, 9:10 PM PT",
+ "updated": "Dec 10, 2026, 11:35 PM PT",
  "record": {
-  "w": 391,
-  "l": 412,
+  "w": 399,
+  "l": 423,
   "p": 5,
-  "n": 808,
-  "units": 12.64,
-  "risked": 1218.7,
-  "roi": 1.04,
+  "n": 827,
+  "units": 9.88,
+  "risked": 1238.2,
+  "roi": 0.8,
   "first": "2026-10-12",
-  "last": "2026-12-09"
+  "last": "2026-12-10"
  },
- "pending": 29,
+ "pending": 11,
  "latest": [
   {
-   "n": 1292,
-   "date": "2026-12-09",
-   "day": "2026-12-09",
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Kings to win in regulation (60-min ML) vs Sharks -125 (Circa). NHL \u2014 San Jose Sharks @ Los Angeles Kings",
-   "pick": "Los Angeles Kings to win in REGULATION (60-minute 3-way result; tie after regulation LOSES; not OT-inclusive ML, not draw-no-bet)",
-   "odds": -125,
-   "units": 3.5,
-   "result": "W",
-   "pl": 2.8,
-   "ticket": "single"
-  },
-  {
-   "n": 1289,
-   "date": "2026-12-09",
-   "day": "2026-12-09",
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "San Jose Sharks @ Los Angeles Kings",
-   "pick": "Under 6.5",
-   "odds": -125,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1282,
-   "date": "2026-12-09",
-   "day": "2026-12-09",
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "ATP Next Gen Finals: Federico Cina vs Darwin Blanch",
-   "pick": "Darwin Blanch ML",
-   "odds": -105,
-   "units": 1.0,
-   "result": "W",
-   "pl": 0.95,
-   "ticket": "single"
-  },
-  {
-   "n": 1281,
-   "date": "2026-12-09",
-   "day": "2026-12-09",
-   "league": "Tennis",
-   "type": "Over/Under",
-   "matchup": "ATP Next Gen Finals: Rei Sakamoto vs Jan Kumstat",
-   "pick": "Over 24.5 games",
-   "odds": -119,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1280,
-   "date": "2026-12-08",
-   "day": "2026-12-08",
+   "n": 1311,
+   "date": "2026-12-10",
+   "day": "2026-12-10",
    "league": "NCAAB",
    "type": "Spread",
-   "matchup": "La Salle Explorers @ Monmouth Hawks",
-   "pick": "Monmouth Hawks +1.5",
+   "matchup": "Cal St. Fullerton @ Idaho St.",
+   "pick": "Cal St. Fullerton Titans +1",
+   "odds": -110,
+   "units": 1.0,
+   "result": "W",
+   "pl": 0.91,
+   "ticket": "single"
+  },
+  {
+   "n": 1310,
+   "date": "2026-12-10",
+   "day": "2026-12-10",
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Minnesota Vikings @ New England Patriots",
+   "pick": "Over 40",
+   "odds": -108,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1309,
+   "date": "2026-12-10",
+   "day": "2026-12-10",
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Vermont Catamounts @ Merrimack Warriors",
+   "pick": "Under 126.5",
+   "odds": -115,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1308,
+   "date": "2026-12-10",
+   "day": "2026-12-10",
+   "league": "NCAAB",
+   "type": "Over/Under",
+   "matchup": "Iowa State Cyclones @ Iowa Hawkeyes",
+   "pick": "Under 133.5",
    "odds": -110,
    "units": 1.0,
    "result": "L",
@@ -84,42 +70,56 @@
    "ticket": "single"
   },
   {
-   "n": 1279,
-   "date": "2026-12-08",
-   "day": "2026-12-08",
+   "n": 1307,
+   "date": "2026-12-10",
+   "day": "2026-12-10",
    "league": "NHL",
-   "type": "Player Prop",
-   "matchup": "New York Rangers @ Carolina Hurricanes",
-   "pick": "Jackson Blake (CAR) Over 0.5 Assists",
-   "odds": 120,
+   "type": "Parlay",
+   "matchup": "2-leg parlay",
+   "pick": "(1) Pittsburgh Penguins @ Florida Panthers: Florida Panthers ML -170 (Circa or BetMGM; Caesars -176); (2) Chicago Blackhawks @ Winnipeg Jets: Winnipeg Jets ML -220 (Circa; BetMGM -225, Caesars -230); parlay (decimal product of best legs 1.5882 x 1.4545 = 2.3102; Circa has both best leg prices)",
+   "odds": 131,
+   "units": 1.0,
+   "result": "W",
+   "pl": 1.31,
+   "ticket": "parlay"
+  },
+  {
+   "n": 1306,
+   "date": "2026-12-10",
+   "day": "2026-12-10",
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Edmonton Oilers @ Buffalo Sabres",
+   "pick": "Over 6.5",
+   "odds": -102,
    "units": 1.0,
    "result": "L",
    "pl": -1.0,
    "ticket": "single"
   },
   {
-   "n": 1278,
-   "date": "2026-12-08",
-   "day": "2026-12-08",
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Wagner Seahawks @ St. John's Red Storm",
-   "pick": "Wagner +38",
-   "odds": -110,
-   "units": 2.0,
-   "result": "W",
-   "pl": 1.82,
+   "n": 1305,
+   "date": "2026-12-10",
+   "day": "2026-12-10",
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Minnesota Wild @ Columbus Blue Jackets",
+   "pick": "Minnesota Wild ML",
+   "odds": -145,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
    "ticket": "single"
   },
   {
-   "n": 1277,
-   "date": "2026-12-08",
-   "day": "2026-12-08",
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Boston Celtics @ Atlanta Hawks",
-   "pick": "Jayson Tatum (BOS) Under 2.5 Threes",
-   "odds": 100,
+   "n": 1304,
+   "date": "2026-12-10",
+   "day": "2026-12-10",
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Boston Bruins @ Tampa Bay Lightning",
+   "pick": "Tampa Bay Lightning ML",
+   "odds": -150,
    "units": 1.0,
    "result": "L",
    "pl": -1.0,
@@ -664,1023 +664,7 @@
    }
   }
  ],
- "awaiting": [
-  {
-   "n": 1161,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Minnesota Vikings @ New England Patriots",
-   "pick": "New England Patriots +5",
-   "odds": -109,
-   "units": 1.5,
-   "gap": 7.3,
-   "start": "2026-12-10T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "New England Patriots",
-      "line": 5.0,
-      "label": "New England Patriots +5",
-      "path": "football/nfl",
-      "event": "401873109",
-      "date": "20261210",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-11T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Minnesota Vikings",
-         "short": "Vikings",
-         "abbr": "MIN",
-         "score": 10,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 9,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1293,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "William & Mary @ Delaware",
-   "pick": "Delaware Blue Hens +2",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Delaware Blue Hens",
-      "line": 2.0,
-      "label": "Delaware Blue Hens +2",
-      "path": "basketball/mens-college-basketball",
-      "event": "401918459",
-      "date": "20261210",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-11T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "William & Mary Tribe",
-         "short": "Tribe",
-         "abbr": "W&M",
-         "score": 69,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Delaware Blue Hens",
-         "short": "Blue Hens",
-         "abbr": "DEL",
-         "score": 84,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1294,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Mt. St. Mary's @ Coppin St.",
-   "pick": "Coppin St. Eagles +1.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Coppin St. Eagles",
-      "line": 1.5,
-      "label": "Coppin St. Eagles +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920926",
-      "date": "20261210",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-11T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Mount St. Mary's Mountaineers",
-         "short": "Mountaineers",
-         "abbr": "MSM",
-         "score": 60,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Coppin State Eagles",
-         "short": "Eagles",
-         "abbr": "COPP",
-         "score": 63,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1295,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger Copenhagen: Alec Deckers vs Georgii Kravchenko",
-   "pick": "Alec Deckers ML",
-   "odds": 105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T03:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Alec Deckers",
-      "label": "Alec Deckers ML",
-      "unverified": true
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1296,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger Copenhagen: Johannus Monday vs August Holmgren",
-   "pick": "Johannus Monday ML",
-   "odds": 105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T03:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Johannus Monday",
-      "label": "Johannus Monday ML",
-      "unverified": true
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1297,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger Copenhagen: Filip Pieczonka vs Elmer Moeller",
-   "pick": "Filip Pieczonka ML",
-   "odds": 110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T08:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Filip Pieczonka",
-      "label": "Filip Pieczonka ML",
-      "unverified": true
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1299,
-   "league": "NHL",
-   "type": "Prop",
-   "matchup": "Nashville Predators @ Vancouver Canucks",
-   "pick": "Roman Josi (NSH) Over 2.5 shots on goal",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T18:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Roman Josi",
-      "ou": "O",
-      "line": 2.5,
-      "stat": "shots on goal",
-      "label": "Roman Josi O 2.5 shots on goal",
-      "path": "hockey/nhl",
-      "event": "401892903",
-      "date": "20261210",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-11T02:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Predators",
-         "short": "NSH",
-         "abbr": "NSH",
-         "score": 5,
-         "ha": "away",
-         "winner": true,
-         "linescores": []
-        },
-        {
-         "name": "Canucks",
-         "short": "VAN",
-         "abbr": "VAN",
-         "score": 1,
-         "ha": "home",
-         "winner": false,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020508,
-       "stat": {
-        "v": 2,
-        "name": "R. Josi"
-       }
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1300,
-   "league": "NHL",
-   "type": "Prop",
-   "matchup": "Edmonton Oilers @ Buffalo Sabres",
-   "pick": "Evan Bouchard (EDM) Under 2.5 shots on goal",
-   "odds": -111,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Evan Bouchard",
-      "ou": "U",
-      "line": 2.5,
-      "stat": "shots on goal",
-      "label": "Evan Bouchard U 2.5 shots on goal",
-      "path": "hockey/nhl",
-      "event": "401892894",
-      "date": "20261210",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-11T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Oilers",
-         "short": "EDM",
-         "abbr": "EDM",
-         "score": 3,
-         "ha": "away",
-         "winner": true,
-         "linescores": []
-        },
-        {
-         "name": "Sabres",
-         "short": "BUF",
-         "abbr": "BUF",
-         "score": 1,
-         "ha": "home",
-         "winner": false,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020499,
-       "stat": {
-        "v": 0,
-        "name": "E. Bouchard"
-       }
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1301,
-   "league": "NBA",
-   "type": "Prop",
-   "matchup": "Cleveland Cavaliers @ Miami Heat",
-   "pick": "Bam Adebayo (MIA) Under 9.5 rebounds",
-   "odds": 100,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Bam Adebayo",
-      "ou": "U",
-      "line": 9.5,
-      "stat": "rebounds",
-      "label": "Bam Adebayo U 9.5 rebounds",
-      "path": "basketball/nba",
-      "event": "401937111",
-      "date": "20261210",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-11T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Cleveland Cavaliers",
-         "short": "Cavaliers",
-         "abbr": "CLE",
-         "score": 89,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Miami Heat",
-         "short": "Heat",
-         "abbr": "MIA",
-         "score": 139,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ],
-       "stat": {
-        "v": 11,
-        "name": "Bam Adebayo"
-       }
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1302,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Nashville Predators @ Vancouver Canucks",
-   "pick": "Vancouver Canucks ML",
-   "odds": 260,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T18:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Vancouver Canucks",
-      "label": "Vancouver Canucks ML",
-      "path": "hockey/nhl",
-      "event": "401892903",
-      "date": "20261210",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-11T02:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Predators",
-         "short": "NSH",
-         "abbr": "NSH",
-         "score": 5,
-         "ha": "away",
-         "winner": true,
-         "linescores": []
-        },
-        {
-         "name": "Canucks",
-         "short": "VAN",
-         "abbr": "VAN",
-         "score": 1,
-         "ha": "home",
-         "winner": false,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020508
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1303,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Vegas Golden Knights @ Ottawa Senators",
-   "pick": "Ottawa Senators ML",
-   "odds": -122,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Ottawa Senators",
-      "label": "Ottawa Senators ML",
-      "path": "hockey/nhl",
-      "event": "401892896",
-      "date": "20261210",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-11T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Golden Knights",
-         "short": "VGK",
-         "abbr": "VGK",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Senators",
-         "short": "OTT",
-         "abbr": "OTT",
-         "score": 5,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020501
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1304,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Boston Bruins @ Tampa Bay Lightning",
-   "pick": "Tampa Bay Lightning ML",
-   "odds": -150,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Tampa Bay Lightning",
-      "label": "Tampa Bay Lightning ML",
-      "path": "hockey/nhl",
-      "event": "401892897",
-      "date": "20261210",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-11T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Bruins",
-         "short": "BOS",
-         "abbr": "BOS",
-         "score": 5,
-         "ha": "away",
-         "winner": true,
-         "linescores": []
-        },
-        {
-         "name": "Lightning",
-         "short": "TBL",
-         "abbr": "TBL",
-         "score": 1,
-         "ha": "home",
-         "winner": false,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020502
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1305,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Minnesota Wild @ Columbus Blue Jackets",
-   "pick": "Minnesota Wild ML",
-   "odds": -145,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Minnesota Wild",
-      "label": "Minnesota Wild ML",
-      "path": "hockey/nhl",
-      "event": "401892900",
-      "date": "20261210",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-11T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Wild",
-         "short": "MIN",
-         "abbr": "MIN",
-         "score": 4,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Blue Jackets",
-         "short": "CBJ",
-         "abbr": "CBJ",
-         "score": 7,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020505
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1306,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Edmonton Oilers @ Buffalo Sabres",
-   "pick": "Over 6.5",
-   "odds": -102,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 6.5,
-      "label": "O 6.5",
-      "path": "hockey/nhl",
-      "event": "401892894",
-      "date": "20261210",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-11T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Oilers",
-         "short": "EDM",
-         "abbr": "EDM",
-         "score": 3,
-         "ha": "away",
-         "winner": true,
-         "linescores": []
-        },
-        {
-         "name": "Sabres",
-         "short": "BUF",
-         "abbr": "BUF",
-         "score": 1,
-         "ha": "home",
-         "winner": false,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020499
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1308,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Iowa State Cyclones @ Iowa Hawkeyes",
-   "pick": "Under 133.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 133.5,
-      "label": "U 133.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401909778",
-      "date": "20261210",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-11T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Iowa State Cyclones",
-         "short": "Cyclones",
-         "abbr": "ISU",
-         "score": 73,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Iowa Hawkeyes",
-         "short": "Hawkeyes",
-         "abbr": "IOWA",
-         "score": 61,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1309,
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Vermont Catamounts @ Merrimack Warriors",
-   "pick": "Under 126.5",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 126.5,
-      "label": "U 126.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920697",
-      "date": "20261210",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-11T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Vermont Catamounts",
-         "short": "Catamounts",
-         "abbr": "UVM",
-         "score": 84,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Merrimack Warriors",
-         "short": "Warriors",
-         "abbr": "MRMK",
-         "score": 74,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1310,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Minnesota Vikings @ New England Patriots",
-   "pick": "Over 40",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 40.0,
-      "label": "O 40.0",
-      "path": "football/nfl",
-      "event": "401873109",
-      "date": "20261210",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-11T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Minnesota Vikings",
-         "short": "Vikings",
-         "abbr": "MIN",
-         "score": 10,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 9,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1311,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Cal St. Fullerton @ Idaho St.",
-   "pick": "Cal St. Fullerton Titans +1",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T18:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Cal St. Fullerton Titans",
-      "line": 1.0,
-      "label": "Cal St. Fullerton Titans +1",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920161",
-      "date": "20261210",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-11T02:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Cal State Fullerton Titans",
-         "short": "Titans",
-         "abbr": "CSUF",
-         "score": 81,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Idaho State Bengals",
-         "short": "Bengals",
-         "abbr": "IDST",
-         "score": 51,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -1913,6 +897,10 @@
   "2026-12-09": {
    "u": 1.75,
    "n": 4
+  },
+  "2026-12-10": {
+   "u": -2.76,
+   "n": 19
   }
  }
 }
