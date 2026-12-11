@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 8:50 PM PT",
+ "updated": "Dec 10, 2026, 9:10 PM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-09"
  },
- "pending": 28,
+ "pending": 30,
  "plays": [
   {
    "n": 334,
@@ -13385,6 +13385,38 @@
    "pick": "Lucas Andrade Da Silva ML",
    "odds": -175,
    "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1312,
+   "date": "2026-12-11",
+   "day": "2026-12-11",
+   "league": "Tennis",
+   "market": "ml",
+   "market_label": "Moneyline",
+   "ticket": "single",
+   "matchup": "Challenger Copenhagen: Buvaysar Gadamauri vs Daniel De Jonge",
+   "pick": "Daniel De Jonge ML",
+   "odds": 195,
+   "units": 0.5,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1313,
+   "date": "2026-12-11",
+   "day": "2026-12-11",
+   "league": "Tennis",
+   "market": "spread",
+   "market_label": "Spread",
+   "ticket": "single",
+   "matchup": "Challenger Copenhagen: Buvaysar Gadamauri vs Daniel De Jonge",
+   "pick": "Daniel De Jonge +1.5 sets",
+   "odds": -143,
+   "units": 1.5,
    "result": null,
    "pl": null,
    "pending": true
