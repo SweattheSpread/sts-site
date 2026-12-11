@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 4:59 PM PT",
+ "updated": "Dec 10, 2026, 5:19 PM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -127,121 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1161,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Minnesota Vikings @ New England Patriots",
-   "pick": "New England Patriots +5",
-   "odds": -109,
-   "units": 1.5,
-   "gap": 7.3,
-   "start": "2026-12-10T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "New England Patriots",
-      "line": 5.0,
-      "label": "New England Patriots +5",
-      "path": "football/nfl",
-      "event": "401873109",
-      "date": "20261210",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/10 - 8:15 PM EST",
-       "start": "2026-12-11T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Minnesota Vikings",
-         "short": "Vikings",
-         "abbr": "MIN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1310,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Minnesota Vikings @ New England Patriots",
-   "pick": "Over 40",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-10T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 40.0,
-      "label": "O 40.0",
-      "path": "football/nfl",
-      "event": "401873109",
-      "date": "20261210",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/10 - 8:15 PM EST",
-       "start": "2026-12-11T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Minnesota Vikings",
-         "short": "Vikings",
-         "abbr": "MIN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1302,
    "league": "NHL",
@@ -903,6 +788,67 @@
  ],
  "awaiting": [
   {
+   "n": 1161,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Minnesota Vikings @ New England Patriots",
+   "pick": "New England Patriots +5",
+   "odds": -109,
+   "units": 1.5,
+   "gap": 7.3,
+   "start": "2026-12-10T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "New England Patriots",
+      "line": 5.0,
+      "label": "New England Patriots +5",
+      "path": "football/nfl",
+      "event": "401873109",
+      "date": "20261210",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "14:09 - 1st",
+       "start": "2026-12-11T01:15Z",
+       "period": 1,
+       "clock": "14:09",
+       "teams": [
+        {
+         "name": "Minnesota Vikings",
+         "short": "Vikings",
+         "abbr": "MIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1293,
    "league": "NCAAB",
    "type": "Spread",
@@ -927,19 +873,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "13:58 - 2nd",
        "start": "2026-12-11T00:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "13:58",
        "teams": [
         {
          "name": "William & Mary Tribe",
          "short": "Tribe",
          "abbr": "W&M",
-         "score": 38,
+         "score": 44,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -947,10 +894,11 @@
          "name": "Delaware Blue Hens",
          "short": "Blue Hens",
          "abbr": "DEL",
-         "score": 47,
+         "score": 62,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -988,19 +936,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "13:03 - 2nd",
        "start": "2026-12-11T00:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "13:03",
        "teams": [
         {
          "name": "Mount St. Mary's Mountaineers",
          "short": "Mountaineers",
          "abbr": "MSM",
-         "score": 29,
+         "score": 38,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1008,10 +957,11 @@
          "name": "Coppin State Eagles",
          "short": "Eagles",
          "abbr": "COPP",
-         "score": 28,
+         "score": 33,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1126,10 +1076,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 02:51",
+       "detail": "P2 10:26",
        "start": "2026-12-11T00:00:00Z",
-       "period": 1,
-       "clock": "02:51",
+       "period": 2,
+       "clock": "10:26",
        "teams": [
         {
          "name": "Oilers",
@@ -1211,7 +1161,7 @@
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 51,
+         "score": 53,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1256,16 +1206,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 20:00",
+       "detail": "P2 10:49",
        "start": "2026-12-11T00:00:00Z",
        "period": 2,
-       "clock": "20:00",
+       "clock": "10:49",
        "teams": [
         {
          "name": "Golden Knights",
          "short": "VGK",
          "abbr": "VGK",
-         "score": 1,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1274,7 +1224,7 @@
          "name": "Senators",
          "short": "OTT",
          "abbr": "OTT",
-         "score": 1,
+         "score": 3,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1313,10 +1263,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 11:21",
+       "detail": "P2 15:14",
        "start": "2026-12-11T00:00:00Z",
-       "period": 1,
-       "clock": "11:21",
+       "period": 2,
+       "clock": "15:14",
        "teams": [
         {
          "name": "Bruins",
@@ -1370,16 +1320,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 06:35",
+       "detail": "P2 12:53",
        "start": "2026-12-11T00:00:00Z",
-       "period": 1,
-       "clock": "06:35",
+       "period": 2,
+       "clock": "12:53",
        "teams": [
         {
          "name": "Wild",
          "short": "MIN",
          "abbr": "MIN",
-         "score": 1,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1388,7 +1338,7 @@
          "name": "Blue Jackets",
          "short": "CBJ",
          "abbr": "CBJ",
-         "score": 4,
+         "score": 5,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1429,10 +1379,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 02:51",
+       "detail": "P2 10:26",
        "start": "2026-12-11T00:00:00Z",
-       "period": 1,
-       "clock": "02:51",
+       "period": 2,
+       "clock": "10:26",
        "teams": [
         {
          "name": "Oilers",
@@ -1488,10 +1438,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "16:56 - 2nd",
+       "detail": "16:09 - 2nd",
        "start": "2026-12-11T00:00Z",
        "period": 2,
-       "clock": "16:56",
+       "clock": "16:09",
        "teams": [
         {
          "name": "Iowa State Cyclones",
@@ -1509,7 +1459,7 @@
          "name": "Iowa Hawkeyes",
          "short": "Hawkeyes",
          "abbr": "IOWA",
-         "score": 31,
+         "score": 33,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1552,16 +1502,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:23 - 2nd",
+       "detail": "11:27 - 2nd",
        "start": "2026-12-11T00:00Z",
        "period": 2,
-       "clock": "12:23",
+       "clock": "11:27",
        "teams": [
         {
          "name": "Vermont Catamounts",
          "short": "Catamounts",
          "abbr": "UVM",
-         "score": 61,
+         "score": 65,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1573,7 +1523,7 @@
          "name": "Merrimack Warriors",
          "short": "Warriors",
          "abbr": "MRMK",
-         "score": 54,
+         "score": 52,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1587,6 +1537,68 @@
      }
     ],
     "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1310,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Minnesota Vikings @ New England Patriots",
+   "pick": "Over 40",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-10T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 40.0,
+      "label": "O 40.0",
+      "path": "football/nfl",
+      "event": "401873109",
+      "date": "20261210",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "14:09 - 1st",
+       "start": "2026-12-11T01:15Z",
+       "period": 1,
+       "clock": "14:09",
+       "teams": [
+        {
+         "name": "Minnesota Vikings",
+         "short": "Vikings",
+         "abbr": "MIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
     "ticket": "single"
    }
   }
