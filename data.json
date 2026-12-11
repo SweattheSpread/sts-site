@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 5:47 PM PT",
+ "updated": "Dec 10, 2026, 5:56 PM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -812,10 +812,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:07 - 2nd",
+       "detail": "10:49 - 2nd",
        "start": "2026-12-11T01:15Z",
        "period": 2,
-       "clock": "14:07",
+       "clock": "10:49",
        "teams": [
         {
          "name": "Minnesota Vikings",
@@ -874,19 +874,19 @@
       "date": "20261210",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:46 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-11T00:00Z",
-       "period": 2,
-       "clock": "2:46",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "William & Mary Tribe",
          "short": "Tribe",
          "abbr": "W&M",
-         "score": 61,
+         "score": 69,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -896,9 +896,9 @@
          "name": "Delaware Blue Hens",
          "short": "Blue Hens",
          "abbr": "DEL",
-         "score": 81,
+         "score": 84,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -938,16 +938,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:11 - 2nd",
+       "detail": "1:07 - 2nd",
        "start": "2026-12-11T00:00Z",
        "period": 2,
-       "clock": "4:11",
+       "clock": "1:07",
        "teams": [
         {
          "name": "Mount St. Mary's Mountaineers",
          "short": "Mountaineers",
          "abbr": "MSM",
-         "score": 55,
+         "score": 60,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -959,7 +959,7 @@
          "name": "Coppin State Eagles",
          "short": "Eagles",
          "abbr": "COPP",
-         "score": 57,
+         "score": 61,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1078,10 +1078,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 10:20",
+       "detail": "P2 01:18",
        "start": "2026-12-11T00:00:00Z",
        "period": 2,
-       "clock": "10:20",
+       "clock": "01:18",
        "teams": [
         {
          "name": "Oilers",
@@ -1142,19 +1142,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "11:07 - 3rd",
        "start": "2026-12-11T00:30Z",
-       "period": 2,
-       "clock": "0.0",
+       "period": 3,
+       "clock": "11:07",
        "teams": [
         {
          "name": "Cleveland Cavaliers",
          "short": "Cavaliers",
          "abbr": "CLE",
-         "score": 42,
+         "score": 44,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1163,10 +1164,11 @@
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 69,
+         "score": 71,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1208,10 +1210,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 10:23",
+       "detail": "P2 01:22",
        "start": "2026-12-11T00:00:00Z",
        "period": 2,
-       "clock": "10:23",
+       "clock": "01:22",
        "teams": [
         {
          "name": "Golden Knights",
@@ -1265,10 +1267,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 03:41",
+       "detail": "P2 14:29",
        "start": "2026-12-11T00:00:00Z",
        "period": 2,
-       "clock": "03:41",
+       "clock": "14:29",
        "teams": [
         {
          "name": "Bruins",
@@ -1322,10 +1324,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 00:14",
+       "detail": "P2 08:43",
        "start": "2026-12-11T00:00:00Z",
        "period": 2,
-       "clock": "00:14",
+       "clock": "08:43",
        "teams": [
         {
          "name": "Wild",
@@ -1381,10 +1383,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 10:20",
+       "detail": "P2 01:18",
        "start": "2026-12-11T00:00:00Z",
        "period": 2,
-       "clock": "10:20",
+       "clock": "01:18",
        "teams": [
         {
          "name": "Oilers",
@@ -1440,16 +1442,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:50 - 2nd",
+       "detail": "5:19 - 2nd",
        "start": "2026-12-11T00:00Z",
        "period": 2,
-       "clock": "7:50",
+       "clock": "5:19",
        "teams": [
         {
          "name": "Iowa State Cyclones",
          "short": "Cyclones",
          "abbr": "ISU",
-         "score": 54,
+         "score": 58,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1461,7 +1463,7 @@
          "name": "Iowa Hawkeyes",
          "short": "Hawkeyes",
          "abbr": "IOWA",
-         "score": 47,
+         "score": 51,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1503,11 +1505,11 @@
       "date": "20261210",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:29 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-11T00:00Z",
-       "period": 2,
-       "clock": "0:29",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Vermont Catamounts",
@@ -1515,7 +1517,7 @@
          "abbr": "UVM",
          "score": 84,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -1525,9 +1527,9 @@
          "name": "Merrimack Warriors",
          "short": "Warriors",
          "abbr": "MRMK",
-         "score": 70,
+         "score": 74,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -1568,10 +1570,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:07 - 2nd",
+       "detail": "10:49 - 2nd",
        "start": "2026-12-11T01:15Z",
        "period": 2,
-       "clock": "14:07",
+       "clock": "10:49",
        "teams": [
         {
          "name": "Minnesota Vikings",
