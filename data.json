@@ -1,5 +1,5 @@
 {
- "updated": "Dec 11, 2026, 10:13 AM PT",
+ "updated": "Dec 11, 2026, 1:47 PM PT",
  "record": {
   "w": 399,
   "l": 423,
@@ -668,18 +668,26 @@
        "source": "tennis-explorer",
        "path": "tennis/explorer",
        "event": "3400524",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "post",
+       "detail": "Final \u00b7 2-1 sets",
        "tennis": [
+        {
+         "name": "Andrade Da Silva L.",
+         "winner": true,
+         "sets": [
+          7,
+          2,
+          6
+         ]
+        },
         {
          "name": "Ficovich J.",
          "winner": false,
-         "sets": []
-        },
-        {
-         "name": "Andrade Da Silva L.",
-         "winner": false,
-         "sets": []
+         "sets": [
+          610,
+          6,
+          4
+         ]
         }
        ],
        "tour": "La Paz challenger"
