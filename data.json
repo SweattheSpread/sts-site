@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 4:46 PM PT",
+ "updated": "Dec 10, 2026, 4:49 PM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -927,10 +927,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:05 - 1st",
+       "detail": "Halftime",
        "start": "2026-12-11T00:00Z",
        "period": 1,
-       "clock": "0:05",
+       "clock": "0:00",
        "teams": [
         {
          "name": "William & Mary Tribe",
@@ -1126,10 +1126,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 15:21",
+       "detail": "P1 13:06",
        "start": "2026-12-11T00:00:00Z",
        "period": 1,
-       "clock": "15:21",
+       "clock": "13:06",
        "teams": [
         {
          "name": "Oilers",
@@ -1190,10 +1190,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:03 - 1st",
+       "detail": "6:52 - 1st",
        "start": "2026-12-11T00:30Z",
        "period": 1,
-       "clock": "8:03",
+       "clock": "6:52",
        "teams": [
         {
          "name": "Cleveland Cavaliers",
@@ -1210,7 +1210,7 @@
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 11,
+         "score": 17,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1219,7 +1219,7 @@
         }
        ],
        "stat": {
-        "v": 2,
+        "v": 3,
         "name": "Bam Adebayo"
        }
       },
@@ -1254,10 +1254,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 11:26",
+       "detail": "P1 09:10",
        "start": "2026-12-11T00:00:00Z",
        "period": 1,
-       "clock": "11:26",
+       "clock": "09:10",
        "teams": [
         {
          "name": "Golden Knights",
@@ -1311,10 +1311,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 02:29",
+       "detail": "P1 02:15",
        "start": "2026-12-11T00:00:00Z",
        "period": 1,
-       "clock": "02:29",
+       "clock": "02:15",
        "teams": [
         {
          "name": "Bruins",
@@ -1368,10 +1368,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 01:03",
+       "detail": "P1 00:00",
        "start": "2026-12-11T00:00:00Z",
        "period": 1,
-       "clock": "01:03",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Wild",
@@ -1386,7 +1386,7 @@
          "name": "Blue Jackets",
          "short": "CBJ",
          "abbr": "CBJ",
-         "score": 3,
+         "score": 4,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -1427,10 +1427,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 15:21",
+       "detail": "P1 13:06",
        "start": "2026-12-11T00:00:00Z",
        "period": 1,
-       "clock": "15:21",
+       "clock": "13:06",
        "teams": [
         {
          "name": "Oilers",
@@ -1486,10 +1486,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:33 - 1st",
+       "detail": "0:53 - 1st",
        "start": "2026-12-11T00:00Z",
        "period": 1,
-       "clock": "1:33",
+       "clock": "0:53",
        "teams": [
         {
          "name": "Iowa State Cyclones",
