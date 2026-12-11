@@ -1,5 +1,5 @@
 {
- "updated": "Dec 11, 2026, 1:01 AM PT",
+ "updated": "Dec 11, 2026, 1:40 AM PT",
  "record": {
   "w": 399,
   "l": 423,
@@ -145,7 +145,30 @@
       "kind": "ml",
       "side": "Lucas Andrade Da Silva",
       "label": "Lucas Andrade Da Silva ML",
-      "unverified": true
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3400524",
+       "state": "pre",
+       "detail": "Scheduled",
+       "tennis": [
+        {
+         "name": "Ficovich J.",
+         "winner": false,
+         "sets": []
+        },
+        {
+         "name": "Andrade Da Silva L.",
+         "winner": false,
+         "sets": []
+        }
+       ],
+       "tour": "La Paz challenger"
+      },
+      "path": "tennis/explorer",
+      "event": "3400524",
+      "source": "tennis-explorer",
+      "date": "20261211"
      }
     ],
     "sport": "Tennis",
@@ -631,7 +654,30 @@
       "kind": "ml",
       "side": "Daniel De Jonge",
       "label": "Daniel De Jonge ML",
-      "unverified": true
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3400624",
+       "state": "pre",
+       "detail": "Scheduled",
+       "tennis": [
+        {
+         "name": "Gadamauri B.",
+         "winner": false,
+         "sets": []
+        },
+        {
+         "name": "De Jonge D.",
+         "winner": false,
+         "sets": []
+        }
+       ],
+       "tour": "Copenhagen challenger"
+      },
+      "path": "tennis/explorer",
+      "event": "3400624",
+      "source": "tennis-explorer",
+      "date": "20261211"
      }
     ],
     "sport": "Tennis",
@@ -658,7 +704,30 @@
       "line": 1.5,
       "unit": "set",
       "label": "Daniel De Jonge +1.5 sets",
-      "unverified": true
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3400624",
+       "state": "pre",
+       "detail": "Scheduled",
+       "tennis": [
+        {
+         "name": "Gadamauri B.",
+         "winner": false,
+         "sets": []
+        },
+        {
+         "name": "De Jonge D.",
+         "winner": false,
+         "sets": []
+        }
+       ],
+       "tour": "Copenhagen challenger"
+      },
+      "path": "tennis/explorer",
+      "event": "3400624",
+      "source": "tennis-explorer",
+      "date": "20261211"
      }
     ],
     "sport": "Tennis",
