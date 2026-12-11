@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 2026, 6:01 PM PT",
+ "updated": "Dec 10, 2026, 6:04 PM PT",
  "record": {
   "w": 391,
   "l": 412,
@@ -698,10 +698,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:03 - 2nd",
+       "detail": "6:20 - 2nd",
        "start": "2026-12-11T01:15Z",
        "period": 2,
-       "clock": "7:03",
+       "clock": "6:20",
        "teams": [
         {
          "name": "Minnesota Vikings",
@@ -824,10 +824,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:04 - 2nd",
+       "detail": "0:01 - 2nd",
        "start": "2026-12-11T00:00Z",
        "period": 2,
-       "clock": "0:04",
+       "clock": "0:01",
        "teams": [
         {
          "name": "Mount St. Mary's Mountaineers",
@@ -964,10 +964,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 18:54",
+       "detail": "P3 16:45",
        "start": "2026-12-11T00:00:00Z",
        "period": 3,
-       "clock": "18:54",
+       "clock": "16:45",
        "teams": [
         {
          "name": "Oilers",
@@ -1028,10 +1028,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:36 - 3rd",
+       "detail": "7:14 - 3rd",
        "start": "2026-12-11T00:30Z",
        "period": 3,
-       "clock": "7:36",
+       "clock": "7:14",
        "teams": [
         {
          "name": "Cleveland Cavaliers",
@@ -1050,7 +1050,7 @@
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 82,
+         "score": 84,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1061,7 +1061,7 @@
         }
        ],
        "stat": {
-        "v": 9,
+        "v": 10,
         "name": "Bam Adebayo"
        }
       },
@@ -1153,10 +1153,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 18:40",
+       "detail": "P3 16:21",
        "start": "2026-12-11T00:00:00Z",
        "period": 3,
-       "clock": "18:40",
+       "clock": "16:21",
        "teams": [
         {
          "name": "Golden Knights",
@@ -1210,10 +1210,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 09:16",
+       "detail": "P2 06:22",
        "start": "2026-12-11T00:00:00Z",
        "period": 2,
-       "clock": "09:16",
+       "clock": "06:22",
        "teams": [
         {
          "name": "Bruins",
@@ -1267,10 +1267,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 03:23",
+       "detail": "P2 00:31",
        "start": "2026-12-11T00:00:00Z",
        "period": 2,
-       "clock": "03:23",
+       "clock": "00:31",
        "teams": [
         {
          "name": "Wild",
@@ -1326,10 +1326,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 18:54",
+       "detail": "P3 16:45",
        "start": "2026-12-11T00:00:00Z",
        "period": 3,
-       "clock": "18:54",
+       "clock": "16:45",
        "teams": [
         {
          "name": "Oilers",
@@ -1385,16 +1385,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:54 - 2nd",
+       "detail": "3:05 - 2nd",
        "start": "2026-12-11T00:00Z",
        "period": 2,
-       "clock": "3:54",
+       "clock": "3:05",
        "teams": [
         {
          "name": "Iowa State Cyclones",
          "short": "Cyclones",
          "abbr": "ISU",
-         "score": 60,
+         "score": 61,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1513,10 +1513,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:03 - 2nd",
+       "detail": "6:20 - 2nd",
        "start": "2026-12-11T01:15Z",
        "period": 2,
-       "clock": "7:03",
+       "clock": "6:20",
        "teams": [
         {
          "name": "Minnesota Vikings",
@@ -1575,20 +1575,22 @@
       "date": "20261210",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/10 - 9:00 PM EST",
+       "state": "in",
+       "detail": "18:12 - 1st",
        "start": "2026-12-11T02:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "18:12",
        "teams": [
         {
          "name": "Cal State Fullerton Titans",
          "short": "Titans",
          "abbr": "CSUF",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Idaho State Bengals",
@@ -1597,7 +1599,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
