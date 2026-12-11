@@ -1,5 +1,5 @@
 {
- "updated": "Dec 11, 2026, 1:40 AM PT",
+ "updated": "Dec 11, 2026, 7:41 AM PT",
  "record": {
   "w": 399,
   "l": 423,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-10"
  },
- "pending": 11,
+ "pending": 12,
  "latest": [
   {
    "n": 1311,
@@ -620,6 +620,64 @@
          "name": "San Francisco 49ers",
          "short": "49ers",
          "abbr": "SF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1314,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Pittsburgh Steelers @ Jacksonville Jaguars",
+   "pick": "Over 38.5",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-14T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 38.5,
+      "label": "O 38.5",
+      "path": "football/nfl",
+      "event": "401873123",
+      "date": "20261214",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/14 - 8:15 PM EST",
+       "start": "2026-12-15T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Pittsburgh Steelers",
+         "short": "Steelers",
+         "abbr": "PIT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
          "score": 0,
          "ha": "home",
          "winner": null,
