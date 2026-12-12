@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 3:16 AM PT",
+ "updated": "Dec 12, 2026, 6:22 AM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -127,54 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1315,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger Copenhagen SF: Daniel Rincon vs Johannus Monday",
-   "pick": "Johannus Monday ML",
-   "odds": -102,
-   "units": 1.5,
-   "gap": null,
-   "start": "2026-12-12T03:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Johannus Monday",
-      "label": "Johannus Monday ML",
-      "snapshot": {
-       "source": "tennis-explorer",
-       "path": "tennis/explorer",
-       "event": "3401492",
-       "state": "pre",
-       "detail": "Scheduled",
-       "tennis": [
-        {
-         "name": "Rincon D.",
-         "winner": false,
-         "sets": []
-        },
-        {
-         "name": "Monday J.",
-         "winner": false,
-         "sets": []
-        }
-       ],
-       "tour": "Copenhagen challenger"
-      },
-      "path": "tennis/explorer",
-      "event": "3401492",
-      "source": "tennis-explorer",
-      "date": "20261212"
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1316,
    "league": "NHL",
@@ -750,7 +702,64 @@
    }
   }
  ],
- "awaiting": [],
+ "awaiting": [
+  {
+   "n": 1315,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Copenhagen SF: Daniel Rincon vs Johannus Monday",
+   "pick": "Johannus Monday ML",
+   "odds": -102,
+   "units": 1.5,
+   "gap": null,
+   "start": "2026-12-12T03:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Johannus Monday",
+      "label": "Johannus Monday ML",
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3401492",
+       "state": "post",
+       "detail": "Final \u00b7 2-1 sets",
+       "tennis": [
+        {
+         "name": "Monday J.",
+         "winner": true,
+         "sets": [
+          63,
+          6,
+          7
+         ]
+        },
+        {
+         "name": "Rincon D.",
+         "winner": false,
+         "sets": [
+          7,
+          2,
+          64
+         ]
+        }
+       ],
+       "tour": "Copenhagen challenger"
+      },
+      "path": "tennis/explorer",
+      "event": "3401492",
+      "source": "tennis-explorer",
+      "date": "20261212"
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  }
+ ],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
