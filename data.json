@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 3:21 PM PT",
+ "updated": "Dec 12, 2026, 3:24 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -1101,19 +1101,19 @@
       "date": "20261212",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P5 05:00",
+       "state": "post",
+       "detail": "Final/SO",
        "start": "2026-12-12T20:30:00Z",
        "period": 5,
-       "clock": "05:00",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Penguins",
          "short": "PIT",
          "abbr": "PIT",
-         "score": 1,
+         "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -1122,7 +1122,7 @@
          "abbr": "TBL",
          "score": 1,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ],
