@@ -1,5 +1,5 @@
 {
- "updated": "Dec 11, 2026, 9:15 PM PT",
+ "updated": "Dec 11, 2026, 9:42 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-11"
  },
- "pending": 10,
+ "pending": 11,
  "latest": [
   {
    "n": 1313,
@@ -172,6 +172,63 @@
      }
     ],
     "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1316,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Florida Panthers @ Detroit Red Wings",
+   "pick": "Detroit Red Wings ML",
+   "odds": 167,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-12T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Detroit Red Wings",
+      "label": "Detroit Red Wings ML",
+      "path": "hockey/nhl",
+      "event": "401892916",
+      "date": "20261212",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-13T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Panthers",
+         "short": "FLA",
+         "abbr": "FLA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Red Wings",
+         "short": "DET",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020521
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   },

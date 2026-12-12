@@ -1,5 +1,5 @@
 {
- "updated": "Dec 11, 2026, 9:15 PM PT",
+ "updated": "Dec 11, 2026, 9:42 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-11"
  },
- "pending": 10,
+ "pending": 11,
  "plays": [
   {
    "n": 334,
@@ -13433,6 +13433,22 @@
    "pick": "Johannus Monday ML",
    "odds": -102,
    "units": 1.5,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1316,
+   "date": "2026-12-12",
+   "day": "2026-12-12",
+   "league": "NHL",
+   "market": "ml",
+   "market_label": "Moneyline",
+   "ticket": "single",
+   "matchup": "Florida Panthers @ Detroit Red Wings",
+   "pick": "Detroit Red Wings ML",
+   "odds": 167,
+   "units": 1.0,
    "result": null,
    "pl": null,
    "pending": true
