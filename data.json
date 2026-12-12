@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 1:58 PM PT",
+ "updated": "Dec 12, 2026, 2:00 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -127,31 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1320,
-   "league": "Multi",
-   "type": "Parlay",
-   "matchup": "2-leg parlay (NBA/NCAAB)",
-   "pick": "(1) Milwaukee Bucks @ Memphis Grizzlies Memphis Grizzlies ML; (2) Saint Mary's Gaels @ New Mexico Lobos New Mexico Lobos ML",
-   "odds": -122,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-12T14:00:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Milwaukee Bucks @ Memphis Grizzlies Memphis Grizzlies",
-      "label": "Milwaukee Bucks @ Memphis Grizzlies Memphis Grizzlies ML",
-      "unverified": true
-     }
-    ],
-    "sport": "Multi",
-    "ticket": "parlay"
-   }
-  },
   {
    "n": 1316,
    "league": "NHL",
@@ -1077,6 +1052,31 @@
    }
   },
   {
+   "n": 1320,
+   "league": "Multi",
+   "type": "Parlay",
+   "matchup": "2-leg parlay (NBA/NCAAB)",
+   "pick": "(1) Milwaukee Bucks @ Memphis Grizzlies Memphis Grizzlies ML; (2) Saint Mary's Gaels @ New Mexico Lobos New Mexico Lobos ML",
+   "odds": -122,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-12T14:00:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Milwaukee Bucks @ Memphis Grizzlies Memphis Grizzlies",
+      "label": "Milwaukee Bucks @ Memphis Grizzlies Memphis Grizzlies ML",
+      "unverified": true
+     }
+    ],
+    "sport": "Multi",
+    "ticket": "parlay"
+   }
+  },
+  {
    "n": 1324,
    "league": "NHL",
    "type": "Team Total",
@@ -1102,10 +1102,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 06:16",
+       "detail": "P2 05:38",
        "start": "2026-12-12T20:30:00Z",
        "period": 2,
-       "clock": "06:16",
+       "clock": "05:38",
        "teams": [
         {
          "name": "Penguins",
