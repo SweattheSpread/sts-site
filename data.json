@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 11:06 AM PT",
+ "updated": "Dec 12, 2026, 1:13 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-11"
  },
- "pending": 17,
+ "pending": 18,
  "latest": [
   {
    "n": 1313,
@@ -1073,6 +1073,65 @@
      }
     ],
     "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1324,
+   "league": "NHL",
+   "type": "Team Total",
+   "matchup": "Pittsburgh Penguins @ Tampa Bay Lightning",
+   "pick": "Pittsburgh Penguins team total Under 1.5 LIVE",
+   "odds": 210,
+   "units": 0.75,
+   "gap": null,
+   "start": "2026-12-12T12:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Pittsburgh Penguins",
+      "ou": "U",
+      "line": 1.5,
+      "label": "Pittsburgh Penguins U 1.5",
+      "path": "hockey/nhl",
+      "event": "401892911",
+      "date": "20261212",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 00:05",
+       "start": "2026-12-12T20:30:00Z",
+       "period": 1,
+       "clock": "00:05",
+       "teams": [
+        {
+         "name": "Penguins",
+         "short": "PIT",
+         "abbr": "PIT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Lightning",
+         "short": "TBL",
+         "abbr": "TBL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020516
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   }
