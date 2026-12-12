@@ -1,17 +1,17 @@
 {
- "updated": "Dec 11, 2026, 1:47 PM PT",
+ "updated": "Dec 11, 2026, 9:13 PM PT",
  "record": {
-  "w": 399,
-  "l": 423,
+  "w": 401,
+  "l": 424,
   "p": 5,
-  "n": 827,
-  "units": 9.88,
-  "risked": 1238.2,
-  "roi": 0.8,
+  "n": 830,
+  "units": 11.0,
+  "risked": 1241.2,
+  "roi": 0.89,
   "first": "2026-10-12",
-  "last": "2026-12-10"
+  "last": "2026-12-11"
  },
- "pending": 12,
+ "pending": 10,
  "plays": [
   {
    "n": 334,
@@ -13385,9 +13385,9 @@
    "pick": "Lucas Andrade Da Silva ML",
    "odds": -175,
    "units": 1.0,
-   "result": null,
-   "pl": null,
-   "pending": true
+   "result": "W",
+   "pl": 0.57,
+   "pending": false
   },
   {
    "n": 1312,
@@ -13401,9 +13401,9 @@
    "pick": "Daniel De Jonge ML",
    "odds": 195,
    "units": 0.5,
-   "result": null,
-   "pl": null,
-   "pending": true
+   "result": "L",
+   "pl": -0.5,
+   "pending": false
   },
   {
    "n": 1313,
@@ -13416,6 +13416,22 @@
    "matchup": "Challenger Copenhagen: Buvaysar Gadamauri vs Daniel De Jonge",
    "pick": "Daniel De Jonge +1.5 sets",
    "odds": -143,
+   "units": 1.5,
+   "result": "W",
+   "pl": 1.05,
+   "pending": false
+  },
+  {
+   "n": 1315,
+   "date": "2026-12-12",
+   "day": "2026-12-12",
+   "league": "Tennis",
+   "market": "ml",
+   "market_label": "Moneyline",
+   "ticket": "single",
+   "matchup": "Challenger Copenhagen SF: Daniel Rincon vs Johannus Monday",
+   "pick": "Johannus Monday ML",
+   "odds": -102,
    "units": 1.5,
    "result": null,
    "pl": null,

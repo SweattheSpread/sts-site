@@ -1,18 +1,60 @@
 {
- "updated": "Dec 11, 2026, 1:47 PM PT",
+ "updated": "Dec 11, 2026, 9:13 PM PT",
  "record": {
-  "w": 399,
-  "l": 423,
+  "w": 401,
+  "l": 424,
   "p": 5,
-  "n": 827,
-  "units": 9.88,
-  "risked": 1238.2,
-  "roi": 0.8,
+  "n": 830,
+  "units": 11.0,
+  "risked": 1241.2,
+  "roi": 0.89,
   "first": "2026-10-12",
-  "last": "2026-12-10"
+  "last": "2026-12-11"
  },
- "pending": 12,
+ "pending": 10,
  "latest": [
+  {
+   "n": 1313,
+   "date": "2026-12-11",
+   "day": "2026-12-11",
+   "league": "Tennis",
+   "type": "Spread",
+   "matchup": "Challenger Copenhagen: Buvaysar Gadamauri vs Daniel De Jonge",
+   "pick": "Daniel De Jonge +1.5 sets",
+   "odds": -143,
+   "units": 1.5,
+   "result": "W",
+   "pl": 1.05,
+   "ticket": "single"
+  },
+  {
+   "n": 1312,
+   "date": "2026-12-11",
+   "day": "2026-12-11",
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Copenhagen: Buvaysar Gadamauri vs Daniel De Jonge",
+   "pick": "Daniel De Jonge ML",
+   "odds": 195,
+   "units": 0.5,
+   "result": "L",
+   "pl": -0.5,
+   "ticket": "single"
+  },
+  {
+   "n": 1298,
+   "date": "2026-12-11",
+   "day": "2026-12-11",
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger La Paz: Lucas Andrade Da Silva vs Juan Pablo Ficovich",
+   "pick": "Lucas Andrade Da Silva ML",
+   "odds": -175,
+   "units": 1.0,
+   "result": "W",
+   "pl": 0.57,
+   "ticket": "single"
+  },
   {
    "n": 1311,
    "date": "2026-12-10",
@@ -82,51 +124,57 @@
    "result": "W",
    "pl": 1.31,
    "ticket": "parlay"
-  },
-  {
-   "n": 1306,
-   "date": "2026-12-10",
-   "day": "2026-12-10",
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Edmonton Oilers @ Buffalo Sabres",
-   "pick": "Over 6.5",
-   "odds": -102,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1305,
-   "date": "2026-12-10",
-   "day": "2026-12-10",
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Minnesota Wild @ Columbus Blue Jackets",
-   "pick": "Minnesota Wild ML",
-   "odds": -145,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1304,
-   "date": "2026-12-10",
-   "day": "2026-12-10",
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Boston Bruins @ Tampa Bay Lightning",
-   "pick": "Tampa Bay Lightning ML",
-   "odds": -150,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
   }
  ],
  "picks": [
+  {
+   "n": 1315,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Copenhagen SF: Daniel Rincon vs Johannus Monday",
+   "pick": "Johannus Monday ML",
+   "odds": -102,
+   "units": 1.5,
+   "gap": null,
+   "start": "2026-12-12T03:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Johannus Monday",
+      "label": "Johannus Monday ML",
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3401492",
+       "state": "pre",
+       "detail": "Scheduled",
+       "tennis": [
+        {
+         "name": "Rincon D.",
+         "winner": false,
+         "sets": []
+        },
+        {
+         "name": "Monday J.",
+         "winner": false,
+         "sets": []
+        }
+       ],
+       "tour": "Copenhagen challenger"
+      },
+      "path": "tennis/explorer",
+      "event": "3401492",
+      "source": "tennis-explorer",
+      "date": "20261212"
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1283,
    "league": "NFL",
@@ -645,178 +693,7 @@
    }
   }
  ],
- "awaiting": [
-  {
-   "n": 1298,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger La Paz: Lucas Andrade Da Silva vs Juan Pablo Ficovich",
-   "pick": "Lucas Andrade Da Silva ML",
-   "odds": -175,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-11T08:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Lucas Andrade Da Silva",
-      "label": "Lucas Andrade Da Silva ML",
-      "snapshot": {
-       "source": "tennis-explorer",
-       "path": "tennis/explorer",
-       "event": "3400524",
-       "state": "post",
-       "detail": "Final \u00b7 2-1 sets",
-       "tennis": [
-        {
-         "name": "Andrade Da Silva L.",
-         "winner": true,
-         "sets": [
-          7,
-          2,
-          6
-         ]
-        },
-        {
-         "name": "Ficovich J.",
-         "winner": false,
-         "sets": [
-          610,
-          6,
-          4
-         ]
-        }
-       ],
-       "tour": "La Paz challenger"
-      },
-      "path": "tennis/explorer",
-      "event": "3400524",
-      "source": "tennis-explorer",
-      "date": "20261211"
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1312,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger Copenhagen: Buvaysar Gadamauri vs Daniel De Jonge",
-   "pick": "Daniel De Jonge ML",
-   "odds": 195,
-   "units": 0.5,
-   "gap": null,
-   "start": "2026-12-11T01:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Daniel De Jonge",
-      "label": "Daniel De Jonge ML",
-      "snapshot": {
-       "source": "tennis-explorer",
-       "path": "tennis/explorer",
-       "event": "3400624",
-       "state": "post",
-       "detail": "Final \u00b7 2-1 sets",
-       "tennis": [
-        {
-         "name": "Gadamauri B.",
-         "winner": true,
-         "sets": [
-          4,
-          6,
-          7
-         ]
-        },
-        {
-         "name": "De Jonge D.",
-         "winner": false,
-         "sets": [
-          6,
-          4,
-          65
-         ]
-        }
-       ],
-       "tour": "Copenhagen challenger"
-      },
-      "path": "tennis/explorer",
-      "event": "3400624",
-      "source": "tennis-explorer",
-      "date": "20261211"
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1313,
-   "league": "Tennis",
-   "type": "Spread",
-   "matchup": "Challenger Copenhagen: Buvaysar Gadamauri vs Daniel De Jonge",
-   "pick": "Daniel De Jonge +1.5 sets",
-   "odds": -143,
-   "units": 1.5,
-   "gap": null,
-   "start": "2026-12-11T01:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Daniel De Jonge",
-      "line": 1.5,
-      "unit": "set",
-      "label": "Daniel De Jonge +1.5 sets",
-      "snapshot": {
-       "source": "tennis-explorer",
-       "path": "tennis/explorer",
-       "event": "3400624",
-       "state": "post",
-       "detail": "Final \u00b7 2-1 sets",
-       "tennis": [
-        {
-         "name": "Gadamauri B.",
-         "winner": true,
-         "sets": [
-          4,
-          6,
-          7
-         ]
-        },
-        {
-         "name": "De Jonge D.",
-         "winner": false,
-         "sets": [
-          6,
-          4,
-          65
-         ]
-        }
-       ],
-       "tour": "Copenhagen challenger"
-      },
-      "path": "tennis/explorer",
-      "event": "3400624",
-      "source": "tennis-explorer",
-      "date": "20261211"
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -1053,6 +930,10 @@
   "2026-12-10": {
    "u": -2.76,
    "n": 19
+  },
+  "2026-12-11": {
+   "u": 1.12,
+   "n": 3
   }
  }
 }
