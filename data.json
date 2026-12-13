@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 4:24 PM PT",
+ "updated": "Dec 12, 2026, 4:39 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -843,16 +843,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 11:16",
+       "detail": "P1 03:17",
        "start": "2026-12-13T00:00:00Z",
        "period": 1,
-       "clock": "11:16",
+       "clock": "03:17",
        "teams": [
         {
          "name": "Panthers",
          "short": "FLA",
          "abbr": "FLA",
-         "score": 0,
+         "score": 1,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -902,10 +902,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 14:53",
+       "detail": "P1 08:01",
        "start": "2026-12-13T00:00:00Z",
        "period": 1,
-       "clock": "14:53",
+       "clock": "08:01",
        "teams": [
         {
          "name": "Golden Knights",
@@ -984,16 +984,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:09 - 1st",
+       "detail": "3:23 - 1st",
        "start": "2026-12-13T00:00Z",
        "period": 1,
-       "clock": "11:09",
+       "clock": "3:23",
        "teams": [
         {
          "name": "Florida Panthers",
          "short": "Panthers",
          "abbr": "FLA",
-         "score": 0,
+         "score": 1,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1047,16 +1047,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 10:53",
+       "detail": "P1 03:07",
        "start": "2026-12-13T00:00:00Z",
        "period": 1,
-       "clock": "10:53",
+       "clock": "03:07",
        "teams": [
         {
          "name": "Ducks",
          "short": "ANA",
          "abbr": "ANA",
-         "score": 0,
+         "score": 1,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1065,7 +1065,7 @@
          "name": "Sabres",
          "short": "BUF",
          "abbr": "BUF",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
