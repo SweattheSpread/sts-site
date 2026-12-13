@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 11:13 PM PT",
+ "updated": "Dec 12, 2026, 11:33 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -782,46 +782,35 @@
       "event": "401892916",
       "date": "20261212",
       "snapshot": {
-       "source": "espn",
+       "source": "nhl",
        "state": "post",
        "detail": "Final/SO",
-       "start": "2026-12-13T00:00Z",
-       "period": null,
-       "clock": null,
+       "start": "2026-12-13T00:00:00Z",
+       "period": 5,
+       "clock": "00:00",
        "teams": [
         {
-         "name": "Florida Panthers",
-         "short": "Panthers",
+         "name": "Panthers",
+         "short": "FLA",
          "abbr": "FLA",
          "score": 5,
          "ha": "away",
          "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
-         "name": "Detroit Red Wings",
-         "short": "Red Wings",
+         "name": "Red Wings",
+         "short": "DET",
          "abbr": "DET",
          "score": 4,
          "ha": "home",
          "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         }
-       ]
+       ],
+       "nhl_id": 2026020521
       },
-      "source": "espn"
+      "source": "nhl"
      }
     ],
     "sport": "NHL",
@@ -852,44 +841,35 @@
       "event": "401892914",
       "date": "20261212",
       "snapshot": {
-       "source": "espn",
+       "source": "nhl",
        "state": "post",
-       "detail": "Final/OT",
-       "start": "2026-12-13T00:00Z",
-       "period": null,
-       "clock": null,
+       "detail": "Final",
+       "start": "2026-12-13T00:00:00Z",
+       "period": 4,
+       "clock": "01:09",
        "teams": [
         {
-         "name": "Vegas Golden Knights",
-         "short": "Golden Knights",
+         "name": "Golden Knights",
+         "short": "VGK",
          "abbr": "VGK",
          "score": 3,
          "ha": "away",
          "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
-         "name": "Toronto Maple Leafs",
-         "short": "Maple Leafs",
+         "name": "Maple Leafs",
+         "short": "TOR",
          "abbr": "TOR",
          "score": 4,
          "ha": "home",
          "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         }
-       ]
+       ],
+       "nhl_id": 2026020519
       },
-      "source": "espn"
+      "source": "nhl"
      }
     ],
     "sport": "NHL",
@@ -920,42 +900,35 @@
       "event": "401892920",
       "date": "20261212",
       "snapshot": {
-       "source": "espn",
+       "source": "nhl",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-13T03:00Z",
-       "period": null,
-       "clock": null,
+       "start": "2026-12-13T03:00:00Z",
+       "period": 3,
+       "clock": "00:00",
        "teams": [
         {
-         "name": "Vancouver Canucks",
-         "short": "Canucks",
+         "name": "Canucks",
+         "short": "VAN",
          "abbr": "VAN",
          "score": 3,
          "ha": "away",
          "winner": true,
-         "linescores": [
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
-         "name": "Los Angeles Kings",
-         "short": "Kings",
-         "abbr": "LA",
+         "name": "Kings",
+         "short": "LAK",
+         "abbr": "LAK",
          "score": 2,
          "ha": "home",
          "winner": false,
-         "linescores": [
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         }
-       ]
+       ],
+       "nhl_id": 2026020525
       },
-      "source": "espn"
+      "source": "nhl"
      }
     ],
     "sport": "NHL",
@@ -1080,44 +1053,35 @@
       "event": "401892913",
       "date": "20261212",
       "snapshot": {
-       "source": "espn",
+       "source": "nhl",
        "state": "post",
-       "detail": "Final/OT",
-       "start": "2026-12-13T00:00Z",
-       "period": null,
-       "clock": null,
+       "detail": "Final",
+       "start": "2026-12-13T00:00:00Z",
+       "period": 4,
+       "clock": "04:12",
        "teams": [
         {
-         "name": "Anaheim Ducks",
-         "short": "Ducks",
+         "name": "Ducks",
+         "short": "ANA",
          "abbr": "ANA",
          "score": 2,
          "ha": "away",
          "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
-         "name": "Buffalo Sabres",
-         "short": "Sabres",
+         "name": "Sabres",
+         "short": "BUF",
          "abbr": "BUF",
          "score": 3,
          "ha": "home",
          "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         }
-       ]
+       ],
+       "nhl_id": 2026020518
       },
-      "source": "espn"
+      "source": "nhl"
      }
     ],
     "sport": "NHL",
@@ -1148,46 +1112,35 @@
       "event": "401892911",
       "date": "20261212",
       "snapshot": {
-       "source": "espn",
+       "source": "nhl",
        "state": "post",
        "detail": "Final/SO",
-       "start": "2026-12-12T20:30Z",
-       "period": null,
-       "clock": null,
+       "start": "2026-12-12T20:30:00Z",
+       "period": 5,
+       "clock": "00:00",
        "teams": [
         {
-         "name": "Pittsburgh Penguins",
-         "short": "Penguins",
+         "name": "Penguins",
+         "short": "PIT",
          "abbr": "PIT",
          "score": 2,
          "ha": "away",
          "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
-         "name": "Tampa Bay Lightning",
-         "short": "Lightning",
-         "abbr": "TB",
+         "name": "Lightning",
+         "short": "TBL",
+         "abbr": "TBL",
          "score": 1,
          "ha": "home",
          "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         }
-       ]
+       ],
+       "nhl_id": 2026020516
       },
-      "source": "espn"
+      "source": "nhl"
      }
     ],
     "sport": "NHL",
