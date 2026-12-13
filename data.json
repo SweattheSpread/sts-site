@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 6:00 PM PT",
+ "updated": "Dec 12, 2026, 6:05 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -843,16 +843,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 17:45",
+       "detail": "P3 15:40",
        "start": "2026-12-13T00:00:00Z",
        "period": 3,
-       "clock": "17:45",
+       "clock": "15:40",
        "teams": [
         {
          "name": "Panthers",
          "short": "FLA",
          "abbr": "FLA",
-         "score": 3,
+         "score": 4,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -861,7 +861,7 @@
          "name": "Red Wings",
          "short": "DET",
          "abbr": "DET",
-         "score": 1,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -902,10 +902,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 13:48",
+       "detail": "P2 09:02",
        "start": "2026-12-13T00:00:00Z",
        "period": 2,
-       "clock": "13:48",
+       "clock": "09:02",
        "teams": [
         {
          "name": "Golden Knights",
@@ -984,16 +984,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "17:25 - 3rd",
+       "detail": "15:34 - 3rd",
        "start": "2026-12-13T00:00Z",
        "period": 3,
-       "clock": "17:25",
+       "clock": "15:34",
        "teams": [
         {
          "name": "Florida Panthers",
          "short": "Panthers",
          "abbr": "FLA",
-         "score": 3,
+         "score": 4,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1006,7 +1006,7 @@
          "name": "Detroit Red Wings",
          "short": "Red Wings",
          "abbr": "DET",
-         "score": 1,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1051,10 +1051,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 16:12",
+       "detail": "P3 13:41",
        "start": "2026-12-13T00:00:00Z",
        "period": 3,
-       "clock": "16:12",
+       "clock": "13:41",
        "teams": [
         {
          "name": "Ducks",
@@ -1069,7 +1069,7 @@
          "name": "Sabres",
          "short": "BUF",
          "abbr": "BUF",
-         "score": 1,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
