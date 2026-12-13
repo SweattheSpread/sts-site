@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 6:20 PM PT",
+ "updated": "Dec 12, 2026, 6:23 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-11"
  },
- "pending": 18,
+ "pending": 19,
  "latest": [
   {
    "n": 1313,
@@ -723,7 +723,38 @@
       "ou": "O",
       "line": 38.5,
       "label": "O 38.5",
-      "unverified": true
+      "path": "football/nfl",
+      "event": "401873123",
+      "date": "20261214",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/14 - 8:15 PM EST",
+       "start": "2026-12-15T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Pittsburgh Steelers",
+         "short": "Steelers",
+         "abbr": "PIT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -812,10 +843,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 06:36",
+       "detail": "P3 06:32",
        "start": "2026-12-13T00:00:00Z",
        "period": 3,
-       "clock": "06:36",
+       "clock": "06:32",
        "teams": [
         {
          "name": "Panthers",
@@ -871,10 +902,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 18:03",
+       "detail": "P3 16:35",
        "start": "2026-12-13T00:00:00Z",
        "period": 3,
-       "clock": "18:03",
+       "clock": "16:35",
        "teams": [
         {
          "name": "Golden Knights",
@@ -889,7 +920,7 @@
          "name": "Maple Leafs",
          "short": "TOR",
          "abbr": "TOR",
-         "score": 3,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -953,10 +984,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:33 - 3rd",
+       "detail": "6:29 - 3rd",
        "start": "2026-12-13T00:00Z",
        "period": 3,
-       "clock": "6:33",
+       "clock": "6:29",
        "teams": [
         {
          "name": "Florida Panthers",
@@ -1020,10 +1051,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 05:14",
+       "detail": "P3 04:29",
        "start": "2026-12-13T00:00:00Z",
        "period": 3,
-       "clock": "05:14",
+       "clock": "04:29",
        "teams": [
         {
          "name": "Ducks",
@@ -1109,6 +1140,69 @@
      }
     ],
     "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1325,
+   "league": "NBA",
+   "type": "Spread",
+   "matchup": "Golden State Warriors @ Cleveland Cavaliers",
+   "pick": "Cleveland Cavaliers -4.5 LIVE",
+   "odds": -118,
+   "units": 1.5,
+   "gap": null,
+   "start": "2026-12-12T17:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Cleveland Cavaliers",
+      "line": -4.5,
+      "label": "Cleveland Cavaliers -4.5",
+      "path": "basketball/nba",
+      "event": "401910093",
+      "date": "20261212",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "Halftime",
+       "start": "2026-12-13T01:00Z",
+       "period": 2,
+       "clock": "0.0",
+       "teams": [
+        {
+         "name": "Golden State Warriors",
+         "short": "Warriors",
+         "abbr": "GS",
+         "score": 51,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        },
+        {
+         "name": "Cleveland Cavaliers",
+         "short": "Cavaliers",
+         "abbr": "CLE",
+         "score": 57,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
     "ticket": "single"
    }
   }
