@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 1:02 PM PT",
+ "updated": "Dec 13, 2026, 1:05 PM PT",
  "record": {
   "w": 405,
   "l": 429,
@@ -127,98 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1284,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Los Angeles Chargers @ Las Vegas Raiders",
-   "pick": "Las Vegas Raiders -3",
-   "odds": -102,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-13T13:05:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Las Vegas Raiders",
-      "line": -3.0,
-      "label": "Las Vegas Raiders -3",
-      "path": "football/nfl",
-      "event": "401873118",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 4:05 PM EST",
-       "start": "2026-12-13T21:05Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Los Angeles Chargers",
-         "short": "Chargers",
-         "abbr": "LAC",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Las Vegas Raiders",
-         "short": "Raiders",
-         "abbr": "LV",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1337,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "2-Leg Player Props Parlay",
-   "pick": "Blake Corum (LAR) Over 96.5 rush+rec yards (-115, LAR @ SF) + Ashton Jeanty (LV) Over 74.5 rush+rec yards (-115, LAC @ LV)",
-   "odds": 250,
-   "units": 2.25,
-   "gap": null,
-   "start": "2026-12-13T13:05:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Blake Corum",
-      "ou": "O",
-      "line": 96.5,
-      "label": "Blake Corum O 96.5",
-      "unverified": true
-     },
-     {
-      "kind": "team_total",
-      "side": "Ashton Jeanty",
-      "ou": "O",
-      "line": 74.5,
-      "label": "Ashton Jeanty O 74.5",
-      "unverified": true
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "parlay"
-   }
-  },
   {
    "n": 1285,
    "league": "NFL",
@@ -419,10 +327,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:31 - 4th",
+       "detail": "3:51 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "4:31",
+       "clock": "3:51",
        "teams": [
         {
          "name": "Tampa Bay Buccaneers",
@@ -462,6 +370,63 @@
    }
   },
   {
+   "n": 1284,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Los Angeles Chargers @ Las Vegas Raiders",
+   "pick": "Las Vegas Raiders -3",
+   "odds": -102,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T13:05:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Las Vegas Raiders",
+      "line": -3.0,
+      "label": "Las Vegas Raiders -3",
+      "path": "football/nfl",
+      "event": "401873118",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/13 - 4:05 PM EST",
+       "start": "2026-12-13T21:05Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Los Angeles Chargers",
+         "short": "Chargers",
+         "abbr": "LAC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Las Vegas Raiders",
+         "short": "Raiders",
+         "abbr": "LV",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1286,
    "league": "NFL",
    "type": "Over/Under",
@@ -487,10 +452,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:12 - 4th",
+       "detail": "3:06 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "4:12",
+       "clock": "3:06",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -555,10 +520,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 4th",
+       "detail": "1:52 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "2:00",
+       "clock": "1:52",
        "teams": [
         {
          "name": "Kansas City Chiefs",
@@ -621,11 +586,11 @@
       "date": "20261213",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:49 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-13T18:00Z",
-       "period": 4,
-       "clock": "1:49",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -633,7 +598,7 @@
          "abbr": "TEN",
          "score": 24,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -647,7 +612,7 @@
          "abbr": "DET",
          "score": 31,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -689,10 +654,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 4th",
+       "detail": "1:52 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "2:00",
+       "clock": "1:52",
        "teams": [
         {
          "name": "Kansas City Chiefs",
@@ -757,10 +722,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:56 - OT",
+       "detail": "6:26 - OT",
        "start": "2026-12-13T18:00Z",
        "period": 5,
-       "clock": "7:56",
+       "clock": "6:26",
        "teams": [
         {
          "name": "Houston Texans",
@@ -879,29 +844,33 @@
       "date": "20261213",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 4:00 PM EST",
+       "state": "in",
+       "detail": "17:55 - 1st",
        "start": "2026-12-13T21:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "17:55",
        "teams": [
         {
          "name": "Lipscomb Bisons",
          "short": "Bisons",
          "abbr": "LIP",
-         "score": 0,
+         "score": 2,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Eastern Kentucky Colonels",
          "short": "Colonels",
          "abbr": "EKU",
-         "score": 0,
+         "score": 2,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -933,49 +902,36 @@
       "line": 27.5,
       "stat": "rushing yards -135",
       "label": "POTD \u2014 Shedeur Sanders O 27.5 rushing yards -135",
-      "path": "football/nfl",
-      "event": "401873110",
       "date": "20261213",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "0:11 - 4th",
-       "start": "2026-12-13T18:00Z",
-       "period": 4,
-       "clock": "0:11",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-13T18:02:29Z",
        "teams": [
         {
          "name": "Atlanta Falcons",
-         "short": "Falcons",
-         "abbr": "ATL",
+         "short": "Atlanta Falcons",
+         "abbr": "",
          "score": 13,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "Cleveland Browns",
-         "short": "Browns",
-         "abbr": "CLE",
+         "short": "Cleveland Browns",
+         "abbr": "",
          "score": 27,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -1007,10 +963,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:12 - 4th",
+       "detail": "3:06 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "4:12",
+       "clock": "3:06",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1076,10 +1032,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:47 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "2:47",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Denver Broncos",
@@ -1140,49 +1096,36 @@
       "line": 16.5,
       "stat": "rushing yards -115",
       "label": "Cam Ward O 16.5 rushing yards -115",
-      "path": "football/nfl",
-      "event": "401873117",
       "date": "20261213",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "1:49 - 4th",
-       "start": "2026-12-13T18:00Z",
-       "period": 4,
-       "clock": "1:49",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-13T18:02:28Z",
        "teams": [
         {
          "name": "Tennessee Titans",
-         "short": "Titans",
-         "abbr": "TEN",
+         "short": "Tennessee Titans",
+         "abbr": "",
          "score": 24,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "Detroit Lions",
-         "short": "Lions",
-         "abbr": "DET",
+         "short": "Detroit Lions",
+         "abbr": "",
          "score": 31,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -1216,10 +1159,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 4th",
+       "detail": "1:52 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "2:00",
+       "clock": "1:52",
        "teams": [
         {
          "name": "Kansas City Chiefs",
@@ -1345,11 +1288,11 @@
       "date": "20261213",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:49 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-13T18:00Z",
-       "period": 4,
-       "clock": "1:49",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1357,7 +1300,7 @@
          "abbr": "TEN",
          "score": 24,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1371,7 +1314,7 @@
          "abbr": "DET",
          "score": 31,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1396,10 +1339,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:12 - 4th",
+       "detail": "3:06 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "4:12",
+       "clock": "3:06",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1463,11 +1406,11 @@
       "date": "20261213",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:11 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-13T18:00Z",
-       "period": 4,
-       "clock": "0:11",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Atlanta Falcons",
@@ -1475,7 +1418,7 @@
          "abbr": "ATL",
          "score": 13,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1489,7 +1432,7 @@
          "abbr": "CLE",
          "score": 27,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1532,10 +1475,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:12 - 4th",
+       "detail": "3:06 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "4:12",
+       "clock": "3:06",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1572,6 +1515,41 @@
     ],
     "sport": "NFL",
     "ticket": "single"
+   }
+  },
+  {
+   "n": 1337,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "2-Leg Player Props Parlay",
+   "pick": "Blake Corum (LAR) Over 96.5 rush+rec yards (-115, LAR @ SF) + Ashton Jeanty (LV) Over 74.5 rush+rec yards (-115, LAC @ LV)",
+   "odds": 250,
+   "units": 2.25,
+   "gap": null,
+   "start": "2026-12-13T13:05:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Blake Corum",
+      "ou": "O",
+      "line": 96.5,
+      "label": "Blake Corum O 96.5",
+      "unverified": true
+     },
+     {
+      "kind": "team_total",
+      "side": "Ashton Jeanty",
+      "ou": "O",
+      "line": 74.5,
+      "label": "Ashton Jeanty O 74.5",
+      "unverified": true
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "parlay"
    }
   }
  ],
