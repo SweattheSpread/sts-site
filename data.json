@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 2:41 PM PT",
+ "updated": "Dec 13, 2026, 2:49 PM PT",
  "record": {
   "w": 413,
   "l": 437,
@@ -212,10 +212,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "11:25 - 3rd",
        "start": "2026-12-13T21:05Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "11:25",
        "teams": [
         {
          "name": "Los Angeles Chargers",
@@ -225,6 +225,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -237,6 +238,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -273,32 +275,40 @@
       "event": "401873120",
       "date": "20261213",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "in",
-       "detail": "Live",
-       "start": "2026-12-13T21:26:19Z",
+       "detail": "Halftime",
+       "start": "2026-12-13T21:25Z",
+       "period": 2,
+       "clock": "0:00",
        "teams": [
         {
          "name": "Los Angeles Rams",
-         "short": "Los Angeles Rams",
-         "abbr": "",
+         "short": "Rams",
+         "abbr": "LAR",
          "score": 6,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0,
+          0
+         ]
         },
         {
          "name": "San Francisco 49ers",
-         "short": "San Francisco 49ers",
-         "abbr": "",
+         "short": "49ers",
+         "abbr": "SF",
          "score": 17,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -329,32 +339,40 @@
       "event": "401873120",
       "date": "20261213",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "in",
-       "detail": "Live",
-       "start": "2026-12-13T21:26:19Z",
+       "detail": "Halftime",
+       "start": "2026-12-13T21:25Z",
+       "period": 2,
+       "clock": "0:00",
        "teams": [
         {
          "name": "Los Angeles Rams",
-         "short": "Los Angeles Rams",
-         "abbr": "",
+         "short": "Rams",
+         "abbr": "LAR",
          "score": 6,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0,
+          0
+         ]
         },
         {
          "name": "San Francisco 49ers",
-         "short": "San Francisco 49ers",
-         "abbr": "",
+         "short": "49ers",
+         "abbr": "SF",
          "score": 17,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -386,16 +404,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:54 - 2nd",
+       "detail": "2:08 - 2nd",
        "start": "2026-12-13T21:00Z",
        "period": 2,
-       "clock": "2:54",
+       "clock": "2:08",
        "teams": [
         {
          "name": "Lipscomb Bisons",
          "short": "Bisons",
          "abbr": "LIP",
-         "score": 73,
+         "score": 75,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -484,10 +502,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "11:25 - 3rd",
        "start": "2026-12-13T21:05Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "11:25",
        "teams": [
         {
          "name": "Los Angeles Chargers",
@@ -497,6 +515,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -509,6 +528,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
