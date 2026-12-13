@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 9:16 AM PT",
+ "updated": "Dec 13, 2026, 9:46 AM PT",
  "record": {
   "w": 405,
   "l": 429,
@@ -1235,18 +1235,24 @@
        "source": "tennis-explorer",
        "path": "tennis/explorer",
        "event": "3402444",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "post",
+       "detail": "Final \u00b7 2-0 sets",
        "tennis": [
         {
          "name": "Alvarez Valdes L.",
-         "winner": false,
-         "sets": []
+         "winner": true,
+         "sets": [
+          6,
+          6
+         ]
         },
         {
          "name": "Andrade Da Silva L.",
          "winner": false,
-         "sets": []
+         "sets": [
+          4,
+          1
+         ]
         }
        ],
        "tour": "La Paz challenger"
