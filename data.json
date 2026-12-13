@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 6:26 PM PT",
+ "updated": "Dec 12, 2026, 6:29 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -843,10 +843,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 05:25",
+       "detail": "P3 04:18",
        "start": "2026-12-13T00:00:00Z",
        "period": 3,
-       "clock": "05:25",
+       "clock": "04:18",
        "teams": [
         {
          "name": "Panthers",
@@ -902,10 +902,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 15:11",
+       "detail": "P3 13:59",
        "start": "2026-12-13T00:00:00Z",
        "period": 3,
-       "clock": "15:11",
+       "clock": "13:59",
        "teams": [
         {
          "name": "Golden Knights",
@@ -984,10 +984,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:25 - 3rd",
+       "detail": "4:14 - 3rd",
        "start": "2026-12-13T00:00Z",
        "period": 3,
-       "clock": "5:25",
+       "clock": "4:14",
        "teams": [
         {
          "name": "Florida Panthers",
@@ -1051,10 +1051,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 01:50",
+       "detail": "P3 00:00",
        "start": "2026-12-13T00:00:00Z",
        "period": 3,
-       "clock": "01:50",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Ducks",
@@ -1168,10 +1168,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "11:42 - 3rd",
        "start": "2026-12-13T01:00Z",
-       "period": 2,
-       "clock": "0.0",
+       "period": 3,
+       "clock": "11:42",
        "teams": [
         {
          "name": "Golden State Warriors",
@@ -1181,6 +1181,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1193,6 +1194,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
