@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 2:04 PM PT",
+ "updated": "Dec 13, 2026, 2:07 PM PT",
  "record": {
   "w": 412,
   "l": 437,
@@ -212,16 +212,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:32 - 2nd",
+       "detail": "8:19 - 2nd",
        "start": "2026-12-13T21:05Z",
        "period": 2,
-       "clock": "8:32",
+       "clock": "8:19",
        "teams": [
         {
          "name": "Los Angeles Chargers",
          "short": "Chargers",
          "abbr": "LAC",
-         "score": 14,
+         "score": 21,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -275,10 +275,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:56 - 2nd",
+       "detail": "14:20 - 2nd",
        "start": "2026-12-13T21:25Z",
        "period": 2,
-       "clock": "14:56",
+       "clock": "14:20",
        "teams": [
         {
          "name": "Los Angeles Rams",
@@ -339,10 +339,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:56 - 2nd",
+       "detail": "14:20 - 2nd",
        "start": "2026-12-13T21:25Z",
        "period": 2,
-       "clock": "14:56",
+       "clock": "14:20",
        "teams": [
         {
          "name": "Los Angeles Rams",
@@ -400,40 +400,32 @@
       "event": "401920712",
       "date": "20261213",
       "snapshot": {
-       "source": "espn",
+       "source": "odds-api",
        "state": "in",
-       "detail": "18:19 - 2nd",
-       "start": "2026-12-13T21:00Z",
-       "period": 2,
-       "clock": "18:19",
+       "detail": "Live",
+       "start": "2026-12-13T21:00:28Z",
        "teams": [
         {
          "name": "Lipscomb Bisons",
-         "short": "Bisons",
-         "abbr": "LIP",
-         "score": 52,
+         "short": "Lipscomb Bisons",
+         "abbr": "",
+         "score": 54,
          "ha": "away",
          "winner": null,
-         "linescores": [
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
          "name": "Eastern Kentucky Colonels",
-         "short": "Colonels",
-         "abbr": "EKU",
-         "score": 44,
+         "short": "Eastern Kentucky Colonels",
+         "abbr": "",
+         "score": 48,
          "ha": "home",
          "winner": null,
-         "linescores": [
-          0,
-          0
-         ]
+         "linescores": []
         }
        ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NCAAB",
@@ -619,16 +611,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:32 - 2nd",
+       "detail": "8:19 - 2nd",
        "start": "2026-12-13T21:05Z",
        "period": 2,
-       "clock": "8:32",
+       "clock": "8:19",
        "teams": [
         {
          "name": "Los Angeles Chargers",
          "short": "Chargers",
          "abbr": "LAC",
-         "score": 14,
+         "score": 21,
          "ha": "away",
          "winner": null,
          "linescores": [
