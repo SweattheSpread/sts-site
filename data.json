@@ -1,17 +1,17 @@
 {
- "updated": "Dec 13, 2026, 2:07 PM PT",
+ "updated": "Dec 13, 2026, 2:13 PM PT",
  "record": {
-  "w": 412,
+  "w": 413,
   "l": 437,
   "p": 5,
-  "n": 854,
-  "units": 8.16,
-  "risked": 1284.7,
-  "roi": 0.64,
+  "n": 855,
+  "units": 10.56,
+  "risked": 1287.7,
+  "roi": 0.82,
   "first": "2026-10-12",
   "last": "2026-12-13"
  },
- "pending": 8,
+ "pending": 7,
  "latest": [
   {
    "n": 1336,
@@ -40,6 +40,20 @@
    "result": "L",
    "pl": -3.0,
    "ticket": "single"
+  },
+  {
+   "n": 1334,
+   "date": "2026-12-13",
+   "day": "2026-12-13",
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "2-Leg 1st Half Team Total Parlay",
+   "pick": "Tennessee Titans 1H Team Total Over 10.0 (-110, TEN @ DET) + New Orleans Saints 1H Team Total Over 9.5 (-125, NO @ CAR)",
+   "odds": 244,
+   "units": 3.0,
+   "result": "W",
+   "pl": 2.4,
+   "ticket": "parlay"
   },
   {
    "n": 1333,
@@ -109,20 +123,6 @@
    "units": 3.0,
    "result": "L",
    "pl": -3.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1328,
-   "date": "2026-12-13",
-   "day": "2026-12-13",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Atlanta Falcons @ Cleveland Browns",
-   "pick": "POTD \u2014 Shedeur Sanders Over 27.5 rushing yards",
-   "odds": -135,
-   "units": 5.0,
-   "result": "L",
-   "pl": -5.0,
    "ticket": "single"
   }
  ],
@@ -212,10 +212,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:19 - 2nd",
+       "detail": "5:27 - 2nd",
        "start": "2026-12-13T21:05Z",
        "period": 2,
-       "clock": "8:19",
+       "clock": "5:27",
        "teams": [
         {
          "name": "Los Angeles Chargers",
@@ -275,10 +275,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:20 - 2nd",
+       "detail": "7:45 - 2nd",
        "start": "2026-12-13T21:25Z",
        "period": 2,
-       "clock": "14:20",
+       "clock": "7:45",
        "teams": [
         {
          "name": "Los Angeles Rams",
@@ -339,10 +339,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:20 - 2nd",
+       "detail": "7:45 - 2nd",
        "start": "2026-12-13T21:25Z",
        "period": 2,
-       "clock": "14:20",
+       "clock": "7:45",
        "teams": [
         {
          "name": "Los Angeles Rams",
@@ -400,155 +400,44 @@
       "event": "401920712",
       "date": "20261213",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "in",
-       "detail": "Live",
-       "start": "2026-12-13T21:00:28Z",
+       "detail": "15:36 - 2nd",
+       "start": "2026-12-13T21:00Z",
+       "period": 2,
+       "clock": "15:36",
        "teams": [
         {
          "name": "Lipscomb Bisons",
-         "short": "Lipscomb Bisons",
-         "abbr": "",
-         "score": 54,
+         "short": "Bisons",
+         "abbr": "LIP",
+         "score": 56,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0,
+          0
+         ]
         },
         {
          "name": "Eastern Kentucky Colonels",
-         "short": "Eastern Kentucky Colonels",
-         "abbr": "",
-         "score": 48,
+         "short": "Colonels",
+         "abbr": "EKU",
+         "score": 50,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      }
     ],
     "sport": "NCAAB",
     "ticket": "single"
-   }
-  },
-  {
-   "n": 1334,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "2-Leg 1st Half Team Total Parlay",
-   "pick": "Tennessee Titans 1H Team Total Over 10.0 (-110, TEN @ DET) + New Orleans Saints 1H Team Total Over 9.5 (-125, NO @ CAR)",
-   "odds": 244,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-13T10:00:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Tennessee Titans",
-      "ou": "O",
-      "line": 10.0,
-      "scope": "1H",
-      "label": "Tennessee Titans O 10.0",
-      "path": "football/nfl",
-      "event": "401873117",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-13T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Tennessee Titans",
-         "short": "Titans",
-         "abbr": "TEN",
-         "score": 24,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Detroit Lions",
-         "short": "Lions",
-         "abbr": "DET",
-         "score": 31,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "team_total",
-      "side": "New Orleans Saints",
-      "ou": "O",
-      "line": 9.5,
-      "scope": "1H",
-      "label": "New Orleans Saints O 9.5",
-      "path": "football/nfl",
-      "event": "401873115",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-13T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New Orleans Saints",
-         "short": "Saints",
-         "abbr": "NO",
-         "score": 35,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Carolina Panthers",
-         "short": "Panthers",
-         "abbr": "CAR",
-         "score": 52,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "parlay"
    }
   },
   {
@@ -611,10 +500,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:19 - 2nd",
+       "detail": "5:27 - 2nd",
        "start": "2026-12-13T21:05Z",
        "period": 2,
-       "clock": "8:19",
+       "clock": "5:27",
        "teams": [
         {
          "name": "Los Angeles Chargers",
@@ -896,8 +785,8 @@
    "n": 9
   },
   "2026-12-13": {
-   "u": -2.92,
-   "n": 15
+   "u": -0.52,
+   "n": 16
   }
  }
 }
