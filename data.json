@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 7:23 PM PT",
+ "updated": "Dec 12, 2026, 7:48 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -902,10 +902,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 12:33",
+       "detail": "P1 13:59",
        "start": "2026-12-13T03:00:00Z",
        "period": 1,
-       "clock": "12:33",
+       "clock": "13:59",
        "teams": [
         {
          "name": "Canucks",
@@ -1171,19 +1171,19 @@
       "date": "20261212",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:25 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-13T01:00Z",
-       "period": 4,
-       "clock": "2:25",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Golden State Warriors",
          "short": "Warriors",
          "abbr": "GS",
-         "score": 108,
+         "score": 116,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1195,9 +1195,9 @@
          "name": "Cleveland Cavaliers",
          "short": "Cavaliers",
          "abbr": "CLE",
-         "score": 98,
+         "score": 106,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
