@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 5:07 PM PT",
+ "updated": "Dec 12, 2026, 5:57 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -843,16 +843,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 16:23",
+       "detail": "P3 20:00",
        "start": "2026-12-13T00:00:00Z",
-       "period": 2,
-       "clock": "16:23",
+       "period": 3,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Panthers",
          "short": "FLA",
          "abbr": "FLA",
-         "score": 1,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -902,16 +902,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 02:14",
+       "detail": "P2 00:00",
        "start": "2026-12-13T00:00:00Z",
-       "period": 1,
-       "clock": "02:14",
+       "period": 2,
+       "clock": "00:00",
        "teams": [
         {
          "name": "Golden Knights",
          "short": "VGK",
          "abbr": "VGK",
-         "score": 0,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -920,7 +920,7 @@
          "name": "Maple Leafs",
          "short": "TOR",
          "abbr": "TOR",
-         "score": 0,
+         "score": 2,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -984,19 +984,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "16:24 - 2nd",
+       "detail": "20:00 - 3rd",
        "start": "2026-12-13T00:00Z",
-       "period": 2,
-       "clock": "16:24",
+       "period": 3,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Florida Panthers",
          "short": "Panthers",
          "abbr": "FLA",
-         "score": 1,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1009,6 +1010,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1049,10 +1051,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 16:11",
+       "detail": "P3 17:51",
        "start": "2026-12-13T00:00:00Z",
-       "period": 2,
-       "clock": "16:11",
+       "period": 3,
+       "clock": "17:51",
        "teams": [
         {
          "name": "Ducks",
