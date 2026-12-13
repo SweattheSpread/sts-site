@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 4:56 PM PT",
+ "updated": "Dec 12, 2026, 5:07 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -843,10 +843,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 03:46",
+       "detail": "P2 16:23",
        "start": "2026-12-13T00:00:00Z",
-       "period": 1,
-       "clock": "03:46",
+       "period": 2,
+       "clock": "16:23",
        "teams": [
         {
          "name": "Panthers",
@@ -902,10 +902,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 13:15",
+       "detail": "P1 02:14",
        "start": "2026-12-13T00:00:00Z",
        "period": 1,
-       "clock": "13:15",
+       "clock": "02:14",
        "teams": [
         {
          "name": "Golden Knights",
@@ -984,10 +984,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "16:24 - 2nd",
        "start": "2026-12-13T00:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "16:24",
        "teams": [
         {
          "name": "Florida Panthers",
@@ -997,6 +997,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -1008,6 +1009,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -1047,10 +1049,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 03:52",
+       "detail": "P2 16:11",
        "start": "2026-12-13T00:00:00Z",
-       "period": 1,
-       "clock": "03:52",
+       "period": 2,
+       "clock": "16:11",
        "teams": [
         {
          "name": "Ducks",
