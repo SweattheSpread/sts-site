@@ -1,13 +1,13 @@
 {
- "updated": "Dec 13, 2026, 4:17 AM PT",
+ "updated": "Dec 13, 2026, 4:29 AM PT",
  "record": {
-  "w": 404,
-  "l": 430,
+  "w": 405,
+  "l": 429,
   "p": 5,
   "n": 839,
-  "units": 8.76,
+  "units": 11.09,
   "risked": 1253.7,
-  "roi": 0.7,
+  "roi": 0.88,
   "first": "2026-10-12",
   "last": "2026-12-12"
  },
@@ -37,8 +37,8 @@
    "pick": "Pittsburgh Penguins team total Under 1.5 LIVE",
    "odds": 210,
    "units": 0.75,
-   "result": "L",
-   "pl": -0.75,
+   "result": "W",
+   "pl": 1.58,
    "ticket": "single"
   },
   {
@@ -539,38 +539,7 @@
       "side": "Eastern Kentucky",
       "line": 1.5,
       "label": "Eastern Kentucky +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920712",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 4:00 PM EST",
-       "start": "2026-12-13T21:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Lipscomb Bisons",
-         "short": "Bisons",
-         "abbr": "LIP",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Eastern Kentucky Colonels",
-         "short": "Colonels",
-         "abbr": "EKU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "unverified": true
      }
     ],
     "sport": "NCAAB",
@@ -1051,7 +1020,7 @@
    "n": 3
   },
   "2026-12-12": {
-   "u": -2.24,
+   "u": 0.09,
    "n": 9
   }
  }
