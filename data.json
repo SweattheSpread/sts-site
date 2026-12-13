@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 9:22 PM PT",
+ "updated": "Dec 12, 2026, 9:25 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -902,16 +902,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 06:04",
+       "detail": "P3 03:53",
        "start": "2026-12-13T03:00:00Z",
        "period": 3,
-       "clock": "06:04",
+       "clock": "03:53",
        "teams": [
         {
          "name": "Canucks",
          "short": "VAN",
          "abbr": "VAN",
-         "score": 2,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -980,48 +980,7 @@
       "label": "Florida Panthers @ Detroit Red Wings Florida Panthers ML",
       "path": "hockey/nhl",
       "event": "401892916",
-      "date": "20261212",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final/SO",
-       "start": "2026-12-13T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Florida Panthers",
-         "short": "Panthers",
-         "abbr": "FLA",
-         "score": 5,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Detroit Red Wings",
-         "short": "Red Wings",
-         "abbr": "DET",
-         "score": 4,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
+      "date": "20261212"
      }
     ],
     "sport": "NHL",
