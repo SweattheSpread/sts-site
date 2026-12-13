@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 6:57 PM PT",
+ "updated": "Dec 12, 2026, 7:20 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -127,65 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1319,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Vancouver Canucks @ Los Angeles Kings",
-   "pick": "Under 6.5",
-   "odds": -120,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-12T19:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 6.5,
-      "label": "U 6.5",
-      "path": "hockey/nhl",
-      "event": "401892920",
-      "date": "20261212",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-13T03:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Canucks",
-         "short": "VAN",
-         "abbr": "VAN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Kings",
-         "short": "LAK",
-         "abbr": "LAK",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020525
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1283,
    "league": "NFL",
@@ -901,32 +842,91 @@
       "date": "20261212",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 01:19",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-13T00:00:00Z",
-       "period": 3,
-       "clock": "01:19",
+       "period": 4,
+       "clock": "01:09",
        "teams": [
         {
          "name": "Golden Knights",
          "short": "VGK",
          "abbr": "VGK",
-         "score": 2,
+         "score": 3,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Maple Leafs",
          "short": "TOR",
          "abbr": "TOR",
-         "score": 3,
+         "score": 4,
+         "ha": "home",
+         "winner": true,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020519
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1319,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Vancouver Canucks @ Los Angeles Kings",
+   "pick": "Under 6.5",
+   "odds": -120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-12T19:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 6.5,
+      "label": "U 6.5",
+      "path": "hockey/nhl",
+      "event": "401892920",
+      "date": "20261212",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 13:33",
+       "start": "2026-12-13T03:00:00Z",
+       "period": 1,
+       "clock": "13:33",
+       "teams": [
+        {
+         "name": "Canucks",
+         "short": "VAN",
+         "abbr": "VAN",
+         "score": 1,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Kings",
+         "short": "LAK",
+         "abbr": "LAK",
+         "score": 0,
          "ha": "home",
          "winner": null,
          "linescores": []
         }
        ],
-       "nhl_id": 2026020519
+       "nhl_id": 2026020525
       },
       "source": "nhl"
      }
@@ -1172,19 +1172,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "3:46 - 4th",
        "start": "2026-12-13T01:00Z",
-       "period": 3,
-       "clock": "0.0",
+       "period": 4,
+       "clock": "3:46",
        "teams": [
         {
          "name": "Golden State Warriors",
          "short": "Warriors",
          "abbr": "GS",
-         "score": 83,
+         "score": 105,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1194,10 +1195,11 @@
          "name": "Cleveland Cavaliers",
          "short": "Cavaliers",
          "abbr": "CLE",
-         "score": 81,
+         "score": 91,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
