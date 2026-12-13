@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 11:33 AM PT",
+ "updated": "Dec 13, 2026, 11:36 AM PT",
  "record": {
   "w": 405,
   "l": 429,
@@ -505,16 +505,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:22 - 2nd",
+       "detail": "0:13 - 2nd",
        "start": "2026-12-13T18:00Z",
        "period": 2,
-       "clock": "0:22",
+       "clock": "0:13",
        "teams": [
         {
          "name": "New Orleans Saints",
          "short": "Saints",
          "abbr": "NO",
-         "score": 14,
+         "score": 21,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -759,10 +759,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:22 - 3rd",
+       "detail": "12:46 - 3rd",
        "start": "2026-12-13T18:00Z",
        "period": 3,
-       "clock": "13:22",
+       "clock": "12:46",
        "teams": [
         {
          "name": "Houston Texans",
@@ -880,10 +880,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "15:00 - 3rd",
        "start": "2026-12-13T18:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "15:00",
        "teams": [
         {
          "name": "Atlanta Falcons",
@@ -893,6 +893,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -905,6 +906,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -944,16 +946,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:22 - 2nd",
+       "detail": "0:13 - 2nd",
        "start": "2026-12-13T18:00Z",
        "period": 2,
-       "clock": "0:22",
+       "clock": "0:13",
        "teams": [
         {
          "name": "New Orleans Saints",
          "short": "Saints",
          "abbr": "NO",
-         "score": 14,
+         "score": 21,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1313,16 +1315,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:22 - 2nd",
+       "detail": "0:13 - 2nd",
        "start": "2026-12-13T18:00Z",
        "period": 2,
-       "clock": "0:22",
+       "clock": "0:13",
        "teams": [
         {
          "name": "New Orleans Saints",
          "short": "Saints",
          "abbr": "NO",
-         "score": 14,
+         "score": 21,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1377,10 +1379,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "15:00 - 3rd",
        "start": "2026-12-13T18:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "15:00",
        "teams": [
         {
          "name": "Atlanta Falcons",
@@ -1390,6 +1392,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1402,6 +1405,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
