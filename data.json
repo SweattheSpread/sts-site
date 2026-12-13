@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 12:59 PM PT",
+ "updated": "Dec 13, 2026, 1:02 PM PT",
  "record": {
   "w": 405,
   "l": 429,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1327,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Lipscomb @ Eastern Kentucky",
-   "pick": "Eastern Kentucky +1.5",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-13T13:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Eastern Kentucky",
-      "line": 1.5,
-      "label": "Eastern Kentucky +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920712",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 4:00 PM EST",
-       "start": "2026-12-13T21:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Lipscomb Bisons",
-         "short": "Bisons",
-         "abbr": "LIP",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Eastern Kentucky Colonels",
-         "short": "Colonels",
-         "abbr": "EKU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1284,
    "league": "NFL",
@@ -476,16 +419,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:35 - 4th",
+       "detail": "4:31 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "4:35",
+       "clock": "4:31",
        "teams": [
         {
          "name": "Tampa Bay Buccaneers",
          "short": "Buccaneers",
          "abbr": "TB",
-         "score": 21,
+         "score": 27,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -499,7 +442,7 @@
          "name": "Baltimore Ravens",
          "short": "Ravens",
          "abbr": "BAL",
-         "score": 30,
+         "score": 32,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -544,10 +487,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:15 - 4th",
+       "detail": "4:12 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "4:15",
+       "clock": "4:12",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -567,7 +510,7 @@
          "name": "Carolina Panthers",
          "short": "Panthers",
          "abbr": "CAR",
-         "score": 45,
+         "score": 52,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -679,10 +622,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:56 - 4th",
+       "detail": "1:49 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "1:56",
+       "clock": "1:49",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -814,10 +757,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:00 - OT",
+       "detail": "7:56 - OT",
        "start": "2026-12-13T18:00Z",
        "period": 5,
-       "clock": "10:00",
+       "clock": "7:56",
        "teams": [
         {
          "name": "Houston Texans",
@@ -913,6 +856,63 @@
    }
   },
   {
+   "n": 1327,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Lipscomb @ Eastern Kentucky",
+   "pick": "Eastern Kentucky +1.5",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T13:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Eastern Kentucky",
+      "line": 1.5,
+      "label": "Eastern Kentucky +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920712",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/13 - 4:00 PM EST",
+       "start": "2026-12-13T21:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Lipscomb Bisons",
+         "short": "Bisons",
+         "abbr": "LIP",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Eastern Kentucky Colonels",
+         "short": "Colonels",
+         "abbr": "EKU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1328,
    "league": "NFL",
    "type": "Player Prop",
@@ -939,10 +939,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:34 - 4th",
+       "detail": "0:11 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "0:34",
+       "clock": "0:11",
        "teams": [
         {
          "name": "Atlanta Falcons",
@@ -1007,10 +1007,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:15 - 4th",
+       "detail": "4:12 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "4:15",
+       "clock": "4:12",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1030,7 +1030,7 @@
          "name": "Carolina Panthers",
          "short": "Panthers",
          "abbr": "CAR",
-         "score": 45,
+         "score": 52,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1076,10 +1076,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:50 - 4th",
+       "detail": "2:47 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "3:50",
+       "clock": "2:47",
        "teams": [
         {
          "name": "Denver Broncos",
@@ -1146,10 +1146,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:56 - 4th",
+       "detail": "1:49 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "1:56",
+       "clock": "1:49",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1346,10 +1346,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:56 - 4th",
+       "detail": "1:49 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "1:56",
+       "clock": "1:49",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1396,10 +1396,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:15 - 4th",
+       "detail": "4:12 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "4:15",
+       "clock": "4:12",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1419,7 +1419,7 @@
          "name": "Carolina Panthers",
          "short": "Panthers",
          "abbr": "CAR",
-         "score": 45,
+         "score": 52,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1464,10 +1464,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:34 - 4th",
+       "detail": "0:11 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "0:34",
+       "clock": "0:11",
        "teams": [
         {
          "name": "Atlanta Falcons",
@@ -1532,10 +1532,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:15 - 4th",
+       "detail": "4:12 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "4:15",
+       "clock": "4:12",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1555,7 +1555,7 @@
          "name": "Carolina Panthers",
          "short": "Panthers",
          "abbr": "CAR",
-         "score": 45,
+         "score": 52,
          "ha": "home",
          "winner": null,
          "linescores": [
