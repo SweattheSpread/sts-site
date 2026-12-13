@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 2:02 PM PT",
+ "updated": "Dec 13, 2026, 2:04 PM PT",
  "record": {
   "w": 412,
   "l": 437,
@@ -212,10 +212,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:11 - 2nd",
+       "detail": "8:32 - 2nd",
        "start": "2026-12-13T21:05Z",
        "period": 2,
-       "clock": "9:11",
+       "clock": "8:32",
        "teams": [
         {
          "name": "Los Angeles Chargers",
@@ -275,16 +275,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:00 - 2nd",
+       "detail": "14:56 - 2nd",
        "start": "2026-12-13T21:25Z",
        "period": 2,
-       "clock": "15:00",
+       "clock": "14:56",
        "teams": [
         {
          "name": "Los Angeles Rams",
          "short": "Rams",
          "abbr": "LAR",
-         "score": 3,
+         "score": 6,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -339,16 +339,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:00 - 2nd",
+       "detail": "14:56 - 2nd",
        "start": "2026-12-13T21:25Z",
        "period": 2,
-       "clock": "15:00",
+       "clock": "14:56",
        "teams": [
         {
          "name": "Los Angeles Rams",
          "short": "Rams",
          "abbr": "LAR",
-         "score": 3,
+         "score": 6,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -402,19 +402,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "18:19 - 2nd",
        "start": "2026-12-13T21:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "18:19",
        "teams": [
         {
          "name": "Lipscomb Bisons",
          "short": "Bisons",
          "abbr": "LIP",
-         "score": 47,
+         "score": 52,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -422,10 +423,11 @@
          "name": "Eastern Kentucky Colonels",
          "short": "Colonels",
          "abbr": "EKU",
-         "score": 42,
+         "score": 44,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -617,10 +619,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:11 - 2nd",
+       "detail": "8:32 - 2nd",
        "start": "2026-12-13T21:05Z",
        "period": 2,
-       "clock": "9:11",
+       "clock": "8:32",
        "teams": [
         {
          "name": "Los Angeles Chargers",
