@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 6:47 AM PT",
+ "updated": "Dec 13, 2026, 9:15 AM PT",
  "record": {
   "w": 405,
   "l": 429,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-12"
  },
- "pending": 18,
+ "pending": 19,
  "latest": [
   {
    "n": 1325,
@@ -127,54 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1326,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger La Paz: Lucas Andrade Da Silva vs Luis Carlos Alvarez Valdes",
-   "pick": "Lucas Andrade Da Silva ML",
-   "odds": 123,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-13T07:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Lucas Andrade Da Silva",
-      "label": "Lucas Andrade Da Silva ML",
-      "snapshot": {
-       "source": "tennis-explorer",
-       "path": "tennis/explorer",
-       "event": "3402444",
-       "state": "pre",
-       "detail": "Scheduled",
-       "tennis": [
-        {
-         "name": "Alvarez Valdes L.",
-         "winner": false,
-         "sets": []
-        },
-        {
-         "name": "Andrade Da Silva L.",
-         "winner": false,
-         "sets": []
-        }
-       ],
-       "tour": "La Paz challenger"
-      },
-      "path": "tennis/explorer",
-      "event": "3402444",
-      "source": "tennis-explorer",
-      "date": "20261213"
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1283,
    "league": "NFL",
@@ -874,6 +826,105 @@
    }
   },
   {
+   "n": 1334,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "2-Leg 1st Half Team Total Parlay",
+   "pick": "Tennessee Titans 1H Team Total Over 10.0 (-110, TEN @ DET) + New Orleans Saints 1H Team Total Over 9.5 (-125, NO @ CAR)",
+   "odds": 244,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Tennessee Titans",
+      "ou": "O",
+      "line": 10.0,
+      "scope": "1H",
+      "label": "Tennessee Titans O 10.0",
+      "path": "football/nfl",
+      "event": "401873117",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/13 - 1:00 PM EST",
+       "start": "2026-12-13T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Detroit Lions",
+         "short": "Lions",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "team_total",
+      "side": "New Orleans Saints",
+      "ou": "O",
+      "line": 9.5,
+      "scope": "1H",
+      "label": "New Orleans Saints O 9.5",
+      "path": "football/nfl",
+      "event": "401873115",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/13 - 1:00 PM EST",
+       "start": "2026-12-13T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New Orleans Saints",
+         "short": "Saints",
+         "abbr": "NO",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "parlay"
+   }
+  },
+  {
    "n": 1327,
    "league": "NCAAB",
    "type": "Spread",
@@ -1161,7 +1212,56 @@
    }
   }
  ],
- "awaiting": [],
+ "awaiting": [
+  {
+   "n": 1326,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger La Paz: Lucas Andrade Da Silva vs Luis Carlos Alvarez Valdes",
+   "pick": "Lucas Andrade Da Silva ML",
+   "odds": 123,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T07:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Lucas Andrade Da Silva",
+      "label": "Lucas Andrade Da Silva ML",
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3402444",
+       "state": "pre",
+       "detail": "Scheduled",
+       "tennis": [
+        {
+         "name": "Alvarez Valdes L.",
+         "winner": false,
+         "sets": []
+        },
+        {
+         "name": "Andrade Da Silva L.",
+         "winner": false,
+         "sets": []
+        }
+       ],
+       "tour": "La Paz challenger"
+      },
+      "path": "tennis/explorer",
+      "event": "3402444",
+      "source": "tennis-explorer",
+      "date": "20261213"
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  }
+ ],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
