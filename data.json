@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 3:22 PM PT",
+ "updated": "Dec 13, 2026, 3:25 PM PT",
  "record": {
   "w": 413,
   "l": 437,
@@ -212,10 +212,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:47 - 4th",
+       "detail": "13:12 - 4th",
        "start": "2026-12-13T21:05Z",
        "period": 4,
-       "clock": "14:47",
+       "clock": "13:12",
        "teams": [
         {
          "name": "Los Angeles Chargers",
@@ -410,19 +410,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of OT",
+       "detail": "4:07 - 2OT",
        "start": "2026-12-13T21:00Z",
-       "period": 3,
-       "clock": "0:00",
+       "period": 4,
+       "clock": "4:07",
        "teams": [
         {
          "name": "Lipscomb Bisons",
          "short": "Bisons",
          "abbr": "LIP",
-         "score": 96,
+         "score": 98,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -432,10 +433,11 @@
          "name": "Eastern Kentucky Colonels",
          "short": "Colonels",
          "abbr": "EKU",
-         "score": 96,
+         "score": 98,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -510,10 +512,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:47 - 4th",
+       "detail": "13:12 - 4th",
        "start": "2026-12-13T21:05Z",
        "period": 4,
-       "clock": "14:47",
+       "clock": "13:12",
        "teams": [
         {
          "name": "Los Angeles Chargers",
