@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 12:49 PM PT",
+ "updated": "Dec 13, 2026, 12:52 PM PT",
  "record": {
   "w": 405,
   "l": 429,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-12"
  },
- "pending": 21,
+ "pending": 22,
  "latest": [
   {
    "n": 1325,
@@ -242,6 +242,41 @@
    }
   },
   {
+   "n": 1337,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "2-Leg Player Props Parlay",
+   "pick": "Blake Corum (LAR) Over 96.5 rush+rec yards (-115, LAR @ SF) + Ashton Jeanty (LV) Over 74.5 rush+rec yards (-115, LAC @ LV)",
+   "odds": 250,
+   "units": 2.25,
+   "gap": null,
+   "start": "2026-12-13T13:05:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Blake Corum",
+      "ou": "O",
+      "line": 96.5,
+      "label": "Blake Corum O 96.5",
+      "unverified": true
+     },
+     {
+      "kind": "team_total",
+      "side": "Ashton Jeanty",
+      "ou": "O",
+      "line": 74.5,
+      "label": "Ashton Jeanty O 74.5",
+      "unverified": true
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "parlay"
+   }
+  },
+  {
    "n": 1285,
    "league": "NFL",
    "type": "Spread",
@@ -441,10 +476,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:20 - 4th",
+       "detail": "7:50 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "9:20",
+       "clock": "7:50",
        "teams": [
         {
          "name": "Tampa Bay Buccaneers",
@@ -509,10 +544,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:09 - 4th",
+       "detail": "6:46 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "8:09",
+       "clock": "6:46",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -577,10 +612,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:08 - 4th",
+       "detail": "3:53 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "4:08",
+       "clock": "3:53",
        "teams": [
         {
          "name": "Kansas City Chiefs",
@@ -644,10 +679,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:41 - 4th",
+       "detail": "3:05 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "4:41",
+       "clock": "3:05",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -711,10 +746,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:08 - 4th",
+       "detail": "3:53 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "4:08",
+       "clock": "3:53",
        "teams": [
         {
          "name": "Kansas City Chiefs",
@@ -779,10 +814,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:56 - 4th",
+       "detail": "0:28 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "1:56",
+       "clock": "0:28",
        "teams": [
         {
          "name": "Houston Texans",
@@ -902,10 +937,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:57 - 4th",
+       "detail": "1:45 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "1:57",
+       "clock": "1:45",
        "teams": [
         {
          "name": "Atlanta Falcons",
@@ -970,10 +1005,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:09 - 4th",
+       "detail": "6:46 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "8:09",
+       "clock": "6:46",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1039,10 +1074,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:55 - 4th",
+       "detail": "5:51 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "7:55",
+       "clock": "5:51",
        "teams": [
         {
          "name": "Denver Broncos",
@@ -1109,10 +1144,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:41 - 4th",
+       "detail": "3:05 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "4:41",
+       "clock": "3:05",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1179,10 +1214,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:08 - 4th",
+       "detail": "3:53 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "4:08",
+       "clock": "3:53",
        "teams": [
         {
          "name": "Kansas City Chiefs",
@@ -1309,10 +1344,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:41 - 4th",
+       "detail": "3:05 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "4:41",
+       "clock": "3:05",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1359,10 +1394,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:09 - 4th",
+       "detail": "6:46 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "8:09",
+       "clock": "6:46",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1427,10 +1462,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:57 - 4th",
+       "detail": "1:45 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "1:57",
+       "clock": "1:45",
        "teams": [
         {
          "name": "Atlanta Falcons",
@@ -1495,10 +1530,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:09 - 4th",
+       "detail": "6:46 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "8:09",
+       "clock": "6:46",
        "teams": [
         {
          "name": "New Orleans Saints",

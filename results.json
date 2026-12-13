@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 12:49 PM PT",
+ "updated": "Dec 13, 2026, 12:52 PM PT",
  "record": {
   "w": 405,
   "l": 429,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-12"
  },
- "pending": 21,
+ "pending": 22,
  "plays": [
   {
    "n": 334,
@@ -13881,6 +13881,22 @@
    "pick": "Over 72.5 LIVE",
    "odds": -118,
    "units": 5.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1337,
+   "date": "2026-12-13",
+   "day": "2026-12-13",
+   "league": "NFL",
+   "market": "parlay",
+   "market_label": "Parlay",
+   "ticket": "parlay",
+   "matchup": "2-Leg Player Props Parlay",
+   "pick": "Blake Corum (LAR) Over 96.5 rush+rec yards (-115, LAR @ SF) + Ashton Jeanty (LV) Over 74.5 rush+rec yards (-115, LAC @ LV)",
+   "odds": 250,
+   "units": 2.25,
    "result": null,
    "pl": null,
    "pending": true
