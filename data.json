@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 9:46 AM PT",
+ "updated": "Dec 13, 2026, 10:03 AM PT",
  "record": {
   "w": 405,
   "l": 429,
@@ -127,803 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1283,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Tampa Bay Buccaneers @ Baltimore Ravens",
-   "pick": "Baltimore Ravens -2.5",
-   "odds": -105,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-13T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Baltimore Ravens",
-      "line": -2.5,
-      "label": "Baltimore Ravens -2.5",
-      "path": "football/nfl",
-      "event": "401873116",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 1:00 PM EST",
-       "start": "2026-12-13T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Tampa Bay Buccaneers",
-         "short": "Buccaneers",
-         "abbr": "TB",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Baltimore Ravens",
-         "short": "Ravens",
-         "abbr": "BAL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1286,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "New Orleans Saints @ Carolina Panthers",
-   "pick": "Over 46",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-13T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 46.0,
-      "label": "O 46.0",
-      "path": "football/nfl",
-      "event": "401873115",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 1:00 PM EST",
-       "start": "2026-12-13T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New Orleans Saints",
-         "short": "Saints",
-         "abbr": "NO",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Carolina Panthers",
-         "short": "Panthers",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1288,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Kansas City Chiefs @ Cincinnati Bengals",
-   "pick": "Over 47",
-   "odds": -109,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-13T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 47.0,
-      "label": "O 47.0",
-      "path": "football/nfl",
-      "event": "401873119",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 1:00 PM EST",
-       "start": "2026-12-13T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1290,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Tennessee Titans @ Detroit Lions",
-   "pick": "Detroit Lions -8",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-13T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Detroit Lions",
-      "line": -8.0,
-      "label": "Detroit Lions -8",
-      "path": "football/nfl",
-      "event": "401873117",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 1:00 PM EST",
-       "start": "2026-12-13T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Tennessee Titans",
-         "short": "Titans",
-         "abbr": "TEN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Detroit Lions",
-         "short": "Lions",
-         "abbr": "DET",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1291,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Kansas City Chiefs @ Cincinnati Bengals",
-   "pick": "Cincinnati Bengals +2.5",
-   "odds": 100,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-13T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Cincinnati Bengals",
-      "line": 2.5,
-      "label": "Cincinnati Bengals +2.5",
-      "path": "football/nfl",
-      "event": "401873119",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 1:00 PM EST",
-       "start": "2026-12-13T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1317,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Houston Texans @ Washington Commanders",
-   "pick": "Over 45",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-13T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 45.0,
-      "label": "O 45.0",
-      "path": "football/nfl",
-      "event": "401873113",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 1:00 PM EST",
-       "start": "2026-12-13T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Houston Texans",
-         "short": "Texans",
-         "abbr": "HOU",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Washington Commanders",
-         "short": "Commanders",
-         "abbr": "WSH",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1328,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Atlanta Falcons @ Cleveland Browns",
-   "pick": "POTD \u2014 Shedeur Sanders Over 27.5 rushing yards",
-   "odds": -135,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-12-13T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "POTD \u2014 Shedeur Sanders",
-      "ou": "O",
-      "line": 27.5,
-      "stat": "rushing yards -135",
-      "label": "POTD \u2014 Shedeur Sanders O 27.5 rushing yards -135",
-      "path": "football/nfl",
-      "event": "401873110",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 1:00 PM EST",
-       "start": "2026-12-13T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Atlanta Falcons",
-         "short": "Falcons",
-         "abbr": "ATL",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Cleveland Browns",
-         "short": "Browns",
-         "abbr": "CLE",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1329,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "New Orleans Saints @ Carolina Panthers",
-   "pick": "Audric Estime Anytime TD",
-   "odds": 310,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-13T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Audric Estime Anytime TD",
-      "line": 310.0,
-      "label": "Audric Estime Anytime TD +310",
-      "path": "football/nfl",
-      "event": "401873115",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 1:00 PM EST",
-       "start": "2026-12-13T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New Orleans Saints",
-         "short": "Saints",
-         "abbr": "NO",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Carolina Panthers",
-         "short": "Panthers",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1330,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Denver Broncos @ New York Jets",
-   "pick": "Pat Bryant Over 37.5 receiving yards",
-   "odds": -115,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-13T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Pat Bryant",
-      "ou": "O",
-      "line": 37.5,
-      "stat": "receiving yards -115",
-      "label": "Pat Bryant O 37.5 receiving yards -115",
-      "path": "football/nfl",
-      "event": "401873112",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 1:00 PM EST",
-       "start": "2026-12-13T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New York Jets",
-         "short": "Jets",
-         "abbr": "NYJ",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1331,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Tennessee Titans @ Detroit Lions",
-   "pick": "Cam Ward Over 16.5 rushing yards",
-   "odds": -115,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-13T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Cam Ward",
-      "ou": "O",
-      "line": 16.5,
-      "stat": "rushing yards -115",
-      "label": "Cam Ward O 16.5 rushing yards -115",
-      "path": "football/nfl",
-      "event": "401873117",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 1:00 PM EST",
-       "start": "2026-12-13T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Tennessee Titans",
-         "short": "Titans",
-         "abbr": "TEN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Detroit Lions",
-         "short": "Lions",
-         "abbr": "DET",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1332,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Kansas City Chiefs @ Cincinnati Bengals",
-   "pick": "Cyrus Allen Over 11.5 receiving yards",
-   "odds": -120,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-13T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Cyrus Allen",
-      "ou": "O",
-      "line": 11.5,
-      "stat": "receiving yards -120",
-      "label": "Cyrus Allen O 11.5 receiving yards -120",
-      "path": "football/nfl",
-      "event": "401873119",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 1:00 PM EST",
-       "start": "2026-12-13T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1333,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "5-Leg Player Props Parlay",
-   "pick": "Shedeur Sanders O27.5 rush yds (-135) + Audric Estime Anytime TD (+310) + Pat Bryant O37.5 rec yds (-115) + Cam Ward O16.5 rush yds (-115) + Cyrus Allen O11.5 rec yds (-120)",
-   "odds": 4473,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-13T10:00:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Shedeur Sanders",
-      "ou": "O",
-      "line": 27.5,
-      "label": "Shedeur Sanders O 27.5",
-      "unverified": true
-     },
-     {
-      "kind": "prop",
-      "player": "Audric Estime",
-      "ou": "O",
-      "line": 0.5,
-      "stat": "anytime td",
-      "label": "Audric Estime O 0.5 anytime td",
-      "unverified": true
-     },
-     {
-      "kind": "team_total",
-      "side": "Pat Bryant",
-      "ou": "O",
-      "line": 37.5,
-      "label": "Pat Bryant O 37.5",
-      "unverified": true
-     },
-     {
-      "kind": "team_total",
-      "side": "Cam Ward",
-      "ou": "O",
-      "line": 16.5,
-      "label": "Cam Ward O 16.5",
-      "unverified": true
-     },
-     {
-      "kind": "team_total",
-      "side": "Cyrus Allen",
-      "ou": "O",
-      "line": 11.5,
-      "label": "Cyrus Allen O 11.5",
-      "unverified": true
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "parlay"
-   }
-  },
-  {
-   "n": 1334,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "2-Leg 1st Half Team Total Parlay",
-   "pick": "Tennessee Titans 1H Team Total Over 10.0 (-110, TEN @ DET) + New Orleans Saints 1H Team Total Over 9.5 (-125, NO @ CAR)",
-   "odds": 244,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-13T10:00:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Tennessee Titans",
-      "ou": "O",
-      "line": 10.0,
-      "scope": "1H",
-      "label": "Tennessee Titans O 10.0",
-      "path": "football/nfl",
-      "event": "401873117",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 1:00 PM EST",
-       "start": "2026-12-13T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Tennessee Titans",
-         "short": "Titans",
-         "abbr": "TEN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Detroit Lions",
-         "short": "Lions",
-         "abbr": "DET",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "team_total",
-      "side": "New Orleans Saints",
-      "ou": "O",
-      "line": 9.5,
-      "scope": "1H",
-      "label": "New Orleans Saints O 9.5",
-      "path": "football/nfl",
-      "event": "401873115",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 1:00 PM EST",
-       "start": "2026-12-13T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New Orleans Saints",
-         "short": "Saints",
-         "abbr": "NO",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Carolina Panthers",
-         "short": "Panthers",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "parlay"
-   }
-  },
   {
    "n": 1327,
    "league": "NCAAB",
@@ -1214,6 +417,375 @@
  ],
  "awaiting": [
   {
+   "n": 1283,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Tampa Bay Buccaneers @ Baltimore Ravens",
+   "pick": "Baltimore Ravens -2.5",
+   "odds": -105,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Baltimore Ravens",
+      "line": -2.5,
+      "label": "Baltimore Ravens -2.5",
+      "path": "football/nfl",
+      "event": "401873116",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-13T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Tampa Bay Buccaneers",
+         "short": "Buccaneers",
+         "abbr": "TB",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Baltimore Ravens",
+         "short": "Ravens",
+         "abbr": "BAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1286,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "New Orleans Saints @ Carolina Panthers",
+   "pick": "Over 46",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 46.0,
+      "label": "O 46.0",
+      "path": "football/nfl",
+      "event": "401873115",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-13T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "New Orleans Saints",
+         "short": "Saints",
+         "abbr": "NO",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1288,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Kansas City Chiefs @ Cincinnati Bengals",
+   "pick": "Over 47",
+   "odds": -109,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 47.0,
+      "label": "O 47.0",
+      "path": "football/nfl",
+      "event": "401873119",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-13T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1290,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Tennessee Titans @ Detroit Lions",
+   "pick": "Detroit Lions -8",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Detroit Lions",
+      "line": -8.0,
+      "label": "Detroit Lions -8",
+      "path": "football/nfl",
+      "event": "401873117",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-13T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Detroit Lions",
+         "short": "Lions",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1291,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Kansas City Chiefs @ Cincinnati Bengals",
+   "pick": "Cincinnati Bengals +2.5",
+   "odds": 100,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Cincinnati Bengals",
+      "line": 2.5,
+      "label": "Cincinnati Bengals +2.5",
+      "path": "football/nfl",
+      "event": "401873119",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-13T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1317,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Houston Texans @ Washington Commanders",
+   "pick": "Over 45",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 45.0,
+      "label": "O 45.0",
+      "path": "football/nfl",
+      "event": "401873113",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-13T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Houston Texans",
+         "short": "Texans",
+         "abbr": "HOU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Washington Commanders",
+         "short": "Commanders",
+         "abbr": "WSH",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1326,
    "league": "Tennis",
    "type": "Moneyline",
@@ -1265,6 +837,490 @@
     ],
     "sport": "Tennis",
     "ticket": "single"
+   }
+  },
+  {
+   "n": 1328,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Atlanta Falcons @ Cleveland Browns",
+   "pick": "POTD \u2014 Shedeur Sanders Over 27.5 rushing yards",
+   "odds": -135,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "POTD \u2014 Shedeur Sanders",
+      "ou": "O",
+      "line": 27.5,
+      "stat": "rushing yards -135",
+      "label": "POTD \u2014 Shedeur Sanders O 27.5 rushing yards -135",
+      "path": "football/nfl",
+      "event": "401873110",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-13T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Atlanta Falcons",
+         "short": "Falcons",
+         "abbr": "ATL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Cleveland Browns",
+         "short": "Browns",
+         "abbr": "CLE",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1329,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "New Orleans Saints @ Carolina Panthers",
+   "pick": "Audric Estime Anytime TD",
+   "odds": 310,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Audric Estime Anytime TD",
+      "line": 310.0,
+      "label": "Audric Estime Anytime TD +310",
+      "path": "football/nfl",
+      "event": "401873115",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-13T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "New Orleans Saints",
+         "short": "Saints",
+         "abbr": "NO",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1330,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Denver Broncos @ New York Jets",
+   "pick": "Pat Bryant Over 37.5 receiving yards",
+   "odds": -115,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Pat Bryant",
+      "ou": "O",
+      "line": 37.5,
+      "stat": "receiving yards -115",
+      "label": "Pat Bryant O 37.5 receiving yards -115",
+      "path": "football/nfl",
+      "event": "401873112",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-13T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Denver Broncos",
+         "short": "Broncos",
+         "abbr": "DEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "New York Jets",
+         "short": "Jets",
+         "abbr": "NYJ",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1331,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Tennessee Titans @ Detroit Lions",
+   "pick": "Cam Ward Over 16.5 rushing yards",
+   "odds": -115,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Cam Ward",
+      "ou": "O",
+      "line": 16.5,
+      "stat": "rushing yards -115",
+      "label": "Cam Ward O 16.5 rushing yards -115",
+      "path": "football/nfl",
+      "event": "401873117",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-13T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Detroit Lions",
+         "short": "Lions",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1332,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Kansas City Chiefs @ Cincinnati Bengals",
+   "pick": "Cyrus Allen Over 11.5 receiving yards",
+   "odds": -120,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Cyrus Allen",
+      "ou": "O",
+      "line": 11.5,
+      "stat": "receiving yards -120",
+      "label": "Cyrus Allen O 11.5 receiving yards -120",
+      "path": "football/nfl",
+      "event": "401873119",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-13T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1333,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "5-Leg Player Props Parlay",
+   "pick": "Shedeur Sanders O27.5 rush yds (-135) + Audric Estime Anytime TD (+310) + Pat Bryant O37.5 rec yds (-115) + Cam Ward O16.5 rush yds (-115) + Cyrus Allen O11.5 rec yds (-120)",
+   "odds": 4473,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Shedeur Sanders",
+      "ou": "O",
+      "line": 27.5,
+      "label": "Shedeur Sanders O 27.5",
+      "unverified": true
+     },
+     {
+      "kind": "prop",
+      "player": "Audric Estime",
+      "ou": "O",
+      "line": 0.5,
+      "stat": "anytime td",
+      "label": "Audric Estime O 0.5 anytime td",
+      "unverified": true
+     },
+     {
+      "kind": "team_total",
+      "side": "Pat Bryant",
+      "ou": "O",
+      "line": 37.5,
+      "label": "Pat Bryant O 37.5",
+      "unverified": true
+     },
+     {
+      "kind": "team_total",
+      "side": "Cam Ward",
+      "ou": "O",
+      "line": 16.5,
+      "label": "Cam Ward O 16.5",
+      "unverified": true
+     },
+     {
+      "kind": "team_total",
+      "side": "Cyrus Allen",
+      "ou": "O",
+      "line": 11.5,
+      "label": "Cyrus Allen O 11.5",
+      "unverified": true
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "parlay"
+   }
+  },
+  {
+   "n": 1334,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "2-Leg 1st Half Team Total Parlay",
+   "pick": "Tennessee Titans 1H Team Total Over 10.0 (-110, TEN @ DET) + New Orleans Saints 1H Team Total Over 9.5 (-125, NO @ CAR)",
+   "odds": 244,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Tennessee Titans",
+      "ou": "O",
+      "line": 10.0,
+      "scope": "1H",
+      "label": "Tennessee Titans O 10.0",
+      "path": "football/nfl",
+      "event": "401873117",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-13T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Detroit Lions",
+         "short": "Lions",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "team_total",
+      "side": "New Orleans Saints",
+      "ou": "O",
+      "line": 9.5,
+      "scope": "1H",
+      "label": "New Orleans Saints O 9.5",
+      "path": "football/nfl",
+      "event": "401873115",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-13T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "New Orleans Saints",
+         "short": "Saints",
+         "abbr": "NO",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "parlay"
    }
   }
  ],
