@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 11:04 AM PT",
+ "updated": "Dec 13, 2026, 11:07 AM PT",
  "record": {
   "w": 405,
   "l": 429,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-12"
  },
- "pending": 19,
+ "pending": 20,
  "latest": [
   {
    "n": 1325,
@@ -441,10 +441,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:10 - 2nd",
+       "detail": "5:15 - 2nd",
        "start": "2026-12-13T18:00Z",
        "period": 2,
-       "clock": "6:10",
+       "clock": "5:15",
        "teams": [
         {
          "name": "Tampa Bay Buccaneers",
@@ -505,10 +505,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:03 - 2nd",
+       "detail": "8:43 - 2nd",
        "start": "2026-12-13T18:00Z",
        "period": 2,
-       "clock": "9:03",
+       "clock": "8:43",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -569,10 +569,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:28 - 2nd",
+       "detail": "5:19 - 2nd",
        "start": "2026-12-13T18:00Z",
        "period": 2,
-       "clock": "6:28",
+       "clock": "5:19",
        "teams": [
         {
          "name": "Kansas City Chiefs",
@@ -632,10 +632,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:53 - 2nd",
+       "detail": "7:13 - 2nd",
        "start": "2026-12-13T18:00Z",
        "period": 2,
-       "clock": "8:53",
+       "clock": "7:13",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -695,10 +695,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:28 - 2nd",
+       "detail": "5:19 - 2nd",
        "start": "2026-12-13T18:00Z",
        "period": 2,
-       "clock": "6:28",
+       "clock": "5:19",
        "teams": [
         {
          "name": "Kansas City Chiefs",
@@ -759,10 +759,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:54 - 2nd",
+       "detail": "0:50 - 2nd",
        "start": "2026-12-13T18:00Z",
        "period": 2,
-       "clock": "0:54",
+       "clock": "0:50",
        "teams": [
         {
          "name": "Houston Texans",
@@ -878,10 +878,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "0:53 - 2nd",
        "start": "2026-12-13T18:00Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "0:53",
        "teams": [
         {
          "name": "Atlanta Falcons",
@@ -942,10 +942,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:03 - 2nd",
+       "detail": "8:43 - 2nd",
        "start": "2026-12-13T18:00Z",
        "period": 2,
-       "clock": "9:03",
+       "clock": "8:43",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1007,10 +1007,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:30 - 2nd",
+       "detail": "7:32 - 2nd",
        "start": "2026-12-13T18:00Z",
        "period": 2,
-       "clock": "8:30",
+       "clock": "7:32",
        "teams": [
         {
          "name": "Denver Broncos",
@@ -1073,10 +1073,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:53 - 2nd",
+       "detail": "7:13 - 2nd",
        "start": "2026-12-13T18:00Z",
        "period": 2,
-       "clock": "8:53",
+       "clock": "7:13",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1139,10 +1139,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:28 - 2nd",
+       "detail": "5:19 - 2nd",
        "start": "2026-12-13T18:00Z",
        "period": 2,
-       "clock": "6:28",
+       "clock": "5:19",
        "teams": [
         {
          "name": "Kansas City Chiefs",
@@ -1265,10 +1265,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:53 - 2nd",
+       "detail": "7:13 - 2nd",
        "start": "2026-12-13T18:00Z",
        "period": 2,
-       "clock": "8:53",
+       "clock": "7:13",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -1311,10 +1311,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:03 - 2nd",
+       "detail": "8:43 - 2nd",
        "start": "2026-12-13T18:00Z",
        "period": 2,
-       "clock": "9:03",
+       "clock": "8:43",
        "teams": [
         {
          "name": "New Orleans Saints",
@@ -1347,6 +1347,70 @@
     ],
     "sport": "NFL",
     "ticket": "parlay"
+   }
+  },
+  {
+   "n": 1335,
+   "league": "NFL",
+   "type": "Team Total",
+   "matchup": "Atlanta Falcons @ Cleveland Browns",
+   "pick": "Atlanta Falcons Team Total Under 10.5 LIVE",
+   "odds": -154,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-13T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Atlanta Falcons",
+      "ou": "U",
+      "line": 10.5,
+      "label": "Atlanta Falcons U 10.5",
+      "path": "football/nfl",
+      "event": "401873110",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "0:53 - 2nd",
+       "start": "2026-12-13T18:00Z",
+       "period": 2,
+       "clock": "0:53",
+       "teams": [
+        {
+         "name": "Atlanta Falcons",
+         "short": "Falcons",
+         "abbr": "ATL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        },
+        {
+         "name": "Cleveland Browns",
+         "short": "Browns",
+         "abbr": "CLE",
+         "score": 17,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
    }
   }
  ],
