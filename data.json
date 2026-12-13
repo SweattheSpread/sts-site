@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 4:08 PM PT",
+ "updated": "Dec 12, 2026, 4:18 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -127,125 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1318,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Vegas Golden Knights @ Toronto Maple Leafs",
-   "pick": "Under 6",
-   "odds": -102,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-12T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 6.0,
-      "label": "U 6.0",
-      "path": "hockey/nhl",
-      "event": "401892914",
-      "date": "20261212",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-13T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Golden Knights",
-         "short": "VGK",
-         "abbr": "VGK",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Maple Leafs",
-         "short": "TOR",
-         "abbr": "TOR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020519
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1321,
-   "league": "NHL",
-   "type": "Parlay",
-   "matchup": "2-leg parlay",
-   "pick": "(1) Florida Panthers @ Detroit Red Wings Florida Panthers ML; (2) Vancouver Canucks @ Los Angeles Kings Los Angeles Kings ML",
-   "odds": 109,
-   "units": 1.5,
-   "gap": null,
-   "start": "2026-12-12T16:10:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Florida Panthers @ Detroit Red Wings Florida Panthers",
-      "label": "Florida Panthers @ Detroit Red Wings Florida Panthers ML",
-      "path": "hockey/nhl",
-      "event": "401892916",
-      "date": "20261212",
-      "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "20:00 - 1st",
-       "start": "2026-12-13T00:00Z",
-       "period": 1,
-       "clock": "20:00",
-       "teams": [
-        {
-         "name": "Florida Panthers",
-         "short": "Panthers",
-         "abbr": "FLA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": [
-          0
-         ]
-        },
-        {
-         "name": "Detroit Red Wings",
-         "short": "Red Wings",
-         "abbr": "DET",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": [
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "parlay"
-   }
-  },
   {
    "n": 1319,
    "league": "NHL",
@@ -962,10 +843,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 20:00",
+       "detail": "P1 13:28",
        "start": "2026-12-13T00:00:00Z",
        "period": 1,
-       "clock": "20:00",
+       "clock": "13:28",
        "teams": [
         {
          "name": "Panthers",
@@ -980,13 +861,72 @@
          "name": "Red Wings",
          "short": "DET",
          "abbr": "DET",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
         }
        ],
        "nhl_id": 2026020521
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1318,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Vegas Golden Knights @ Toronto Maple Leafs",
+   "pick": "Under 6",
+   "odds": -102,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-12T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 6.0,
+      "label": "U 6.0",
+      "path": "hockey/nhl",
+      "event": "401892914",
+      "date": "20261212",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:12",
+       "start": "2026-12-13T00:00:00Z",
+       "period": 1,
+       "clock": "18:12",
+       "teams": [
+        {
+         "name": "Golden Knights",
+         "short": "VGK",
+         "abbr": "VGK",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Maple Leafs",
+         "short": "TOR",
+         "abbr": "TOR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020519
       },
       "source": "nhl"
      }
@@ -1021,6 +961,66 @@
    }
   },
   {
+   "n": 1321,
+   "league": "NHL",
+   "type": "Parlay",
+   "matchup": "2-leg parlay",
+   "pick": "(1) Florida Panthers @ Detroit Red Wings Florida Panthers ML; (2) Vancouver Canucks @ Los Angeles Kings Los Angeles Kings ML",
+   "odds": 109,
+   "units": 1.5,
+   "gap": null,
+   "start": "2026-12-12T16:10:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Florida Panthers @ Detroit Red Wings Florida Panthers",
+      "label": "Florida Panthers @ Detroit Red Wings Florida Panthers ML",
+      "path": "hockey/nhl",
+      "event": "401892916",
+      "date": "20261212",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "13:23 - 1st",
+       "start": "2026-12-13T00:00Z",
+       "period": 1,
+       "clock": "13:23",
+       "teams": [
+        {
+         "name": "Florida Panthers",
+         "short": "Panthers",
+         "abbr": "FLA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Detroit Red Wings",
+         "short": "Red Wings",
+         "abbr": "DET",
+         "score": 1,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "parlay"
+   }
+  },
+  {
    "n": 1323,
    "league": "NHL",
    "type": "Over/Under",
@@ -1047,10 +1047,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 20:00",
+       "detail": "P1 13:24",
        "start": "2026-12-13T00:00:00Z",
        "period": 1,
-       "clock": "20:00",
+       "clock": "13:24",
        "teams": [
         {
          "name": "Ducks",
