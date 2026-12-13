@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 12:34 AM PT",
+ "updated": "Dec 13, 2026, 4:17 AM PT",
  "record": {
   "w": 404,
   "l": 430,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-12"
  },
- "pending": 10,
+ "pending": 12,
  "plays": [
   {
    "n": 334,
@@ -13704,6 +13704,38 @@
    "matchup": "Houston Texans @ Washington Commanders",
    "pick": "Over 45",
    "odds": -110,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1326,
+   "date": "2026-12-13",
+   "day": "2026-12-13",
+   "league": "Tennis",
+   "market": "ml",
+   "market_label": "Moneyline",
+   "ticket": "single",
+   "matchup": "Challenger La Paz: Lucas Andrade Da Silva vs Luis Carlos Alvarez Valdes",
+   "pick": "Lucas Andrade Da Silva ML",
+   "odds": 123,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1327,
+   "date": "2026-12-13",
+   "day": "2026-12-13",
+   "league": "NCAAB",
+   "market": "spread",
+   "market_label": "Spread",
+   "ticket": "single",
+   "matchup": "Lipscomb @ Eastern Kentucky",
+   "pick": "Eastern Kentucky +1.5",
+   "odds": -115,
    "units": 1.0,
    "result": null,
    "pl": null,

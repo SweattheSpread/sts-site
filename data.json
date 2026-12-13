@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 12:34 AM PT",
+ "updated": "Dec 13, 2026, 4:17 AM PT",
  "record": {
   "w": 404,
   "l": 430,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-12"
  },
- "pending": 10,
+ "pending": 12,
  "latest": [
   {
    "n": 1325,
@@ -127,6 +127,54 @@
   }
  ],
  "picks": [
+  {
+   "n": 1326,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger La Paz: Lucas Andrade Da Silva vs Luis Carlos Alvarez Valdes",
+   "pick": "Lucas Andrade Da Silva ML",
+   "odds": 123,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T07:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Lucas Andrade Da Silva",
+      "label": "Lucas Andrade Da Silva ML",
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3402444",
+       "state": "pre",
+       "detail": "Scheduled",
+       "tennis": [
+        {
+         "name": "Alvarez Valdes L.",
+         "winner": false,
+         "sets": []
+        },
+        {
+         "name": "Andrade Da Silva L.",
+         "winner": false,
+         "sets": []
+        }
+       ],
+       "tour": "La Paz challenger"
+      },
+      "path": "tennis/explorer",
+      "event": "3402444",
+      "source": "tennis-explorer",
+      "date": "20261213"
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1283,
    "league": "NFL",
@@ -469,6 +517,63 @@
      }
     ],
     "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1327,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Lipscomb @ Eastern Kentucky",
+   "pick": "Eastern Kentucky +1.5",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T13:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Eastern Kentucky",
+      "line": 1.5,
+      "label": "Eastern Kentucky +1.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920712",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/13 - 4:00 PM EST",
+       "start": "2026-12-13T21:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Lipscomb Bisons",
+         "short": "Bisons",
+         "abbr": "LIP",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Eastern Kentucky Colonels",
+         "short": "Colonels",
+         "abbr": "EKU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
     "ticket": "single"
    }
   },
