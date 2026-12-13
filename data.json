@@ -1,129 +1,129 @@
 {
- "updated": "Dec 12, 2026, 11:33 PM PT",
+ "updated": "Dec 12, 2026, 11:36 PM PT",
  "record": {
-  "w": 401,
-  "l": 424,
+  "w": 405,
+  "l": 429,
   "p": 5,
-  "n": 830,
-  "units": 11.0,
-  "risked": 1241.2,
-  "roi": 0.89,
+  "n": 839,
+  "units": 11.09,
+  "risked": 1253.7,
+  "roi": 0.88,
   "first": "2026-10-12",
-  "last": "2026-12-11"
+  "last": "2026-12-12"
  },
- "pending": 19,
+ "pending": 10,
  "latest": [
   {
-   "n": 1313,
-   "date": "2026-12-11",
-   "day": "2026-12-11",
-   "league": "Tennis",
+   "n": 1325,
+   "date": "2026-12-12",
+   "day": "2026-12-12",
+   "league": "NBA",
    "type": "Spread",
-   "matchup": "Challenger Copenhagen: Buvaysar Gadamauri vs Daniel De Jonge",
-   "pick": "Daniel De Jonge +1.5 sets",
-   "odds": -143,
+   "matchup": "Golden State Warriors @ Cleveland Cavaliers",
+   "pick": "Cleveland Cavaliers -4.5 LIVE",
+   "odds": -118,
    "units": 1.5,
+   "result": "L",
+   "pl": -1.5,
+   "ticket": "single"
+  },
+  {
+   "n": 1324,
+   "date": "2026-12-12",
+   "day": "2026-12-12",
+   "league": "NHL",
+   "type": "Team Total",
+   "matchup": "Pittsburgh Penguins @ Tampa Bay Lightning",
+   "pick": "Pittsburgh Penguins team total Under 1.5 LIVE",
+   "odds": 210,
+   "units": 0.75,
    "result": "W",
-   "pl": 1.05,
+   "pl": 1.58,
    "ticket": "single"
   },
   {
-   "n": 1312,
-   "date": "2026-12-11",
-   "day": "2026-12-11",
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger Copenhagen: Buvaysar Gadamauri vs Daniel De Jonge",
-   "pick": "Daniel De Jonge ML",
-   "odds": 195,
-   "units": 0.5,
-   "result": "L",
-   "pl": -0.5,
-   "ticket": "single"
-  },
-  {
-   "n": 1298,
-   "date": "2026-12-11",
-   "day": "2026-12-11",
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger La Paz: Lucas Andrade Da Silva vs Juan Pablo Ficovich",
-   "pick": "Lucas Andrade Da Silva ML",
-   "odds": -175,
-   "units": 1.0,
-   "result": "W",
-   "pl": 0.57,
-   "ticket": "single"
-  },
-  {
-   "n": 1311,
-   "date": "2026-12-10",
-   "day": "2026-12-10",
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Cal St. Fullerton @ Idaho St.",
-   "pick": "Cal St. Fullerton Titans +1",
-   "odds": -110,
-   "units": 1.0,
-   "result": "W",
-   "pl": 0.91,
-   "ticket": "single"
-  },
-  {
-   "n": 1310,
-   "date": "2026-12-10",
-   "day": "2026-12-10",
-   "league": "NFL",
+   "n": 1323,
+   "date": "2026-12-12",
+   "day": "2026-12-12",
+   "league": "NHL",
    "type": "Over/Under",
-   "matchup": "Minnesota Vikings @ New England Patriots",
-   "pick": "Over 40",
-   "odds": -108,
-   "units": 1.0,
+   "matchup": "Anaheim Ducks @ Buffalo Sabres",
+   "pick": "1st Period Over 2.5 goals",
+   "odds": 200,
+   "units": 1.25,
    "result": "L",
-   "pl": -1.0,
+   "pl": -1.25,
    "ticket": "single"
   },
   {
-   "n": 1309,
-   "date": "2026-12-10",
-   "day": "2026-12-10",
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Vermont Catamounts @ Merrimack Warriors",
-   "pick": "Under 126.5",
-   "odds": -115,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1308,
-   "date": "2026-12-10",
-   "day": "2026-12-10",
-   "league": "NCAAB",
-   "type": "Over/Under",
-   "matchup": "Iowa State Cyclones @ Iowa Hawkeyes",
-   "pick": "Under 133.5",
-   "odds": -110,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1307,
-   "date": "2026-12-10",
-   "day": "2026-12-10",
+   "n": 1321,
+   "date": "2026-12-12",
+   "day": "2026-12-12",
    "league": "NHL",
    "type": "Parlay",
    "matchup": "2-leg parlay",
-   "pick": "(1) Pittsburgh Penguins @ Florida Panthers: Florida Panthers ML -170 (Circa or BetMGM; Caesars -176); (2) Chicago Blackhawks @ Winnipeg Jets: Winnipeg Jets ML -220 (Circa; BetMGM -225, Caesars -230); parlay (decimal product of best legs 1.5882 x 1.4545 = 2.3102; Circa has both best leg prices)",
-   "odds": 131,
+   "pick": "(1) Florida Panthers @ Detroit Red Wings Florida Panthers ML; (2) Vancouver Canucks @ Los Angeles Kings Los Angeles Kings ML",
+   "odds": 109,
+   "units": 1.5,
+   "result": "L",
+   "pl": -1.5,
+   "ticket": "parlay"
+  },
+  {
+   "n": 1320,
+   "date": "2026-12-12",
+   "day": "2026-12-12",
+   "league": "Multi",
+   "type": "Parlay",
+   "matchup": "2-leg parlay (NBA/NCAAB)",
+   "pick": "(1) Milwaukee Bucks @ Memphis Grizzlies Memphis Grizzlies ML; (2) Saint Mary's Gaels @ New Mexico Lobos New Mexico Lobos ML",
+   "odds": -122,
+   "units": 3.0,
+   "result": "W",
+   "pl": 2.46,
+   "ticket": "parlay"
+  },
+  {
+   "n": 1319,
+   "date": "2026-12-12",
+   "day": "2026-12-12",
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Vancouver Canucks @ Los Angeles Kings",
+   "pick": "Under 6.5",
+   "odds": -120,
    "units": 1.0,
    "result": "W",
-   "pl": 1.31,
-   "ticket": "parlay"
+   "pl": 0.83,
+   "ticket": "single"
+  },
+  {
+   "n": 1318,
+   "date": "2026-12-12",
+   "day": "2026-12-12",
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Vegas Golden Knights @ Toronto Maple Leafs",
+   "pick": "Under 6",
+   "odds": -102,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1316,
+   "date": "2026-12-12",
+   "day": "2026-12-12",
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Florida Panthers @ Detroit Red Wings",
+   "pick": "Detroit Red Wings ML",
+   "odds": 167,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
   }
  ],
  "picks": [
@@ -703,518 +703,7 @@
    }
   }
  ],
- "awaiting": [
-  {
-   "n": 1315,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger Copenhagen SF: Daniel Rincon vs Johannus Monday",
-   "pick": "Johannus Monday ML",
-   "odds": -102,
-   "units": 1.5,
-   "gap": null,
-   "start": "2026-12-12T03:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Johannus Monday",
-      "label": "Johannus Monday ML",
-      "snapshot": {
-       "source": "tennis-explorer",
-       "path": "tennis/explorer",
-       "event": "3401492",
-       "state": "post",
-       "detail": "Final \u00b7 2-1 sets",
-       "tennis": [
-        {
-         "name": "Monday J.",
-         "winner": true,
-         "sets": [
-          63,
-          6,
-          7
-         ]
-        },
-        {
-         "name": "Rincon D.",
-         "winner": false,
-         "sets": [
-          7,
-          2,
-          64
-         ]
-        }
-       ],
-       "tour": "Copenhagen challenger"
-      },
-      "path": "tennis/explorer",
-      "event": "3401492",
-      "source": "tennis-explorer",
-      "date": "20261212"
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1316,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Florida Panthers @ Detroit Red Wings",
-   "pick": "Detroit Red Wings ML",
-   "odds": 167,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-12T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Detroit Red Wings",
-      "label": "Detroit Red Wings ML",
-      "path": "hockey/nhl",
-      "event": "401892916",
-      "date": "20261212",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final/SO",
-       "start": "2026-12-13T00:00:00Z",
-       "period": 5,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Panthers",
-         "short": "FLA",
-         "abbr": "FLA",
-         "score": 5,
-         "ha": "away",
-         "winner": true,
-         "linescores": []
-        },
-        {
-         "name": "Red Wings",
-         "short": "DET",
-         "abbr": "DET",
-         "score": 4,
-         "ha": "home",
-         "winner": false,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020521
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1318,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Vegas Golden Knights @ Toronto Maple Leafs",
-   "pick": "Under 6",
-   "odds": -102,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-12T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 6.0,
-      "label": "U 6.0",
-      "path": "hockey/nhl",
-      "event": "401892914",
-      "date": "20261212",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-13T00:00:00Z",
-       "period": 4,
-       "clock": "01:09",
-       "teams": [
-        {
-         "name": "Golden Knights",
-         "short": "VGK",
-         "abbr": "VGK",
-         "score": 3,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Maple Leafs",
-         "short": "TOR",
-         "abbr": "TOR",
-         "score": 4,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020519
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1319,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Vancouver Canucks @ Los Angeles Kings",
-   "pick": "Under 6.5",
-   "odds": -120,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-12T19:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 6.5,
-      "label": "U 6.5",
-      "path": "hockey/nhl",
-      "event": "401892920",
-      "date": "20261212",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-13T03:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Canucks",
-         "short": "VAN",
-         "abbr": "VAN",
-         "score": 3,
-         "ha": "away",
-         "winner": true,
-         "linescores": []
-        },
-        {
-         "name": "Kings",
-         "short": "LAK",
-         "abbr": "LAK",
-         "score": 2,
-         "ha": "home",
-         "winner": false,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020525
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1320,
-   "league": "Multi",
-   "type": "Parlay",
-   "matchup": "2-leg parlay (NBA/NCAAB)",
-   "pick": "(1) Milwaukee Bucks @ Memphis Grizzlies Memphis Grizzlies ML; (2) Saint Mary's Gaels @ New Mexico Lobos New Mexico Lobos ML",
-   "odds": -122,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-12T14:00:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Milwaukee Bucks @ Memphis Grizzlies Memphis Grizzlies",
-      "label": "Milwaukee Bucks @ Memphis Grizzlies Memphis Grizzlies ML",
-      "unverified": true
-     }
-    ],
-    "sport": "Multi",
-    "ticket": "parlay"
-   }
-  },
-  {
-   "n": 1321,
-   "league": "NHL",
-   "type": "Parlay",
-   "matchup": "2-leg parlay",
-   "pick": "(1) Florida Panthers @ Detroit Red Wings Florida Panthers ML; (2) Vancouver Canucks @ Los Angeles Kings Los Angeles Kings ML",
-   "odds": 109,
-   "units": 1.5,
-   "gap": null,
-   "start": "2026-12-12T16:10:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Florida Panthers @ Detroit Red Wings Florida Panthers",
-      "label": "Florida Panthers @ Detroit Red Wings Florida Panthers ML",
-      "path": "hockey/nhl",
-      "event": "401892916",
-      "date": "20261212",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final/SO",
-       "start": "2026-12-13T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Florida Panthers",
-         "short": "Panthers",
-         "abbr": "FLA",
-         "score": 5,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Detroit Red Wings",
-         "short": "Red Wings",
-         "abbr": "DET",
-         "score": 4,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "parlay"
-   }
-  },
-  {
-   "n": 1323,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Anaheim Ducks @ Buffalo Sabres",
-   "pick": "1st Period Over 2.5 goals",
-   "odds": 200,
-   "units": 1.25,
-   "gap": null,
-   "start": "2026-12-12T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 2.5,
-      "scope": "1P",
-      "label": "O 2.5",
-      "path": "hockey/nhl",
-      "event": "401892913",
-      "date": "20261212",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-13T00:00:00Z",
-       "period": 4,
-       "clock": "04:12",
-       "teams": [
-        {
-         "name": "Ducks",
-         "short": "ANA",
-         "abbr": "ANA",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Sabres",
-         "short": "BUF",
-         "abbr": "BUF",
-         "score": 3,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020518
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1324,
-   "league": "NHL",
-   "type": "Team Total",
-   "matchup": "Pittsburgh Penguins @ Tampa Bay Lightning",
-   "pick": "Pittsburgh Penguins team total Under 1.5 LIVE",
-   "odds": 210,
-   "units": 0.75,
-   "gap": null,
-   "start": "2026-12-12T12:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Pittsburgh Penguins",
-      "ou": "U",
-      "line": 1.5,
-      "label": "Pittsburgh Penguins U 1.5",
-      "path": "hockey/nhl",
-      "event": "401892911",
-      "date": "20261212",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final/SO",
-       "start": "2026-12-12T20:30:00Z",
-       "period": 5,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Penguins",
-         "short": "PIT",
-         "abbr": "PIT",
-         "score": 2,
-         "ha": "away",
-         "winner": true,
-         "linescores": []
-        },
-        {
-         "name": "Lightning",
-         "short": "TBL",
-         "abbr": "TBL",
-         "score": 1,
-         "ha": "home",
-         "winner": false,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020516
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1325,
-   "league": "NBA",
-   "type": "Spread",
-   "matchup": "Golden State Warriors @ Cleveland Cavaliers",
-   "pick": "Cleveland Cavaliers -4.5 LIVE",
-   "odds": -118,
-   "units": 1.5,
-   "gap": null,
-   "start": "2026-12-12T17:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Cleveland Cavaliers",
-      "line": -4.5,
-      "label": "Cleveland Cavaliers -4.5",
-      "path": "basketball/nba",
-      "event": "401910093",
-      "date": "20261212",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-13T01:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Golden State Warriors",
-         "short": "Warriors",
-         "abbr": "GS",
-         "score": 116,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Cleveland Cavaliers",
-         "short": "Cavaliers",
-         "abbr": "CLE",
-         "score": 106,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -1455,6 +944,10 @@
   "2026-12-11": {
    "u": 1.12,
    "n": 3
+  },
+  "2026-12-12": {
+   "u": 0.09,
+   "n": 9
   }
  }
 }
