@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 1:09 PM PT",
+ "updated": "Dec 13, 2026, 1:12 PM PT",
  "record": {
   "w": 405,
   "l": 429,
@@ -327,10 +327,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:04 - 4th",
+       "detail": "1:59 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "2:04",
+       "clock": "1:59",
        "teams": [
         {
          "name": "Tampa Bay Buccaneers",
@@ -394,10 +394,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:39 - 1st",
+       "detail": "10:47 - 1st",
        "start": "2026-12-13T21:05Z",
        "period": 1,
-       "clock": "14:39",
+       "clock": "10:47",
        "teams": [
         {
          "name": "Los Angeles Chargers",
@@ -523,11 +523,11 @@
       "date": "20261213",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:02 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-13T18:00Z",
-       "period": 4,
-       "clock": "0:02",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Kansas City Chiefs",
@@ -535,7 +535,7 @@
          "abbr": "KC",
          "score": 20,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -549,7 +549,7 @@
          "abbr": "CIN",
          "score": 30,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -657,11 +657,11 @@
       "date": "20261213",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:02 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-13T18:00Z",
-       "period": 4,
-       "clock": "0:02",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Kansas City Chiefs",
@@ -669,7 +669,7 @@
          "abbr": "KC",
          "score": 20,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -683,7 +683,7 @@
          "abbr": "CIN",
          "score": 30,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -849,16 +849,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:18 - 1st",
+       "detail": "13:33 - 1st",
        "start": "2026-12-13T21:00Z",
        "period": 1,
-       "clock": "15:18",
+       "clock": "13:33",
        "teams": [
         {
          "name": "Lipscomb Bisons",
          "short": "Bisons",
          "abbr": "LIP",
-         "score": 8,
+         "score": 15,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -869,7 +869,7 @@
          "name": "Eastern Kentucky Colonels",
          "short": "Colonels",
          "abbr": "EKU",
-         "score": 8,
+         "score": 11,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1036,10 +1036,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:45 - 4th",
+       "detail": "1:09 - 4th",
        "start": "2026-12-13T18:00Z",
        "period": 4,
-       "clock": "1:45",
+       "clock": "1:09",
        "teams": [
         {
          "name": "Denver Broncos",
@@ -1157,49 +1157,36 @@
       "line": 11.5,
       "stat": "receiving yards -120",
       "label": "Cyrus Allen O 11.5 receiving yards -120",
-      "path": "football/nfl",
-      "event": "401873119",
       "date": "20261213",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "0:02 - 4th",
-       "start": "2026-12-13T18:00Z",
-       "period": 4,
-       "clock": "0:02",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-13T18:02:49Z",
        "teams": [
         {
          "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
+         "short": "Kansas City Chiefs",
+         "abbr": "",
          "score": 20,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
+         "short": "Cincinnati Bengals",
+         "abbr": "",
          "score": 30,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
