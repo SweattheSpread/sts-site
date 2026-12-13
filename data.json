@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 3:36 PM PT",
+ "updated": "Dec 13, 2026, 3:38 PM PT",
  "record": {
   "w": 413,
   "l": 437,
@@ -279,10 +279,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "14:17 - 4th",
        "start": "2026-12-13T21:25Z",
-       "period": 3,
-       "clock": "0:00",
+       "period": 4,
+       "clock": "14:17",
        "teams": [
         {
          "name": "Los Angeles Rams",
@@ -292,6 +292,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -305,6 +306,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -345,10 +347,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "14:17 - 4th",
        "start": "2026-12-13T21:25Z",
-       "period": 3,
-       "clock": "0:00",
+       "period": 4,
+       "clock": "14:17",
        "teams": [
         {
          "name": "Los Angeles Rams",
@@ -358,6 +360,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -371,6 +374,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -409,11 +413,11 @@
       "date": "20261213",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:46 - 2OT",
+       "state": "post",
+       "detail": "Final/2OT",
        "start": "2026-12-13T21:00Z",
-       "period": 4,
-       "clock": "0:46",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Lipscomb Bisons",
@@ -421,7 +425,7 @@
          "abbr": "LIP",
          "score": 103,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -433,9 +437,9 @@
          "name": "Eastern Kentucky Colonels",
          "short": "Colonels",
          "abbr": "EKU",
-         "score": 103,
+         "score": 105,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
