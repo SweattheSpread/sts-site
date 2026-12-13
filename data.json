@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 1:37 PM PT",
+ "updated": "Dec 13, 2026, 1:50 PM PT",
  "record": {
   "w": 405,
   "l": 429,
@@ -279,10 +279,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:17 - 1st",
+       "detail": "13:07 - 2nd",
        "start": "2026-12-13T21:05Z",
-       "period": 1,
-       "clock": "2:17",
+       "period": 2,
+       "clock": "13:07",
        "teams": [
         {
          "name": "Los Angeles Chargers",
@@ -292,6 +292,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -299,10 +300,11 @@
          "name": "Las Vegas Raiders",
          "short": "Raiders",
          "abbr": "LV",
-         "score": 3,
+         "score": 6,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -340,16 +342,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:55 - 1st",
+       "detail": "4:15 - 1st",
        "start": "2026-12-13T21:25Z",
        "period": 1,
-       "clock": "9:55",
+       "clock": "4:15",
        "teams": [
         {
          "name": "Los Angeles Rams",
          "short": "Rams",
          "abbr": "LAR",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -360,7 +362,7 @@
          "name": "San Francisco 49ers",
          "short": "49ers",
          "abbr": "SF",
-         "score": 0,
+         "score": 6,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -470,16 +472,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:55 - 1st",
+       "detail": "4:15 - 1st",
        "start": "2026-12-13T21:25Z",
        "period": 1,
-       "clock": "9:55",
+       "clock": "4:15",
        "teams": [
         {
          "name": "Los Angeles Rams",
          "short": "Rams",
          "abbr": "LAR",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -490,7 +492,7 @@
          "name": "San Francisco 49ers",
          "short": "49ers",
          "abbr": "SF",
-         "score": 0,
+         "score": 6,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -857,16 +859,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:09 - 1st",
+       "detail": "Halftime",
        "start": "2026-12-13T21:00Z",
        "period": 1,
-       "clock": "4:09",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Lipscomb Bisons",
          "short": "Bisons",
          "abbr": "LIP",
-         "score": 38,
+         "score": 47,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -877,7 +879,7 @@
          "name": "Eastern Kentucky Colonels",
          "short": "Colonels",
          "abbr": "EKU",
-         "score": 32,
+         "score": 42,
          "ha": "home",
          "winner": null,
          "linescores": [
