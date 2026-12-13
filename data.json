@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 6:39 PM PT",
+ "updated": "Dec 12, 2026, 6:47 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -843,10 +843,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 00:53",
+       "detail": "P4 02:58",
        "start": "2026-12-13T00:00:00Z",
-       "period": 3,
-       "clock": "00:53",
+       "period": 4,
+       "clock": "02:58",
        "teams": [
         {
          "name": "Panthers",
@@ -902,10 +902,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 10:21",
+       "detail": "P3 06:00",
        "start": "2026-12-13T00:00:00Z",
        "period": 3,
-       "clock": "10:21",
+       "clock": "06:00",
        "teams": [
         {
          "name": "Golden Knights",
@@ -984,10 +984,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:44 - 3rd",
+       "detail": "2:43 - OT",
        "start": "2026-12-13T00:00Z",
-       "period": 3,
-       "clock": "0:44",
+       "period": 4,
+       "clock": "2:43",
        "teams": [
         {
          "name": "Florida Panthers",
@@ -997,6 +997,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1010,6 +1011,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -1168,16 +1170,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:26 - 3rd",
+       "detail": "4:07 - 3rd",
        "start": "2026-12-13T01:00Z",
        "period": 3,
-       "clock": "6:26",
+       "clock": "4:07",
        "teams": [
         {
          "name": "Golden State Warriors",
          "short": "Warriors",
          "abbr": "GS",
-         "score": 69,
+         "score": 72,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1190,7 +1192,7 @@
          "name": "Cleveland Cavaliers",
          "short": "Cavaliers",
          "abbr": "CLE",
-         "score": 67,
+         "score": 72,
          "ha": "home",
          "winner": null,
          "linescores": [
