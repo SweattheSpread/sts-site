@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 2026, 8:07 PM PT",
+ "updated": "Dec 12, 2026, 9:00 PM PT",
  "record": {
   "w": 401,
   "l": 424,
@@ -550,7 +550,36 @@
       "label": "Los Angeles Rams +6",
       "path": "football/nfl",
       "event": "401873120",
-      "date": "20261213"
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/13 - 4:25 PM EST",
+       "start": "2026-12-13T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Los Angeles Rams",
+         "short": "Rams",
+         "abbr": "LAR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -579,7 +608,36 @@
       "label": "O 46.5",
       "path": "football/nfl",
       "event": "401873120",
-      "date": "20261213"
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/13 - 4:25 PM EST",
+       "start": "2026-12-13T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Los Angeles Rams",
+         "short": "Rams",
+         "abbr": "LAR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -844,10 +902,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 20:00",
+       "detail": "P3 19:31",
        "start": "2026-12-13T03:00:00Z",
        "period": 3,
-       "clock": "20:00",
+       "clock": "19:31",
        "teams": [
         {
          "name": "Canucks",
