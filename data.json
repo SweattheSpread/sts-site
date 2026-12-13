@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 1:16 PM PT",
+ "updated": "Dec 13, 2026, 1:31 PM PT",
  "record": {
   "w": 405,
   "l": 429,
@@ -128,121 +128,6 @@
  ],
  "picks": [
   {
-   "n": 1285,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Los Angeles Rams @ San Francisco 49ers",
-   "pick": "Los Angeles Rams +6",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-13T13:25:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Los Angeles Rams",
-      "line": 6.0,
-      "label": "Los Angeles Rams +6",
-      "path": "football/nfl",
-      "event": "401873120",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 4:25 PM EST",
-       "start": "2026-12-13T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Los Angeles Rams",
-         "short": "Rams",
-         "abbr": "LAR",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "San Francisco 49ers",
-         "short": "49ers",
-         "abbr": "SF",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1287,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Los Angeles Rams @ San Francisco 49ers",
-   "pick": "Over 46.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-13T13:25:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 46.5,
-      "label": "O 46.5",
-      "path": "football/nfl",
-      "event": "401873120",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/13 - 4:25 PM EST",
-       "start": "2026-12-13T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Los Angeles Rams",
-         "short": "Rams",
-         "abbr": "LAR",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "San Francisco 49ers",
-         "short": "49ers",
-         "abbr": "SF",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
    "n": 1314,
    "league": "NFL",
    "type": "Over/Under",
@@ -326,19 +211,19 @@
       "date": "20261213",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:02 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-13T18:00Z",
-       "period": 4,
-       "clock": "1:02",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Tampa Bay Buccaneers",
          "short": "Buccaneers",
          "abbr": "TB",
-         "score": 27,
+         "score": 33,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -352,7 +237,7 @@
          "abbr": "BAL",
          "score": 32,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -394,16 +279,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:45 - 1st",
+       "detail": "2:34 - 1st",
        "start": "2026-12-13T21:05Z",
        "period": 1,
-       "clock": "8:45",
+       "clock": "2:34",
        "teams": [
         {
          "name": "Los Angeles Chargers",
          "short": "Chargers",
          "abbr": "LAC",
-         "score": 7,
+         "score": 14,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -414,6 +299,67 @@
          "name": "Las Vegas Raiders",
          "short": "Raiders",
          "abbr": "LV",
+         "score": 3,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1285,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Los Angeles Rams @ San Francisco 49ers",
+   "pick": "Los Angeles Rams +6",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Los Angeles Rams",
+      "line": 6.0,
+      "label": "Los Angeles Rams +6",
+      "path": "football/nfl",
+      "event": "401873120",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "12:05 - 1st",
+       "start": "2026-12-13T21:25Z",
+       "period": 1,
+       "clock": "12:05",
+       "teams": [
+        {
+         "name": "Los Angeles Rams",
+         "short": "Rams",
+         "abbr": "LAR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
          "score": 0,
          "ha": "home",
          "winner": null,
@@ -486,6 +432,68 @@
           0,
           0,
           0,
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1287,
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Los Angeles Rams @ San Francisco 49ers",
+   "pick": "Over 46.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-13T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 46.5,
+      "label": "O 46.5",
+      "path": "football/nfl",
+      "event": "401873120",
+      "date": "20261213",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "12:05 - 1st",
+       "start": "2026-12-13T21:25Z",
+       "period": 1,
+       "clock": "12:05",
+       "teams": [
+        {
+         "name": "Los Angeles Rams",
+         "short": "Rams",
+         "abbr": "LAR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
           0
          ]
         }
@@ -849,16 +857,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:42 - 1st",
+       "detail": "6:58 - 1st",
        "start": "2026-12-13T21:00Z",
        "period": 1,
-       "clock": "11:42",
+       "clock": "6:58",
        "teams": [
         {
          "name": "Lipscomb Bisons",
          "short": "Bisons",
          "abbr": "LIP",
-         "score": 18,
+         "score": 31,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -869,7 +877,7 @@
          "name": "Eastern Kentucky Colonels",
          "short": "Colonels",
          "abbr": "EKU",
-         "score": 13,
+         "score": 24,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1030,49 +1038,36 @@
       "line": 37.5,
       "stat": "receiving yards -115",
       "label": "Pat Bryant O 37.5 receiving yards -115",
-      "path": "football/nfl",
-      "event": "401873112",
       "date": "20261213",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "0:37 - 4th",
-       "start": "2026-12-13T18:00Z",
-       "period": 4,
-       "clock": "0:37",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-13T18:02:33Z",
        "teams": [
         {
          "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
-         "score": 21,
+         "short": "Denver Broncos",
+         "abbr": "",
+         "score": 24,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         },
         {
          "name": "New York Jets",
-         "short": "Jets",
-         "abbr": "NYJ",
-         "score": 21,
+         "short": "New York Jets",
+         "abbr": "",
+         "score": 22,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
