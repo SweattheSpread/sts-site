@@ -1,18 +1,60 @@
 {
- "updated": "Dec 13, 2026, 8:55 PM PT",
+ "updated": "Dec 13, 2026, 11:32 PM PT",
  "record": {
-  "w": 413,
-  "l": 437,
+  "w": 416,
+  "l": 441,
   "p": 5,
-  "n": 855,
-  "units": 10.56,
-  "risked": 1287.7,
-  "roi": 0.82,
+  "n": 862,
+  "units": 17.42,
+  "risked": 1303.95,
+  "roi": 1.34,
   "first": "2026-10-12",
   "last": "2026-12-13"
  },
- "pending": 8,
+ "pending": 1,
  "latest": [
+  {
+   "n": 1339,
+   "date": "2026-12-13",
+   "day": "2026-12-13",
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "2-Leg Player Props Parlay, Bills @ Packers",
+   "pick": "Tyler Bass (BUF) Over 7.5 kicking points (-135) + Jordan Love (GB) Over 1.5 passing TDs (-175)",
+   "odds": 174,
+   "units": 3.0,
+   "result": "L",
+   "pl": -3.0,
+   "ticket": "parlay"
+  },
+  {
+   "n": 1338,
+   "date": "2026-12-13",
+   "day": "2026-12-13",
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Los Angeles Chargers @ Las Vegas Raiders",
+   "pick": "Los Angeles Chargers -4.5 LIVE",
+   "odds": -110,
+   "units": 7.0,
+   "result": "W",
+   "pl": 6.36,
+   "ticket": "single"
+  },
+  {
+   "n": 1337,
+   "date": "2026-12-13",
+   "day": "2026-12-13",
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "2-Leg Player Props Parlay",
+   "pick": "Blake Corum (LAR) Over 96.5 rush+rec yards (-115, LAR @ SF) + Ashton Jeanty (LV) Over 74.5 rush+rec yards (-115, LAC @ LV)",
+   "odds": 250,
+   "units": 2.25,
+   "result": "W",
+   "pl": 5.62,
+   "ticket": "parlay"
+  },
   {
    "n": 1336,
    "date": "2026-12-13",
@@ -82,48 +124,6 @@
    "result": "W",
    "pl": 1.67,
    "ticket": "single"
-  },
-  {
-   "n": 1331,
-   "date": "2026-12-13",
-   "day": "2026-12-13",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Tennessee Titans @ Detroit Lions",
-   "pick": "Cam Ward Over 16.5 rushing yards",
-   "odds": -115,
-   "units": 2.0,
-   "result": "W",
-   "pl": 1.74,
-   "ticket": "single"
-  },
-  {
-   "n": 1330,
-   "date": "2026-12-13",
-   "day": "2026-12-13",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Denver Broncos @ New York Jets",
-   "pick": "Pat Bryant Over 37.5 receiving yards",
-   "odds": -115,
-   "units": 3.0,
-   "result": "W",
-   "pl": 2.61,
-   "ticket": "single"
-  },
-  {
-   "n": 1329,
-   "date": "2026-12-13",
-   "day": "2026-12-13",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "New Orleans Saints @ Carolina Panthers",
-   "pick": "Audric Estime Anytime TD",
-   "odds": 310,
-   "units": 3.0,
-   "result": "L",
-   "pl": -3.0,
-   "ticket": "single"
   }
  ],
  "picks": [
@@ -186,468 +186,7 @@
    }
   }
  ],
- "awaiting": [
-  {
-   "n": 1284,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Los Angeles Chargers @ Las Vegas Raiders",
-   "pick": "Las Vegas Raiders -3",
-   "odds": -102,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-13T13:05:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Las Vegas Raiders",
-      "line": -3.0,
-      "label": "Las Vegas Raiders -3",
-      "path": "football/nfl",
-      "event": "401873118",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-13T21:05Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Los Angeles Chargers",
-         "short": "Chargers",
-         "abbr": "LAC",
-         "score": 41,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Las Vegas Raiders",
-         "short": "Raiders",
-         "abbr": "LV",
-         "score": 18,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1285,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Los Angeles Rams @ San Francisco 49ers",
-   "pick": "Los Angeles Rams +6",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-13T13:25:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Los Angeles Rams",
-      "line": 6.0,
-      "label": "Los Angeles Rams +6",
-      "path": "football/nfl",
-      "event": "401873120",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-13T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Los Angeles Rams",
-         "short": "Rams",
-         "abbr": "LAR",
-         "score": 12,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "San Francisco 49ers",
-         "short": "49ers",
-         "abbr": "SF",
-         "score": 27,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1287,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Los Angeles Rams @ San Francisco 49ers",
-   "pick": "Over 46.5",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-13T13:25:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 46.5,
-      "label": "O 46.5",
-      "path": "football/nfl",
-      "event": "401873120",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-13T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Los Angeles Rams",
-         "short": "Rams",
-         "abbr": "LAR",
-         "score": 12,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "San Francisco 49ers",
-         "short": "49ers",
-         "abbr": "SF",
-         "score": 27,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1327,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Lipscomb @ Eastern Kentucky",
-   "pick": "Eastern Kentucky +1.5",
-   "odds": -115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-13T13:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Eastern Kentucky",
-      "line": 1.5,
-      "label": "Eastern Kentucky +1.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920712",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final/2OT",
-       "start": "2026-12-13T21:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Lipscomb Bisons",
-         "short": "Bisons",
-         "abbr": "LIP",
-         "score": 103,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Eastern Kentucky Colonels",
-         "short": "Colonels",
-         "abbr": "EKU",
-         "score": 105,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1337,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "2-Leg Player Props Parlay",
-   "pick": "Blake Corum (LAR) Over 96.5 rush+rec yards (-115, LAR @ SF) + Ashton Jeanty (LV) Over 74.5 rush+rec yards (-115, LAC @ LV)",
-   "odds": 250,
-   "units": 2.25,
-   "gap": null,
-   "start": "2026-12-13T13:05:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Blake Corum",
-      "ou": "O",
-      "line": 96.5,
-      "label": "Blake Corum O 96.5",
-      "unverified": true
-     },
-     {
-      "kind": "team_total",
-      "side": "Ashton Jeanty",
-      "ou": "O",
-      "line": 74.5,
-      "label": "Ashton Jeanty O 74.5",
-      "unverified": true
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "parlay"
-   }
-  },
-  {
-   "n": 1338,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Los Angeles Chargers @ Las Vegas Raiders",
-   "pick": "Los Angeles Chargers -4.5 LIVE",
-   "odds": -110,
-   "units": 7.0,
-   "gap": null,
-   "start": "2026-12-13T13:05:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Los Angeles Chargers",
-      "line": -4.5,
-      "label": "Los Angeles Chargers -4.5",
-      "path": "football/nfl",
-      "event": "401873118",
-      "date": "20261213",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-13T21:05Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Los Angeles Chargers",
-         "short": "Chargers",
-         "abbr": "LAC",
-         "score": 41,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Las Vegas Raiders",
-         "short": "Raiders",
-         "abbr": "LV",
-         "score": 18,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1339,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "2-Leg Player Props Parlay, Bills @ Packers",
-   "pick": "Tyler Bass (BUF) Over 7.5 kicking points (-135) + Jordan Love (GB) Over 1.5 passing TDs (-175)",
-   "odds": 174,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-13T17:20:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Tyler Bass",
-      "ou": "O",
-      "line": 7.5,
-      "label": "Tyler Bass O 7.5",
-      "unverified": true,
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-14T01:22:57Z",
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Buffalo Bills",
-         "abbr": "",
-         "score": 40,
-         "ha": "away",
-         "winner": true,
-         "linescores": []
-        },
-        {
-         "name": "Green Bay Packers",
-         "short": "Green Bay Packers",
-         "abbr": "",
-         "score": 37,
-         "ha": "home",
-         "winner": false,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     },
-     {
-      "kind": "team_total",
-      "side": "Jordan Love",
-      "ou": "O",
-      "line": 1.5,
-      "label": "Jordan Love O 1.5",
-      "unverified": true,
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-14T01:22:57Z",
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Buffalo Bills",
-         "abbr": "",
-         "score": 40,
-         "ha": "away",
-         "winner": true,
-         "linescores": []
-        },
-        {
-         "name": "Green Bay Packers",
-         "short": "Green Bay Packers",
-         "abbr": "",
-         "score": 37,
-         "ha": "home",
-         "winner": false,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "parlay"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -894,8 +433,8 @@
    "n": 9
   },
   "2026-12-13": {
-   "u": -0.52,
-   "n": 16
+   "u": 6.34,
+   "n": 23
   }
  }
 }
