@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 4:16 PM PT",
+ "updated": "Dec 13, 2026, 4:21 PM PT",
  "record": {
   "w": 413,
   "l": 437,
@@ -278,11 +278,11 @@
       "date": "20261213",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:45 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-13T21:25Z",
-       "period": 4,
-       "clock": "0:45",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Los Angeles Rams",
@@ -290,7 +290,7 @@
          "abbr": "LAR",
          "score": 12,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -304,7 +304,7 @@
          "abbr": "SF",
          "score": 27,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -346,11 +346,11 @@
       "date": "20261213",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:45 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-13T21:25Z",
-       "period": 4,
-       "clock": "0:45",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Los Angeles Rams",
@@ -358,7 +358,7 @@
          "abbr": "LAR",
          "score": 12,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -372,7 +372,7 @@
          "abbr": "SF",
          "score": 27,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
