@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 5:05 PM PT",
+ "updated": "Dec 13, 2026, 5:20 PM PT",
  "record": {
   "w": 413,
   "l": 437,
@@ -127,41 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1339,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "2-Leg Player Props Parlay, Bills @ Packers",
-   "pick": "Tyler Bass (BUF) Over 7.5 kicking points (-135) + Jordan Love (GB) Over 1.5 passing TDs (-175)",
-   "odds": 174,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-13T17:20:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Tyler Bass",
-      "ou": "O",
-      "line": 7.5,
-      "label": "Tyler Bass O 7.5",
-      "unverified": true
-     },
-     {
-      "kind": "team_total",
-      "side": "Jordan Love",
-      "ou": "O",
-      "line": 1.5,
-      "label": "Jordan Love O 1.5",
-      "unverified": true
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "parlay"
-   }
-  },
   {
    "n": 1314,
    "league": "NFL",
@@ -591,6 +556,95 @@
     ],
     "sport": "NFL",
     "ticket": "single"
+   }
+  },
+  {
+   "n": 1339,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "2-Leg Player Props Parlay, Bills @ Packers",
+   "pick": "Tyler Bass (BUF) Over 7.5 kicking points (-135) + Jordan Love (GB) Over 1.5 passing TDs (-175)",
+   "odds": 174,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-13T17:20:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Tyler Bass",
+      "ou": "O",
+      "line": 7.5,
+      "label": "Tyler Bass O 7.5",
+      "unverified": true,
+      "snapshot": {
+       "source": "odds-api",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-14T01:22:00Z",
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Buffalo Bills",
+         "abbr": "",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Green Bay Packers",
+         "short": "Green Bay Packers",
+         "abbr": "",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
+     },
+     {
+      "kind": "team_total",
+      "side": "Jordan Love",
+      "ou": "O",
+      "line": 1.5,
+      "label": "Jordan Love O 1.5",
+      "unverified": true,
+      "snapshot": {
+       "source": "odds-api",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-14T01:22:00Z",
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Buffalo Bills",
+         "abbr": "",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Green Bay Packers",
+         "short": "Green Bay Packers",
+         "abbr": "",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "parlay"
    }
   }
  ],
