@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 2026, 8:07 PM PT",
+ "updated": "Dec 13, 2026, 8:55 PM PT",
  "record": {
   "w": 413,
   "l": 437,
@@ -581,17 +581,17 @@
       "unverified": true,
       "snapshot": {
        "source": "odds-api",
-       "state": "in",
-       "detail": "Live",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-14T01:22:57Z",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Buffalo Bills",
          "abbr": "",
-         "score": 27,
+         "score": 40,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -600,7 +600,7 @@
          "abbr": "",
          "score": 37,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ]
@@ -616,17 +616,17 @@
       "unverified": true,
       "snapshot": {
        "source": "odds-api",
-       "state": "in",
-       "detail": "Live",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-14T01:22:57Z",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Buffalo Bills",
          "abbr": "",
-         "score": 27,
+         "score": 40,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -635,7 +635,7 @@
          "abbr": "",
          "score": 37,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ]
