@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 2:05 PM PT",
+ "updated": "Dec 15, 2026, 2:08 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-14"
  },
- "pending": 5,
+ "pending": 6,
  "latest": [
   {
    "n": 1314,
@@ -181,6 +181,62 @@
     ],
     "sport": "NCAAB",
     "ticket": "parlay"
+   }
+  },
+  {
+   "n": 1351,
+   "league": "NCAAB",
+   "type": "Moneyline",
+   "matchup": "Pacific @ New Mexico St Aggies",
+   "pick": "Pacific ML",
+   "odds": 115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-15T18:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Pacific",
+      "label": "Pacific ML",
+      "path": "basketball/mens-college-basketball",
+      "event": "401917575",
+      "date": "20261215",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/15 - 9:00 PM EST",
+       "start": "2026-12-16T02:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Pacific Tigers",
+         "short": "Tigers",
+         "abbr": "PAC",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New Mexico State Aggies",
+         "short": "Aggies",
+         "abbr": "NMSU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
    }
   },
   {
@@ -372,16 +428,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "19:57 - 1st",
+       "detail": "18:07 - 1st",
        "start": "2026-12-15T22:00Z",
        "period": 1,
-       "clock": "19:57",
+       "clock": "18:07",
        "teams": [
         {
          "name": "Siena Saints",
          "short": "Saints",
          "abbr": "SIE",
-         "score": 0,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": [
