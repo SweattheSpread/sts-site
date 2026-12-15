@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 3:14 PM PT",
+ "updated": "Dec 15, 2026, 3:17 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-14"
  },
- "pending": 6,
+ "pending": 7,
  "plays": [
   {
    "n": 334,
@@ -13993,6 +13993,22 @@
    "pick": "Pacific ML",
    "odds": 115,
    "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1352,
+   "date": "2026-12-15",
+   "day": "2026-12-15",
+   "league": "NHL",
+   "market": "ml",
+   "market_label": "Moneyline",
+   "ticket": "single",
+   "matchup": "Washington Capitals @ Dallas Stars",
+   "pick": "PLAY OF THE DAY \u2014 Dallas Stars ML",
+   "odds": -130,
+   "units": 3.0,
    "result": null,
    "pl": null,
    "pending": true

@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 3:14 PM PT",
+ "updated": "Dec 15, 2026, 3:17 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-14"
  },
- "pending": 6,
+ "pending": 7,
  "latest": [
   {
    "n": 1314,
@@ -240,6 +240,63 @@
    }
   },
   {
+   "n": 1352,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Washington Capitals @ Dallas Stars",
+   "pick": "PLAY OF THE DAY \u2014 Dallas Stars ML",
+   "odds": -130,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-15T18:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "PLAY OF THE DAY \u2014 Dallas Stars",
+      "label": "PLAY OF THE DAY \u2014 Dallas Stars ML",
+      "path": "hockey/nhl",
+      "event": "401892941",
+      "date": "20261215",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-16T02:30:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Capitals",
+         "short": "WSH",
+         "abbr": "WSH",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Stars",
+         "short": "DAL",
+         "abbr": "DAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020546
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1348,
    "league": "Tennis",
    "type": "Moneyline",
@@ -428,16 +485,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "17:03 - 2nd",
+       "detail": "15:47 - 2nd",
        "start": "2026-12-15T22:00Z",
        "period": 2,
-       "clock": "17:03",
+       "clock": "15:47",
        "teams": [
         {
          "name": "Siena Saints",
          "short": "Saints",
          "abbr": "SIE",
-         "score": 45,
+         "score": 47,
          "ha": "away",
          "winner": null,
          "linescores": [
