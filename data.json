@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 3:22 PM PT",
+ "updated": "Dec 15, 2026, 3:24 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-14"
  },
- "pending": 7,
+ "pending": 8,
  "latest": [
   {
    "n": 1314,
@@ -181,6 +181,66 @@
     ],
     "sport": "NCAAB",
     "ticket": "parlay"
+   }
+  },
+  {
+   "n": 1353,
+   "league": "NHL",
+   "type": "1st Period Total",
+   "matchup": "Seattle Kraken @ Nashville Predators",
+   "pick": "1st Period Over 1.5 goals",
+   "odds": -141,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-12-15T17:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 1.5,
+      "scope": "1P",
+      "label": "O 1.5",
+      "path": "hockey/nhl",
+      "event": "401892938",
+      "date": "20261215",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-16T01:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Kraken",
+         "short": "SEA",
+         "abbr": "SEA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Predators",
+         "short": "NSH",
+         "abbr": "NSH",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020543
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
    }
   },
   {
@@ -485,16 +545,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:04 - 2nd",
+       "detail": "13:08 - 2nd",
        "start": "2026-12-15T22:00Z",
        "period": 2,
-       "clock": "15:04",
+       "clock": "13:08",
        "teams": [
         {
          "name": "Siena Saints",
          "short": "Saints",
          "abbr": "SIE",
-         "score": 51,
+         "score": 55,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -506,7 +566,7 @@
          "name": "Monmouth Hawks",
          "short": "Hawks",
          "abbr": "MONM",
-         "score": 44,
+         "score": 48,
          "ha": "home",
          "winner": null,
          "linescores": [
