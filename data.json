@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 2:21 PM PT",
+ "updated": "Dec 15, 2026, 2:24 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -257,30 +257,7 @@
       "kind": "ml",
       "side": "Stefano Travaglia",
       "label": "Stefano Travaglia ML",
-      "snapshot": {
-       "source": "tennis-explorer",
-       "path": "tennis/explorer",
-       "event": "3402076",
-       "state": "pre",
-       "detail": "Scheduled",
-       "tennis": [
-        {
-         "name": "Travaglia S.",
-         "winner": false,
-         "sets": []
-        },
-        {
-         "name": "Miyoshi K.",
-         "winner": false,
-         "sets": []
-        }
-       ],
-       "tour": "Guanzate challenger"
-      },
-      "path": "tennis/explorer",
-      "event": "3402076",
-      "source": "tennis-explorer",
-      "date": "20261216"
+      "unverified": true
      }
     ],
     "sport": "Tennis",
@@ -428,16 +405,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:54 - 1st",
+       "detail": "9:30 - 1st",
        "start": "2026-12-15T22:00Z",
        "period": 1,
-       "clock": "11:54",
+       "clock": "9:30",
        "teams": [
         {
          "name": "Siena Saints",
          "short": "Saints",
          "abbr": "SIE",
-         "score": 11,
+         "score": 16,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -448,7 +425,7 @@
          "name": "Monmouth Hawks",
          "short": "Hawks",
          "abbr": "MONM",
-         "score": 7,
+         "score": 14,
          "ha": "home",
          "winner": null,
          "linescores": [
