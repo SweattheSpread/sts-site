@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 2:03 PM PT",
+ "updated": "Dec 15, 2026, 2:05 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -371,11 +371,11 @@
       "date": "20261215",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/15 - 5:00 PM EST",
+       "state": "in",
+       "detail": "19:57 - 1st",
        "start": "2026-12-15T22:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "19:57",
        "teams": [
         {
          "name": "Siena Saints",
@@ -384,7 +384,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Monmouth Hawks",
@@ -393,7 +395,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
