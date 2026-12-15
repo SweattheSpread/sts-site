@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 2:57 PM PT",
+ "updated": "Dec 15, 2026, 3:12 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -428,19 +428,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "18:45 - 2nd",
        "start": "2026-12-15T22:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "18:45",
        "teams": [
         {
          "name": "Siena Saints",
          "short": "Saints",
          "abbr": "SIE",
-         "score": 40,
+         "score": 42,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -452,6 +453,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
