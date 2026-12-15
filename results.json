@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 12:23 AM PT",
+ "updated": "Dec 15, 2026, 9:25 AM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-14"
  },
- "pending": 0,
+ "pending": 3,
  "plays": [
   {
    "n": 334,
@@ -13948,6 +13948,54 @@
    "result": "L",
    "pl": -1.0,
    "pending": false
+  },
+  {
+   "n": 1348,
+   "date": "2026-12-16",
+   "day": "2026-12-16",
+   "league": "Tennis",
+   "market": "ml",
+   "market_label": "Moneyline",
+   "ticket": "single",
+   "matchup": "Guanzate Challenger (indoor hard): Stefano Travaglia vs Kenta Miyoshi",
+   "pick": "Stefano Travaglia ML",
+   "odds": -112,
+   "units": 2.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1346,
+   "date": "2026-12-17",
+   "day": "2026-12-17",
+   "league": "NFL",
+   "market": "spread",
+   "market_label": "Spread",
+   "ticket": "single",
+   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+   "pick": "San Francisco 49ers -10.5",
+   "odds": -114,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1347,
+   "date": "2026-12-20",
+   "day": "2026-12-20",
+   "league": "NFL",
+   "market": "spread",
+   "market_label": "Spread",
+   "ticket": "single",
+   "matchup": "New England Patriots @ Kansas City Chiefs",
+   "pick": "New England Patriots +10.5",
+   "odds": -108,
+   "units": 2.0,
+   "result": null,
+   "pl": null,
+   "pending": true
   }
  ]
 }

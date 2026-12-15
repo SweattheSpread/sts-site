@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 12:23 AM PT",
+ "updated": "Dec 15, 2026, 9:25 AM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-14"
  },
- "pending": 0,
+ "pending": 3,
  "latest": [
   {
    "n": 1314,
@@ -126,7 +126,170 @@
    "ticket": "parlay"
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "n": 1348,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Guanzate Challenger (indoor hard): Stefano Travaglia vs Kenta Miyoshi",
+   "pick": "Stefano Travaglia ML",
+   "odds": -112,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-16T01:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Stefano Travaglia",
+      "label": "Stefano Travaglia ML",
+      "snapshot": {
+       "source": "tennis-explorer",
+       "path": "tennis/explorer",
+       "event": "3402076",
+       "state": "pre",
+       "detail": "Scheduled",
+       "tennis": [
+        {
+         "name": "Travaglia S.",
+         "winner": false,
+         "sets": []
+        },
+        {
+         "name": "Miyoshi K.",
+         "winner": false,
+         "sets": []
+        }
+       ],
+       "tour": "Guanzate challenger"
+      },
+      "path": "tennis/explorer",
+      "event": "3402076",
+      "source": "tennis-explorer",
+      "date": "20261216"
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1346,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+   "pick": "San Francisco 49ers -10.5",
+   "odds": -114,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-17T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "San Francisco 49ers",
+      "line": -10.5,
+      "label": "San Francisco 49ers -10.5",
+      "path": "football/nfl",
+      "event": "401873124",
+      "date": "20261217",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/17 - 8:15 PM EST",
+       "start": "2026-12-18T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Los Angeles Chargers",
+         "short": "Chargers",
+         "abbr": "LAC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1347,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "New England Patriots @ Kansas City Chiefs",
+   "pick": "New England Patriots +10.5",
+   "odds": -108,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-20T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "New England Patriots",
+      "line": 10.5,
+      "label": "New England Patriots +10.5",
+      "path": "football/nfl",
+      "event": "401873139",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/21 - 8:15 PM EST",
+       "start": "2026-12-22T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  }
+ ],
  "awaiting": [],
  "daily": {
   "2026-10-12": {
