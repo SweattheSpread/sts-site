@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 1:46 PM PT",
+ "updated": "Dec 15, 2026, 2:03 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-14"
  },
- "pending": 4,
+ "pending": 5,
  "latest": [
   {
    "n": 1314,
@@ -128,48 +128,47 @@
  ],
  "picks": [
   {
-   "n": 1349,
+   "n": 1350,
    "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Siena Saints @ Monmouth Hawks",
-   "pick": "Monmouth Hawks +7.5",
-   "odds": -115,
+   "type": "Parlay",
+   "matchup": "2-Leg Moneyline Parlay",
+   "pick": "(1) Northern Kentucky @ East Tennessee St East Tennessee St ML -380; (2) UC San Diego @ St. Thomas (MN) St. Thomas ML -240",
+   "odds": -127,
    "units": 1.0,
    "gap": null,
-   "start": "2026-12-15T14:00:00",
+   "start": "2026-12-15T16:00:00",
    "timed": true,
-   "ticket": "single",
+   "ticket": "parlay",
    "espn": {
     "legs": [
      {
-      "kind": "spread",
-      "side": "Monmouth Hawks",
-      "line": 7.5,
-      "label": "Monmouth Hawks +7.5",
+      "kind": "ml",
+      "side": "Northern Kentucky @ East Tennessee St East Tennessee St",
+      "label": "Northern Kentucky @ East Tennessee St East Tennessee St ML",
       "path": "basketball/mens-college-basketball",
-      "event": "401924885",
+      "event": "401926110",
       "date": "20261215",
       "snapshot": {
        "source": "espn",
        "state": "pre",
-       "detail": "12/15 - 5:00 PM EST",
-       "start": "2026-12-15T22:00Z",
+       "detail": "12/15 - 7:00 PM EST",
+       "start": "2026-12-16T00:00Z",
        "period": null,
        "clock": null,
        "teams": [
         {
-         "name": "Siena Saints",
-         "short": "Saints",
-         "abbr": "SIE",
+         "name": "Northern Kentucky Norse",
+         "short": "Norse",
+         "abbr": "NKU",
          "score": 0,
          "ha": "away",
          "winner": null,
          "linescores": []
         },
         {
-         "name": "Monmouth Hawks",
-         "short": "Hawks",
-         "abbr": "MONM",
+         "name": "East Tennessee State Buccaneers",
+         "short": "Buccaneers",
+         "abbr": "ETSU",
          "score": 0,
          "ha": "home",
          "winner": null,
@@ -181,7 +180,7 @@
      }
     ],
     "sport": "NCAAB",
-    "ticket": "single"
+    "ticket": "parlay"
    }
   },
   {
@@ -347,7 +346,65 @@
    }
   }
  ],
- "awaiting": [],
+ "awaiting": [
+  {
+   "n": 1349,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Siena Saints @ Monmouth Hawks",
+   "pick": "Monmouth Hawks +7.5",
+   "odds": -115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-15T14:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Monmouth Hawks",
+      "line": 7.5,
+      "label": "Monmouth Hawks +7.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401924885",
+      "date": "20261215",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/15 - 5:00 PM EST",
+       "start": "2026-12-15T22:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Siena Saints",
+         "short": "Saints",
+         "abbr": "SIE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Monmouth Hawks",
+         "short": "Hawks",
+         "abbr": "MONM",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  }
+ ],
  "daily": {
   "2026-10-12": {
    "u": 5.67,

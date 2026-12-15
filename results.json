@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 1:46 PM PT",
+ "updated": "Dec 15, 2026, 2:03 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-14"
  },
- "pending": 4,
+ "pending": 6,
  "plays": [
   {
    "n": 334,
@@ -13960,6 +13960,38 @@
    "matchup": "Siena Saints @ Monmouth Hawks",
    "pick": "Monmouth Hawks +7.5",
    "odds": -115,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1350,
+   "date": "2026-12-15",
+   "day": "2026-12-15",
+   "league": "NCAAB",
+   "market": "parlay",
+   "market_label": "Parlay",
+   "ticket": "parlay",
+   "matchup": "2-Leg Moneyline Parlay",
+   "pick": "(1) Northern Kentucky @ East Tennessee St East Tennessee St ML -380; (2) UC San Diego @ St. Thomas (MN) St. Thomas ML -240",
+   "odds": -127,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1351,
+   "date": "2026-12-15",
+   "day": "2026-12-15",
+   "league": "NCAAB",
+   "market": "ml",
+   "market_label": "Moneyline",
+   "ticket": "single",
+   "matchup": "Pacific @ New Mexico St Aggies",
+   "pick": "Pacific ML",
+   "odds": 115,
    "units": 1.0,
    "result": null,
    "pl": null,
