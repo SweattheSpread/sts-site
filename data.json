@@ -1,18 +1,32 @@
 {
- "updated": "Dec 14, 2026, 8:10 PM PT",
+ "updated": "Dec 14, 2026, 11:32 PM PT",
  "record": {
   "w": 416,
-  "l": 441,
+  "l": 442,
   "p": 5,
-  "n": 862,
-  "units": 17.42,
-  "risked": 1303.95,
-  "roi": 1.34,
+  "n": 863,
+  "units": 16.42,
+  "risked": 1304.95,
+  "roi": 1.26,
   "first": "2026-10-12",
-  "last": "2026-12-13"
+  "last": "2026-12-14"
  },
- "pending": 1,
+ "pending": 0,
  "latest": [
+  {
+   "n": 1314,
+   "date": "2026-12-14",
+   "day": "2026-12-14",
+   "league": "NFL",
+   "type": "Over/Under",
+   "matchup": "Pittsburgh Steelers @ Jacksonville Jaguars",
+   "pick": "Over 38.5",
+   "odds": -108,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
   {
    "n": 1339,
    "date": "2026-12-13",
@@ -110,93 +124,10 @@
    "result": "L",
    "pl": -1.0,
    "ticket": "parlay"
-  },
-  {
-   "n": 1332,
-   "date": "2026-12-13",
-   "day": "2026-12-13",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Kansas City Chiefs @ Cincinnati Bengals",
-   "pick": "Cyrus Allen Over 11.5 receiving yards",
-   "odds": -120,
-   "units": 2.0,
-   "result": "W",
-   "pl": 1.67,
-   "ticket": "single"
   }
  ],
  "picks": [],
- "awaiting": [
-  {
-   "n": 1314,
-   "league": "NFL",
-   "type": "Over/Under",
-   "matchup": "Pittsburgh Steelers @ Jacksonville Jaguars",
-   "pick": "Over 38.5",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-14T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 38.5,
-      "label": "O 38.5",
-      "path": "football/nfl",
-      "event": "401873123",
-      "date": "20261214",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-15T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Pittsburgh Steelers",
-         "short": "Steelers",
-         "abbr": "PIT",
-         "score": 9,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Jacksonville Jaguars",
-         "short": "Jaguars",
-         "abbr": "JAX",
-         "score": 27,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -445,6 +376,10 @@
   "2026-12-13": {
    "u": 6.34,
    "n": 23
+  },
+  "2026-12-14": {
+   "u": -1.0,
+   "n": 1
   }
  }
 }

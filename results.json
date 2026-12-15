@@ -1,17 +1,17 @@
 {
- "updated": "Dec 14, 2026, 8:10 PM PT",
+ "updated": "Dec 14, 2026, 11:32 PM PT",
  "record": {
   "w": 416,
-  "l": 441,
+  "l": 442,
   "p": 5,
-  "n": 862,
-  "units": 17.42,
-  "risked": 1303.95,
-  "roi": 1.34,
+  "n": 863,
+  "units": 16.42,
+  "risked": 1304.95,
+  "roi": 1.26,
   "first": "2026-10-12",
-  "last": "2026-12-13"
+  "last": "2026-12-14"
  },
- "pending": 1,
+ "pending": 0,
  "plays": [
   {
    "n": 334,
@@ -13945,9 +13945,9 @@
    "pick": "Over 38.5",
    "odds": -108,
    "units": 1.0,
-   "result": null,
-   "pl": null,
-   "pending": true
+   "result": "L",
+   "pl": -1.0,
+   "pending": false
   }
  ]
 }
