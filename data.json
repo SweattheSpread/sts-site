@@ -1,5 +1,5 @@
 {
- "updated": "Dec 14, 2026, 5:00 PM PT",
+ "updated": "Dec 14, 2026, 5:16 PM PT",
  "record": {
   "w": 416,
   "l": 441,
@@ -126,7 +126,8 @@
    "ticket": "single"
   }
  ],
- "picks": [
+ "picks": [],
+ "awaiting": [
   {
    "n": 1314,
    "league": "NFL",
@@ -152,11 +153,11 @@
       "date": "20261214",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/14 - 8:15 PM EST",
+       "state": "in",
+       "detail": "15:00 - 1st",
        "start": "2026-12-15T01:15Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "15:00",
        "teams": [
         {
          "name": "Pittsburgh Steelers",
@@ -165,7 +166,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Jacksonville Jaguars",
@@ -174,7 +177,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -186,7 +191,6 @@
    }
   }
  ],
- "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
