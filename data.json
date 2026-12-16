@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 5:57 PM PT",
+ "updated": "Dec 15, 2026, 6:08 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -127,62 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1351,
-   "league": "NCAAB",
-   "type": "Moneyline",
-   "matchup": "Pacific @ New Mexico St Aggies",
-   "pick": "Pacific ML",
-   "odds": 115,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-15T18:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Pacific",
-      "label": "Pacific ML",
-      "path": "basketball/mens-college-basketball",
-      "event": "401917575",
-      "date": "20261215",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/15 - 9:00 PM EST",
-       "start": "2026-12-16T02:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Pacific Tigers",
-         "short": "Tigers",
-         "abbr": "PAC",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New Mexico State Aggies",
-         "short": "Aggies",
-         "abbr": "NMSU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1352,
    "league": "NHL",
@@ -490,19 +434,19 @@
       "date": "20261215",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:44 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-16T00:00Z",
-       "period": 2,
-       "clock": "1:44",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Northern Kentucky Norse",
          "short": "Norse",
          "abbr": "NKU",
-         "score": 62,
+         "score": 66,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -512,9 +456,9 @@
          "name": "East Tennessee State Buccaneers",
          "short": "Buccaneers",
          "abbr": "ETSU",
-         "score": 79,
+         "score": 84,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -527,6 +471,66 @@
     ],
     "sport": "NCAAB",
     "ticket": "parlay"
+   }
+  },
+  {
+   "n": 1351,
+   "league": "NCAAB",
+   "type": "Moneyline",
+   "matchup": "Pacific @ New Mexico St Aggies",
+   "pick": "Pacific ML",
+   "odds": 115,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-15T18:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Pacific",
+      "label": "Pacific ML",
+      "path": "basketball/mens-college-basketball",
+      "event": "401917575",
+      "date": "20261215",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "12:02 - 1st",
+       "start": "2026-12-16T02:00Z",
+       "period": 1,
+       "clock": "12:02",
+       "teams": [
+        {
+         "name": "Pacific Tigers",
+         "short": "Tigers",
+         "abbr": "PAC",
+         "score": 9,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "New Mexico State Aggies",
+         "short": "Aggies",
+         "abbr": "NMSU",
+         "score": 9,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
    }
   },
   {
@@ -556,16 +560,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 01:18",
+       "detail": "P2 09:47",
        "start": "2026-12-16T01:00:00Z",
-       "period": 1,
-       "clock": "01:18",
+       "period": 2,
+       "clock": "09:47",
        "teams": [
         {
          "name": "Kraken",
          "short": "SEA",
          "abbr": "SEA",
-         "score": 2,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": []
