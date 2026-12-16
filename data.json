@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 3:57 PM PT",
+ "updated": "Dec 15, 2026, 4:04 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -127,62 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1350,
-   "league": "NCAAB",
-   "type": "Parlay",
-   "matchup": "2-Leg Moneyline Parlay",
-   "pick": "(1) Northern Kentucky @ East Tennessee St East Tennessee St ML -380; (2) UC San Diego @ St. Thomas (MN) St. Thomas ML -240",
-   "odds": -127,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-15T16:00:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Northern Kentucky @ East Tennessee St East Tennessee St",
-      "label": "Northern Kentucky @ East Tennessee St East Tennessee St ML",
-      "path": "basketball/mens-college-basketball",
-      "event": "401926110",
-      "date": "20261215",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/15 - 7:00 PM EST",
-       "start": "2026-12-16T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Northern Kentucky Norse",
-         "short": "Norse",
-         "abbr": "NKU",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "East Tennessee State Buccaneers",
-         "short": "Buccaneers",
-         "abbr": "ETSU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "parlay"
-   }
-  },
   {
    "n": 1353,
    "league": "NHL",
@@ -545,10 +489,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:14 - 2nd",
+       "detail": "1:08 - 2nd",
        "start": "2026-12-15T22:00Z",
        "period": 2,
-       "clock": "1:14",
+       "clock": "1:08",
        "teams": [
         {
          "name": "Siena Saints",
@@ -566,7 +510,7 @@
          "name": "Monmouth Hawks",
          "short": "Hawks",
          "abbr": "MONM",
-         "score": 76,
+         "score": 77,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -581,6 +525,66 @@
     ],
     "sport": "NCAAB",
     "ticket": "single"
+   }
+  },
+  {
+   "n": 1350,
+   "league": "NCAAB",
+   "type": "Parlay",
+   "matchup": "2-Leg Moneyline Parlay",
+   "pick": "(1) Northern Kentucky @ East Tennessee St East Tennessee St ML -380; (2) UC San Diego @ St. Thomas (MN) St. Thomas ML -240",
+   "odds": -127,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-15T16:00:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Northern Kentucky @ East Tennessee St East Tennessee St",
+      "label": "Northern Kentucky @ East Tennessee St East Tennessee St ML",
+      "path": "basketball/mens-college-basketball",
+      "event": "401926110",
+      "date": "20261215",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "19:12 - 1st",
+       "start": "2026-12-16T00:00Z",
+       "period": 1,
+       "clock": "19:12",
+       "teams": [
+        {
+         "name": "Northern Kentucky Norse",
+         "short": "Norse",
+         "abbr": "NKU",
+         "score": 3,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "East Tennessee State Buccaneers",
+         "short": "Buccaneers",
+         "abbr": "ETSU",
+         "score": 3,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "parlay"
    }
   }
  ],
