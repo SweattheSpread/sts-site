@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 10:15 AM PT",
+ "updated": "Dec 16, 2026, 12:11 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-16"
  },
- "pending": 6,
+ "pending": 7,
  "latest": [
   {
    "n": 1348,
@@ -182,6 +182,62 @@
     ],
     "sport": "NCAAB",
     "ticket": "single"
+   }
+  },
+  {
+   "n": 1358,
+   "league": "NCAAB",
+   "type": "Parlay",
+   "matchup": "2-Leg Moneyline Parlay",
+   "pick": "(1) Oakland Golden Grizzlies @ Toledo Rockets Toledo ML -250; (2) Georgia St Panthers @ James Madison Dukes James Madison ML -325",
+   "odds": -120,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-16T16:00:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Oakland Golden Grizzlies @ Toledo Rockets Toledo",
+      "label": "Oakland Golden Grizzlies @ Toledo Rockets Toledo ML",
+      "path": "basketball/mens-college-basketball",
+      "event": "401928816",
+      "date": "20261216",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/16 - 7:00 PM EST",
+       "start": "2026-12-17T00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Oakland Golden Grizzlies",
+         "short": "Golden Grizzlies",
+         "abbr": "OAK",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Toledo Rockets",
+         "short": "Rockets",
+         "abbr": "TOL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "parlay"
    }
   },
   {
