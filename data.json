@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 6:39 PM PT",
+ "updated": "Dec 15, 2026, 6:44 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1352,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Washington Capitals @ Dallas Stars",
-   "pick": "PLAY OF THE DAY \u2014 Dallas Stars ML",
-   "odds": -130,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-15T18:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "PLAY OF THE DAY \u2014 Dallas Stars",
-      "label": "PLAY OF THE DAY \u2014 Dallas Stars ML",
-      "path": "hockey/nhl",
-      "event": "401892941",
-      "date": "20261215",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-16T02:30:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Capitals",
-         "short": "WSH",
-         "abbr": "WSH",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Stars",
-         "short": "DAL",
-         "abbr": "DAL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020546
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1348,
    "league": "Tennis",
@@ -497,10 +440,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:30 - 1st",
+       "detail": "2:55 - 1st",
        "start": "2026-12-16T02:00Z",
        "period": 1,
-       "clock": "3:30",
+       "clock": "2:55",
        "teams": [
         {
          "name": "Pacific Tigers",
@@ -534,6 +477,63 @@
    }
   },
   {
+   "n": 1352,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Washington Capitals @ Dallas Stars",
+   "pick": "PLAY OF THE DAY \u2014 Dallas Stars ML",
+   "odds": -130,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-15T18:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "PLAY OF THE DAY \u2014 Dallas Stars",
+      "label": "PLAY OF THE DAY \u2014 Dallas Stars ML",
+      "path": "hockey/nhl",
+      "event": "401892941",
+      "date": "20261215",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-16T02:30:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Capitals",
+         "short": "WSH",
+         "abbr": "WSH",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Stars",
+         "short": "DAL",
+         "abbr": "DAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020546
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1353,
    "league": "NHL",
    "type": "1st Period Total",
@@ -560,10 +560,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 01:48",
+       "detail": "P2 13:44",
        "start": "2026-12-16T01:00:00Z",
        "period": 2,
-       "clock": "01:48",
+       "clock": "13:44",
        "teams": [
         {
          "name": "Kraken",
