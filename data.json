@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 4:04 PM PT",
+ "updated": "Dec 15, 2026, 4:09 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -488,11 +488,11 @@
       "date": "20261215",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:08 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-15T22:00Z",
-       "period": 2,
-       "clock": "1:08",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Siena Saints",
@@ -500,7 +500,7 @@
          "abbr": "SIE",
          "score": 78,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -512,7 +512,7 @@
          "abbr": "MONM",
          "score": 77,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -551,10 +551,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "19:12 - 1st",
+       "detail": "16:02 - 1st",
        "start": "2026-12-16T00:00Z",
        "period": 1,
-       "clock": "19:12",
+       "clock": "16:02",
        "teams": [
         {
          "name": "Northern Kentucky Norse",
@@ -571,7 +571,7 @@
          "name": "East Tennessee State Buccaneers",
          "short": "Buccaneers",
          "abbr": "ETSU",
-         "score": 3,
+         "score": 12,
          "ha": "home",
          "winner": null,
          "linescores": [
