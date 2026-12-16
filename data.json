@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 6:46 PM PT",
+ "updated": "Dec 15, 2026, 6:51 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -440,16 +440,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:38 - 1st",
+       "detail": "0:00 - 1st",
        "start": "2026-12-16T02:00Z",
        "period": 1,
-       "clock": "1:38",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Pacific Tigers",
          "short": "Tigers",
          "abbr": "PAC",
-         "score": 15,
+         "score": 17,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -460,7 +460,7 @@
          "name": "New Mexico State Aggies",
          "short": "Aggies",
          "abbr": "NMSU",
-         "score": 22,
+         "score": 24,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -499,11 +499,11 @@
       "date": "20261215",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 17:07",
        "start": "2026-12-16T02:30:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "17:07",
        "teams": [
         {
          "name": "Capitals",
@@ -560,10 +560,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 10:57",
+       "detail": "P2 05:40",
        "start": "2026-12-16T01:00:00Z",
        "period": 2,
-       "clock": "10:57",
+       "clock": "05:40",
        "teams": [
         {
          "name": "Kraken",
