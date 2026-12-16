@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 6:51 PM PT",
+ "updated": "Dec 15, 2026, 6:59 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -440,7 +440,7 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:00 - 1st",
+       "detail": "Halftime",
        "start": "2026-12-16T02:00Z",
        "period": 1,
        "clock": "0:00",
@@ -500,10 +500,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 17:07",
+       "detail": "P1 13:07",
        "start": "2026-12-16T02:30:00Z",
        "period": 1,
-       "clock": "17:07",
+       "clock": "13:07",
        "teams": [
         {
          "name": "Capitals",
@@ -560,10 +560,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 05:40",
+       "detail": "P3 19:51",
        "start": "2026-12-16T01:00:00Z",
-       "period": 2,
-       "clock": "05:40",
+       "period": 3,
+       "clock": "19:51",
        "teams": [
         {
          "name": "Kraken",
