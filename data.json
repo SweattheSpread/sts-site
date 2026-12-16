@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 9:18 PM PT",
+ "updated": "Dec 15, 2026, 9:21 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -501,11 +501,11 @@
       "date": "20261215",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 00:23",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-16T02:30:00Z",
        "period": 3,
-       "clock": "00:23",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Capitals",
@@ -513,7 +513,7 @@
          "abbr": "WSH",
          "score": 3,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -522,7 +522,7 @@
          "abbr": "DAL",
          "score": 1,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ],
