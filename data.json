@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 6:46 AM PT",
+ "updated": "Dec 16, 2026, 10:15 AM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-16"
  },
- "pending": 3,
+ "pending": 6,
  "latest": [
   {
    "n": 1348,
@@ -128,6 +128,63 @@
  ],
  "picks": [
   {
+   "n": 1357,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Oakland Golden Grizzlies @ Toledo Rockets",
+   "pick": "Toledo Rockets -5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-16T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Toledo Rockets",
+      "line": -5.0,
+      "label": "Toledo Rockets -5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401928816",
+      "date": "20261216",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/16 - 7:00 PM EST",
+       "start": "2026-12-17T00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Oakland Golden Grizzlies",
+         "short": "Golden Grizzlies",
+         "abbr": "OAK",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Toledo Rockets",
+         "short": "Rockets",
+         "abbr": "TOL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1354,
    "league": "NCAAB",
    "type": "Spread",
@@ -227,6 +284,120 @@
          "name": "Los Angeles Chargers",
          "short": "Chargers",
          "abbr": "LAC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1355,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Indianapolis Colts @ Tennessee Titans",
+   "pick": "Indianapolis Colts +1",
+   "odds": -118,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-20T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Indianapolis Colts",
+      "line": 1.0,
+      "label": "Indianapolis Colts +1",
+      "path": "football/nfl",
+      "event": "401873131",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/20 - 1:00 PM EST",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Indianapolis Colts",
+         "short": "Colts",
+         "abbr": "IND",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1356,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "New York Jets @ Arizona Cardinals",
+   "pick": "Arizona Cardinals +4.5",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-20T13:05:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Arizona Cardinals",
+      "line": 4.5,
+      "label": "Arizona Cardinals +4.5",
+      "path": "football/nfl",
+      "event": "401873135",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/20 - 4:05 PM EST",
+       "start": "2026-12-20T21:05Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New York Jets",
+         "short": "Jets",
+         "abbr": "NYJ",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Arizona Cardinals",
+         "short": "Cardinals",
+         "abbr": "ARI",
          "score": 0,
          "ha": "home",
          "winner": null,
