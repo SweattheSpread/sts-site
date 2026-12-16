@@ -1,18 +1,32 @@
 {
- "updated": "Dec 16, 2026, 12:59 AM PT",
+ "updated": "Dec 16, 2026, 6:43 AM PT",
  "record": {
-  "w": 419,
+  "w": 420,
   "l": 444,
   "p": 5,
-  "n": 868,
-  "units": 17.63,
-  "risked": 1315.95,
-  "roi": 1.34,
+  "n": 869,
+  "units": 19.41,
+  "risked": 1317.95,
+  "roi": 1.47,
   "first": "2026-10-12",
-  "last": "2026-12-15"
+  "last": "2026-12-16"
  },
- "pending": 4,
+ "pending": 3,
  "latest": [
+  {
+   "n": 1348,
+   "date": "2026-12-16",
+   "day": "2026-12-16",
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Guanzate Challenger (indoor hard): Stefano Travaglia vs Kenta Miyoshi",
+   "pick": "Stefano Travaglia ML",
+   "odds": -112,
+   "units": 2.0,
+   "result": "W",
+   "pl": 1.79,
+   "ticket": "single"
+  },
   {
    "n": 1353,
    "date": "2026-12-15",
@@ -110,71 +124,9 @@
    "result": "L",
    "pl": -3.0,
    "ticket": "parlay"
-  },
-  {
-   "n": 1338,
-   "date": "2026-12-13",
-   "day": "2026-12-13",
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Los Angeles Chargers @ Las Vegas Raiders",
-   "pick": "Los Angeles Chargers -4.5 LIVE",
-   "odds": -110,
-   "units": 7.0,
-   "result": "W",
-   "pl": 6.36,
-   "ticket": "single"
   }
  ],
  "picks": [
-  {
-   "n": 1348,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Guanzate Challenger (indoor hard): Stefano Travaglia vs Kenta Miyoshi",
-   "pick": "Stefano Travaglia ML",
-   "odds": -112,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-16T01:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Stefano Travaglia",
-      "label": "Stefano Travaglia ML",
-      "snapshot": {
-       "source": "tennis-explorer",
-       "path": "tennis/explorer",
-       "event": "3402076",
-       "state": "pre",
-       "detail": "Scheduled",
-       "tennis": [
-        {
-         "name": "Travaglia S.",
-         "winner": false,
-         "sets": []
-        },
-        {
-         "name": "Miyoshi K.",
-         "winner": false,
-         "sets": []
-        }
-       ],
-       "tour": "Guanzate challenger"
-      },
-      "path": "tennis/explorer",
-      "event": "3402076",
-      "source": "tennis-explorer",
-      "date": "20261216"
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1354,
    "league": "NCAAB",
@@ -604,6 +556,10 @@
   "2026-12-15": {
    "u": 1.2,
    "n": 5
+  },
+  "2026-12-16": {
+   "u": 1.79,
+   "n": 1
   }
  }
 }
