@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 3:21 PM PT",
+ "updated": "Dec 16, 2026, 3:24 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-16"
  },
- "pending": 9,
+ "pending": 10,
  "latest": [
   {
    "n": 1348,
@@ -344,6 +344,64 @@
          "name": "Detroit Pistons",
          "short": "Pistons",
          "abbr": "DET",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1361,
+   "league": "NBA",
+   "type": "Team Total",
+   "matchup": "San Antonio Spurs @ Toronto Raptors",
+   "pick": "Toronto Raptors team total Over 110.5",
+   "odds": 110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-16T16:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Toronto Raptors",
+      "ou": "O",
+      "line": 110.5,
+      "label": "Toronto Raptors O 110.5",
+      "path": "basketball/nba",
+      "event": "401910123",
+      "date": "20261216",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/16 - 7:30 PM EST",
+       "start": "2026-12-17T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "San Antonio Spurs",
+         "short": "Spurs",
+         "abbr": "SA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Toronto Raptors",
+         "short": "Raptors",
+         "abbr": "TOR",
          "score": 0,
          "ha": "home",
          "winner": null,
