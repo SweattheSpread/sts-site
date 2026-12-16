@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 2026, 8:05 PM PT",
+ "updated": "Dec 15, 2026, 8:11 PM PT",
  "record": {
   "w": 416,
   "l": 442,
@@ -439,11 +439,11 @@
       "date": "20261215",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "End of 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-16T02:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Pacific Tigers",
@@ -451,7 +451,7 @@
          "abbr": "PAC",
          "score": 52,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -463,7 +463,7 @@
          "abbr": "NMSU",
          "score": 55,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
