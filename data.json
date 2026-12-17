@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 7:56 PM PT",
+ "updated": "Dec 16, 2026, 8:08 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -382,16 +382,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:42 - 2nd",
+       "detail": "End of 2nd",
        "start": "2026-12-17T02:00Z",
        "period": 2,
-       "clock": "2:42",
+       "clock": "0:00",
        "teams": [
         {
          "name": "Louisiana Tech Bulldogs",
          "short": "Bulldogs",
          "abbr": "LT",
-         "score": 47,
+         "score": 54,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -403,7 +403,7 @@
          "name": "Troy Trojans",
          "short": "Trojans",
          "abbr": "TROY",
-         "score": 50,
+         "score": 54,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -753,10 +753,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 08:32",
+       "detail": "P3 19:37",
        "start": "2026-12-17T02:00:00Z",
-       "period": 2,
-       "clock": "08:32",
+       "period": 3,
+       "clock": "19:37",
        "teams": [
         {
          "name": "Canucks",
@@ -813,10 +813,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 08:32",
+       "detail": "P3 19:37",
        "start": "2026-12-17T02:00:00Z",
-       "period": 2,
-       "clock": "08:32",
+       "period": 3,
+       "clock": "19:37",
        "teams": [
         {
          "name": "Canucks",
@@ -870,19 +870,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "9:51 - 3rd",
        "start": "2026-12-17T02:47Z",
-       "period": 2,
-       "clock": "0.0",
+       "period": 3,
+       "clock": "9:51",
        "teams": [
         {
          "name": "Los Angeles Lakers",
          "short": "Lakers",
          "abbr": "LAL",
-         "score": 67,
+         "score": 69,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -891,10 +892,11 @@
          "name": "Minnesota Timberwolves",
          "short": "Timberwolves",
          "abbr": "MIN",
-         "score": 57,
+         "score": 66,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
