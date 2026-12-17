@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 4:29 PM PT",
+ "updated": "Dec 16, 2026, 4:43 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -127,64 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1361,
-   "league": "NBA",
-   "type": "Team Total",
-   "matchup": "San Antonio Spurs @ Toronto Raptors",
-   "pick": "Toronto Raptors team total Over 110.5",
-   "odds": 110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-16T16:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Toronto Raptors",
-      "ou": "O",
-      "line": 110.5,
-      "label": "Toronto Raptors O 110.5",
-      "path": "basketball/nba",
-      "event": "401910123",
-      "date": "20261216",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/16 - 7:30 PM EST",
-       "start": "2026-12-17T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "San Antonio Spurs",
-         "short": "Spurs",
-         "abbr": "SA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Toronto Raptors",
-         "short": "Raptors",
-         "abbr": "TOR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1354,
    "league": "NCAAB",
@@ -616,16 +558,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:33 - 1st",
+       "detail": "0:48 - 1st",
        "start": "2026-12-17T00:00Z",
        "period": 1,
-       "clock": "6:33",
+       "clock": "0:48",
        "teams": [
         {
          "name": "Oakland Golden Grizzlies",
          "short": "Golden Grizzlies",
          "abbr": "OAK",
-         "score": 26,
+         "score": 34,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -636,7 +578,7 @@
          "name": "Toledo Rockets",
          "short": "Rockets",
          "abbr": "TOL",
-         "score": 32,
+         "score": 42,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -676,16 +618,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:33 - 1st",
+       "detail": "0:48 - 1st",
        "start": "2026-12-17T00:00Z",
        "period": 1,
-       "clock": "6:33",
+       "clock": "0:48",
        "teams": [
         {
          "name": "Oakland Golden Grizzlies",
          "short": "Golden Grizzlies",
          "abbr": "OAK",
-         "score": 26,
+         "score": 34,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -696,7 +638,7 @@
          "name": "Toledo Rockets",
          "short": "Rockets",
          "abbr": "TOL",
-         "score": 32,
+         "score": 42,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -739,16 +681,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:36 - 1st",
+       "detail": "31.7 - 1st",
        "start": "2026-12-17T00:00Z",
        "period": 1,
-       "clock": "4:36",
+       "clock": "31.7",
        "teams": [
         {
          "name": "Phoenix Suns",
          "short": "Suns",
          "abbr": "PHX",
-         "score": 12,
+         "score": 29,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -759,7 +701,7 @@
          "name": "Detroit Pistons",
          "short": "Pistons",
          "abbr": "DET",
-         "score": 16,
+         "score": 27,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -803,16 +745,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:36 - 1st",
+       "detail": "31.7 - 1st",
        "start": "2026-12-17T00:00Z",
        "period": 1,
-       "clock": "4:36",
+       "clock": "31.7",
        "teams": [
         {
          "name": "Phoenix Suns",
          "short": "Suns",
          "abbr": "PHX",
-         "score": 12,
+         "score": 29,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -823,7 +765,7 @@
          "name": "Detroit Pistons",
          "short": "Pistons",
          "abbr": "DET",
-         "score": 16,
+         "score": 27,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -832,6 +774,68 @@
         }
        ],
        "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1361,
+   "league": "NBA",
+   "type": "Team Total",
+   "matchup": "San Antonio Spurs @ Toronto Raptors",
+   "pick": "Toronto Raptors team total Over 110.5",
+   "odds": 110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-16T16:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Toronto Raptors",
+      "ou": "O",
+      "line": 110.5,
+      "label": "Toronto Raptors O 110.5",
+      "path": "basketball/nba",
+      "event": "401910123",
+      "date": "20261216",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "11:32 - 1st",
+       "start": "2026-12-17T00:30Z",
+       "period": 1,
+       "clock": "11:32",
+       "teams": [
+        {
+         "name": "San Antonio Spurs",
+         "short": "Spurs",
+         "abbr": "SA",
+         "score": 2,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Toronto Raptors",
+         "short": "Raptors",
+         "abbr": "TOR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
       },
       "source": "espn"
      }
