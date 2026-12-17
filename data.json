@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 5:55 PM PT",
+ "updated": "Dec 16, 2026, 5:59 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -380,7 +380,36 @@
       "label": "Indianapolis Colts +1",
       "path": "football/nfl",
       "event": "401873131",
-      "date": "20261220"
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/20 - 1:00 PM EST",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Indianapolis Colts",
+         "short": "Colts",
+         "abbr": "IND",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -712,19 +741,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "11:09 - 4th",
        "start": "2026-12-17T00:00Z",
-       "period": 3,
-       "clock": "0.0",
+       "period": 4,
+       "clock": "11:09",
        "teams": [
         {
          "name": "Phoenix Suns",
          "short": "Suns",
          "abbr": "PHX",
-         "score": 96,
+         "score": 98,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -738,6 +768,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -780,19 +811,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "11:09 - 4th",
        "start": "2026-12-17T00:00Z",
-       "period": 3,
-       "clock": "0.0",
+       "period": 4,
+       "clock": "11:09",
        "teams": [
         {
          "name": "Phoenix Suns",
          "short": "Suns",
          "abbr": "PHX",
-         "score": 96,
+         "score": 98,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -806,6 +838,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -847,16 +880,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:17 - 3rd",
+       "detail": "9:21 - 3rd",
        "start": "2026-12-17T00:30Z",
        "period": 3,
-       "clock": "11:17",
+       "clock": "9:21",
        "teams": [
         {
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 56,
+         "score": 65,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -869,7 +902,7 @@
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 52,
+         "score": 54,
          "ha": "home",
          "winner": null,
          "linescores": [
