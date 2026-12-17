@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 6:07 PM PT",
+ "updated": "Dec 16, 2026, 6:10 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -127,125 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1362,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Vancouver Canucks @ Anaheim Ducks",
-   "pick": "PLAY OF THE DAY \u2014 Over 7 total goals",
-   "odds": 105,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-16T18:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "PLAY OF THE DAY \u2014",
-      "ou": "O",
-      "line": 7.0,
-      "label": "PLAY OF THE DAY \u2014 O 7.0",
-      "path": "hockey/nhl",
-      "event": "401892944",
-      "date": "20261216",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-17T02:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Canucks",
-         "short": "VAN",
-         "abbr": "VAN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Ducks",
-         "short": "ANA",
-         "abbr": "ANA",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020549
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1363,
-   "league": "NHL",
-   "type": "1st Period Total",
-   "matchup": "Vancouver Canucks @ Anaheim Ducks",
-   "pick": "1st Period Over 2.5 goals",
-   "odds": 175,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-16T18:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 2.5,
-      "scope": "1P",
-      "label": "O 2.5",
-      "path": "hockey/nhl",
-      "event": "401892944",
-      "date": "20261216",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-17T02:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Canucks",
-         "short": "VAN",
-         "abbr": "VAN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Ducks",
-         "short": "ANA",
-         "abbr": "ANA",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020549
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1364,
    "league": "NBA",
@@ -557,16 +438,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "17:25 - 1st",
+       "detail": "16:04 - 1st",
        "start": "2026-12-17T02:00Z",
        "period": 1,
-       "clock": "17:25",
+       "clock": "16:04",
        "teams": [
         {
          "name": "Louisiana Tech Bulldogs",
          "short": "Bulldogs",
          "abbr": "LT",
-         "score": 1,
+         "score": 4,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -577,7 +458,7 @@
          "name": "Troy Trojans",
          "short": "Trojans",
          "abbr": "TROY",
-         "score": 5,
+         "score": 6,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -884,16 +765,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:31 - 3rd",
+       "detail": "6:05 - 3rd",
        "start": "2026-12-17T00:30Z",
        "period": 3,
-       "clock": "7:31",
+       "clock": "6:05",
        "teams": [
         {
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 68,
+         "score": 70,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -906,7 +787,7 @@
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 61,
+         "score": 62,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -921,6 +802,125 @@
      }
     ],
     "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1362,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Vancouver Canucks @ Anaheim Ducks",
+   "pick": "PLAY OF THE DAY \u2014 Over 7 total goals",
+   "odds": 105,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-16T18:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "PLAY OF THE DAY \u2014",
+      "ou": "O",
+      "line": 7.0,
+      "label": "PLAY OF THE DAY \u2014 O 7.0",
+      "path": "hockey/nhl",
+      "event": "401892944",
+      "date": "20261216",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-17T02:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Canucks",
+         "short": "VAN",
+         "abbr": "VAN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Ducks",
+         "short": "ANA",
+         "abbr": "ANA",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020549
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1363,
+   "league": "NHL",
+   "type": "1st Period Total",
+   "matchup": "Vancouver Canucks @ Anaheim Ducks",
+   "pick": "1st Period Over 2.5 goals",
+   "odds": 175,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-16T18:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 2.5,
+      "scope": "1P",
+      "label": "O 2.5",
+      "path": "hockey/nhl",
+      "event": "401892944",
+      "date": "20261216",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-17T02:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Canucks",
+         "short": "VAN",
+         "abbr": "VAN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Ducks",
+         "short": "ANA",
+         "abbr": "ANA",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020549
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   }
