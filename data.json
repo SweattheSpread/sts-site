@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 7:21 PM PT",
+ "updated": "Dec 16, 2026, 7:24 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -380,40 +380,32 @@
       "event": "401911950",
       "date": "20261216",
       "snapshot": {
-       "source": "espn",
+       "source": "odds-api",
        "state": "in",
-       "detail": "13:11 - 2nd",
-       "start": "2026-12-17T02:00Z",
-       "period": 2,
-       "clock": "13:11",
+       "detail": "Live",
+       "start": "2026-12-17T01:30:00Z",
        "teams": [
         {
          "name": "Louisiana Tech Bulldogs",
-         "short": "Bulldogs",
-         "abbr": "LT",
-         "score": 33,
+         "short": "Louisiana Tech Bulldogs",
+         "abbr": "",
+         "score": 43,
          "ha": "away",
          "winner": null,
-         "linescores": [
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
          "name": "Troy Trojans",
-         "short": "Trojans",
-         "abbr": "TROY",
-         "score": 36,
+         "short": "Troy Trojans",
+         "abbr": "",
+         "score": 47,
          "ha": "home",
          "winner": null,
-         "linescores": [
-          0,
-          0
-         ]
+         "linescores": []
         }
        ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NCAAB",
@@ -753,16 +745,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 13:54",
+       "detail": "P2 04:37",
        "start": "2026-12-17T02:00:00Z",
        "period": 2,
-       "clock": "13:54",
+       "clock": "04:37",
        "teams": [
         {
          "name": "Canucks",
          "short": "VAN",
          "abbr": "VAN",
-         "score": 1,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -813,16 +805,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 13:54",
+       "detail": "P2 04:37",
        "start": "2026-12-17T02:00:00Z",
        "period": 2,
-       "clock": "13:54",
+       "clock": "04:37",
        "teams": [
         {
          "name": "Canucks",
          "short": "VAN",
          "abbr": "VAN",
-         "score": 1,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -870,16 +862,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:02 - 2nd",
+       "detail": "3:21 - 2nd",
        "start": "2026-12-17T02:47Z",
        "period": 2,
-       "clock": "11:02",
+       "clock": "3:21",
        "teams": [
         {
          "name": "Los Angeles Lakers",
          "short": "Lakers",
          "abbr": "LAL",
-         "score": 49,
+         "score": 63,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -891,7 +883,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Timberwolves",
          "abbr": "MIN",
-         "score": 33,
+         "score": 45,
          "ha": "home",
          "winner": null,
          "linescores": [
