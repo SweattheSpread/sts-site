@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 8:08 PM PT",
+ "updated": "Dec 16, 2026, 8:10 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -382,10 +382,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 2nd",
+       "detail": "3:46 - OT",
        "start": "2026-12-17T02:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "3:46",
        "teams": [
         {
          "name": "Louisiana Tech Bulldogs",
@@ -396,6 +396,7 @@
          "winner": null,
          "linescores": [
           0,
+          0,
           0
          ]
         },
@@ -403,10 +404,11 @@
          "name": "Troy Trojans",
          "short": "Trojans",
          "abbr": "TROY",
-         "score": 54,
+         "score": 56,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -566,9 +568,9 @@
       "line": 2.5,
       "stat": "threes made +126",
       "label": "Daniss Jenkins O 2.5 threes made +126",
+      "path": "basketball/nba",
+      "event": "401910119",
       "date": "20261216",
-      "unverified": true,
-      "reason": "Player not found in this game",
       "snapshot": {
        "source": "odds-api",
        "state": "post",
@@ -623,9 +625,9 @@
       "line": 16.5,
       "stat": "points -111",
       "label": "Daniss Jenkins O 16.5 points -111",
+      "path": "basketball/nba",
+      "event": "401910119",
       "date": "20261216",
-      "unverified": true,
-      "reason": "Player not found in this game",
       "snapshot": {
        "source": "odds-api",
        "state": "post",
@@ -752,11 +754,11 @@
       "date": "20261216",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 19:37",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-17T02:00:00Z",
        "period": 3,
-       "clock": "19:37",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Canucks",
@@ -764,16 +766,16 @@
          "abbr": "VAN",
          "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Ducks",
          "short": "ANA",
          "abbr": "ANA",
-         "score": 2,
+         "score": 4,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
@@ -812,11 +814,11 @@
       "date": "20261216",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 19:37",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-17T02:00:00Z",
        "period": 3,
-       "clock": "19:37",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Canucks",
@@ -824,16 +826,16 @@
          "abbr": "VAN",
          "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Ducks",
          "short": "ANA",
          "abbr": "ANA",
-         "score": 2,
+         "score": 4,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
@@ -870,19 +872,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:51 - 3rd",
+       "detail": "3:57 - 4th",
        "start": "2026-12-17T02:47Z",
-       "period": 3,
-       "clock": "9:51",
+       "period": 4,
+       "clock": "3:57",
        "teams": [
         {
          "name": "Los Angeles Lakers",
          "short": "Lakers",
          "abbr": "LAL",
-         "score": 69,
+         "score": 114,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -892,10 +895,11 @@
          "name": "Minnesota Timberwolves",
          "short": "Timberwolves",
          "abbr": "MIN",
-         "score": 66,
+         "score": 112,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
