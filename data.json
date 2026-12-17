@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 9:08 PM PT",
+ "updated": "Dec 16, 2026, 9:11 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -873,11 +873,11 @@
       "date": "20261216",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "12.7 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-17T02:47Z",
-       "period": 4,
-       "clock": "12.7",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Los Angeles Lakers",
@@ -885,7 +885,7 @@
          "abbr": "LAL",
          "score": 121,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -899,7 +899,7 @@
          "abbr": "MIN",
          "score": 118,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
