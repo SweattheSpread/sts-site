@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 6:23 PM PT",
+ "updated": "Dec 16, 2026, 6:26 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -261,36 +261,7 @@
       "label": "Indianapolis Colts +1",
       "path": "football/nfl",
       "event": "401873131",
-      "date": "20261220",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/20 - 1:00 PM EST",
-       "start": "2026-12-20T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Indianapolis Colts",
-         "short": "Colts",
-         "abbr": "IND",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Tennessee Titans",
-         "short": "Titans",
-         "abbr": "TEN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "date": "20261220"
      }
     ],
     "sport": "NFL",
@@ -438,16 +409,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:22 - 1st",
+       "detail": "9:25 - 1st",
        "start": "2026-12-17T02:00Z",
        "period": 1,
-       "clock": "10:22",
+       "clock": "9:25",
        "teams": [
         {
          "name": "Louisiana Tech Bulldogs",
          "short": "Bulldogs",
          "abbr": "LT",
-         "score": 8,
+         "score": 12,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -620,49 +591,36 @@
       "line": 2.5,
       "stat": "threes made +126",
       "label": "Daniss Jenkins O 2.5 threes made +126",
-      "path": "basketball/nba",
-      "event": "401910119",
       "date": "20261216",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "28.5 - 4th",
-       "start": "2026-12-17T00:00Z",
-       "period": 4,
-       "clock": "28.5",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-17T00:11:00Z",
        "teams": [
         {
          "name": "Phoenix Suns",
-         "short": "Suns",
-         "abbr": "PHX",
+         "short": "Phoenix Suns",
+         "abbr": "",
          "score": 120,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         },
         {
          "name": "Detroit Pistons",
-         "short": "Pistons",
-         "abbr": "DET",
+         "short": "Detroit Pistons",
+         "abbr": "",
          "score": 108,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NBA",
@@ -690,49 +648,36 @@
       "line": 16.5,
       "stat": "points -111",
       "label": "Daniss Jenkins O 16.5 points -111",
-      "path": "basketball/nba",
-      "event": "401910119",
       "date": "20261216",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "28.5 - 4th",
-       "start": "2026-12-17T00:00Z",
-       "period": 4,
-       "clock": "28.5",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-17T00:11:00Z",
        "teams": [
         {
          "name": "Phoenix Suns",
-         "short": "Suns",
-         "abbr": "PHX",
+         "short": "Phoenix Suns",
+         "abbr": "",
          "score": 120,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         },
         {
          "name": "Detroit Pistons",
-         "short": "Pistons",
-         "abbr": "DET",
+         "short": "Detroit Pistons",
+         "abbr": "",
          "score": 108,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NBA",
@@ -765,16 +710,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "34.0 - 3rd",
+       "detail": "End of 3rd",
        "start": "2026-12-17T00:30Z",
        "period": 3,
-       "clock": "34.0",
+       "clock": "0.0",
        "teams": [
         {
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 84,
+         "score": 87,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -831,10 +776,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 14:39",
+       "detail": "P1 13:22",
        "start": "2026-12-17T02:00:00Z",
        "period": 1,
-       "clock": "14:39",
+       "clock": "13:22",
        "teams": [
         {
          "name": "Canucks",
@@ -849,7 +794,7 @@
          "name": "Ducks",
          "short": "ANA",
          "abbr": "ANA",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -891,10 +836,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 14:39",
+       "detail": "P1 13:22",
        "start": "2026-12-17T02:00:00Z",
        "period": 1,
-       "clock": "14:39",
+       "clock": "13:22",
        "teams": [
         {
          "name": "Canucks",
@@ -909,7 +854,7 @@
          "name": "Ducks",
          "short": "ANA",
          "abbr": "ANA",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
