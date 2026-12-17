@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 7:24 PM PT",
+ "updated": "Dec 16, 2026, 7:44 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -380,32 +380,40 @@
       "event": "401911950",
       "date": "20261216",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "in",
-       "detail": "Live",
-       "start": "2026-12-17T01:30:00Z",
+       "detail": "4:23 - 2nd",
+       "start": "2026-12-17T02:00Z",
+       "period": 2,
+       "clock": "4:23",
        "teams": [
         {
          "name": "Louisiana Tech Bulldogs",
-         "short": "Louisiana Tech Bulldogs",
-         "abbr": "",
-         "score": 43,
+         "short": "Bulldogs",
+         "abbr": "LT",
+         "score": 46,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0,
+          0
+         ]
         },
         {
          "name": "Troy Trojans",
-         "short": "Troy Trojans",
-         "abbr": "",
-         "score": 47,
+         "short": "Trojans",
+         "abbr": "TROY",
+         "score": 48,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      }
     ],
     "sport": "NCAAB",
@@ -745,10 +753,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 04:37",
+       "detail": "P2 02:30",
        "start": "2026-12-17T02:00:00Z",
        "period": 2,
-       "clock": "04:37",
+       "clock": "02:30",
        "teams": [
         {
          "name": "Canucks",
@@ -805,10 +813,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 04:37",
+       "detail": "P2 02:30",
        "start": "2026-12-17T02:00:00Z",
        "period": 2,
-       "clock": "04:37",
+       "clock": "02:30",
        "teams": [
         {
          "name": "Canucks",
@@ -862,10 +870,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:21 - 2nd",
+       "detail": "1:53 - 2nd",
        "start": "2026-12-17T02:47Z",
        "period": 2,
-       "clock": "3:21",
+       "clock": "1:53",
        "teams": [
         {
          "name": "Los Angeles Lakers",
@@ -883,7 +891,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Timberwolves",
          "abbr": "MIN",
-         "score": 45,
+         "score": 52,
          "ha": "home",
          "winner": null,
          "linescores": [
