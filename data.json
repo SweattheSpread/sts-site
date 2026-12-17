@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 6:49 PM PT",
+ "updated": "Dec 16, 2026, 6:57 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -683,16 +683,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:04 - 4th",
+       "detail": "End of 4th",
        "start": "2026-12-17T00:30Z",
        "period": 4,
-       "clock": "3:04",
+       "clock": "0.1",
        "teams": [
         {
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 102,
+         "score": 106,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -706,7 +706,7 @@
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 88,
+         "score": 93,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -751,10 +751,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 02:07",
+       "detail": "P1 13:04",
        "start": "2026-12-17T02:00:00Z",
        "period": 1,
-       "clock": "02:07",
+       "clock": "13:04",
        "teams": [
         {
          "name": "Canucks",
@@ -811,10 +811,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 02:07",
+       "detail": "P1 13:04",
        "start": "2026-12-17T02:00:00Z",
        "period": 1,
-       "clock": "02:07",
+       "clock": "13:04",
        "teams": [
         {
          "name": "Canucks",
@@ -868,16 +868,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:14 - 1st",
+       "detail": "7:19 - 1st",
        "start": "2026-12-17T02:47Z",
        "period": 1,
-       "clock": "10:14",
+       "clock": "7:19",
        "teams": [
         {
          "name": "Los Angeles Lakers",
          "short": "Lakers",
          "abbr": "LAL",
-         "score": 9,
+         "score": 20,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -888,7 +888,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Timberwolves",
          "abbr": "MIN",
-         "score": 0,
+         "score": 8,
          "ha": "home",
          "winner": null,
          "linescores": [
