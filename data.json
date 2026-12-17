@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 5:10 PM PT",
+ "updated": "Dec 16, 2026, 5:13 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -614,10 +614,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:49 - 2nd",
+       "detail": "13:36 - 2nd",
        "start": "2026-12-17T00:00Z",
        "period": 2,
-       "clock": "13:49",
+       "clock": "13:36",
        "teams": [
         {
          "name": "Oakland Golden Grizzlies",
@@ -676,10 +676,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "13:49 - 2nd",
+       "detail": "13:36 - 2nd",
        "start": "2026-12-17T00:00Z",
        "period": 2,
-       "clock": "13:49",
+       "clock": "13:36",
        "teams": [
         {
          "name": "Oakland Golden Grizzlies",
@@ -741,16 +741,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:35 - 2nd",
+       "detail": "1:33 - 2nd",
        "start": "2026-12-17T00:00Z",
        "period": 2,
-       "clock": "2:35",
+       "clock": "1:33",
        "teams": [
         {
          "name": "Phoenix Suns",
          "short": "Suns",
          "abbr": "PHX",
-         "score": 58,
+         "score": 61,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -762,7 +762,7 @@
          "name": "Detroit Pistons",
          "short": "Pistons",
          "abbr": "DET",
-         "score": 41,
+         "score": 42,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -807,16 +807,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:35 - 2nd",
+       "detail": "1:33 - 2nd",
        "start": "2026-12-17T00:00Z",
        "period": 2,
-       "clock": "2:35",
+       "clock": "1:33",
        "teams": [
         {
          "name": "Phoenix Suns",
          "short": "Suns",
          "abbr": "PHX",
-         "score": 58,
+         "score": 61,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -828,7 +828,7 @@
          "name": "Detroit Pistons",
          "short": "Pistons",
          "abbr": "DET",
-         "score": 41,
+         "score": 42,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -872,10 +872,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "12:00 - 2nd",
        "start": "2026-12-17T00:30Z",
-       "period": 1,
-       "clock": "0.0",
+       "period": 2,
+       "clock": "12:00",
        "teams": [
         {
          "name": "San Antonio Spurs",
@@ -885,6 +885,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -896,6 +897,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
