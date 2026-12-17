@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 4:54 PM PT",
+ "updated": "Dec 16, 2026, 4:58 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-16"
  },
- "pending": 12,
+ "pending": 13,
  "latest": [
   {
    "n": 1348,
@@ -304,6 +304,62 @@
    }
   },
   {
+   "n": 1364,
+   "league": "NBA",
+   "type": "Moneyline",
+   "matchup": "Los Angeles Lakers @ Minnesota Timberwolves",
+   "pick": "Los Angeles Lakers ML",
+   "odds": 105,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-16T18:41:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Los Angeles Lakers",
+      "label": "Los Angeles Lakers ML",
+      "path": "basketball/nba",
+      "event": "401910129",
+      "date": "20261216",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/16 - 9:30 PM EST",
+       "start": "2026-12-17T02:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Los Angeles Lakers",
+         "short": "Lakers",
+         "abbr": "LAL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Minnesota Timberwolves",
+         "short": "Timberwolves",
+         "abbr": "MIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1346,
    "league": "NFL",
    "type": "Spread",
@@ -324,7 +380,36 @@
       "label": "San Francisco 49ers -10.5",
       "path": "football/nfl",
       "event": "401873124",
-      "date": "20261217"
+      "date": "20261217",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/17 - 8:15 PM EST",
+       "start": "2026-12-18T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Los Angeles Chargers",
+         "short": "Chargers",
+         "abbr": "LAC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -652,16 +737,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:23 - 2nd",
+       "detail": "7:30 - 2nd",
        "start": "2026-12-17T00:00Z",
        "period": 2,
-       "clock": "9:23",
+       "clock": "7:30",
        "teams": [
         {
          "name": "Phoenix Suns",
          "short": "Suns",
          "abbr": "PHX",
-         "score": 38,
+         "score": 43,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -673,7 +758,7 @@
          "name": "Detroit Pistons",
          "short": "Pistons",
          "abbr": "DET",
-         "score": 29,
+         "score": 33,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -718,16 +803,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:23 - 2nd",
+       "detail": "7:30 - 2nd",
        "start": "2026-12-17T00:00Z",
        "period": 2,
-       "clock": "9:23",
+       "clock": "7:30",
        "teams": [
         {
          "name": "Phoenix Suns",
          "short": "Suns",
          "abbr": "PHX",
-         "score": 38,
+         "score": 43,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -739,7 +824,7 @@
          "name": "Detroit Pistons",
          "short": "Pistons",
          "abbr": "DET",
-         "score": 29,
+         "score": 33,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -783,16 +868,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:46 - 1st",
+       "detail": "3:44 - 1st",
        "start": "2026-12-17T00:30Z",
        "period": 1,
-       "clock": "5:46",
+       "clock": "3:44",
        "teams": [
         {
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 8,
+         "score": 18,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -803,7 +888,7 @@
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 10,
+         "score": 15,
          "ha": "home",
          "winner": null,
          "linescores": [
