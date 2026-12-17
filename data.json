@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 6:26 PM PT",
+ "updated": "Dec 16, 2026, 6:32 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -261,7 +261,36 @@
       "label": "Indianapolis Colts +1",
       "path": "football/nfl",
       "event": "401873131",
-      "date": "20261220"
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/20 - 1:00 PM EST",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Indianapolis Colts",
+         "short": "Colts",
+         "abbr": "IND",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -409,16 +438,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:25 - 1st",
+       "detail": "7:52 - 1st",
        "start": "2026-12-17T02:00Z",
        "period": 1,
-       "clock": "9:25",
+       "clock": "7:52",
        "teams": [
         {
          "name": "Louisiana Tech Bulldogs",
          "short": "Bulldogs",
          "abbr": "LT",
-         "score": 12,
+         "score": 15,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -429,7 +458,7 @@
          "name": "Troy Trojans",
          "short": "Trojans",
          "abbr": "TROY",
-         "score": 14,
+         "score": 17,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -710,19 +739,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "8:59 - 4th",
        "start": "2026-12-17T00:30Z",
-       "period": 3,
-       "clock": "0.0",
+       "period": 4,
+       "clock": "8:59",
        "teams": [
         {
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 87,
+         "score": 94,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -732,10 +762,11 @@
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 73,
+         "score": 78,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -776,10 +807,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 13:22",
+       "detail": "P1 10:21",
        "start": "2026-12-17T02:00:00Z",
        "period": 1,
-       "clock": "13:22",
+       "clock": "10:21",
        "teams": [
         {
          "name": "Canucks",
@@ -836,10 +867,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 13:22",
+       "detail": "P1 10:21",
        "start": "2026-12-17T02:00:00Z",
        "period": 1,
-       "clock": "13:22",
+       "clock": "10:21",
        "teams": [
         {
          "name": "Canucks",
