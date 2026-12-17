@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 7:44 PM PT",
+ "updated": "Dec 16, 2026, 7:50 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -382,16 +382,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:23 - 2nd",
+       "detail": "3:19 - 2nd",
        "start": "2026-12-17T02:00Z",
        "period": 2,
-       "clock": "4:23",
+       "clock": "3:19",
        "teams": [
         {
          "name": "Louisiana Tech Bulldogs",
          "short": "Bulldogs",
          "abbr": "LT",
-         "score": 46,
+         "score": 47,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -753,10 +753,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 02:30",
+       "detail": "P2 14:48",
        "start": "2026-12-17T02:00:00Z",
        "period": 2,
-       "clock": "02:30",
+       "clock": "14:48",
        "teams": [
         {
          "name": "Canucks",
@@ -813,10 +813,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 02:30",
+       "detail": "P2 14:48",
        "start": "2026-12-17T02:00:00Z",
        "period": 2,
-       "clock": "02:30",
+       "clock": "14:48",
        "teams": [
         {
          "name": "Canucks",
@@ -870,16 +870,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:53 - 2nd",
+       "detail": "Halftime",
        "start": "2026-12-17T02:47Z",
        "period": 2,
-       "clock": "1:53",
+       "clock": "0.0",
        "teams": [
         {
          "name": "Los Angeles Lakers",
          "short": "Lakers",
          "abbr": "LAL",
-         "score": 63,
+         "score": 67,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -891,7 +891,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Timberwolves",
          "abbr": "MIN",
-         "score": 52,
+         "score": 57,
          "ha": "home",
          "winner": null,
          "linescores": [
