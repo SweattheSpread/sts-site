@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 6:57 PM PT",
+ "updated": "Dec 16, 2026, 7:00 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -441,40 +441,32 @@
       "event": "401928816",
       "date": "20261216",
       "snapshot": {
-       "source": "espn",
+       "source": "odds-api",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-17T00:00Z",
-       "period": null,
-       "clock": null,
+       "start": "2026-12-17T00:00:00Z",
        "teams": [
         {
          "name": "Oakland Golden Grizzlies",
-         "short": "Golden Grizzlies",
-         "abbr": "OAK",
+         "short": "Oakland Golden Grizzlies",
+         "abbr": "",
          "score": 83,
          "ha": "away",
          "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
          "name": "Toledo Rockets",
-         "short": "Rockets",
-         "abbr": "TOL",
+         "short": "Toledo Rockets",
+         "abbr": "",
          "score": 84,
          "ha": "home",
          "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
+         "linescores": []
         }
        ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NCAAB",
@@ -501,42 +493,7 @@
       "label": "Oakland Golden Grizzlies @ Toledo Rockets Toledo ML",
       "path": "basketball/mens-college-basketball",
       "event": "401928816",
-      "date": "20261216",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-17T00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Oakland Golden Grizzlies",
-         "short": "Golden Grizzlies",
-         "abbr": "OAK",
-         "score": 83,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Toledo Rockets",
-         "short": "Rockets",
-         "abbr": "TOL",
-         "score": 84,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
+      "date": "20261216"
      }
     ],
     "sport": "NCAAB",
@@ -682,11 +639,11 @@
       "date": "20261216",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "End of 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-17T00:30Z",
-       "period": 4,
-       "clock": "0.1",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "San Antonio Spurs",
@@ -694,7 +651,7 @@
          "abbr": "SA",
          "score": 106,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -708,7 +665,7 @@
          "abbr": "TOR",
          "score": 93,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -751,10 +708,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 13:04",
+       "detail": "P2 18:27",
        "start": "2026-12-17T02:00:00Z",
-       "period": 1,
-       "clock": "13:04",
+       "period": 2,
+       "clock": "18:27",
        "teams": [
         {
          "name": "Canucks",
@@ -811,10 +768,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 13:04",
+       "detail": "P2 18:27",
        "start": "2026-12-17T02:00:00Z",
-       "period": 1,
-       "clock": "13:04",
+       "period": 2,
+       "clock": "18:27",
        "teams": [
         {
          "name": "Canucks",
@@ -868,16 +825,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:19 - 1st",
+       "detail": "End of 1st",
        "start": "2026-12-17T02:47Z",
        "period": 1,
-       "clock": "7:19",
+       "clock": "0.0",
        "teams": [
         {
          "name": "Los Angeles Lakers",
          "short": "Lakers",
          "abbr": "LAL",
-         "score": 20,
+         "score": 49,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -888,7 +845,7 @@
          "name": "Minnesota Timberwolves",
          "short": "Timberwolves",
          "abbr": "MIN",
-         "score": 8,
+         "score": 30,
          "ha": "home",
          "winner": null,
          "linescores": [
