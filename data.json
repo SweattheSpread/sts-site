@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 6:34 PM PT",
+ "updated": "Dec 16, 2026, 6:42 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -127,62 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1364,
-   "league": "NBA",
-   "type": "Moneyline",
-   "matchup": "Los Angeles Lakers @ Minnesota Timberwolves",
-   "pick": "Los Angeles Lakers ML",
-   "odds": 105,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-16T18:41:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Los Angeles Lakers",
-      "label": "Los Angeles Lakers ML",
-      "path": "basketball/nba",
-      "event": "401910129",
-      "date": "20261216",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/16 - 9:30 PM EST",
-       "start": "2026-12-17T02:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Los Angeles Lakers",
-         "short": "Lakers",
-         "abbr": "LAL",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Minnesota Timberwolves",
-         "short": "Timberwolves",
-         "abbr": "MIN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1346,
    "league": "NFL",
@@ -438,16 +382,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:20 - 1st",
+       "detail": "2:35 - 1st",
        "start": "2026-12-17T02:00Z",
        "period": 1,
-       "clock": "6:20",
+       "clock": "2:35",
        "teams": [
         {
          "name": "Louisiana Tech Bulldogs",
          "short": "Bulldogs",
          "abbr": "LT",
-         "score": 17,
+         "score": 23,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -458,7 +402,7 @@
          "name": "Troy Trojans",
          "short": "Trojans",
          "abbr": "TROY",
-         "score": 17,
+         "score": 21,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -739,16 +683,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:41 - 4th",
+       "detail": "5:22 - 4th",
        "start": "2026-12-17T00:30Z",
        "period": 4,
-       "clock": "7:41",
+       "clock": "5:22",
        "teams": [
         {
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 96,
+         "score": 100,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -762,7 +706,7 @@
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 80,
+         "score": 84,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -807,10 +751,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 10:01",
+       "detail": "P1 05:57",
        "start": "2026-12-17T02:00:00Z",
        "period": 1,
-       "clock": "10:01",
+       "clock": "05:57",
        "teams": [
         {
          "name": "Canucks",
@@ -867,10 +811,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 10:01",
+       "detail": "P1 05:57",
        "start": "2026-12-17T02:00:00Z",
        "period": 1,
-       "clock": "10:01",
+       "clock": "05:57",
        "teams": [
         {
          "name": "Canucks",
@@ -897,6 +841,62 @@
      }
     ],
     "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1364,
+   "league": "NBA",
+   "type": "Moneyline",
+   "matchup": "Los Angeles Lakers @ Minnesota Timberwolves",
+   "pick": "Los Angeles Lakers ML",
+   "odds": 105,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-16T18:41:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Los Angeles Lakers",
+      "label": "Los Angeles Lakers ML",
+      "path": "basketball/nba",
+      "event": "401910129",
+      "date": "20261216",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/16 - 9:47 PM EST",
+       "start": "2026-12-17T02:47Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Los Angeles Lakers",
+         "short": "Lakers",
+         "abbr": "LAL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Minnesota Timberwolves",
+         "short": "Timberwolves",
+         "abbr": "MIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
     "ticket": "single"
    }
   }
