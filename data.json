@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 5:46 PM PT",
+ "updated": "Dec 16, 2026, 5:50 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -613,11 +613,11 @@
       "date": "20261216",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:08 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-17T00:00Z",
-       "period": 2,
-       "clock": "0:08",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Oakland Golden Grizzlies",
@@ -625,7 +625,7 @@
          "abbr": "OAK",
          "score": 83,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -637,7 +637,7 @@
          "abbr": "TOL",
          "score": 84,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -675,11 +675,11 @@
       "date": "20261216",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:08 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-17T00:00Z",
-       "period": 2,
-       "clock": "0:08",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Oakland Golden Grizzlies",
@@ -687,7 +687,7 @@
          "abbr": "OAK",
          "score": 83,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -699,7 +699,7 @@
          "abbr": "TOL",
          "score": 84,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
