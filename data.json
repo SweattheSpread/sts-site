@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 4:45 PM PT",
+ "updated": "Dec 16, 2026, 4:49 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -681,10 +681,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "11:35 - 2nd",
        "start": "2026-12-17T00:00Z",
-       "period": 1,
-       "clock": "0.1",
+       "period": 2,
+       "clock": "11:35",
        "teams": [
         {
          "name": "Phoenix Suns",
@@ -694,6 +694,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -705,6 +706,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -745,10 +747,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "11:35 - 2nd",
        "start": "2026-12-17T00:00Z",
-       "period": 1,
-       "clock": "0.1",
+       "period": 2,
+       "clock": "11:35",
        "teams": [
         {
          "name": "Phoenix Suns",
@@ -758,6 +760,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -769,6 +772,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -808,16 +812,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:02 - 1st",
+       "detail": "7:30 - 1st",
        "start": "2026-12-17T00:30Z",
        "period": 1,
-       "clock": "9:02",
+       "clock": "7:30",
        "teams": [
         {
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 4,
+         "score": 8,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -828,7 +832,7 @@
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 4,
+         "score": 6,
          "ha": "home",
          "winner": null,
          "linescores": [
