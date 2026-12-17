@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 6:42 PM PT",
+ "updated": "Dec 16, 2026, 6:45 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -382,16 +382,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:35 - 1st",
+       "detail": "1:50 - 1st",
        "start": "2026-12-17T02:00Z",
        "period": 1,
-       "clock": "2:35",
+       "clock": "1:50",
        "teams": [
         {
          "name": "Louisiana Tech Bulldogs",
          "short": "Bulldogs",
          "abbr": "LT",
-         "score": 23,
+         "score": 25,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -564,9 +564,9 @@
       "line": 2.5,
       "stat": "threes made +126",
       "label": "Daniss Jenkins O 2.5 threes made +126",
+      "path": "basketball/nba",
+      "event": "401910119",
       "date": "20261216",
-      "unverified": true,
-      "reason": "Player not found in this game",
       "snapshot": {
        "source": "odds-api",
        "state": "post",
@@ -621,9 +621,9 @@
       "line": 16.5,
       "stat": "points -111",
       "label": "Daniss Jenkins O 16.5 points -111",
+      "path": "basketball/nba",
+      "event": "401910119",
       "date": "20261216",
-      "unverified": true,
-      "reason": "Player not found in this game",
       "snapshot": {
        "source": "odds-api",
        "state": "post",
@@ -683,10 +683,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:22 - 4th",
+       "detail": "4:19 - 4th",
        "start": "2026-12-17T00:30Z",
        "period": 4,
-       "clock": "5:22",
+       "clock": "4:19",
        "teams": [
         {
          "name": "San Antonio Spurs",
@@ -706,7 +706,7 @@
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 84,
+         "score": 86,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -751,10 +751,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 05:57",
+       "detail": "P1 04:20",
        "start": "2026-12-17T02:00:00Z",
        "period": 1,
-       "clock": "05:57",
+       "clock": "04:20",
        "teams": [
         {
          "name": "Canucks",
@@ -811,10 +811,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 05:57",
+       "detail": "P1 04:20",
        "start": "2026-12-17T02:00:00Z",
        "period": 1,
-       "clock": "05:57",
+       "clock": "04:20",
        "teams": [
         {
          "name": "Canucks",
