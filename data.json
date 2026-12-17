@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 2026, 5:27 PM PT",
+ "updated": "Dec 16, 2026, 5:33 PM PT",
  "record": {
   "w": 420,
   "l": 444,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1354,
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Louisiana Tech Bulldogs @ Troy Trojans",
-   "pick": "Troy Trojans +3",
-   "odds": -110,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-16T17:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Troy Trojans",
-      "line": 3.0,
-      "label": "Troy Trojans +3",
-      "path": "basketball/mens-college-basketball",
-      "event": "401911950",
-      "date": "20261216",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/16 - 8:30 PM EST",
-       "start": "2026-12-17T01:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Louisiana Tech Bulldogs",
-         "short": "Bulldogs",
-         "abbr": "LT",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Troy Trojans",
-         "short": "Trojans",
-         "abbr": "TROY",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1362,
    "league": "NHL",
@@ -590,6 +533,63 @@
  ],
  "awaiting": [
   {
+   "n": 1354,
+   "league": "NCAAB",
+   "type": "Spread",
+   "matchup": "Louisiana Tech Bulldogs @ Troy Trojans",
+   "pick": "Troy Trojans +3",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-16T17:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Troy Trojans",
+      "line": 3.0,
+      "label": "Troy Trojans +3",
+      "path": "basketball/mens-college-basketball",
+      "event": "401911950",
+      "date": "20261216",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/16 - 9:00 PM EST",
+       "start": "2026-12-17T02:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Louisiana Tech Bulldogs",
+         "short": "Bulldogs",
+         "abbr": "LT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Troy Trojans",
+         "short": "Trojans",
+         "abbr": "TROY",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1357,
    "league": "NCAAB",
    "type": "Spread",
@@ -614,16 +614,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:58 - 2nd",
+       "detail": "5:13 - 2nd",
        "start": "2026-12-17T00:00Z",
        "period": 2,
-       "clock": "7:58",
+       "clock": "5:13",
        "teams": [
         {
          "name": "Oakland Golden Grizzlies",
          "short": "Golden Grizzlies",
          "abbr": "OAK",
-         "score": 53,
+         "score": 63,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -635,7 +635,7 @@
          "name": "Toledo Rockets",
          "short": "Rockets",
          "abbr": "TOL",
-         "score": 67,
+         "score": 74,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -676,16 +676,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:58 - 2nd",
+       "detail": "5:13 - 2nd",
        "start": "2026-12-17T00:00Z",
        "period": 2,
-       "clock": "7:58",
+       "clock": "5:13",
        "teams": [
         {
          "name": "Oakland Golden Grizzlies",
          "short": "Golden Grizzlies",
          "abbr": "OAK",
-         "score": 53,
+         "score": 63,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -697,7 +697,7 @@
          "name": "Toledo Rockets",
          "short": "Rockets",
          "abbr": "TOL",
-         "score": 67,
+         "score": 74,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -741,19 +741,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "10:42 - 3rd",
        "start": "2026-12-17T00:00Z",
-       "period": 2,
-       "clock": "0.0",
+       "period": 3,
+       "clock": "10:42",
        "teams": [
         {
          "name": "Phoenix Suns",
          "short": "Suns",
          "abbr": "PHX",
-         "score": 64,
+         "score": 66,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -762,10 +763,11 @@
          "name": "Detroit Pistons",
          "short": "Pistons",
          "abbr": "DET",
-         "score": 48,
+         "score": 51,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -807,19 +809,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "10:42 - 3rd",
        "start": "2026-12-17T00:00Z",
-       "period": 2,
-       "clock": "0.0",
+       "period": 3,
+       "clock": "10:42",
        "teams": [
         {
          "name": "Phoenix Suns",
          "short": "Suns",
          "abbr": "PHX",
-         "score": 64,
+         "score": 66,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -828,10 +831,11 @@
          "name": "Detroit Pistons",
          "short": "Pistons",
          "abbr": "DET",
-         "score": 48,
+         "score": 51,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -872,16 +876,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:45 - 2nd",
+       "detail": "2:39 - 2nd",
        "start": "2026-12-17T00:30Z",
        "period": 2,
-       "clock": "5:45",
+       "clock": "2:39",
        "teams": [
         {
          "name": "San Antonio Spurs",
          "short": "Spurs",
          "abbr": "SA",
-         "score": 43,
+         "score": 45,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -893,7 +897,7 @@
          "name": "Toronto Raptors",
          "short": "Raptors",
          "abbr": "TOR",
-         "score": 40,
+         "score": 47,
          "ha": "home",
          "winner": null,
          "linescores": [
