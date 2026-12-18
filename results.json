@@ -1,5 +1,5 @@
 {
- "updated": "Dec 17, 2026, 12:30 AM PT",
+ "updated": "Dec 17, 2026, 5:01 PM PT",
  "record": {
   "w": 422,
   "l": 450,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-16"
  },
- "pending": 4,
+ "pending": 6,
  "plays": [
   {
    "n": 334,
@@ -14201,6 +14201,38 @@
    "pick": "San Francisco 49ers -10.5",
    "odds": -114,
    "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1365,
+   "date": "2026-12-17",
+   "day": "2026-12-17",
+   "league": "NFL",
+   "market": "parlay",
+   "market_label": "SGP",
+   "ticket": "sgp",
+   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+   "pick": "PLAY OF THE DAY \u2014 2-leg same-game parlay Christian McCaffrey (SF) Anytime TD + Justin Herbert (LAC) 2+ Passing TDs",
+   "odds": 230,
+   "units": 5.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1366,
+   "date": "2026-12-17",
+   "day": "2026-12-17",
+   "league": "NFL",
+   "market": "player_prop",
+   "market_label": "Player Prop",
+   "ticket": "single",
+   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+   "pick": "Justin Herbert (LAC, Chargers) Over 217.5 passing yards",
+   "odds": -150,
+   "units": 3.0,
    "result": null,
    "pl": null,
    "pending": true

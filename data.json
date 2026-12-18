@@ -1,5 +1,5 @@
 {
- "updated": "Dec 17, 2026, 12:30 AM PT",
+ "updated": "Dec 17, 2026, 5:01 PM PT",
  "record": {
   "w": 422,
   "l": 450,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-16"
  },
- "pending": 4,
+ "pending": 6,
  "latest": [
   {
    "n": 1364,
@@ -146,6 +146,162 @@
       "side": "San Francisco 49ers",
       "line": -10.5,
       "label": "San Francisco 49ers -10.5",
+      "path": "football/nfl",
+      "event": "401873124",
+      "date": "20261217",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/17 - 8:15 PM EST",
+       "start": "2026-12-18T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Los Angeles Chargers",
+         "short": "Chargers",
+         "abbr": "LAC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1365,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+   "pick": "PLAY OF THE DAY \u2014 2-leg same-game parlay Christian McCaffrey (SF) Anytime TD + Justin Herbert (LAC) 2+ Passing TDs",
+   "odds": 230,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-12-17T17:15:00",
+   "timed": true,
+   "ticket": "sgp",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "PLAY OF THE DAY \u2014 2-leg same-game parlay Christian McCaffrey",
+      "ou": "O",
+      "line": 0.5,
+      "stat": "anytime td",
+      "label": "PLAY OF THE DAY \u2014 2-leg same-game parlay Christian McCaffrey O 0.5 anytime td",
+      "path": "football/nfl",
+      "event": "401873124",
+      "date": "20261217",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/17 - 8:15 PM EST",
+       "start": "2026-12-18T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Los Angeles Chargers",
+         "short": "Chargers",
+         "abbr": "LAC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "spread",
+      "side": "Justin Herbert 2+ Passing TDs",
+      "line": 230.0,
+      "label": "Justin Herbert 2+ Passing TDs +230",
+      "path": "football/nfl",
+      "event": "401873124",
+      "date": "20261217",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/17 - 8:15 PM EST",
+       "start": "2026-12-18T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Los Angeles Chargers",
+         "short": "Chargers",
+         "abbr": "LAC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "sgp"
+   }
+  },
+  {
+   "n": 1366,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+   "pick": "Justin Herbert (LAC, Chargers) Over 217.5 passing yards",
+   "odds": -150,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-17T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Justin Herbert",
+      "ou": "O",
+      "line": 217.5,
+      "stat": "passing yards -150",
+      "label": "Justin Herbert O 217.5 passing yards -150",
       "path": "football/nfl",
       "event": "401873124",
       "date": "20261217",
