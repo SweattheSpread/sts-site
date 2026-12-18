@@ -1,5 +1,5 @@
 {
- "updated": "Dec 18, 2026, 12:25 AM PT",
+ "updated": "Dec 18, 2026, 1:05 AM PT",
  "record": {
   "w": 425,
   "l": 451,
@@ -127,31 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1368,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger Guanzate: Alec Deckers vs Gabriel Debru",
-   "pick": "Alec Deckers ML",
-   "odds": 125,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-18T01:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Alec Deckers",
-      "label": "Alec Deckers ML",
-      "unverified": true
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1369,
    "league": "Tennis",
@@ -349,7 +324,33 @@
    }
   }
  ],
- "awaiting": [],
+ "awaiting": [
+  {
+   "n": 1368,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Guanzate: Alec Deckers vs Gabriel Debru",
+   "pick": "Alec Deckers ML",
+   "odds": 125,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-18T01:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Alec Deckers",
+      "label": "Alec Deckers ML",
+      "unverified": true
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  }
+ ],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
