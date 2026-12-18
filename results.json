@@ -1,5 +1,5 @@
 {
- "updated": "Dec 18, 2026, 7:46 AM PT",
+ "updated": "Dec 18, 2026, 2:00 PM PT",
  "record": {
   "w": 425,
   "l": 451,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-17"
  },
- "pending": 5,
+ "pending": 6,
  "plays": [
   {
    "n": 334,
@@ -14281,6 +14281,22 @@
    "pick": "Santiago Rodriguez Taverna ML",
    "odds": 118,
    "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1370,
+   "date": "2026-12-18",
+   "day": "2026-12-18",
+   "league": "NCAAB",
+   "market": "parlay",
+   "market_label": "Parlay",
+   "ticket": "parlay",
+   "matchup": "3-leg ML Parlay",
+   "pick": "LSU ML (-323) + Indiana ML (-455) + Southern Illinois ML (-345)",
+   "odds": 106,
+   "units": 2.0,
    "result": null,
    "pl": null,
    "pending": true

@@ -1,5 +1,5 @@
 {
- "updated": "Dec 18, 2026, 7:46 AM PT",
+ "updated": "Dec 18, 2026, 2:00 PM PT",
  "record": {
   "w": 425,
   "l": 451,
@@ -127,31 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1369,
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger Blumenau: Santiago Rodriguez Taverna vs Alvaro Guillen Meza",
-   "pick": "Santiago Rodriguez Taverna ML",
-   "odds": 118,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-18T08:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Santiago Rodriguez Taverna",
-      "label": "Santiago Rodriguez Taverna ML",
-      "unverified": true
-     }
-    ],
-    "sport": "Tennis",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1355,
    "league": "NFL",
@@ -343,6 +318,31 @@
       "kind": "ml",
       "side": "Alec Deckers",
       "label": "Alec Deckers ML",
+      "unverified": true
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1369,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Blumenau: Santiago Rodriguez Taverna vs Alvaro Guillen Meza",
+   "pick": "Santiago Rodriguez Taverna ML",
+   "odds": 118,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-18T08:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Santiago Rodriguez Taverna",
+      "label": "Santiago Rodriguez Taverna ML",
       "unverified": true
      }
     ],
