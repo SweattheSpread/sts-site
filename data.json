@@ -1,5 +1,5 @@
 {
- "updated": "Dec 17, 2026, 8:48 PM PT",
+ "updated": "Dec 17, 2026, 9:53 PM PT",
  "record": {
   "w": 422,
   "l": 450,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-16"
  },
- "pending": 7,
+ "pending": 9,
  "latest": [
   {
    "n": 1364,
@@ -127,6 +127,56 @@
   }
  ],
  "picks": [
+  {
+   "n": 1368,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Guanzate: Alec Deckers vs Gabriel Debru",
+   "pick": "Alec Deckers ML",
+   "odds": 125,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-18T01:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Alec Deckers",
+      "label": "Alec Deckers ML",
+      "unverified": true
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1369,
+   "league": "Tennis",
+   "type": "Moneyline",
+   "matchup": "Challenger Blumenau: Santiago Rodriguez Taverna vs Alvaro Guillen Meza",
+   "pick": "Santiago Rodriguez Taverna ML",
+   "odds": 118,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-18T08:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Santiago Rodriguez Taverna",
+      "label": "Santiago Rodriguez Taverna ML",
+      "unverified": true
+     }
+    ],
+    "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1355,
    "league": "NFL",
