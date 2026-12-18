@@ -1,18 +1,74 @@
 {
- "updated": "Dec 17, 2026, 9:53 PM PT",
+ "updated": "Dec 17, 2026, 11:29 PM PT",
  "record": {
-  "w": 422,
-  "l": 450,
+  "w": 425,
+  "l": 451,
   "p": 6,
-  "n": 878,
-  "units": 16.01,
-  "risked": 1331.95,
-  "roi": 1.2,
+  "n": 882,
+  "units": 34.44,
+  "risked": 1347.95,
+  "roi": 2.56,
   "first": "2026-10-12",
-  "last": "2026-12-16"
+  "last": "2026-12-17"
  },
- "pending": 9,
+ "pending": 5,
  "latest": [
+  {
+   "n": 1367,
+   "date": "2026-12-17",
+   "day": "2026-12-17",
+   "league": "NFL",
+   "type": "Team Total",
+   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+   "pick": "Los Angeles Chargers Team Total Over 18.5 LIVE",
+   "odds": -118,
+   "units": 7.0,
+   "result": "W",
+   "pl": 5.93,
+   "ticket": "single"
+  },
+  {
+   "n": 1366,
+   "date": "2026-12-17",
+   "day": "2026-12-17",
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+   "pick": "Justin Herbert (LAC, Chargers) Over 217.5 passing yards",
+   "odds": -150,
+   "units": 3.0,
+   "result": "W",
+   "pl": 2.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1365,
+   "date": "2026-12-17",
+   "day": "2026-12-17",
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+   "pick": "PLAY OF THE DAY \u2014 2-leg same-game parlay Christian McCaffrey (SF) Anytime TD + Brock Purdy (SF) 2+ Passing TDs",
+   "odds": 230,
+   "units": 5.0,
+   "result": "W",
+   "pl": 11.5,
+   "ticket": "sgp"
+  },
+  {
+   "n": 1346,
+   "date": "2026-12-17",
+   "day": "2026-12-17",
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+   "pick": "San Francisco 49ers -10.5",
+   "odds": -114,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
   {
    "n": 1364,
    "date": "2026-12-16",
@@ -64,62 +120,6 @@
    "matchup": "San Antonio Spurs @ Toronto Raptors",
    "pick": "Toronto Raptors team total Over 110.5",
    "odds": 110,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1360,
-   "date": "2026-12-16",
-   "day": "2026-12-16",
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Phoenix Suns @ Detroit Pistons",
-   "pick": "Daniss Jenkins (DET, Pistons) Over 16.5 points",
-   "odds": -111,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1359,
-   "date": "2026-12-16",
-   "day": "2026-12-16",
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Phoenix Suns @ Detroit Pistons",
-   "pick": "Daniss Jenkins (DET, Pistons) Over 2.5 threes made",
-   "odds": 126,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1358,
-   "date": "2026-12-16",
-   "day": "2026-12-16",
-   "league": "NCAAB",
-   "type": "Parlay",
-   "matchup": "2-Leg Moneyline Parlay",
-   "pick": "(1) Oakland Golden Grizzlies @ Toledo Rockets Toledo ML -250; (2) Georgia St Panthers @ James Madison Dukes James Madison ML -325",
-   "odds": -120,
-   "units": 3.0,
-   "result": "W",
-   "pl": 2.5,
-   "ticket": "parlay"
-  },
-  {
-   "n": 1357,
-   "date": "2026-12-16",
-   "day": "2026-12-16",
-   "league": "NCAAB",
-   "type": "Spread",
-   "matchup": "Oakland Golden Grizzlies @ Toledo Rockets",
-   "pick": "Toledo Rockets -5",
-   "odds": -110,
    "units": 1.0,
    "result": "L",
    "pl": -1.0,
@@ -349,305 +349,7 @@
    }
   }
  ],
- "awaiting": [
-  {
-   "n": 1346,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
-   "pick": "San Francisco 49ers -10.5",
-   "odds": -114,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-17T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "San Francisco 49ers",
-      "line": -10.5,
-      "label": "San Francisco 49ers -10.5",
-      "path": "football/nfl",
-      "event": "401873124",
-      "date": "20261217",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-18T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "San Francisco 49ers",
-         "short": "49ers",
-         "abbr": "SF",
-         "score": 31,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Los Angeles Chargers",
-         "short": "Chargers",
-         "abbr": "LAC",
-         "score": 21,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1365,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
-   "pick": "PLAY OF THE DAY \u2014 2-leg same-game parlay Christian McCaffrey (SF) Anytime TD + Brock Purdy (SF) 2+ Passing TDs",
-   "odds": 230,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-12-17T17:15:00",
-   "timed": true,
-   "ticket": "sgp",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "PLAY OF THE DAY \u2014 2-leg same-game parlay Christian McCaffrey",
-      "ou": "O",
-      "line": 0.5,
-      "stat": "anytime td",
-      "label": "PLAY OF THE DAY \u2014 2-leg same-game parlay Christian McCaffrey O 0.5 anytime td",
-      "date": "20261217",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-18T01:16:15Z",
-       "teams": [
-        {
-         "name": "San Francisco 49ers",
-         "short": "San Francisco 49ers",
-         "abbr": "",
-         "score": 31,
-         "ha": "away",
-         "winner": true,
-         "linescores": []
-        },
-        {
-         "name": "Los Angeles Chargers",
-         "short": "Los Angeles Chargers",
-         "abbr": "",
-         "score": 21,
-         "ha": "home",
-         "winner": false,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     },
-     {
-      "kind": "spread",
-      "side": "Brock Purdy 2+ Passing TDs",
-      "line": 230.0,
-      "label": "Brock Purdy 2+ Passing TDs +230",
-      "path": "football/nfl",
-      "event": "401873124",
-      "date": "20261217",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-18T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "San Francisco 49ers",
-         "short": "49ers",
-         "abbr": "SF",
-         "score": 31,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Los Angeles Chargers",
-         "short": "Chargers",
-         "abbr": "LAC",
-         "score": 21,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "sgp"
-   }
-  },
-  {
-   "n": 1366,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
-   "pick": "Justin Herbert (LAC, Chargers) Over 217.5 passing yards",
-   "odds": -150,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-17T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Justin Herbert",
-      "ou": "O",
-      "line": 217.5,
-      "stat": "passing yards -150",
-      "label": "Justin Herbert O 217.5 passing yards -150",
-      "date": "20261217",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-18T01:16:15Z",
-       "teams": [
-        {
-         "name": "San Francisco 49ers",
-         "short": "San Francisco 49ers",
-         "abbr": "",
-         "score": 31,
-         "ha": "away",
-         "winner": true,
-         "linescores": []
-        },
-        {
-         "name": "Los Angeles Chargers",
-         "short": "Los Angeles Chargers",
-         "abbr": "",
-         "score": 21,
-         "ha": "home",
-         "winner": false,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1367,
-   "league": "NFL",
-   "type": "Team Total",
-   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
-   "pick": "Los Angeles Chargers Team Total Over 18.5 LIVE",
-   "odds": -118,
-   "units": 7.0,
-   "gap": null,
-   "start": "2026-12-17T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Los Angeles Chargers",
-      "ou": "O",
-      "line": 18.5,
-      "label": "Los Angeles Chargers O 18.5",
-      "path": "football/nfl",
-      "event": "401873124",
-      "date": "20261217",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-18T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "San Francisco 49ers",
-         "short": "49ers",
-         "abbr": "SF",
-         "score": 31,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Los Angeles Chargers",
-         "short": "Chargers",
-         "abbr": "LAC",
-         "score": 21,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -908,6 +610,10 @@
   "2026-12-16": {
    "u": -1.61,
    "n": 10
+  },
+  "2026-12-17": {
+   "u": 18.43,
+   "n": 4
   }
  }
 }
