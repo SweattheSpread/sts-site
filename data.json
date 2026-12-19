@@ -1,5 +1,5 @@
 {
- "updated": "Dec 18, 2026, 8:05 PM PT",
+ "updated": "Dec 18, 2026, 8:53 PM PT",
  "record": {
   "w": 425,
   "l": 451,
@@ -448,16 +448,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 00:46",
+       "detail": "P4 05:00",
        "start": "2026-12-19T02:00:00Z",
-       "period": 2,
-       "clock": "00:46",
+       "period": 4,
+       "clock": "05:00",
        "teams": [
         {
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 1,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -466,7 +466,7 @@
          "name": "Avalanche",
          "short": "COL",
          "abbr": "COL",
-         "score": 2,
+         "score": 3,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -568,11 +568,11 @@
       "date": "20261218",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "3:38 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-19T01:00Z",
-       "period": 4,
-       "clock": "3:38",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Indiana Hoosiers",
@@ -580,7 +580,7 @@
          "abbr": "IU",
          "score": 21,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -594,7 +594,7 @@
          "abbr": "BYU",
          "score": 31,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -636,11 +636,11 @@
       "date": "20261218",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "3:38 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-19T01:00Z",
-       "period": 4,
-       "clock": "3:38",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Indiana Hoosiers",
@@ -648,7 +648,7 @@
          "abbr": "IU",
          "score": 21,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -662,7 +662,7 @@
          "abbr": "BYU",
          "score": 31,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
