@@ -1,5 +1,5 @@
 {
- "updated": "Dec 19, 2026, 11:38 AM PT",
+ "updated": "Dec 19, 2026, 11:44 AM PT",
  "record": {
   "w": 427,
   "l": 456,
@@ -326,10 +326,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:28 - 3rd",
+       "detail": "2:44 - 3rd",
        "start": "2026-12-19T17:00Z",
        "period": 3,
-       "clock": "3:28",
+       "clock": "2:44",
        "teams": [
         {
          "name": "Iowa Hawkeyes",
@@ -348,7 +348,7 @@
          "name": "Tennessee Volunteers",
          "short": "Volunteers",
          "abbr": "TENN",
-         "score": 10,
+         "score": 17,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -391,11 +391,11 @@
       "date": "20261219",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 01:10",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-19T17:00:00Z",
        "period": 3,
-       "clock": "01:10",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Bruins",
@@ -403,16 +403,16 @@
          "abbr": "BOS",
          "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Devils",
          "short": "NJD",
          "abbr": "NJD",
-         "score": 4,
+         "score": 5,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
@@ -449,11 +449,11 @@
       "date": "20261219",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 01:10",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-19T17:00:00Z",
        "period": 3,
-       "clock": "01:10",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Bruins",
@@ -461,16 +461,16 @@
          "abbr": "BOS",
          "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Devils",
          "short": "NJD",
          "abbr": "NJD",
-         "score": 4,
+         "score": 5,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
