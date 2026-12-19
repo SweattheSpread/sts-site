@@ -1,5 +1,5 @@
 {
- "updated": "Dec 18, 2026, 4:10 PM PT",
+ "updated": "Dec 18, 2026, 4:15 PM PT",
  "record": {
   "w": 425,
   "l": 451,
@@ -557,10 +557,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "18:37 - 2nd",
        "start": "2026-12-18T23:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "18:37",
        "teams": [
         {
          "name": "Grand Canyon Lopes",
@@ -570,6 +570,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -577,10 +578,11 @@
          "name": "Florida Gators",
          "short": "Gators",
          "abbr": "FLA",
-         "score": 38,
+         "score": 41,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
