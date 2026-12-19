@@ -1,5 +1,5 @@
 {
- "updated": "Dec 19, 2026, 8:45 AM PT",
+ "updated": "Dec 19, 2026, 8:49 AM PT",
  "record": {
   "w": 427,
   "l": 456,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-18"
  },
- "pending": 5,
+ "pending": 6,
  "latest": [
   {
    "n": 1374,
@@ -242,6 +242,64 @@
     ],
     "sport": "NHL",
     "ticket": "parlay"
+   }
+  },
+  {
+   "n": 1377,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Boston Bruins @ New Jersey Devils",
+   "pick": "New Jersey Devils to Win in Regulation",
+   "odds": -109,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-12-19T09:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "New Jersey Devils to Win in Regulation",
+      "line": -109.0,
+      "label": "New Jersey Devils to Win in Regulation -109",
+      "path": "hockey/nhl",
+      "event": "401892961",
+      "date": "20261219",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-19T17:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Bruins",
+         "short": "BOS",
+         "abbr": "BOS",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Devils",
+         "short": "NJD",
+         "abbr": "NJD",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020567
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
    }
   },
   {
