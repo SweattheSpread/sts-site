@@ -1,5 +1,5 @@
 {
- "updated": "Dec 18, 2026, 2:17 PM PT",
+ "updated": "Dec 18, 2026, 4:02 PM PT",
  "record": {
   "w": 425,
   "l": 451,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-17"
  },
- "pending": 7,
+ "pending": 8,
  "latest": [
   {
    "n": 1367,
@@ -127,74 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1370,
-   "league": "NCAAB",
-   "type": "Parlay",
-   "matchup": "3-leg ML Parlay",
-   "pick": "LSU ML (-323) + Indiana ML (-455) + Southern Illinois ML (-345)",
-   "odds": 106,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-18T14:30:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "LSU",
-      "label": "LSU ML",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920419",
-      "date": "20261218",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/18 - 8:00 PM EST",
-       "start": "2026-12-19T01:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "High Point Panthers",
-         "short": "Panthers",
-         "abbr": "HPU",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "LSU Tigers",
-         "short": "Tigers",
-         "abbr": "LSU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "ml",
-      "side": "Indiana",
-      "label": "Indiana ML",
-      "unverified": true
-     },
-     {
-      "kind": "ml",
-      "side": "Southern Illinois",
-      "label": "Southern Illinois ML",
-      "unverified": true
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "parlay"
-   }
-  },
   {
    "n": 1371,
    "league": "NHL",
@@ -472,6 +404,134 @@
      }
     ],
     "sport": "Tennis",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1370,
+   "league": "NCAAB",
+   "type": "Parlay",
+   "matchup": "3-leg ML Parlay",
+   "pick": "LSU ML (-323) + Indiana ML (-455) + Southern Illinois ML (-345)",
+   "odds": 106,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-18T14:30:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "LSU",
+      "label": "LSU ML",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920419",
+      "date": "20261218",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/18 - 8:00 PM EST",
+       "start": "2026-12-19T01:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "High Point Panthers",
+         "short": "Panthers",
+         "abbr": "HPU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "LSU Tigers",
+         "short": "Tigers",
+         "abbr": "LSU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "ml",
+      "side": "Indiana",
+      "label": "Indiana ML",
+      "unverified": true
+     },
+     {
+      "kind": "ml",
+      "side": "Southern Illinois",
+      "label": "Southern Illinois ML",
+      "unverified": true
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "parlay"
+   }
+  },
+  {
+   "n": 1372,
+   "league": "NCAAB",
+   "type": "Moneyline",
+   "matchup": "Grand Canyon @ Florida",
+   "pick": "Grand Canyon ML +320; LIVE (Halftime: GCU 39-38), straight",
+   "odds": 320,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-18T15:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Grand Canyon",
+      "label": "Grand Canyon ML",
+      "path": "basketball/mens-college-basketball",
+      "event": "401911353",
+      "date": "20261218",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "Halftime",
+       "start": "2026-12-18T23:00Z",
+       "period": 1,
+       "clock": "0:00",
+       "teams": [
+        {
+         "name": "Grand Canyon Lopes",
+         "short": "Lopes",
+         "abbr": "GCU",
+         "score": 39,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Florida Gators",
+         "short": "Gators",
+         "abbr": "FLA",
+         "score": 38,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
     "ticket": "single"
    }
   }
