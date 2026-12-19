@@ -1,5 +1,5 @@
 {
- "updated": "Dec 18, 2026, 5:33 PM PT",
+ "updated": "Dec 18, 2026, 5:45 PM PT",
  "record": {
   "w": 425,
   "l": 451,
@@ -431,16 +431,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:57 - 1st",
+       "detail": "1:58 - 1st",
        "start": "2026-12-19T01:00Z",
        "period": 1,
-       "clock": "6:57",
+       "clock": "1:58",
        "teams": [
         {
          "name": "High Point Panthers",
          "short": "Panthers",
          "abbr": "HPU",
-         "score": 25,
+         "score": 34,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -451,7 +451,7 @@
          "name": "LSU Tigers",
          "short": "Tigers",
          "abbr": "LSU",
-         "score": 39,
+         "score": 48,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -502,11 +502,11 @@
       "date": "20261218",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "End of 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-18T23:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Grand Canyon Lopes",
@@ -514,7 +514,7 @@
          "abbr": "GCU",
          "score": 88,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -526,7 +526,7 @@
          "abbr": "FLA",
          "score": 92,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -567,10 +567,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:25 - 1st",
+       "detail": "14:48 - 2nd",
        "start": "2026-12-19T01:00Z",
-       "period": 1,
-       "clock": "3:25",
+       "period": 2,
+       "clock": "14:48",
        "teams": [
         {
          "name": "Indiana Hoosiers",
@@ -580,6 +580,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -587,10 +588,11 @@
          "name": "BYU Cougars",
          "short": "Cougars",
          "abbr": "BYU",
-         "score": 7,
+         "score": 14,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
