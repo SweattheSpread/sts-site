@@ -1,5 +1,5 @@
 {
- "updated": "Dec 19, 2026, 11:02 AM PT",
+ "updated": "Dec 19, 2026, 11:19 AM PT",
  "record": {
   "w": 427,
   "l": 456,
@@ -326,10 +326,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "8:57 - 3rd",
        "start": "2026-12-19T17:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "8:57",
        "teams": [
         {
          "name": "Iowa Hawkeyes",
@@ -339,6 +339,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -351,6 +352,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -390,10 +392,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 01:50",
+       "detail": "P3 12:19",
        "start": "2026-12-19T17:00:00Z",
-       "period": 2,
-       "clock": "01:50",
+       "period": 3,
+       "clock": "12:19",
        "teams": [
         {
          "name": "Bruins",
@@ -448,10 +450,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 01:50",
+       "detail": "P3 12:19",
        "start": "2026-12-19T17:00:00Z",
-       "period": 2,
-       "clock": "01:50",
+       "period": 3,
+       "clock": "12:19",
        "teams": [
         {
          "name": "Bruins",
