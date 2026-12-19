@@ -1,5 +1,5 @@
 {
- "updated": "Dec 19, 2026, 8:18 AM PT",
+ "updated": "Dec 19, 2026, 8:31 AM PT",
  "record": {
   "w": 427,
   "l": 456,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-18"
  },
- "pending": 4,
+ "pending": 5,
  "plays": [
   {
    "n": 334,
@@ -14377,6 +14377,22 @@
    "pick": "Tennessee Volunteers Team Total Under 21.5",
    "odds": -145,
    "units": 5.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1376,
+   "date": "2026-12-19",
+   "day": "2026-12-19",
+   "league": "NHL",
+   "market": "parlay",
+   "market_label": "Parlay",
+   "ticket": "parlay",
+   "matchup": "Boston Bruins @ New Jersey Devils / Calgary Flames @ Florida Panthers",
+   "pick": "2-Leg Over Parlay: BOS/NJ Alt Over 6 (-169) & CGY/FLA Over 6 (-115)",
+   "odds": 198,
+   "units": 2.0,
    "result": null,
    "pl": null,
    "pending": true
