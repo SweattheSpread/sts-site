@@ -1,5 +1,5 @@
 {
- "updated": "Dec 18, 2026, 4:05 PM PT",
+ "updated": "Dec 18, 2026, 4:10 PM PT",
  "record": {
   "w": 425,
   "l": 451,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-17"
  },
- "pending": 8,
+ "pending": 9,
  "latest": [
   {
    "n": 1367,
@@ -127,6 +127,64 @@
   }
  ],
  "picks": [
+  {
+   "n": 1373,
+   "league": "NCAAF",
+   "type": "Teaser",
+   "matchup": "Indiana @ BYU",
+   "pick": "6.5-Pt Teaser: BYU +5.5 + Under 50",
+   "odds": -120,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-18T17:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "6.5-Pt Teaser: BYU +5.5 +",
+      "ou": "U",
+      "line": 50.0,
+      "label": "6.5-Pt Teaser: BYU +5.5 + U 50.0",
+      "path": "football/college-football",
+      "event": "401874295",
+      "date": "20261218",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/18 - 8:00 PM EST",
+       "start": "2026-12-19T01:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Indiana Hoosiers",
+         "short": "Hoosiers",
+         "abbr": "IU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "BYU Cougars",
+         "short": "Cougars",
+         "abbr": "BYU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAF",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1371,
    "league": "NHL",
