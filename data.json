@@ -1,5 +1,5 @@
 {
- "updated": "Dec 18, 2026, 4:55 PM PT",
+ "updated": "Dec 18, 2026, 5:01 PM PT",
  "record": {
   "w": 425,
   "l": 451,
@@ -127,64 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1373,
-   "league": "NCAAF",
-   "type": "Teaser",
-   "matchup": "Indiana @ BYU",
-   "pick": "6.5-Pt Teaser: BYU +5.5 + Under 50",
-   "odds": -120,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-18T17:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "6.5-Pt Teaser: BYU +5.5 +",
-      "ou": "U",
-      "line": 50.0,
-      "label": "6.5-Pt Teaser: BYU +5.5 + U 50.0",
-      "path": "football/college-football",
-      "event": "401874295",
-      "date": "20261218",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/18 - 8:00 PM EST",
-       "start": "2026-12-19T01:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Indiana Hoosiers",
-         "short": "Hoosiers",
-         "abbr": "IU",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "BYU Cougars",
-         "short": "Cougars",
-         "abbr": "BYU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAF",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1371,
    "league": "NHL",
@@ -488,11 +430,11 @@
       "date": "20261218",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/18 - 8:00 PM EST",
+       "state": "in",
+       "detail": "19:48 - 1st",
        "start": "2026-12-19T01:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "19:48",
        "teams": [
         {
          "name": "High Point Panthers",
@@ -501,7 +443,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "LSU Tigers",
@@ -510,7 +454,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -557,16 +503,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:31 - 2nd",
+       "detail": "6:28 - 2nd",
        "start": "2026-12-18T23:00Z",
        "period": 2,
-       "clock": "7:31",
+       "clock": "6:28",
        "teams": [
         {
          "name": "Grand Canyon Lopes",
          "short": "Lopes",
          "abbr": "GCU",
-         "score": 64,
+         "score": 66,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -578,7 +524,7 @@
          "name": "Florida Gators",
          "short": "Gators",
          "abbr": "FLA",
-         "score": 70,
+         "score": 75,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -592,6 +538,64 @@
      }
     ],
     "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1373,
+   "league": "NCAAF",
+   "type": "Teaser",
+   "matchup": "Indiana @ BYU",
+   "pick": "6.5-Pt Teaser: BYU +5.5 + Under 50",
+   "odds": -120,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-18T17:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "6.5-Pt Teaser: BYU +5.5 +",
+      "ou": "U",
+      "line": 50.0,
+      "label": "6.5-Pt Teaser: BYU +5.5 + U 50.0",
+      "path": "football/college-football",
+      "event": "401874295",
+      "date": "20261218",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/18 - 8:00 PM EST",
+       "start": "2026-12-19T01:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Indiana Hoosiers",
+         "short": "Hoosiers",
+         "abbr": "IU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "BYU Cougars",
+         "short": "Cougars",
+         "abbr": "BYU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAF",
     "ticket": "single"
    }
   }
