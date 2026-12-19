@@ -1,5 +1,5 @@
 {
- "updated": "Dec 18, 2026, 5:56 PM PT",
+ "updated": "Dec 18, 2026, 6:01 PM PT",
  "record": {
   "w": 425,
   "l": 451,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-17"
  },
- "pending": 9,
+ "pending": 10,
  "latest": [
   {
    "n": 1367,
@@ -567,10 +567,74 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:25 - 2nd",
+       "detail": "10:14 - 2nd",
        "start": "2026-12-19T01:00Z",
        "period": 2,
-       "clock": "10:25",
+       "clock": "10:14",
+       "teams": [
+        {
+         "name": "Indiana Hoosiers",
+         "short": "Hoosiers",
+         "abbr": "IU",
+         "score": 7,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        },
+        {
+         "name": "BYU Cougars",
+         "short": "Cougars",
+         "abbr": "BYU",
+         "score": 14,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAF",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1374,
+   "league": "NCAAF",
+   "type": "Team Total",
+   "matchup": "Indiana @ BYU",
+   "pick": "BYU Team Total Over 31.5 +105 LIVE (10:25 2nd: BYU 14-7)",
+   "odds": 105,
+   "units": 7.0,
+   "gap": null,
+   "start": "2026-12-18T17:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "BYU",
+      "ou": "O",
+      "line": 31.5,
+      "label": "BYU O 31.5",
+      "path": "football/college-football",
+      "event": "401874295",
+      "date": "20261218",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "10:14 - 2nd",
+       "start": "2026-12-19T01:00Z",
+       "period": 2,
+       "clock": "10:14",
        "teams": [
         {
          "name": "Indiana Hoosiers",
