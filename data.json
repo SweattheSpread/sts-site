@@ -1,5 +1,5 @@
 {
- "updated": "Dec 19, 2026, 9:08 AM PT",
+ "updated": "Dec 19, 2026, 9:11 AM PT",
  "record": {
   "w": 427,
   "l": 456,
@@ -127,123 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1376,
-   "league": "NHL",
-   "type": "Parlay",
-   "matchup": "Boston Bruins @ New Jersey Devils / Calgary Flames @ Florida Panthers",
-   "pick": "2-Leg Over Parlay: BOS/NJ Alt Over 6 (-169) & CGY/FLA Over 6 (-115)",
-   "odds": 198,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-19T09:10:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": "2-Leg Over Parlay: BOS/NJ Alt",
-      "ou": "O",
-      "line": 6.0,
-      "label": "2-Leg Over Parlay: BOS/NJ Alt O 6.0",
-      "path": "hockey/nhl",
-      "event": "401892961",
-      "date": "20261219",
-      "snapshot": {
-       "source": "nhl",
-       "state": "in",
-       "detail": "P1 20:00",
-       "start": "2026-12-19T17:00:00Z",
-       "period": 1,
-       "clock": "20:00",
-       "teams": [
-        {
-         "name": "Bruins",
-         "short": "BOS",
-         "abbr": "BOS",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Devils",
-         "short": "NJD",
-         "abbr": "NJD",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020567
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "parlay"
-   }
-  },
-  {
-   "n": 1377,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Boston Bruins @ New Jersey Devils",
-   "pick": "New Jersey Devils to Win in Regulation",
-   "odds": -109,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-12-19T09:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "New Jersey Devils to Win in Regulation",
-      "line": -109.0,
-      "label": "New Jersey Devils to Win in Regulation -109",
-      "path": "hockey/nhl",
-      "event": "401892961",
-      "date": "20261219",
-      "snapshot": {
-       "source": "nhl",
-       "state": "in",
-       "detail": "P1 20:00",
-       "start": "2026-12-19T17:00:00Z",
-       "period": 1,
-       "clock": "20:00",
-       "teams": [
-        {
-         "name": "Bruins",
-         "short": "BOS",
-         "abbr": "BOS",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Devils",
-         "short": "NJD",
-         "abbr": "NJD",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020567
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1355,
    "league": "NFL",
@@ -472,6 +355,123 @@
      }
     ],
     "sport": "NCAAF",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1376,
+   "league": "NHL",
+   "type": "Parlay",
+   "matchup": "Boston Bruins @ New Jersey Devils / Calgary Flames @ Florida Panthers",
+   "pick": "2-Leg Over Parlay: BOS/NJ Alt Over 6 (-169) & CGY/FLA Over 6 (-115)",
+   "odds": 198,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-19T09:10:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": "2-Leg Over Parlay: BOS/NJ Alt",
+      "ou": "O",
+      "line": 6.0,
+      "label": "2-Leg Over Parlay: BOS/NJ Alt O 6.0",
+      "path": "hockey/nhl",
+      "event": "401892961",
+      "date": "20261219",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:15",
+       "start": "2026-12-19T17:00:00Z",
+       "period": 1,
+       "clock": "18:15",
+       "teams": [
+        {
+         "name": "Bruins",
+         "short": "BOS",
+         "abbr": "BOS",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Devils",
+         "short": "NJD",
+         "abbr": "NJD",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020567
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "parlay"
+   }
+  },
+  {
+   "n": 1377,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Boston Bruins @ New Jersey Devils",
+   "pick": "New Jersey Devils to Win in Regulation",
+   "odds": -109,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-12-19T09:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "New Jersey Devils to Win in Regulation",
+      "line": -109.0,
+      "label": "New Jersey Devils to Win in Regulation -109",
+      "path": "hockey/nhl",
+      "event": "401892961",
+      "date": "20261219",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:15",
+       "start": "2026-12-19T17:00:00Z",
+       "period": 1,
+       "clock": "18:15",
+       "teams": [
+        {
+         "name": "Bruins",
+         "short": "BOS",
+         "abbr": "BOS",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Devils",
+         "short": "NJD",
+         "abbr": "NJD",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020567
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   }
