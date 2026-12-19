@@ -1,5 +1,5 @@
 {
- "updated": "Dec 18, 2026, 6:04 PM PT",
+ "updated": "Dec 18, 2026, 6:10 PM PT",
  "record": {
   "w": 425,
   "l": 451,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1371,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Carolina Hurricanes @ Colorado Avalanche",
-   "pick": "Carolina Hurricanes ML",
-   "odds": -112,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-18T18:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Carolina Hurricanes",
-      "label": "Carolina Hurricanes ML",
-      "path": "hockey/nhl",
-      "event": "401892959",
-      "date": "20261218",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-19T02:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Avalanche",
-         "short": "COL",
-         "abbr": "COL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020565
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1355,
    "league": "NFL",
@@ -431,19 +374,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "18:40 - 2nd",
        "start": "2026-12-19T01:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "18:40",
        "teams": [
         {
          "name": "High Point Panthers",
          "short": "Panthers",
          "abbr": "HPU",
-         "score": 39,
+         "score": 41,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -455,6 +399,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -477,6 +422,63 @@
     ],
     "sport": "NCAAB",
     "ticket": "parlay"
+   }
+  },
+  {
+   "n": 1371,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Carolina Hurricanes @ Colorado Avalanche",
+   "pick": "Carolina Hurricanes ML",
+   "odds": -112,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-18T18:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Carolina Hurricanes",
+      "label": "Carolina Hurricanes ML",
+      "path": "hockey/nhl",
+      "event": "401892959",
+      "date": "20261218",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 20:00",
+       "start": "2026-12-19T02:00:00Z",
+       "period": 1,
+       "clock": "20:00",
+       "teams": [
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Avalanche",
+         "short": "COL",
+         "abbr": "COL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020565
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
    }
   },
   {
@@ -567,10 +569,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:34 - 2nd",
+       "detail": "7:10 - 2nd",
        "start": "2026-12-19T01:00Z",
        "period": 2,
-       "clock": "9:34",
+       "clock": "7:10",
        "teams": [
         {
          "name": "Indiana Hoosiers",
@@ -631,10 +633,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:34 - 2nd",
+       "detail": "7:10 - 2nd",
        "start": "2026-12-19T01:00Z",
        "period": 2,
-       "clock": "9:34",
+       "clock": "7:10",
        "teams": [
         {
          "name": "Indiana Hoosiers",
