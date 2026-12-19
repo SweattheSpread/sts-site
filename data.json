@@ -1,5 +1,5 @@
 {
- "updated": "Dec 19, 2026, 12:39 PM PT",
+ "updated": "Dec 19, 2026, 12:41 PM PT",
  "record": {
   "w": 427,
   "l": 456,
@@ -325,11 +325,11 @@
       "date": "20261219",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:04 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-19T17:00Z",
-       "period": 4,
-       "clock": "1:04",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Iowa Hawkeyes",
@@ -337,7 +337,7 @@
          "abbr": "IOWA",
          "score": 25,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -351,7 +351,7 @@
          "abbr": "TENN",
          "score": 24,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
