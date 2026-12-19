@@ -1,5 +1,5 @@
 {
- "updated": "Dec 19, 2026, 12:43 PM PT",
+ "updated": "Dec 19, 2026, 1:05 PM PT",
  "record": {
   "w": 427,
   "l": 456,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-18"
  },
- "pending": 6,
+ "pending": 7,
  "latest": [
   {
    "n": 1374,
@@ -127,6 +127,65 @@
   }
  ],
  "picks": [
+  {
+   "n": 1378,
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "Chicago Bulls @ Dallas Mavericks",
+   "pick": "Cooper Flagg Over 1.5 Steals (Best Bet)",
+   "odds": -112,
+   "units": 10.0,
+   "gap": null,
+   "start": "2026-12-19T17:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Cooper Flagg",
+      "ou": "O",
+      "line": 1.5,
+      "stat": "steals -112",
+      "label": "Cooper Flagg O 1.5 steals -112",
+      "path": "basketball/nba",
+      "event": "401910147",
+      "date": "20261219",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/19 - 8:00 PM EST",
+       "start": "2026-12-20T01:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Chicago Bulls",
+         "short": "Bulls",
+         "abbr": "CHI",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Dallas Mavericks",
+         "short": "Mavericks",
+         "abbr": "DAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1355,
    "league": "NFL",
