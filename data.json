@@ -1,5 +1,5 @@
 {
- "updated": "Dec 19, 2026, 8:31 AM PT",
+ "updated": "Dec 19, 2026, 8:32 AM PT",
  "record": {
   "w": 427,
   "l": 456,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-18"
  },
- "pending": 4,
+ "pending": 5,
  "latest": [
   {
    "n": 1374,
@@ -183,6 +183,65 @@
     ],
     "sport": "NCAAF",
     "ticket": "single"
+   }
+  },
+  {
+   "n": 1376,
+   "league": "NHL",
+   "type": "Parlay",
+   "matchup": "Boston Bruins @ New Jersey Devils / Calgary Flames @ Florida Panthers",
+   "pick": "2-Leg Over Parlay: BOS/NJ Alt Over 6 (-169) & CGY/FLA Over 6 (-115)",
+   "odds": 198,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-19T09:10:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": "2-Leg Over Parlay: BOS/NJ Alt",
+      "ou": "O",
+      "line": 6.0,
+      "label": "2-Leg Over Parlay: BOS/NJ Alt O 6.0",
+      "path": "hockey/nhl",
+      "event": "401892961",
+      "date": "20261219",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-19T17:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Bruins",
+         "short": "BOS",
+         "abbr": "BOS",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Devils",
+         "short": "NJD",
+         "abbr": "NJD",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020567
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "parlay"
    }
   },
   {
