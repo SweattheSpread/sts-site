@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 10:48 AM PT",
+ "updated": "Dec 20, 2026, 10:50 AM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-19"
  },
- "pending": 13,
+ "pending": 14,
  "latest": [
   {
    "n": 1378,
@@ -502,10 +502,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:05 - 1st",
+       "detail": "15:00 - 2nd",
        "start": "2026-12-20T18:00Z",
-       "period": 1,
-       "clock": "1:05",
+       "period": 2,
+       "clock": "15:00",
        "teams": [
         {
          "name": "Indianapolis Colts",
@@ -515,6 +515,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -526,6 +527,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -672,10 +674,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:38 - 2nd",
+       "detail": "8:45 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "10:38",
+       "clock": "8:45",
        "teams": [
         {
          "name": "Atlanta Falcons",
@@ -888,10 +890,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:03 - 2nd",
+       "detail": "9:32 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "11:03",
+       "clock": "9:32",
        "teams": [
         {
          "name": "Cleveland Browns",
@@ -1228,6 +1230,72 @@
          ]
         }
        ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1389,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Indianapolis Colts @ Tennessee Titans",
+   "pick": "Elic Ayomanor (TEN, Titans) Receiving Yards Over 79.5 (Best Bet) LIVE (1st Qtr: TEN 14-0)",
+   "odds": -114,
+   "units": 10.0,
+   "gap": null,
+   "start": "2026-12-20T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Elic Ayomanor Receiving Yards",
+      "ou": "O",
+      "line": 79.5,
+      "stat": "-114 live",
+      "label": "Elic Ayomanor Receiving Yards O 79.5 -114 live",
+      "path": "football/nfl",
+      "event": "401873131",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 2nd",
+       "start": "2026-12-20T18:00Z",
+       "period": 2,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Indianapolis Colts",
+         "short": "Colts",
+         "abbr": "IND",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        },
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 14,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        }
+       ],
+       "stat": null
       },
       "source": "espn"
      }
