@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 7:25 AM PT",
+ "updated": "Dec 20, 2026, 8:01 AM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-19"
  },
- "pending": 11,
+ "pending": 12,
  "latest": [
   {
    "n": 1378,
@@ -527,6 +527,220 @@
     ],
     "sport": "NFL",
     "ticket": "single"
+   }
+  },
+  {
+   "n": 1387,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "NFL Sunday Slate: Cincinnati Bengals @ Carolina Panthers / Baltimore Ravens @ Pittsburgh Steelers / Jacksonville Jaguars @ Houston Texans / New York Jets @ Arizona Cardinals / Dallas Cowboys @ Los Angeles Rams",
+   "pick": "5-Leg Parlay: Jalen Coker (CAR, Panthers) Receiving Yards Over 62.5 (-112) + Justice Hill (BAL, Ravens) Rushing Yards Over 16.5 (-108) + Xavier Hutchinson (HOU, Texans) Receiving Yards Over 34.5 (-109) + Jets Over 1.5 Field Goals (Jason Sanders Over 1.5 FGs Made) (-173) + Ryan Flournoy (DAL, Cowboys) Receiving Yards Over 29.5 (-110)",
+   "odds": 2006,
+   "units": 0.5,
+   "gap": null,
+   "start": "2026-12-20T10:00:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "5-Leg Parlay: Jalen Coker Receiving Yards",
+      "ou": "O",
+      "line": 62.5,
+      "label": "5-Leg Parlay: Jalen Coker Receiving Yards O 62.5",
+      "path": "football/nfl",
+      "event": "401873129",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/20 - 1:00 PM EST",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "team_total",
+      "side": "Justice Hill Rushing Yards",
+      "ou": "O",
+      "line": 16.5,
+      "label": "Justice Hill Rushing Yards O 16.5",
+      "path": "football/nfl",
+      "event": "401873129",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/20 - 1:00 PM EST",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "team_total",
+      "side": "Xavier Hutchinson Receiving Yards",
+      "ou": "O",
+      "line": 34.5,
+      "label": "Xavier Hutchinson Receiving Yards O 34.5",
+      "path": "football/nfl",
+      "event": "401873129",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/20 - 1:00 PM EST",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "team_total",
+      "side": "Jets",
+      "ou": "O",
+      "line": 1.5,
+      "label": "Jets O 1.5",
+      "path": "football/nfl",
+      "event": "401873129",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/20 - 1:00 PM EST",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "team_total",
+      "side": "Ryan Flournoy Receiving Yards",
+      "ou": "O",
+      "line": 29.5,
+      "label": "Ryan Flournoy Receiving Yards O 29.5",
+      "path": "football/nfl",
+      "event": "401873129",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/20 - 1:00 PM EST",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Carolina Panthers",
+         "short": "Panthers",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "parlay"
    }
   },
   {
