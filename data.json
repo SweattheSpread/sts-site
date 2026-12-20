@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 1:01 PM PT",
+ "updated": "Dec 20, 2026, 1:05 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1356,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "New York Jets @ Arizona Cardinals",
-   "pick": "Arizona Cardinals +4.5",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-20T13:05:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Arizona Cardinals",
-      "line": 4.5,
-      "label": "Arizona Cardinals +4.5",
-      "path": "football/nfl",
-      "event": "401873135",
-      "date": "20261220",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/20 - 4:05 PM EST",
-       "start": "2026-12-20T21:05Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New York Jets",
-         "short": "Jets",
-         "abbr": "NYJ",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Arizona Cardinals",
-         "short": "Cardinals",
-         "abbr": "ARI",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1383,
    "league": "NFL",
@@ -502,10 +445,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:57 - 4th",
+       "detail": "1:14 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "1:57",
+       "clock": "1:14",
        "teams": [
         {
          "name": "Indianapolis Colts",
@@ -534,6 +477,63 @@
           0,
           0
          ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1356,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "New York Jets @ Arizona Cardinals",
+   "pick": "Arizona Cardinals +4.5",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-20T13:05:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Arizona Cardinals",
+      "line": 4.5,
+      "label": "Arizona Cardinals +4.5",
+      "path": "football/nfl",
+      "event": "401873135",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/20 - 4:05 PM EST",
+       "start": "2026-12-20T21:05Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New York Jets",
+         "short": "Jets",
+         "abbr": "NYJ",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Arizona Cardinals",
+         "short": "Cardinals",
+         "abbr": "ARI",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
         }
        ]
       },
@@ -731,10 +731,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:01 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:01",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -780,10 +780,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:01 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:01",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -828,10 +828,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:01 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:01",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -953,10 +953,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:01 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:01",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1002,10 +1002,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:01 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:01",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1051,10 +1051,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:01 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:01",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1100,10 +1100,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:01 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:01",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1149,10 +1149,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:01 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:01",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1218,10 +1218,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:01 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:01",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1287,10 +1287,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:57 - 4th",
+       "detail": "1:14 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "1:57",
+       "clock": "1:14",
        "teams": [
         {
          "name": "Indianapolis Colts",
