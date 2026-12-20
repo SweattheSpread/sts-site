@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 2:45 PM PT",
+ "updated": "Dec 20, 2026, 2:51 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -394,10 +394,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "12:45 - 3rd",
        "start": "2026-12-20T21:05Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "12:45",
        "teams": [
         {
          "name": "New York Jets",
@@ -407,6 +407,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -419,6 +420,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -842,10 +844,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:18 - 2nd",
+       "detail": "0:29 - 2nd",
        "start": "2026-12-20T21:25Z",
        "period": 2,
-       "clock": "1:18",
+       "clock": "0:29",
        "teams": [
         {
          "name": "Denver Broncos",
@@ -863,7 +865,7 @@
          "name": "Las Vegas Raiders",
          "short": "Raiders",
          "abbr": "LV",
-         "score": 13,
+         "score": 20,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -908,10 +910,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:18 - 2nd",
+       "detail": "0:29 - 2nd",
        "start": "2026-12-20T21:25Z",
        "period": 2,
-       "clock": "1:18",
+       "clock": "0:29",
        "teams": [
         {
          "name": "Denver Broncos",
@@ -929,7 +931,7 @@
          "name": "Las Vegas Raiders",
          "short": "Raiders",
          "abbr": "LV",
-         "score": 13,
+         "score": 20,
          "ha": "home",
          "winner": null,
          "linescores": [
