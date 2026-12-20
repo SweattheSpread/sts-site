@@ -1,5 +1,5 @@
 {
- "updated": "Dec 19, 2026, 5:27 PM PT",
+ "updated": "Dec 19, 2026, 5:46 PM PT",
  "record": {
   "w": 427,
   "l": 456,
@@ -512,19 +512,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:57 - 1st",
+       "detail": "8:13 - 2nd",
        "start": "2026-12-20T01:00Z",
-       "period": 1,
-       "clock": "2:57",
+       "period": 2,
+       "clock": "8:13",
        "teams": [
         {
          "name": "Chicago Bulls",
          "short": "Bulls",
          "abbr": "CHI",
-         "score": 11,
+         "score": 28,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -532,10 +533,11 @@
          "name": "Dallas Mavericks",
          "short": "Mavericks",
          "abbr": "DAL",
-         "score": 25,
+         "score": 42,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
