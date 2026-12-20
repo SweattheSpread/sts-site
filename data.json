@@ -1,18 +1,74 @@
 {
- "updated": "Dec 19, 2026, 7:26 PM PT",
+ "updated": "Dec 20, 2026, 12:22 AM PT",
  "record": {
-  "w": 427,
-  "l": 456,
+  "w": 429,
+  "l": 458,
   "p": 6,
-  "n": 889,
-  "units": 25.35,
-  "risked": 1364.95,
-  "roi": 1.86,
+  "n": 893,
+  "units": 31.86,
+  "risked": 1386.95,
+  "roi": 2.3,
   "first": "2026-10-12",
-  "last": "2026-12-18"
+  "last": "2026-12-19"
  },
- "pending": 7,
+ "pending": 3,
  "latest": [
+  {
+   "n": 1378,
+   "date": "2026-12-19",
+   "day": "2026-12-19",
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "Chicago Bulls @ Dallas Mavericks",
+   "pick": "Cooper Flagg Over 1.5 Steals (Best Bet)",
+   "odds": -112,
+   "units": 10.0,
+   "result": "W",
+   "pl": 8.93,
+   "ticket": "single"
+  },
+  {
+   "n": 1377,
+   "date": "2026-12-19",
+   "day": "2026-12-19",
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Boston Bruins @ New Jersey Devils",
+   "pick": "New Jersey Devils to Win in Regulation",
+   "odds": -109,
+   "units": 5.0,
+   "result": "W",
+   "pl": 4.59,
+   "ticket": "single"
+  },
+  {
+   "n": 1376,
+   "date": "2026-12-19",
+   "day": "2026-12-19",
+   "league": "NHL",
+   "type": "Parlay",
+   "matchup": "Boston Bruins @ New Jersey Devils / Calgary Flames @ Florida Panthers",
+   "pick": "2-Leg Over Parlay: BOS/NJ Alt Over 6 (-169) & CGY/FLA Over 6 (-115)",
+   "odds": 198,
+   "units": 2.0,
+   "result": "L",
+   "pl": -2.0,
+   "ticket": "parlay"
+  },
+  {
+   "n": 1375,
+   "date": "2026-12-19",
+   "day": "2026-12-19",
+   "league": "NCAAF",
+   "type": "Team Total",
+   "matchup": "Iowa @ Tennessee",
+   "pick": "Tennessee Volunteers Team Total Under 21.5",
+   "odds": -145,
+   "units": 5.0,
+   "result": "L",
+   "pl": -5.0,
+   "ticket": "single"
+  },
   {
    "n": 1374,
    "date": "2026-12-18",
@@ -67,62 +123,6 @@
    "units": 2.0,
    "result": "W",
    "pl": 1.79,
-   "ticket": "single"
-  },
-  {
-   "n": 1370,
-   "date": "2026-12-18",
-   "day": "2026-12-18",
-   "league": "NCAAB",
-   "type": "Parlay",
-   "matchup": "3-leg ML Parlay",
-   "pick": "LSU ML (-323) + Indiana ML (-455) + Southern Illinois ML (-345)",
-   "odds": 106,
-   "units": 2.0,
-   "result": "W",
-   "pl": 2.12,
-   "ticket": "parlay"
-  },
-  {
-   "n": 1369,
-   "date": "2026-12-18",
-   "day": "2026-12-18",
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger Blumenau: Santiago Rodriguez Taverna vs Alvaro Guillen Meza",
-   "pick": "Santiago Rodriguez Taverna ML",
-   "odds": 118,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1368,
-   "date": "2026-12-18",
-   "day": "2026-12-18",
-   "league": "Tennis",
-   "type": "Moneyline",
-   "matchup": "Challenger Guanzate: Alec Deckers vs Gabriel Debru",
-   "pick": "Alec Deckers ML",
-   "odds": 125,
-   "units": 1.0,
-   "result": "L",
-   "pl": -1.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1367,
-   "date": "2026-12-17",
-   "day": "2026-12-17",
-   "league": "NFL",
-   "type": "Team Total",
-   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
-   "pick": "Los Angeles Chargers Team Total Over 18.5 LIVE",
-   "odds": -118,
-   "units": 7.0,
-   "result": "W",
-   "pl": 5.93,
    "ticket": "single"
   }
  ],
@@ -299,250 +299,7 @@
    }
   }
  ],
- "awaiting": [
-  {
-   "n": 1375,
-   "league": "NCAAF",
-   "type": "Team Total",
-   "matchup": "Iowa @ Tennessee",
-   "pick": "Tennessee Volunteers Team Total Under 21.5",
-   "odds": -145,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-12-19T09:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Tennessee Volunteers",
-      "ou": "U",
-      "line": 21.5,
-      "label": "Tennessee Volunteers U 21.5",
-      "path": "football/college-football",
-      "event": "401874296",
-      "date": "20261219",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-19T17:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Iowa Hawkeyes",
-         "short": "Hawkeyes",
-         "abbr": "IOWA",
-         "score": 25,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Tennessee Volunteers",
-         "short": "Volunteers",
-         "abbr": "TENN",
-         "score": 24,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAF",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1376,
-   "league": "NHL",
-   "type": "Parlay",
-   "matchup": "Boston Bruins @ New Jersey Devils / Calgary Flames @ Florida Panthers",
-   "pick": "2-Leg Over Parlay: BOS/NJ Alt Over 6 (-169) & CGY/FLA Over 6 (-115)",
-   "odds": 198,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-19T09:10:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": "2-Leg Over Parlay: BOS/NJ Alt",
-      "ou": "O",
-      "line": 6.0,
-      "label": "2-Leg Over Parlay: BOS/NJ Alt O 6.0",
-      "path": "hockey/nhl",
-      "event": "401892961",
-      "date": "20261219",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-19T17:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Bruins",
-         "short": "BOS",
-         "abbr": "BOS",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Devils",
-         "short": "NJD",
-         "abbr": "NJD",
-         "score": 5,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020567
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "parlay"
-   }
-  },
-  {
-   "n": 1377,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Boston Bruins @ New Jersey Devils",
-   "pick": "New Jersey Devils to Win in Regulation",
-   "odds": -109,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-12-19T09:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "New Jersey Devils to Win in Regulation",
-      "line": -109.0,
-      "label": "New Jersey Devils to Win in Regulation -109",
-      "path": "hockey/nhl",
-      "event": "401892961",
-      "date": "20261219",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-19T17:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Bruins",
-         "short": "BOS",
-         "abbr": "BOS",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Devils",
-         "short": "NJD",
-         "abbr": "NJD",
-         "score": 5,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020567
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1378,
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Chicago Bulls @ Dallas Mavericks",
-   "pick": "Cooper Flagg Over 1.5 Steals (Best Bet)",
-   "odds": -112,
-   "units": 10.0,
-   "gap": null,
-   "start": "2026-12-19T17:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Cooper Flagg",
-      "ou": "O",
-      "line": 1.5,
-      "stat": "steals -112",
-      "label": "Cooper Flagg O 1.5 steals -112",
-      "date": "20261219",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-20T01:10:00Z",
-       "teams": [
-        {
-         "name": "Chicago Bulls",
-         "short": "Chicago Bulls",
-         "abbr": "",
-         "score": 107,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Dallas Mavericks",
-         "short": "Dallas Mavericks",
-         "abbr": "",
-         "score": 128,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -811,6 +568,10 @@
   "2026-12-18": {
    "u": -9.09,
    "n": 7
+  },
+  "2026-12-19": {
+   "u": 6.52,
+   "n": 4
   }
  }
 }
