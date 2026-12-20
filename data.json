@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 10:45 AM PT",
+ "updated": "Dec 20, 2026, 10:48 AM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -502,10 +502,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:33 - 1st",
+       "detail": "1:05 - 1st",
        "start": "2026-12-20T18:00Z",
        "period": 1,
-       "clock": "1:33",
+       "clock": "1:05",
        "teams": [
         {
          "name": "Indianapolis Colts",
@@ -561,19 +561,19 @@
       "date": "20261220",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:57 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-20T17:00Z",
-       "period": 2,
-       "clock": "0:57",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Siena Saints",
          "short": "Saints",
          "abbr": "SIE",
-         "score": 79,
+         "score": 82,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -585,7 +585,7 @@
          "abbr": "COLG",
          "score": 102,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -606,19 +606,19 @@
       "date": "20261220",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:57 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-20T17:00Z",
-       "period": 2,
-       "clock": "0:57",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Siena Saints",
          "short": "Saints",
          "abbr": "SIE",
-         "score": 79,
+         "score": 82,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -630,7 +630,7 @@
          "abbr": "COLG",
          "score": 102,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -672,10 +672,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:59 - 2nd",
+       "detail": "10:38 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "11:59",
+       "clock": "10:38",
        "teams": [
         {
          "name": "Atlanta Falcons",
@@ -734,10 +734,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:27 - 2nd",
+       "detail": "13:05 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "14:27",
+       "clock": "13:05",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -755,7 +755,7 @@
          "name": "Carolina Panthers",
          "short": "Panthers",
          "abbr": "CAR",
-         "score": 14,
+         "score": 17,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -779,10 +779,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:27 - 2nd",
+       "detail": "13:05 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "14:27",
+       "clock": "13:05",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -800,7 +800,7 @@
          "name": "Carolina Panthers",
          "short": "Panthers",
          "abbr": "CAR",
-         "score": 14,
+         "score": 17,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -823,10 +823,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:27 - 2nd",
+       "detail": "13:05 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "14:27",
+       "clock": "13:05",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -844,7 +844,7 @@
          "name": "Carolina Panthers",
          "short": "Panthers",
          "abbr": "CAR",
-         "score": 14,
+         "score": 17,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -888,10 +888,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:30 - 2nd",
+       "detail": "11:03 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "12:30",
+       "clock": "11:03",
        "teams": [
         {
          "name": "Cleveland Browns",
@@ -953,10 +953,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:27 - 2nd",
+       "detail": "13:05 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "14:27",
+       "clock": "13:05",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -974,7 +974,7 @@
          "name": "Carolina Panthers",
          "short": "Panthers",
          "abbr": "CAR",
-         "score": 14,
+         "score": 17,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -998,10 +998,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:27 - 2nd",
+       "detail": "13:05 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "14:27",
+       "clock": "13:05",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1019,7 +1019,7 @@
          "name": "Carolina Panthers",
          "short": "Panthers",
          "abbr": "CAR",
-         "score": 14,
+         "score": 17,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1043,10 +1043,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:27 - 2nd",
+       "detail": "13:05 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "14:27",
+       "clock": "13:05",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1064,7 +1064,7 @@
          "name": "Carolina Panthers",
          "short": "Panthers",
          "abbr": "CAR",
-         "score": 14,
+         "score": 17,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1088,10 +1088,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:27 - 2nd",
+       "detail": "13:05 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "14:27",
+       "clock": "13:05",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1109,7 +1109,7 @@
          "name": "Carolina Panthers",
          "short": "Panthers",
          "abbr": "CAR",
-         "score": 14,
+         "score": 17,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1133,10 +1133,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:27 - 2nd",
+       "detail": "13:05 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "14:27",
+       "clock": "13:05",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1154,7 +1154,7 @@
          "name": "Carolina Panthers",
          "short": "Panthers",
          "abbr": "CAR",
-         "score": 14,
+         "score": 17,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -1198,10 +1198,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:27 - 2nd",
+       "detail": "13:05 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "14:27",
+       "clock": "13:05",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1219,7 +1219,7 @@
          "name": "Carolina Panthers",
          "short": "Panthers",
          "abbr": "CAR",
-         "score": 14,
+         "score": 17,
          "ha": "home",
          "winner": null,
          "linescores": [
