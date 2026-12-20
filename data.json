@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 12:57 PM PT",
+ "updated": "Dec 20, 2026, 1:01 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -502,10 +502,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 4th",
+       "detail": "1:57 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "2:00",
+       "clock": "1:57",
        "teams": [
         {
          "name": "Indianapolis Colts",
@@ -672,49 +672,36 @@
       "line": 60.5,
       "stat": "-110",
       "label": "Jacory Croskey-Merritt Rushing Yards O 60.5 -110",
-      "path": "football/nfl",
-      "event": "401873127",
       "date": "20261220",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "0:21 - 4th",
-       "start": "2026-12-20T18:00Z",
-       "period": 4,
-       "clock": "0:21",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-20T18:03:38Z",
        "teams": [
         {
          "name": "Atlanta Falcons",
-         "short": "Falcons",
-         "abbr": "ATL",
+         "short": "Atlanta Falcons",
+         "abbr": "",
          "score": 22,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         },
         {
          "name": "Washington Commanders",
-         "short": "Commanders",
-         "abbr": "WSH",
+         "short": "Washington Commanders",
+         "abbr": "",
          "score": 21,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -744,10 +731,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:54 - 4th",
+       "detail": "3:01 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:54",
+       "clock": "3:01",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -793,10 +780,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:54 - 4th",
+       "detail": "3:01 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:54",
+       "clock": "3:01",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -841,10 +828,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:54 - 4th",
+       "detail": "3:01 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:54",
+       "clock": "3:01",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -904,49 +891,36 @@
       "line": 26.5,
       "stat": "-115",
       "label": "Shedeur Sanders Rushing Yards O 26.5 -115",
-      "path": "football/nfl",
-      "event": "401873130",
       "date": "20261220",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "0:45 - 4th",
-       "start": "2026-12-20T18:00Z",
-       "period": 4,
-       "clock": "0:45",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-20T18:02:43Z",
        "teams": [
         {
          "name": "Cleveland Browns",
-         "short": "Browns",
-         "abbr": "CLE",
+         "short": "Cleveland Browns",
+         "abbr": "",
          "score": 13,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "New York Giants",
-         "short": "Giants",
-         "abbr": "NYG",
+         "short": "New York Giants",
+         "abbr": "",
          "score": 21,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -979,10 +953,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:54 - 4th",
+       "detail": "3:01 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:54",
+       "clock": "3:01",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1028,10 +1002,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:54 - 4th",
+       "detail": "3:01 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:54",
+       "clock": "3:01",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1077,10 +1051,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:54 - 4th",
+       "detail": "3:01 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:54",
+       "clock": "3:01",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1126,10 +1100,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:54 - 4th",
+       "detail": "3:01 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:54",
+       "clock": "3:01",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1175,10 +1149,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:54 - 4th",
+       "detail": "3:01 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:54",
+       "clock": "3:01",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1244,10 +1218,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:54 - 4th",
+       "detail": "3:01 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "3:54",
+       "clock": "3:01",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1313,10 +1287,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 4th",
+       "detail": "1:57 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "2:00",
+       "clock": "1:57",
        "teams": [
         {
          "name": "Indianapolis Colts",
