@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 9:59 AM PT",
+ "updated": "Dec 20, 2026, 10:02 AM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -128,6 +128,356 @@
  ],
  "picks": [
   {
+   "n": 1356,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "New York Jets @ Arizona Cardinals",
+   "pick": "Arizona Cardinals +4.5",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-20T13:05:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Arizona Cardinals",
+      "line": 4.5,
+      "label": "Arizona Cardinals +4.5",
+      "path": "football/nfl",
+      "event": "401873135",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/20 - 4:05 PM EST",
+       "start": "2026-12-20T21:05Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New York Jets",
+         "short": "Jets",
+         "abbr": "NYJ",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Arizona Cardinals",
+         "short": "Cardinals",
+         "abbr": "ARI",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1383,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Denver Broncos @ Las Vegas Raiders",
+   "pick": "Ashton Jeanty (LV, Raiders) Receiving Yards Over 27.5 (Best Bet)",
+   "odds": -120,
+   "units": 10.0,
+   "gap": null,
+   "start": "2026-12-20T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Ashton Jeanty Receiving Yards",
+      "ou": "O",
+      "line": 27.5,
+      "stat": "-120",
+      "label": "Ashton Jeanty Receiving Yards O 27.5 -120",
+      "path": "football/nfl",
+      "event": "401873137",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/20 - 4:25 PM EST",
+       "start": "2026-12-20T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Denver Broncos",
+         "short": "Broncos",
+         "abbr": "DEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Las Vegas Raiders",
+         "short": "Raiders",
+         "abbr": "LV",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1384,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Denver Broncos @ Las Vegas Raiders",
+   "pick": "Pat Bryant (DEN, Broncos) Receiving Yards Over 44.5",
+   "odds": -135,
+   "units": 1.5,
+   "gap": null,
+   "start": "2026-12-20T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Pat Bryant Receiving Yards",
+      "ou": "O",
+      "line": 44.5,
+      "stat": "-135",
+      "label": "Pat Bryant Receiving Yards O 44.5 -135",
+      "path": "football/nfl",
+      "event": "401873137",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/20 - 4:25 PM EST",
+       "start": "2026-12-20T21:25Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Denver Broncos",
+         "short": "Broncos",
+         "abbr": "DEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Las Vegas Raiders",
+         "short": "Raiders",
+         "abbr": "LV",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1385,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Anaheim Ducks @ Edmonton Oilers",
+   "pick": "Edmonton Oilers ML",
+   "odds": -138,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-20T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Edmonton Oilers",
+      "label": "Edmonton Oilers ML",
+      "path": "hockey/nhl",
+      "event": "401892976",
+      "date": "20261220",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-21T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Ducks",
+         "short": "ANA",
+         "abbr": "ANA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Oilers",
+         "short": "EDM",
+         "abbr": "EDM",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020583
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1386,
+   "league": "NHL",
+   "type": "Over/Under",
+   "matchup": "Seattle Kraken @ Colorado Avalanche",
+   "pick": "Over 6.5 Total Goals",
+   "odds": -134,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-20T17:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 6.5,
+      "label": "O 6.5",
+      "path": "hockey/nhl",
+      "event": "401892977",
+      "date": "20261220",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-21T01:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Kraken",
+         "short": "SEA",
+         "abbr": "SEA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Avalanche",
+         "short": "COL",
+         "abbr": "COL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020584
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1347,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "New England Patriots @ Kansas City Chiefs",
+   "pick": "New England Patriots +10.5",
+   "odds": -108,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-21T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "New England Patriots",
+      "line": 10.5,
+      "label": "New England Patriots +10.5",
+      "path": "football/nfl",
+      "event": "401873139",
+      "date": "20261221",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/21 - 8:15 PM EST",
+       "start": "2026-12-22T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  }
+ ],
+ "awaiting": [
+  {
    "n": 1355,
    "league": "NFL",
    "type": "Spread",
@@ -182,6 +532,113 @@
     ],
     "sport": "NFL",
     "ticket": "single"
+   }
+  },
+  {
+   "n": 1379,
+   "league": "NCAAB",
+   "type": "Parlay",
+   "matchup": "Siena @ Colgate",
+   "pick": "2-leg Parlay: Siena ML (-185) + Under 163.5 (-115)",
+   "odds": 188,
+   "units": 1.75,
+   "gap": null,
+   "start": "2026-12-20T09:00:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "2-leg Parlay: Siena",
+      "label": "2-leg Parlay: Siena ML",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920779",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "17:11 - 2nd",
+       "start": "2026-12-20T17:00Z",
+       "period": 2,
+       "clock": "17:11",
+       "teams": [
+        {
+         "name": "Siena Saints",
+         "short": "Saints",
+         "abbr": "SIE",
+         "score": 45,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        },
+        {
+         "name": "Colgate Raiders",
+         "short": "Raiders",
+         "abbr": "COLG",
+         "score": 62,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 163.5,
+      "label": "U 163.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920779",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "17:11 - 2nd",
+       "start": "2026-12-20T17:00Z",
+       "period": 2,
+       "clock": "17:11",
+       "teams": [
+        {
+         "name": "Siena Saints",
+         "short": "Saints",
+         "abbr": "SIE",
+         "score": 45,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        },
+        {
+         "name": "Colgate Raiders",
+         "short": "Raiders",
+         "abbr": "COLG",
+         "score": 62,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "parlay"
    }
   },
   {
@@ -645,463 +1102,6 @@
      }
     ],
     "sport": "NFL",
-    "ticket": "parlay"
-   }
-  },
-  {
-   "n": 1356,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "New York Jets @ Arizona Cardinals",
-   "pick": "Arizona Cardinals +4.5",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-20T13:05:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Arizona Cardinals",
-      "line": 4.5,
-      "label": "Arizona Cardinals +4.5",
-      "path": "football/nfl",
-      "event": "401873135",
-      "date": "20261220",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/20 - 4:05 PM EST",
-       "start": "2026-12-20T21:05Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New York Jets",
-         "short": "Jets",
-         "abbr": "NYJ",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Arizona Cardinals",
-         "short": "Cardinals",
-         "abbr": "ARI",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1383,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Denver Broncos @ Las Vegas Raiders",
-   "pick": "Ashton Jeanty (LV, Raiders) Receiving Yards Over 27.5 (Best Bet)",
-   "odds": -120,
-   "units": 10.0,
-   "gap": null,
-   "start": "2026-12-20T13:25:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Ashton Jeanty Receiving Yards",
-      "ou": "O",
-      "line": 27.5,
-      "stat": "-120",
-      "label": "Ashton Jeanty Receiving Yards O 27.5 -120",
-      "path": "football/nfl",
-      "event": "401873137",
-      "date": "20261220",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/20 - 4:25 PM EST",
-       "start": "2026-12-20T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Las Vegas Raiders",
-         "short": "Raiders",
-         "abbr": "LV",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1384,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Denver Broncos @ Las Vegas Raiders",
-   "pick": "Pat Bryant (DEN, Broncos) Receiving Yards Over 44.5",
-   "odds": -135,
-   "units": 1.5,
-   "gap": null,
-   "start": "2026-12-20T13:25:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Pat Bryant Receiving Yards",
-      "ou": "O",
-      "line": 44.5,
-      "stat": "-135",
-      "label": "Pat Bryant Receiving Yards O 44.5 -135",
-      "path": "football/nfl",
-      "event": "401873137",
-      "date": "20261220",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/20 - 4:25 PM EST",
-       "start": "2026-12-20T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Las Vegas Raiders",
-         "short": "Raiders",
-         "abbr": "LV",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1385,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Anaheim Ducks @ Edmonton Oilers",
-   "pick": "Edmonton Oilers ML",
-   "odds": -138,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-20T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Edmonton Oilers",
-      "label": "Edmonton Oilers ML",
-      "path": "hockey/nhl",
-      "event": "401892976",
-      "date": "20261220",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-21T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Ducks",
-         "short": "ANA",
-         "abbr": "ANA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Oilers",
-         "short": "EDM",
-         "abbr": "EDM",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020583
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1386,
-   "league": "NHL",
-   "type": "Over/Under",
-   "matchup": "Seattle Kraken @ Colorado Avalanche",
-   "pick": "Over 6.5 Total Goals",
-   "odds": -134,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-20T17:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 6.5,
-      "label": "O 6.5",
-      "path": "hockey/nhl",
-      "event": "401892977",
-      "date": "20261220",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-21T01:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Kraken",
-         "short": "SEA",
-         "abbr": "SEA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Avalanche",
-         "short": "COL",
-         "abbr": "COL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020584
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1347,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "New England Patriots @ Kansas City Chiefs",
-   "pick": "New England Patriots +10.5",
-   "odds": -108,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-21T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "New England Patriots",
-      "line": 10.5,
-      "label": "New England Patriots +10.5",
-      "path": "football/nfl",
-      "event": "401873139",
-      "date": "20261221",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/21 - 8:15 PM EST",
-       "start": "2026-12-22T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  }
- ],
- "awaiting": [
-  {
-   "n": 1379,
-   "league": "NCAAB",
-   "type": "Parlay",
-   "matchup": "Siena @ Colgate",
-   "pick": "2-leg Parlay: Siena ML (-185) + Under 163.5 (-115)",
-   "odds": 188,
-   "units": 1.75,
-   "gap": null,
-   "start": "2026-12-20T09:00:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "2-leg Parlay: Siena",
-      "label": "2-leg Parlay: Siena ML",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920779",
-      "date": "20261220",
-      "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "17:37 - 2nd",
-       "start": "2026-12-20T17:00Z",
-       "period": 2,
-       "clock": "17:37",
-       "teams": [
-        {
-         "name": "Siena Saints",
-         "short": "Saints",
-         "abbr": "SIE",
-         "score": 45,
-         "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Colgate Raiders",
-         "short": "Raiders",
-         "abbr": "COLG",
-         "score": 62,
-         "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 163.5,
-      "label": "U 163.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920779",
-      "date": "20261220",
-      "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "17:37 - 2nd",
-       "start": "2026-12-20T17:00Z",
-       "period": 2,
-       "clock": "17:37",
-       "teams": [
-        {
-         "name": "Siena Saints",
-         "short": "Saints",
-         "abbr": "SIE",
-         "score": 45,
-         "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Colgate Raiders",
-         "short": "Raiders",
-         "abbr": "COLG",
-         "score": 62,
-         "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
     "ticket": "parlay"
    }
   }
