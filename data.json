@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 11:46 AM PT",
+ "updated": "Dec 20, 2026, 11:50 AM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -502,10 +502,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "15:00 - 3rd",
        "start": "2026-12-20T18:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "15:00",
        "teams": [
         {
          "name": "Indianapolis Colts",
@@ -515,6 +515,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -527,6 +528,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -674,16 +676,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:40 - 3rd",
+       "detail": "6:00 - 3rd",
        "start": "2026-12-20T18:00Z",
        "period": 3,
-       "clock": "8:40",
+       "clock": "6:00",
        "teams": [
         {
          "name": "Atlanta Falcons",
          "short": "Falcons",
          "abbr": "ATL",
-         "score": 0,
+         "score": 7,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -892,10 +894,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:13 - 3rd",
+       "detail": "8:45 - 3rd",
        "start": "2026-12-20T18:00Z",
        "period": 3,
-       "clock": "12:13",
+       "clock": "8:45",
        "teams": [
         {
          "name": "Cleveland Browns",
@@ -1269,10 +1271,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "15:00 - 3rd",
        "start": "2026-12-20T18:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "15:00",
        "teams": [
         {
          "name": "Indianapolis Colts",
@@ -1282,6 +1284,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1294,6 +1297,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
