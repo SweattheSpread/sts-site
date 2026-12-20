@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 1:40 PM PT",
+ "updated": "Dec 20, 2026, 1:52 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -321,34 +321,48 @@
       "side": "Indianapolis Colts",
       "line": 1.0,
       "label": "Indianapolis Colts +1",
-      "unverified": true,
+      "path": "football/nfl",
+      "event": "401873131",
+      "date": "20261220",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-20T18:02:35Z",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Indianapolis Colts",
-         "short": "Indianapolis Colts",
-         "abbr": "",
+         "short": "Colts",
+         "abbr": "IND",
          "score": 14,
          "ha": "away",
          "winner": false,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         },
         {
          "name": "Tennessee Titans",
-         "short": "Tennessee Titans",
-         "abbr": "",
+         "short": "Titans",
+         "abbr": "TEN",
          "score": 20,
          "ha": "home",
          "winner": true,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -374,34 +388,44 @@
       "side": "Arizona Cardinals",
       "line": 4.5,
       "label": "Arizona Cardinals +4.5",
-      "unverified": true,
+      "path": "football/nfl",
+      "event": "401873135",
+      "date": "20261220",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "in",
-       "detail": "Live",
-       "start": "2026-12-20T21:05:23Z",
+       "detail": "12:10 - 2nd",
+       "start": "2026-12-20T21:05Z",
+       "period": 2,
+       "clock": "12:10",
        "teams": [
         {
          "name": "New York Jets",
-         "short": "New York Jets",
-         "abbr": "",
+         "short": "Jets",
+         "abbr": "NYJ",
          "score": 10,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0,
+          0
+         ]
         },
         {
          "name": "Arizona Cardinals",
-         "short": "Arizona Cardinals",
-         "abbr": "",
+         "short": "Cardinals",
+         "abbr": "ARI",
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -536,7 +560,9 @@
       "line": 60.5,
       "stat": "-110",
       "label": "Jacory Croskey-Merritt Rushing Yards O 60.5 -110",
+      "date": "20261220",
       "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
        "source": "odds-api",
        "state": "post",
@@ -587,34 +613,48 @@
      {
       "kind": "unknown",
       "label": "2-leg Same Game Parlay: Chuba Hubbard (CAR",
-      "unverified": true,
+      "path": "football/nfl",
+      "event": "401873129",
+      "date": "20261220",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-20T18:02:58Z",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
-         "short": "Cincinnati Bengals",
-         "abbr": "",
+         "short": "Bengals",
+         "abbr": "CIN",
          "score": 20,
          "ha": "away",
          "winner": false,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         },
         {
          "name": "Carolina Panthers",
-         "short": "Carolina Panthers",
-         "abbr": "",
+         "short": "Panthers",
+         "abbr": "CAR",
          "score": 45,
          "ha": "home",
          "winner": true,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      },
      {
       "kind": "team_total",
@@ -622,68 +662,96 @@
       "ou": "O",
       "line": 79.5,
       "label": "Panthers) Rushing Yards O 79.5",
-      "unverified": true,
+      "path": "football/nfl",
+      "event": "401873129",
+      "date": "20261220",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-20T18:02:58Z",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
-         "short": "Cincinnati Bengals",
-         "abbr": "",
+         "short": "Bengals",
+         "abbr": "CIN",
          "score": 20,
          "ha": "away",
          "winner": false,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         },
         {
          "name": "Carolina Panthers",
-         "short": "Carolina Panthers",
-         "abbr": "",
+         "short": "Panthers",
+         "abbr": "CAR",
          "score": 45,
          "ha": "home",
          "winner": true,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      },
      {
       "kind": "spread",
       "side": "Chuba Hubbard Anytime TD",
       "line": 162.0,
       "label": "Chuba Hubbard Anytime TD +162",
-      "unverified": true,
+      "path": "football/nfl",
+      "event": "401873129",
+      "date": "20261220",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-20T18:02:58Z",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
-         "short": "Cincinnati Bengals",
-         "abbr": "",
+         "short": "Bengals",
+         "abbr": "CIN",
          "score": 20,
          "ha": "away",
          "winner": false,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         },
         {
          "name": "Carolina Panthers",
-         "short": "Carolina Panthers",
-         "abbr": "",
+         "short": "Panthers",
+         "abbr": "CAR",
          "score": 45,
          "ha": "home",
          "winner": true,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -711,7 +779,9 @@
       "line": 26.5,
       "stat": "-115",
       "label": "Shedeur Sanders Rushing Yards O 26.5 -115",
+      "date": "20261220",
       "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
        "source": "odds-api",
        "state": "post",
@@ -766,34 +836,43 @@
       "line": 27.5,
       "stat": "-120",
       "label": "Ashton Jeanty Receiving Yards O 27.5 -120",
-      "unverified": true,
+      "path": "football/nfl",
+      "event": "401873137",
+      "date": "20261220",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "in",
-       "detail": "Live",
-       "start": "2026-12-20T21:25:23Z",
+       "detail": "1:57 - 1st",
+       "start": "2026-12-20T21:25Z",
+       "period": 1,
+       "clock": "1:57",
        "teams": [
         {
          "name": "Denver Broncos",
-         "short": "Denver Broncos",
-         "abbr": "",
+         "short": "Broncos",
+         "abbr": "DEN",
          "score": 3,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Las Vegas Raiders",
-         "short": "Las Vegas Raiders",
-         "abbr": "",
+         "short": "Raiders",
+         "abbr": "LV",
          "score": 3,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
-       ]
+       ],
+       "stat": null
       },
-      "source": "odds-api"
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -821,34 +900,43 @@
       "line": 44.5,
       "stat": "-135",
       "label": "Pat Bryant Receiving Yards O 44.5 -135",
-      "unverified": true,
+      "path": "football/nfl",
+      "event": "401873137",
+      "date": "20261220",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "in",
-       "detail": "Live",
-       "start": "2026-12-20T21:25:23Z",
+       "detail": "1:57 - 1st",
+       "start": "2026-12-20T21:25Z",
+       "period": 1,
+       "clock": "1:57",
        "teams": [
         {
          "name": "Denver Broncos",
-         "short": "Denver Broncos",
-         "abbr": "",
+         "short": "Broncos",
+         "abbr": "DEN",
          "score": 3,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Las Vegas Raiders",
-         "short": "Las Vegas Raiders",
-         "abbr": "",
+         "short": "Raiders",
+         "abbr": "LV",
          "score": 3,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
-       ]
+       ],
+       "stat": null
       },
-      "source": "odds-api"
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -875,34 +963,48 @@
       "ou": "O",
       "line": 62.5,
       "label": "5-Leg Parlay: Jalen Coker Receiving Yards O 62.5",
-      "unverified": true,
+      "path": "football/nfl",
+      "event": "401873129",
+      "date": "20261220",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-20T18:02:58Z",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
-         "short": "Cincinnati Bengals",
-         "abbr": "",
+         "short": "Bengals",
+         "abbr": "CIN",
          "score": 20,
          "ha": "away",
          "winner": false,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         },
         {
          "name": "Carolina Panthers",
-         "short": "Carolina Panthers",
-         "abbr": "",
+         "short": "Panthers",
+         "abbr": "CAR",
          "score": 45,
          "ha": "home",
          "winner": true,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      },
      {
       "kind": "team_total",
@@ -910,34 +1012,48 @@
       "ou": "O",
       "line": 16.5,
       "label": "Justice Hill Rushing Yards O 16.5",
-      "unverified": true,
+      "path": "football/nfl",
+      "event": "401873129",
+      "date": "20261220",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-20T18:02:58Z",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
-         "short": "Cincinnati Bengals",
-         "abbr": "",
+         "short": "Bengals",
+         "abbr": "CIN",
          "score": 20,
          "ha": "away",
          "winner": false,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         },
         {
          "name": "Carolina Panthers",
-         "short": "Carolina Panthers",
-         "abbr": "",
+         "short": "Panthers",
+         "abbr": "CAR",
          "score": 45,
          "ha": "home",
          "winner": true,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      },
      {
       "kind": "team_total",
@@ -945,34 +1061,48 @@
       "ou": "O",
       "line": 34.5,
       "label": "Xavier Hutchinson Receiving Yards O 34.5",
-      "unverified": true,
+      "path": "football/nfl",
+      "event": "401873129",
+      "date": "20261220",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-20T18:02:58Z",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
-         "short": "Cincinnati Bengals",
-         "abbr": "",
+         "short": "Bengals",
+         "abbr": "CIN",
          "score": 20,
          "ha": "away",
          "winner": false,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         },
         {
          "name": "Carolina Panthers",
-         "short": "Carolina Panthers",
-         "abbr": "",
+         "short": "Panthers",
+         "abbr": "CAR",
          "score": 45,
          "ha": "home",
          "winner": true,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      },
      {
       "kind": "team_total",
@@ -980,34 +1110,48 @@
       "ou": "O",
       "line": 1.5,
       "label": "Jets O 1.5",
-      "unverified": true,
+      "path": "football/nfl",
+      "event": "401873129",
+      "date": "20261220",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-20T18:02:58Z",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
-         "short": "Cincinnati Bengals",
-         "abbr": "",
+         "short": "Bengals",
+         "abbr": "CIN",
          "score": 20,
          "ha": "away",
          "winner": false,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         },
         {
          "name": "Carolina Panthers",
-         "short": "Carolina Panthers",
-         "abbr": "",
+         "short": "Panthers",
+         "abbr": "CAR",
          "score": 45,
          "ha": "home",
          "winner": true,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      },
      {
       "kind": "team_total",
@@ -1015,34 +1159,48 @@
       "ou": "O",
       "line": 29.5,
       "label": "Ryan Flournoy Receiving Yards O 29.5",
-      "unverified": true,
+      "path": "football/nfl",
+      "event": "401873129",
+      "date": "20261220",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-20T18:02:58Z",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
-         "short": "Cincinnati Bengals",
-         "abbr": "",
+         "short": "Bengals",
+         "abbr": "CIN",
          "score": 20,
          "ha": "away",
          "winner": false,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         },
         {
          "name": "Carolina Panthers",
-         "short": "Carolina Panthers",
-         "abbr": "",
+         "short": "Panthers",
+         "abbr": "CAR",
          "score": 45,
          "ha": "home",
          "winner": true,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -1070,34 +1228,48 @@
       "line": 19.5,
       "scope": "1H",
       "label": "Carolina Panthers O 19.5",
-      "unverified": true,
+      "path": "football/nfl",
+      "event": "401873129",
+      "date": "20261220",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-20T18:02:58Z",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
-         "short": "Cincinnati Bengals",
-         "abbr": "",
+         "short": "Bengals",
+         "abbr": "CIN",
          "score": 20,
          "ha": "away",
          "winner": false,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         },
         {
          "name": "Carolina Panthers",
-         "short": "Carolina Panthers",
-         "abbr": "",
+         "short": "Panthers",
+         "abbr": "CAR",
          "score": 45,
          "ha": "home",
          "winner": true,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -1125,7 +1297,9 @@
       "line": 79.5,
       "stat": "-114 live",
       "label": "Elic Ayomanor Receiving Yards O 79.5 -114 live",
+      "date": "20261220",
       "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
        "source": "odds-api",
        "state": "post",
