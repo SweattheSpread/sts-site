@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 1:08 PM PT",
+ "updated": "Dec 20, 2026, 1:23 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -444,11 +444,11 @@
       "date": "20261220",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:27 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-20T18:00Z",
-       "period": 4,
-       "clock": "0:27",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Indianapolis Colts",
@@ -456,7 +456,7 @@
          "abbr": "IND",
          "score": 14,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -470,7 +470,7 @@
          "abbr": "TEN",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -512,10 +512,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:18 - 1st",
+       "detail": "9:01 - 1st",
        "start": "2026-12-20T21:05Z",
        "period": 1,
-       "clock": "14:18",
+       "clock": "9:01",
        "teams": [
         {
          "name": "New York Jets",
@@ -1285,49 +1285,36 @@
       "line": 79.5,
       "stat": "-114 live",
       "label": "Elic Ayomanor Receiving Yards O 79.5 -114 live",
-      "path": "football/nfl",
-      "event": "401873131",
       "date": "20261220",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "0:27 - 4th",
-       "start": "2026-12-20T18:00Z",
-       "period": 4,
-       "clock": "0:27",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-20T18:02:35Z",
        "teams": [
         {
          "name": "Indianapolis Colts",
-         "short": "Colts",
-         "abbr": "IND",
+         "short": "Indianapolis Colts",
+         "abbr": "",
          "score": 14,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "Tennessee Titans",
-         "short": "Titans",
-         "abbr": "TEN",
+         "short": "Tennessee Titans",
+         "abbr": "",
          "score": 20,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
