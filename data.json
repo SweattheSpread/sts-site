@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 11:55 AM PT",
+ "updated": "Dec 20, 2026, 11:57 AM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -564,40 +564,32 @@
       "event": "401920779",
       "date": "20261220",
       "snapshot": {
-       "source": "espn",
+       "source": "odds-api",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-20T17:00Z",
-       "period": null,
-       "clock": null,
+       "start": "2026-12-20T17:00:00Z",
        "teams": [
         {
          "name": "Siena Saints",
-         "short": "Saints",
-         "abbr": "SIE",
+         "short": "Siena Saints",
+         "abbr": "",
          "score": 82,
          "ha": "away",
          "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
          "name": "Colgate Raiders",
-         "short": "Raiders",
-         "abbr": "COLG",
+         "short": "Colgate Raiders",
+         "abbr": "",
          "score": 102,
          "ha": "home",
          "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
+         "linescores": []
         }
        ]
       },
-      "source": "espn"
+      "source": "odds-api"
      },
      {
       "kind": "total",
@@ -609,40 +601,32 @@
       "event": "401920779",
       "date": "20261220",
       "snapshot": {
-       "source": "espn",
+       "source": "odds-api",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-20T17:00Z",
-       "period": null,
-       "clock": null,
+       "start": "2026-12-20T17:00:00Z",
        "teams": [
         {
          "name": "Siena Saints",
-         "short": "Saints",
-         "abbr": "SIE",
+         "short": "Siena Saints",
+         "abbr": "",
          "score": 82,
          "ha": "away",
          "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
          "name": "Colgate Raiders",
-         "short": "Raiders",
-         "abbr": "COLG",
+         "short": "Colgate Raiders",
+         "abbr": "",
          "score": 102,
          "ha": "home",
          "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
+         "linescores": []
         }
        ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NCAAB",
@@ -676,10 +660,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:46 - 3rd",
+       "detail": "4:25 - 3rd",
        "start": "2026-12-20T18:00Z",
        "period": 3,
-       "clock": "5:46",
+       "clock": "4:25",
        "teams": [
         {
          "name": "Atlanta Falcons",
@@ -698,7 +682,7 @@
          "name": "Washington Commanders",
          "short": "Commanders",
          "abbr": "WSH",
-         "score": 7,
+         "score": 14,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -740,10 +724,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "14:22 - 3rd",
        "start": "2026-12-20T18:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "14:22",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -753,6 +737,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -765,6 +750,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -785,10 +771,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "14:22 - 3rd",
        "start": "2026-12-20T18:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "14:22",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -798,6 +784,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -810,6 +797,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -829,10 +817,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "14:22 - 3rd",
        "start": "2026-12-20T18:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "14:22",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -842,6 +830,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -854,6 +843,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -916,7 +906,7 @@
          "name": "New York Giants",
          "short": "Giants",
          "abbr": "NYG",
-         "score": 6,
+         "score": 7,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -961,10 +951,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "14:22 - 3rd",
        "start": "2026-12-20T18:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "14:22",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -974,6 +964,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -986,6 +977,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1006,10 +998,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "14:22 - 3rd",
        "start": "2026-12-20T18:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "14:22",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1019,6 +1011,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1031,6 +1024,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1051,10 +1045,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "14:22 - 3rd",
        "start": "2026-12-20T18:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "14:22",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1064,6 +1058,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1076,6 +1071,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1096,10 +1092,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "14:22 - 3rd",
        "start": "2026-12-20T18:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "14:22",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1109,6 +1105,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1121,6 +1118,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1141,10 +1139,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "14:22 - 3rd",
        "start": "2026-12-20T18:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "14:22",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1154,6 +1152,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1166,6 +1165,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1206,10 +1206,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "14:22 - 3rd",
        "start": "2026-12-20T18:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "14:22",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1219,6 +1219,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -1231,6 +1232,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
