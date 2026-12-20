@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 11:05 AM PT",
+ "updated": "Dec 20, 2026, 11:13 AM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -502,10 +502,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:41 - 2nd",
+       "detail": "6:55 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "12:41",
+       "clock": "6:55",
        "teams": [
         {
          "name": "Indianapolis Colts",
@@ -672,32 +672,41 @@
       "event": "401873127",
       "date": "20261220",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "in",
-       "detail": "Live",
-       "start": "2026-12-20T18:03:38Z",
+       "detail": "0:47 - 2nd",
+       "start": "2026-12-20T18:00Z",
+       "period": 2,
+       "clock": "0:47",
        "teams": [
         {
          "name": "Atlanta Falcons",
-         "short": "Atlanta Falcons",
-         "abbr": "",
+         "short": "Falcons",
+         "abbr": "ATL",
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0,
+          0
+         ]
         },
         {
          "name": "Washington Commanders",
-         "short": "Washington Commanders",
-         "abbr": "",
+         "short": "Commanders",
+         "abbr": "WSH",
          "score": 7,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0,
+          0
+         ]
         }
-       ]
+       ],
+       "stat": null
       },
-      "source": "odds-api"
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -727,10 +736,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:15 - 2nd",
+       "detail": "4:40 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "8:15",
+       "clock": "4:40",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -772,10 +781,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:15 - 2nd",
+       "detail": "4:40 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "8:15",
+       "clock": "4:40",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -816,10 +825,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:15 - 2nd",
+       "detail": "4:40 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "8:15",
+       "clock": "4:40",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -881,10 +890,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:08 - 2nd",
+       "detail": "2:00 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "3:08",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Cleveland Browns",
@@ -946,10 +955,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:15 - 2nd",
+       "detail": "4:40 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "8:15",
+       "clock": "4:40",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -991,10 +1000,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:15 - 2nd",
+       "detail": "4:40 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "8:15",
+       "clock": "4:40",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1036,10 +1045,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:15 - 2nd",
+       "detail": "4:40 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "8:15",
+       "clock": "4:40",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1081,10 +1090,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:15 - 2nd",
+       "detail": "4:40 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "8:15",
+       "clock": "4:40",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1126,10 +1135,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:15 - 2nd",
+       "detail": "4:40 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "8:15",
+       "clock": "4:40",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1191,10 +1200,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:15 - 2nd",
+       "detail": "4:40 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "8:15",
+       "clock": "4:40",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1256,10 +1265,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:41 - 2nd",
+       "detail": "6:55 - 2nd",
        "start": "2026-12-20T18:00Z",
        "period": 2,
-       "clock": "12:41",
+       "clock": "6:55",
        "teams": [
         {
          "name": "Indianapolis Colts",
