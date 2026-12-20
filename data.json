@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 1:23 PM PT",
+ "updated": "Dec 20, 2026, 1:25 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -127,124 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1383,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Denver Broncos @ Las Vegas Raiders",
-   "pick": "Ashton Jeanty (LV, Raiders) Receiving Yards Over 27.5 (Best Bet)",
-   "odds": -120,
-   "units": 10.0,
-   "gap": null,
-   "start": "2026-12-20T13:25:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Ashton Jeanty Receiving Yards",
-      "ou": "O",
-      "line": 27.5,
-      "stat": "-120",
-      "label": "Ashton Jeanty Receiving Yards O 27.5 -120",
-      "path": "football/nfl",
-      "event": "401873137",
-      "date": "20261220",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/20 - 4:25 PM EST",
-       "start": "2026-12-20T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Las Vegas Raiders",
-         "short": "Raiders",
-         "abbr": "LV",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1384,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Denver Broncos @ Las Vegas Raiders",
-   "pick": "Pat Bryant (DEN, Broncos) Receiving Yards Over 44.5",
-   "odds": -135,
-   "units": 1.5,
-   "gap": null,
-   "start": "2026-12-20T13:25:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Pat Bryant Receiving Yards",
-      "ou": "O",
-      "line": 44.5,
-      "stat": "-135",
-      "label": "Pat Bryant Receiving Yards O 44.5 -135",
-      "path": "football/nfl",
-      "event": "401873137",
-      "date": "20261220",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/20 - 4:25 PM EST",
-       "start": "2026-12-20T21:25Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Las Vegas Raiders",
-         "short": "Raiders",
-         "abbr": "LV",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1385,
    "league": "NHL",
@@ -512,10 +394,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:01 - 1st",
+       "detail": "8:56 - 1st",
        "start": "2026-12-20T21:05Z",
        "period": 1,
-       "clock": "9:01",
+       "clock": "8:56",
        "teams": [
         {
          "name": "New York Jets",
@@ -925,6 +807,134 @@
        ]
       },
       "source": "odds-api"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1383,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Denver Broncos @ Las Vegas Raiders",
+   "pick": "Ashton Jeanty (LV, Raiders) Receiving Yards Over 27.5 (Best Bet)",
+   "odds": -120,
+   "units": 10.0,
+   "gap": null,
+   "start": "2026-12-20T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Ashton Jeanty Receiving Yards",
+      "ou": "O",
+      "line": 27.5,
+      "stat": "-120",
+      "label": "Ashton Jeanty Receiving Yards O 27.5 -120",
+      "path": "football/nfl",
+      "event": "401873137",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-20T21:25Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Denver Broncos",
+         "short": "Broncos",
+         "abbr": "DEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Las Vegas Raiders",
+         "short": "Raiders",
+         "abbr": "LV",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1384,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Denver Broncos @ Las Vegas Raiders",
+   "pick": "Pat Bryant (DEN, Broncos) Receiving Yards Over 44.5",
+   "odds": -135,
+   "units": 1.5,
+   "gap": null,
+   "start": "2026-12-20T13:25:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Pat Bryant Receiving Yards",
+      "ou": "O",
+      "line": 44.5,
+      "stat": "-135",
+      "label": "Pat Bryant Receiving Yards O 44.5 -135",
+      "path": "football/nfl",
+      "event": "401873137",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-20T21:25Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Denver Broncos",
+         "short": "Broncos",
+         "abbr": "DEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Las Vegas Raiders",
+         "short": "Raiders",
+         "abbr": "LV",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
