@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 8:46 AM PT",
+ "updated": "Dec 20, 2026, 9:04 AM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -127,101 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1379,
-   "league": "NCAAB",
-   "type": "Parlay",
-   "matchup": "Siena @ Colgate",
-   "pick": "2-leg Parlay: Siena ML (-185) + Under 163.5 (-115)",
-   "odds": 188,
-   "units": 1.75,
-   "gap": null,
-   "start": "2026-12-20T09:00:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "2-leg Parlay: Siena",
-      "label": "2-leg Parlay: Siena ML",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920779",
-      "date": "20261220",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/20 - 12:00 PM EST",
-       "start": "2026-12-20T17:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Siena Saints",
-         "short": "Saints",
-         "abbr": "SIE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Colgate Raiders",
-         "short": "Raiders",
-         "abbr": "COLG",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "U",
-      "line": 163.5,
-      "label": "U 163.5",
-      "path": "basketball/mens-college-basketball",
-      "event": "401920779",
-      "date": "20261220",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/20 - 12:00 PM EST",
-       "start": "2026-12-20T17:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Siena Saints",
-         "short": "Saints",
-         "abbr": "SIE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Colgate Raiders",
-         "short": "Raiders",
-         "abbr": "COLG",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "parlay"
-   }
-  },
   {
    "n": 1355,
    "league": "NFL",
@@ -1092,7 +997,111 @@
    }
   }
  ],
- "awaiting": [],
+ "awaiting": [
+  {
+   "n": 1379,
+   "league": "NCAAB",
+   "type": "Parlay",
+   "matchup": "Siena @ Colgate",
+   "pick": "2-leg Parlay: Siena ML (-185) + Under 163.5 (-115)",
+   "odds": 188,
+   "units": 1.75,
+   "gap": null,
+   "start": "2026-12-20T09:00:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "2-leg Parlay: Siena",
+      "label": "2-leg Parlay: Siena ML",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920779",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "18:26 - 1st",
+       "start": "2026-12-20T17:00Z",
+       "period": 1,
+       "clock": "18:26",
+       "teams": [
+        {
+         "name": "Siena Saints",
+         "short": "Saints",
+         "abbr": "SIE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Colgate Raiders",
+         "short": "Raiders",
+         "abbr": "COLG",
+         "score": 2,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 163.5,
+      "label": "U 163.5",
+      "path": "basketball/mens-college-basketball",
+      "event": "401920779",
+      "date": "20261220",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "18:26 - 1st",
+       "start": "2026-12-20T17:00Z",
+       "period": 1,
+       "clock": "18:26",
+       "teams": [
+        {
+         "name": "Siena Saints",
+         "short": "Saints",
+         "abbr": "SIE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Colgate Raiders",
+         "short": "Raiders",
+         "abbr": "COLG",
+         "score": 2,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "parlay"
+   }
+  }
+ ],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
