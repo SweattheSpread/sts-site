@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 1:05 PM PT",
+ "updated": "Dec 20, 2026, 1:08 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -445,10 +445,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:14 - 4th",
+       "detail": "0:27 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "1:14",
+       "clock": "0:27",
        "teams": [
         {
          "name": "Indianapolis Colts",
@@ -511,11 +511,11 @@
       "date": "20261220",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/20 - 4:05 PM EST",
+       "state": "in",
+       "detail": "14:18 - 1st",
        "start": "2026-12-20T21:05Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "14:18",
        "teams": [
         {
          "name": "New York Jets",
@@ -524,7 +524,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Arizona Cardinals",
@@ -533,7 +535,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -730,11 +734,11 @@
       "date": "20261220",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-20T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -742,7 +746,7 @@
          "abbr": "CIN",
          "score": 20,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -756,7 +760,7 @@
          "abbr": "CAR",
          "score": 45,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -779,11 +783,11 @@
       "date": "20261220",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-20T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -791,7 +795,7 @@
          "abbr": "CIN",
          "score": 20,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -805,7 +809,7 @@
          "abbr": "CAR",
          "score": 45,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -827,11 +831,11 @@
       "date": "20261220",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-20T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -839,7 +843,7 @@
          "abbr": "CIN",
          "score": 20,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -853,7 +857,7 @@
          "abbr": "CAR",
          "score": 45,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -952,11 +956,11 @@
       "date": "20261220",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-20T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -964,7 +968,7 @@
          "abbr": "CIN",
          "score": 20,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -978,7 +982,7 @@
          "abbr": "CAR",
          "score": 45,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1001,11 +1005,11 @@
       "date": "20261220",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-20T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1013,7 +1017,7 @@
          "abbr": "CIN",
          "score": 20,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1027,7 +1031,7 @@
          "abbr": "CAR",
          "score": 45,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1050,11 +1054,11 @@
       "date": "20261220",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-20T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1062,7 +1066,7 @@
          "abbr": "CIN",
          "score": 20,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1076,7 +1080,7 @@
          "abbr": "CAR",
          "score": 45,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1099,11 +1103,11 @@
       "date": "20261220",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-20T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1111,7 +1115,7 @@
          "abbr": "CIN",
          "score": 20,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1125,7 +1129,7 @@
          "abbr": "CAR",
          "score": 45,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1148,11 +1152,11 @@
       "date": "20261220",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-20T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1160,7 +1164,7 @@
          "abbr": "CIN",
          "score": 20,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1174,7 +1178,7 @@
          "abbr": "CAR",
          "score": 45,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1217,11 +1221,11 @@
       "date": "20261220",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-20T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -1229,7 +1233,7 @@
          "abbr": "CIN",
          "score": 20,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1243,7 +1247,7 @@
          "abbr": "CAR",
          "score": 45,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1287,10 +1291,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:14 - 4th",
+       "detail": "0:27 - 4th",
        "start": "2026-12-20T18:00Z",
        "period": 4,
-       "clock": "1:14",
+       "clock": "0:27",
        "teams": [
         {
          "name": "Indianapolis Colts",
