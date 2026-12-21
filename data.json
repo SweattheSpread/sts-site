@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 6:43 PM PT",
+ "updated": "Dec 20, 2026, 6:45 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -840,19 +840,19 @@
       "date": "20261220",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 01:18",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-21T00:00:00Z",
        "period": 3,
-       "clock": "01:18",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Ducks",
          "short": "ANA",
          "abbr": "ANA",
-         "score": 1,
+         "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
@@ -861,7 +861,7 @@
          "abbr": "EDM",
          "score": 3,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
@@ -900,10 +900,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 14:31",
+       "detail": "P2 08:50",
        "start": "2026-12-21T01:00:00Z",
        "period": 2,
-       "clock": "14:31",
+       "clock": "08:50",
        "teams": [
         {
          "name": "Kraken",
