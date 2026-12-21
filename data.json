@@ -1,5 +1,5 @@
 {
- "updated": "Dec 21, 2026, 1:31 PM PT",
+ "updated": "Dec 21, 2026, 3:40 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-19"
  },
- "pending": 15,
+ "pending": 16,
  "latest": [
   {
    "n": 1378,
@@ -146,6 +146,65 @@
       "side": "New England Patriots",
       "line": 10.5,
       "label": "New England Patriots +10.5",
+      "path": "football/nfl",
+      "event": "401873139",
+      "date": "20261221",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/21 - 8:15 PM EST",
+       "start": "2026-12-22T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1391,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "New England Patriots @ Kansas City Chiefs",
+   "pick": "Kenneth Walker III (KC, Chiefs) Receiving Yards Over 16.5 (PLAY OF THE DAY)",
+   "odds": -113,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-12-21T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Kenneth Walker III Receiving Yards",
+      "ou": "O",
+      "line": 16.5,
+      "stat": "-113",
+      "label": "Kenneth Walker III Receiving Yards O 16.5 -113",
       "path": "football/nfl",
       "event": "401873139",
       "date": "20261221",
