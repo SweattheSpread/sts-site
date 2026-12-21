@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 7:23 PM PT",
+ "updated": "Dec 20, 2026, 7:46 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -899,11 +899,11 @@
       "date": "20261220",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 06:55",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-21T01:00:00Z",
-       "period": 3,
-       "clock": "06:55",
+       "period": 4,
+       "clock": "02:57",
        "teams": [
         {
          "name": "Kraken",
@@ -911,16 +911,16 @@
          "abbr": "SEA",
          "score": 4,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Avalanche",
          "short": "COL",
          "abbr": "COL",
-         "score": 3,
+         "score": 5,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
