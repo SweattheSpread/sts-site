@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 4:07 PM PT",
+ "updated": "Dec 20, 2026, 4:24 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1385,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Anaheim Ducks @ Edmonton Oilers",
-   "pick": "Edmonton Oilers ML",
-   "odds": -138,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-20T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Edmonton Oilers",
-      "label": "Edmonton Oilers ML",
-      "path": "hockey/nhl",
-      "event": "401892976",
-      "date": "20261220",
-      "snapshot": {
-       "source": "nhl",
-       "state": "in",
-       "detail": "P1 20:00",
-       "start": "2026-12-21T00:00:00Z",
-       "period": 1,
-       "clock": "20:00",
-       "teams": [
-        {
-         "name": "Ducks",
-         "short": "ANA",
-         "abbr": "ANA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Oilers",
-         "short": "EDM",
-         "abbr": "EDM",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020583
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1386,
    "league": "NHL",
@@ -393,11 +336,11 @@
       "date": "20261220",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-20T21:05Z",
-       "period": 4,
-       "clock": "2:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "New York Jets",
@@ -405,7 +348,7 @@
          "abbr": "NYJ",
          "score": 35,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -419,7 +362,7 @@
          "abbr": "ARI",
          "score": 14,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -846,16 +789,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:46 - 4th",
+       "detail": "0:34 - 4th",
        "start": "2026-12-20T21:25Z",
        "period": 4,
-       "clock": "6:46",
+       "clock": "0:34",
        "teams": [
         {
          "name": "Denver Broncos",
          "short": "Broncos",
          "abbr": "DEN",
-         "score": 24,
+         "score": 31,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -916,16 +859,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:46 - 4th",
+       "detail": "0:34 - 4th",
        "start": "2026-12-20T21:25Z",
        "period": 4,
-       "clock": "6:46",
+       "clock": "0:34",
        "teams": [
         {
          "name": "Denver Broncos",
          "short": "Broncos",
          "abbr": "DEN",
-         "score": 24,
+         "score": 31,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -956,6 +899,63 @@
      }
     ],
     "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1385,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Anaheim Ducks @ Edmonton Oilers",
+   "pick": "Edmonton Oilers ML",
+   "odds": -138,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-20T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Edmonton Oilers",
+      "label": "Edmonton Oilers ML",
+      "path": "hockey/nhl",
+      "event": "401892976",
+      "date": "20261220",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 10:22",
+       "start": "2026-12-21T00:00:00Z",
+       "period": 1,
+       "clock": "10:22",
+       "teams": [
+        {
+         "name": "Ducks",
+         "short": "ANA",
+         "abbr": "ANA",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Oilers",
+         "short": "EDM",
+         "abbr": "EDM",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020583
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   },
