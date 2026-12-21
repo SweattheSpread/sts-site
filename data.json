@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 5:53 PM PT",
+ "updated": "Dec 20, 2026, 5:56 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -146,38 +146,7 @@
       "side": "New England Patriots",
       "line": 10.5,
       "label": "New England Patriots +10.5",
-      "path": "football/nfl",
-      "event": "401873139",
-      "date": "20261221",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/21 - 8:15 PM EST",
-       "start": "2026-12-22T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "unverified": true
      }
     ],
     "sport": "NFL",
@@ -841,10 +810,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 04:14",
+       "detail": "P3 19:58",
        "start": "2026-12-21T00:00:00Z",
-       "period": 2,
-       "clock": "04:14",
+       "period": 3,
+       "clock": "19:58",
        "teams": [
         {
          "name": "Ducks",
@@ -900,10 +869,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 09:38",
+       "detail": "P1 03:07",
        "start": "2026-12-21T01:00:00Z",
        "period": 1,
-       "clock": "09:38",
+       "clock": "03:07",
        "teams": [
         {
          "name": "Kraken",
