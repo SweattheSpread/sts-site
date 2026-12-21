@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 5:30 PM PT",
+ "updated": "Dec 20, 2026, 5:53 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -209,32 +209,44 @@
       "event": "401873131",
       "date": "20261220",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-20T18:02:35Z",
+       "start": "2026-12-20T18:00Z",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Indianapolis Colts",
-         "short": "Indianapolis Colts",
-         "abbr": "",
+         "short": "Colts",
+         "abbr": "IND",
          "score": 14,
          "ha": "away",
          "winner": false,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         },
         {
          "name": "Tennessee Titans",
-         "short": "Tennessee Titans",
-         "abbr": "",
+         "short": "Titans",
+         "abbr": "TEN",
          "score": 20,
          "ha": "home",
          "winner": true,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -829,10 +841,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 08:13",
+       "detail": "P2 04:14",
        "start": "2026-12-21T00:00:00Z",
        "period": 2,
-       "clock": "08:13",
+       "clock": "04:14",
        "teams": [
         {
          "name": "Ducks",
@@ -888,16 +900,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 13:37",
+       "detail": "P1 09:38",
        "start": "2026-12-21T01:00:00Z",
        "period": 1,
-       "clock": "13:37",
+       "clock": "09:38",
        "teams": [
         {
          "name": "Kraken",
          "short": "SEA",
          "abbr": "SEA",
-         "score": 1,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -1275,9 +1287,9 @@
       "line": 79.5,
       "stat": "-114 live",
       "label": "Elic Ayomanor Receiving Yards O 79.5 -114 live",
-      "path": "football/nfl",
-      "event": "401873131",
       "date": "20261220",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
        "source": "odds-api",
        "state": "post",
