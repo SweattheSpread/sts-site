@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 2026, 4:24 PM PT",
+ "updated": "Dec 20, 2026, 4:28 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -783,49 +783,36 @@
       "line": 27.5,
       "stat": "-120",
       "label": "Ashton Jeanty Receiving Yards O 27.5 -120",
-      "path": "football/nfl",
-      "event": "401873137",
       "date": "20261220",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "0:34 - 4th",
-       "start": "2026-12-20T21:25Z",
-       "period": 4,
-       "clock": "0:34",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-20T21:25:23Z",
        "teams": [
         {
          "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
+         "short": "Denver Broncos",
+         "abbr": "",
          "score": 31,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         },
         {
          "name": "Las Vegas Raiders",
-         "short": "Raiders",
-         "abbr": "LV",
+         "short": "Las Vegas Raiders",
+         "abbr": "",
          "score": 30,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -853,49 +840,36 @@
       "line": 44.5,
       "stat": "-135",
       "label": "Pat Bryant Receiving Yards O 44.5 -135",
-      "path": "football/nfl",
-      "event": "401873137",
       "date": "20261220",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "0:34 - 4th",
-       "start": "2026-12-20T21:25Z",
-       "period": 4,
-       "clock": "0:34",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-20T21:25:23Z",
        "teams": [
         {
          "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
+         "short": "Denver Broncos",
+         "abbr": "",
          "score": 31,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         },
         {
          "name": "Las Vegas Raiders",
-         "short": "Raiders",
-         "abbr": "LV",
+         "short": "Las Vegas Raiders",
+         "abbr": "",
          "score": 30,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -926,10 +900,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 10:22",
+       "detail": "P1 09:09",
        "start": "2026-12-21T00:00:00Z",
        "period": 1,
-       "clock": "10:22",
+       "clock": "09:09",
        "teams": [
         {
          "name": "Ducks",
