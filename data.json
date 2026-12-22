@@ -1,5 +1,5 @@
 {
- "updated": "Dec 21, 2026, 8:05 PM PT",
+ "updated": "Dec 21, 2026, 8:53 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -152,19 +152,19 @@
       "date": "20261221",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:49 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-22T01:15Z",
-       "period": 4,
-       "clock": "1:49",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "New England Patriots",
          "short": "Patriots",
          "abbr": "NE",
-         "score": 16,
+         "score": 23,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -178,7 +178,7 @@
          "abbr": "KC",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1410,49 +1410,36 @@
       "line": 16.5,
       "stat": "-113",
       "label": "Kenneth Walker III Receiving Yards O 16.5 -113",
-      "path": "football/nfl",
-      "event": "401873139",
       "date": "20261221",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "1:49 - 4th",
-       "start": "2026-12-22T01:15Z",
-       "period": 4,
-       "clock": "1:49",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-22T01:16:16Z",
        "teams": [
         {
          "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 16,
+         "short": "New England Patriots",
+         "abbr": "",
+         "score": 23,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         },
         {
          "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
+         "short": "Kansas City Chiefs",
+         "abbr": "",
          "score": 20,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -1481,19 +1468,19 @@
       "date": "20261221",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:49 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-22T01:15Z",
-       "period": 4,
-       "clock": "1:49",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "New England Patriots",
          "short": "Patriots",
          "abbr": "NE",
-         "score": 16,
+         "score": 23,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1507,7 +1494,7 @@
          "abbr": "KC",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1530,19 +1517,19 @@
       "date": "20261221",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:49 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-22T01:15Z",
-       "period": 4,
-       "clock": "1:49",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "New England Patriots",
          "short": "Patriots",
          "abbr": "NE",
-         "score": 16,
+         "score": 23,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1556,7 +1543,7 @@
          "abbr": "KC",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1576,19 +1563,19 @@
       "date": "20261221",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:49 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-22T01:15Z",
-       "period": 4,
-       "clock": "1:49",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "New England Patriots",
          "short": "Patriots",
          "abbr": "NE",
-         "score": 16,
+         "score": 23,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1602,7 +1589,7 @@
          "abbr": "KC",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1625,19 +1612,19 @@
       "date": "20261221",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:49 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-22T01:15Z",
-       "period": 4,
-       "clock": "1:49",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "New England Patriots",
          "short": "Patriots",
          "abbr": "NE",
-         "score": 16,
+         "score": 23,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1651,7 +1638,7 @@
          "abbr": "KC",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1693,19 +1680,19 @@
       "date": "20261221",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:49 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-22T01:15Z",
-       "period": 4,
-       "clock": "1:49",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "New England Patriots",
          "short": "Patriots",
          "abbr": "NE",
-         "score": 16,
+         "score": 23,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1719,7 +1706,7 @@
          "abbr": "KC",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1742,19 +1729,19 @@
       "date": "20261221",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:49 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-22T01:15Z",
-       "period": 4,
-       "clock": "1:49",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "New England Patriots",
          "short": "Patriots",
          "abbr": "NE",
-         "score": 16,
+         "score": 23,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1768,7 +1755,7 @@
          "abbr": "KC",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -1791,19 +1778,19 @@
       "date": "20261221",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "1:49 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-22T01:15Z",
-       "period": 4,
-       "clock": "1:49",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "New England Patriots",
          "short": "Patriots",
          "abbr": "NE",
-         "score": 16,
+         "score": 23,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -1817,7 +1804,7 @@
          "abbr": "KC",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
