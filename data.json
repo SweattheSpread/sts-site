@@ -1,5 +1,5 @@
 {
- "updated": "Dec 21, 2026, 5:00 PM PT",
+ "updated": "Dec 21, 2026, 5:18 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -126,7 +126,8 @@
    "ticket": "single"
   }
  ],
- "picks": [
+ "picks": [],
+ "awaiting": [
   {
    "n": 1347,
    "league": "NFL",
@@ -151,11 +152,11 @@
       "date": "20261221",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/21 - 8:15 PM EST",
+       "state": "in",
+       "detail": "14:28 - 1st",
        "start": "2026-12-22T01:15Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "14:28",
        "teams": [
         {
          "name": "New England Patriots",
@@ -164,7 +165,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Kansas City Chiefs",
@@ -173,7 +176,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -184,372 +189,6 @@
     "ticket": "single"
    }
   },
-  {
-   "n": 1391,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "New England Patriots @ Kansas City Chiefs",
-   "pick": "Kenneth Walker III (KC, Chiefs) Receiving Yards Over 16.5 (PLAY OF THE DAY)",
-   "odds": -113,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-12-21T17:15:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Kenneth Walker III Receiving Yards",
-      "ou": "O",
-      "line": 16.5,
-      "stat": "-113",
-      "label": "Kenneth Walker III Receiving Yards O 16.5 -113",
-      "path": "football/nfl",
-      "event": "401873139",
-      "date": "20261221",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/21 - 8:15 PM EST",
-       "start": "2026-12-22T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1392,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "New England Patriots @ Kansas City Chiefs",
-   "pick": "3-Leg SGP \u2014 Kenneth Walker III (KC, Chiefs) Rushing + Receiving Yards Over 109.5 + Anytime Touchdown + Over 2.5 Receptions",
-   "odds": 270,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-21T17:15:00",
-   "timed": true,
-   "ticket": "sgp",
-   "espn": {
-    "legs": [
-     {
-      "kind": "unknown",
-      "label": "3-Leg SGP \u2014 Kenneth Walker III Rushing",
-      "path": "football/nfl",
-      "event": "401873139",
-      "date": "20261221",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/21 - 8:15 PM EST",
-       "start": "2026-12-22T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "team_total",
-      "side": "Receiving Yards",
-      "ou": "O",
-      "line": 109.5,
-      "label": "Receiving Yards O 109.5",
-      "path": "football/nfl",
-      "event": "401873139",
-      "date": "20261221",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/21 - 8:15 PM EST",
-       "start": "2026-12-22T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "unknown",
-      "label": "Anytime Touchdown",
-      "path": "football/nfl",
-      "event": "401873139",
-      "date": "20261221",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/21 - 8:15 PM EST",
-       "start": "2026-12-22T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 2.5,
-      "label": "O 2.5",
-      "path": "football/nfl",
-      "event": "401873139",
-      "date": "20261221",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/21 - 8:15 PM EST",
-       "start": "2026-12-22T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "sgp"
-   }
-  },
-  {
-   "n": 1393,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "New England Patriots @ Kansas City Chiefs",
-   "pick": "3-Leg SGP \u2014 Tommy DeVito (NE, Patriots) Passing Yards Under 159.5 + Pass Attempts Under 27.5 + Pass Completions Under 16.5",
-   "odds": 170,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-21T17:15:00",
-   "timed": true,
-   "ticket": "sgp",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "3-Leg SGP \u2014 Tommy DeVito Passing Yards",
-      "ou": "U",
-      "line": 159.5,
-      "label": "3-Leg SGP \u2014 Tommy DeVito Passing Yards U 159.5",
-      "path": "football/nfl",
-      "event": "401873139",
-      "date": "20261221",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/21 - 8:15 PM EST",
-       "start": "2026-12-22T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "team_total",
-      "side": "Pass Attempts",
-      "ou": "U",
-      "line": 27.5,
-      "label": "Pass Attempts U 27.5",
-      "path": "football/nfl",
-      "event": "401873139",
-      "date": "20261221",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/21 - 8:15 PM EST",
-       "start": "2026-12-22T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "team_total",
-      "side": "Pass Completions",
-      "ou": "U",
-      "line": 16.5,
-      "label": "Pass Completions U 16.5",
-      "path": "football/nfl",
-      "event": "401873139",
-      "date": "20261221",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/21 - 8:15 PM EST",
-       "start": "2026-12-22T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "sgp"
-   }
-  }
- ],
- "awaiting": [
   {
    "n": 1355,
    "league": "NFL",
@@ -1742,6 +1381,403 @@
     ],
     "sport": "NHL",
     "ticket": "single"
+   }
+  },
+  {
+   "n": 1391,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "New England Patriots @ Kansas City Chiefs",
+   "pick": "Kenneth Walker III (KC, Chiefs) Receiving Yards Over 16.5 (PLAY OF THE DAY)",
+   "odds": -113,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-12-21T17:15:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Kenneth Walker III Receiving Yards",
+      "ou": "O",
+      "line": 16.5,
+      "stat": "-113",
+      "label": "Kenneth Walker III Receiving Yards O 16.5 -113",
+      "path": "football/nfl",
+      "event": "401873139",
+      "date": "20261221",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "14:28 - 1st",
+       "start": "2026-12-22T01:15Z",
+       "period": 1,
+       "clock": "14:28",
+       "teams": [
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1392,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "New England Patriots @ Kansas City Chiefs",
+   "pick": "3-Leg SGP \u2014 Kenneth Walker III (KC, Chiefs) Rushing + Receiving Yards Over 109.5 + Anytime Touchdown + Over 2.5 Receptions",
+   "odds": 270,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-21T17:15:00",
+   "timed": true,
+   "ticket": "sgp",
+   "espn": {
+    "legs": [
+     {
+      "kind": "unknown",
+      "label": "3-Leg SGP \u2014 Kenneth Walker III Rushing",
+      "path": "football/nfl",
+      "event": "401873139",
+      "date": "20261221",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "14:28 - 1st",
+       "start": "2026-12-22T01:15Z",
+       "period": 1,
+       "clock": "14:28",
+       "teams": [
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "team_total",
+      "side": "Receiving Yards",
+      "ou": "O",
+      "line": 109.5,
+      "label": "Receiving Yards O 109.5",
+      "path": "football/nfl",
+      "event": "401873139",
+      "date": "20261221",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "14:28 - 1st",
+       "start": "2026-12-22T01:15Z",
+       "period": 1,
+       "clock": "14:28",
+       "teams": [
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "unknown",
+      "label": "Anytime Touchdown",
+      "path": "football/nfl",
+      "event": "401873139",
+      "date": "20261221",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "14:28 - 1st",
+       "start": "2026-12-22T01:15Z",
+       "period": 1,
+       "clock": "14:28",
+       "teams": [
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 2.5,
+      "label": "O 2.5",
+      "path": "football/nfl",
+      "event": "401873139",
+      "date": "20261221",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "14:28 - 1st",
+       "start": "2026-12-22T01:15Z",
+       "period": 1,
+       "clock": "14:28",
+       "teams": [
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "sgp"
+   }
+  },
+  {
+   "n": 1393,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "New England Patriots @ Kansas City Chiefs",
+   "pick": "3-Leg SGP \u2014 Tommy DeVito (NE, Patriots) Passing Yards Under 159.5 + Pass Attempts Under 27.5 + Pass Completions Under 16.5",
+   "odds": 170,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-21T17:15:00",
+   "timed": true,
+   "ticket": "sgp",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "3-Leg SGP \u2014 Tommy DeVito Passing Yards",
+      "ou": "U",
+      "line": 159.5,
+      "label": "3-Leg SGP \u2014 Tommy DeVito Passing Yards U 159.5",
+      "path": "football/nfl",
+      "event": "401873139",
+      "date": "20261221",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "14:28 - 1st",
+       "start": "2026-12-22T01:15Z",
+       "period": 1,
+       "clock": "14:28",
+       "teams": [
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "team_total",
+      "side": "Pass Attempts",
+      "ou": "U",
+      "line": 27.5,
+      "label": "Pass Attempts U 27.5",
+      "path": "football/nfl",
+      "event": "401873139",
+      "date": "20261221",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "14:28 - 1st",
+       "start": "2026-12-22T01:15Z",
+       "period": 1,
+       "clock": "14:28",
+       "teams": [
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "team_total",
+      "side": "Pass Completions",
+      "ou": "U",
+      "line": 16.5,
+      "label": "Pass Completions U 16.5",
+      "path": "football/nfl",
+      "event": "401873139",
+      "date": "20261221",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "14:28 - 1st",
+       "start": "2026-12-22T01:15Z",
+       "period": 1,
+       "clock": "14:28",
+       "teams": [
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "sgp"
    }
   }
  ],
