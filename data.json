@@ -1,5 +1,5 @@
 {
- "updated": "Dec 21, 2026, 6:45 PM PT",
+ "updated": "Dec 21, 2026, 6:51 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -455,7 +455,34 @@
       "label": "Jacory Croskey-Merritt Rushing Yards O 60.5 -110",
       "date": "20261220",
       "unverified": true,
-      "reason": "Player not found in this game"
+      "reason": "Player not found in this game",
+      "snapshot": {
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-20T18:03:38Z",
+       "teams": [
+        {
+         "name": "Atlanta Falcons",
+         "short": "Atlanta Falcons",
+         "abbr": "",
+         "score": 22,
+         "ha": "away",
+         "winner": true,
+         "linescores": []
+        },
+        {
+         "name": "Washington Commanders",
+         "short": "Washington Commanders",
+         "abbr": "",
+         "score": 21,
+         "ha": "home",
+         "winner": false,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -647,7 +674,34 @@
       "label": "Shedeur Sanders Rushing Yards O 26.5 -115",
       "date": "20261220",
       "unverified": true,
-      "reason": "Player not found in this game"
+      "reason": "Player not found in this game",
+      "snapshot": {
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-20T18:02:43Z",
+       "teams": [
+        {
+         "name": "Cleveland Browns",
+         "short": "Cleveland Browns",
+         "abbr": "",
+         "score": 13,
+         "ha": "away",
+         "winner": false,
+         "linescores": []
+        },
+        {
+         "name": "New York Giants",
+         "short": "New York Giants",
+         "abbr": "",
+         "score": 21,
+         "ha": "home",
+         "winner": true,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -677,7 +731,34 @@
       "label": "Ashton Jeanty Receiving Yards O 27.5 -120",
       "date": "20261220",
       "unverified": true,
-      "reason": "Player not found in this game"
+      "reason": "Player not found in this game",
+      "snapshot": {
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-20T21:25:23Z",
+       "teams": [
+        {
+         "name": "Denver Broncos",
+         "short": "Denver Broncos",
+         "abbr": "",
+         "score": 31,
+         "ha": "away",
+         "winner": true,
+         "linescores": []
+        },
+        {
+         "name": "Las Vegas Raiders",
+         "short": "Las Vegas Raiders",
+         "abbr": "",
+         "score": 30,
+         "ha": "home",
+         "winner": false,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -707,7 +788,34 @@
       "label": "Pat Bryant Receiving Yards O 44.5 -135",
       "date": "20261220",
       "unverified": true,
-      "reason": "Player not found in this game"
+      "reason": "Player not found in this game",
+      "snapshot": {
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-20T21:25:23Z",
+       "teams": [
+        {
+         "name": "Denver Broncos",
+         "short": "Denver Broncos",
+         "abbr": "",
+         "score": 31,
+         "ha": "away",
+         "winner": true,
+         "linescores": []
+        },
+        {
+         "name": "Las Vegas Raiders",
+         "short": "Las Vegas Raiders",
+         "abbr": "",
+         "score": 30,
+         "ha": "home",
+         "winner": false,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -1186,7 +1294,34 @@
       "label": "Elic Ayomanor Receiving Yards O 79.5 -114 live",
       "date": "20261220",
       "unverified": true,
-      "reason": "Player not found in this game"
+      "reason": "Player not found in this game",
+      "snapshot": {
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-20T18:02:35Z",
+       "teams": [
+        {
+         "name": "Indianapolis Colts",
+         "short": "Indianapolis Colts",
+         "abbr": "",
+         "score": 14,
+         "ha": "away",
+         "winner": false,
+         "linescores": []
+        },
+        {
+         "name": "Tennessee Titans",
+         "short": "Tennessee Titans",
+         "abbr": "",
+         "score": 20,
+         "ha": "home",
+         "winner": true,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -1688,16 +1823,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:22 - 2nd",
+       "detail": "1:53 - 2nd",
        "start": "2026-12-22T01:00Z",
        "period": 2,
-       "clock": "3:22",
+       "clock": "1:53",
        "teams": [
         {
          "name": "New Mexico Lobos",
          "short": "Lobos",
          "abbr": "UNM",
-         "score": 72,
+         "score": 73,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -1709,7 +1844,7 @@
          "name": "Oregon State Beavers",
          "short": "Beavers",
          "abbr": "ORST",
-         "score": 70,
+         "score": 74,
          "ha": "home",
          "winner": null,
          "linescores": [
