@@ -1,5 +1,5 @@
 {
- "updated": "Dec 21, 2026, 3:53 PM PT",
+ "updated": "Dec 21, 2026, 4:05 PM PT",
  "record": {
   "w": 429,
   "l": 458,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-19"
  },
- "pending": 17,
+ "pending": 18,
  "latest": [
   {
    "n": 1378,
@@ -374,6 +374,142 @@
       "ou": "O",
       "line": 2.5,
       "label": "O 2.5",
+      "path": "football/nfl",
+      "event": "401873139",
+      "date": "20261221",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/21 - 8:15 PM EST",
+       "start": "2026-12-22T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "sgp"
+   }
+  },
+  {
+   "n": 1393,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "New England Patriots @ Kansas City Chiefs",
+   "pick": "3-Leg SGP \u2014 Tommy DeVito (NE, Patriots) Passing Yards Under 159.5 + Pass Attempts Under 27.5 + Pass Completions Under 16.5",
+   "odds": 170,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-21T17:15:00",
+   "timed": true,
+   "ticket": "sgp",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "3-Leg SGP \u2014 Tommy DeVito Passing Yards",
+      "ou": "U",
+      "line": 159.5,
+      "label": "3-Leg SGP \u2014 Tommy DeVito Passing Yards U 159.5",
+      "path": "football/nfl",
+      "event": "401873139",
+      "date": "20261221",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/21 - 8:15 PM EST",
+       "start": "2026-12-22T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "team_total",
+      "side": "Pass Attempts",
+      "ou": "U",
+      "line": 27.5,
+      "label": "Pass Attempts U 27.5",
+      "path": "football/nfl",
+      "event": "401873139",
+      "date": "20261221",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/21 - 8:15 PM EST",
+       "start": "2026-12-22T01:15Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "team_total",
+      "side": "Pass Completions",
+      "ou": "U",
+      "line": 16.5,
+      "label": "Pass Completions U 16.5",
       "path": "football/nfl",
       "event": "401873139",
       "date": "20261221",
