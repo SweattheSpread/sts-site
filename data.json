@@ -1,5 +1,5 @@
 {
- "updated": "Dec 22, 2026, 9:07 PM PT",
+ "updated": "Dec 22, 2026, 9:10 PM PT",
  "record": {
   "w": 437,
   "l": 469,
@@ -212,11 +212,11 @@
       "date": "20261222",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "End of 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-23T01:40Z",
-       "period": 4,
-       "clock": "0:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Arizona State Sun Devils",
@@ -224,7 +224,7 @@
          "abbr": "ASU",
          "score": 23,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -238,7 +238,7 @@
          "abbr": "WASH",
          "score": 41,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -280,11 +280,11 @@
       "date": "20261222",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "End of 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-23T01:40Z",
-       "period": 4,
-       "clock": "0:00",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Arizona State Sun Devils",
@@ -292,7 +292,7 @@
          "abbr": "ASU",
          "score": 23,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -306,7 +306,7 @@
          "abbr": "WASH",
          "score": 41,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
