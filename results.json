@@ -1,5 +1,5 @@
 {
- "updated": "Dec 23, 2026, 12:28 AM PT",
+ "updated": "Dec 23, 2026, 3:28 PM PT",
  "record": {
   "w": 437,
   "l": 472,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-22"
  },
- "pending": 0,
+ "pending": 1,
  "plays": [
   {
    "n": 334,
@@ -14780,6 +14780,22 @@
    "result": "L",
    "pl": -3.0,
    "pending": false
+  },
+  {
+   "n": 1398,
+   "date": "2026-12-23",
+   "day": "2026-12-23",
+   "league": "NBA",
+   "market": "player_prop",
+   "market_label": "Player Prop",
+   "ticket": "single",
+   "matchup": "Houston Rockets @ Philadelphia 76ers",
+   "pick": "Alperen Sengun (HOU, Rockets) To Record a Double-Double - Yes (PLAY OF THE DAY)",
+   "odds": -130,
+   "units": 5.0,
+   "result": null,
+   "pl": null,
+   "pending": true
   }
  ]
 }
