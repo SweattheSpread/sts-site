@@ -1,5 +1,5 @@
 {
- "updated": "Dec 22, 2026, 5:49 PM PT",
+ "updated": "Dec 22, 2026, 5:51 PM PT",
  "record": {
   "w": 437,
   "l": 469,
@@ -154,10 +154,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 11:51",
+       "detail": "P2 09:17",
        "start": "2026-12-23T00:00:00Z",
        "period": 2,
-       "clock": "11:51",
+       "clock": "09:17",
        "teams": [
         {
          "name": "Devils",
@@ -207,42 +207,34 @@
       "ou": "U",
       "line": 55.0,
       "label": "6.5-Pt Teaser: Arizona State +17 + U 55.0",
-      "path": "football/college-football",
-      "event": "401874411",
-      "date": "20261222",
+      "unverified": true,
       "snapshot": {
-       "source": "espn",
+       "source": "odds-api",
        "state": "in",
-       "detail": "13:22 - 1st",
-       "start": "2026-12-23T01:40Z",
-       "period": 1,
-       "clock": "13:22",
+       "detail": "Live",
+       "start": "2026-12-23T01:41:48Z",
        "teams": [
         {
          "name": "Arizona State Sun Devils",
-         "short": "Sun Devils",
-         "abbr": "ASU",
+         "short": "Arizona State Sun Devils",
+         "abbr": "",
          "score": 7,
          "ha": "away",
          "winner": null,
-         "linescores": [
-          0
-         ]
+         "linescores": []
         },
         {
          "name": "Washington Huskies",
-         "short": "Huskies",
-         "abbr": "WASH",
+         "short": "Washington Huskies",
+         "abbr": "",
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": [
-          0
-         ]
+         "linescores": []
         }
        ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NCAAF",
