@@ -1,5 +1,5 @@
 {
- "updated": "Dec 22, 2026, 3:54 PM PT",
+ "updated": "Dec 22, 2026, 4:10 PM PT",
  "record": {
   "w": 437,
   "l": 469,
@@ -128,65 +128,6 @@
  ],
  "picks": [
   {
-   "n": 1395,
-   "league": "NHL",
-   "type": "Team Total",
-   "matchup": "New Jersey Devils @ New York Rangers",
-   "pick": "New Jersey Devils Team Total Over 3.5 (PLAY OF THE DAY)",
-   "odds": -110,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-12-22T16:07:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "New Jersey Devils",
-      "ou": "O",
-      "line": 3.5,
-      "label": "New Jersey Devils O 3.5",
-      "path": "hockey/nhl",
-      "event": "401892985",
-      "date": "20261222",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-23T00:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Devils",
-         "short": "NJD",
-         "abbr": "NJD",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Rangers",
-         "short": "NYR",
-         "abbr": "NYR",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020592
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
    "n": 1396,
    "league": "NCAAF",
    "type": "Teaser",
@@ -245,7 +186,67 @@
    }
   }
  ],
- "awaiting": [],
+ "awaiting": [
+  {
+   "n": 1395,
+   "league": "NHL",
+   "type": "Team Total",
+   "matchup": "New Jersey Devils @ New York Rangers",
+   "pick": "New Jersey Devils Team Total Over 3.5 (PLAY OF THE DAY)",
+   "odds": -110,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-12-22T16:07:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "New Jersey Devils",
+      "ou": "O",
+      "line": 3.5,
+      "label": "New Jersey Devils O 3.5",
+      "path": "hockey/nhl",
+      "event": "401892985",
+      "date": "20261222",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 19:06",
+       "start": "2026-12-23T00:00:00Z",
+       "period": 1,
+       "clock": "19:06",
+       "teams": [
+        {
+         "name": "Devils",
+         "short": "NJD",
+         "abbr": "NJD",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Rangers",
+         "short": "NYR",
+         "abbr": "NYR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020592
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  }
+ ],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
