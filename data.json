@@ -1,18 +1,60 @@
 {
- "updated": "Dec 22, 2026, 9:10 PM PT",
+ "updated": "Dec 22, 2026, 11:32 PM PT",
  "record": {
   "w": 437,
-  "l": 469,
+  "l": 472,
   "p": 6,
-  "n": 912,
-  "units": 25.48,
-  "risked": 1445.7,
-  "roi": 1.76,
+  "n": 915,
+  "units": 14.48,
+  "risked": 1456.7,
+  "roi": 0.99,
   "first": "2026-10-12",
-  "last": "2026-12-21"
+  "last": "2026-12-22"
  },
- "pending": 3,
+ "pending": 0,
  "latest": [
+  {
+   "n": 1397,
+   "date": "2026-12-22",
+   "day": "2026-12-22",
+   "league": "NCAAF",
+   "type": "Total",
+   "matchup": "Arizona State Sun Devils @ Washington Huskies",
+   "pick": "Over 65.5 LIVE",
+   "odds": -107,
+   "units": 3.0,
+   "result": "L",
+   "pl": -3.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1396,
+   "date": "2026-12-22",
+   "day": "2026-12-22",
+   "league": "NCAAF",
+   "type": "Teaser",
+   "matchup": "Arizona State Sun Devils @ Washington Huskies",
+   "pick": "6.5-Pt Teaser: Arizona State +17 + Under 55",
+   "odds": -120,
+   "units": 3.0,
+   "result": "L",
+   "pl": -3.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1395,
+   "date": "2026-12-22",
+   "day": "2026-12-22",
+   "league": "NHL",
+   "type": "Team Total",
+   "matchup": "New Jersey Devils @ New York Rangers",
+   "pick": "New Jersey Devils Team Total Over 3.5 (PLAY OF THE DAY)",
+   "odds": -110,
+   "units": 5.0,
+   "result": "L",
+   "pl": -5.0,
+   "ticket": "single"
+  },
   {
    "n": 1394,
    "date": "2026-12-21",
@@ -82,248 +124,10 @@
    "result": "W",
    "pl": 1.41,
    "ticket": "single"
-  },
-  {
-   "n": 1347,
-   "date": "2026-12-21",
-   "day": "2026-12-21",
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "New England Patriots @ Kansas City Chiefs",
-   "pick": "New England Patriots +10.5",
-   "odds": -108,
-   "units": 2.0,
-   "result": "W",
-   "pl": 1.85,
-   "ticket": "single"
-  },
-  {
-   "n": 1389,
-   "date": "2026-12-20",
-   "day": "2026-12-20",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Indianapolis Colts @ Tennessee Titans",
-   "pick": "Elic Ayomanor (TEN, Titans) Receiving Yards Over 79.5 (Best Bet) LIVE (1st Qtr: TEN 14-0)",
-   "odds": -114,
-   "units": 10.0,
-   "result": "L",
-   "pl": -10.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1388,
-   "date": "2026-12-20",
-   "day": "2026-12-20",
-   "league": "NFL",
-   "type": "Team Total",
-   "matchup": "Cincinnati Bengals @ Carolina Panthers",
-   "pick": "Carolina Panthers 1st Half Team Total Over 19.5 LIVE (4:32 1st: CAR 7-7)",
-   "odds": -120,
-   "units": 7.0,
-   "result": "W",
-   "pl": 5.83,
-   "ticket": "single"
   }
  ],
  "picks": [],
- "awaiting": [
-  {
-   "n": 1395,
-   "league": "NHL",
-   "type": "Team Total",
-   "matchup": "New Jersey Devils @ New York Rangers",
-   "pick": "New Jersey Devils Team Total Over 3.5 (PLAY OF THE DAY)",
-   "odds": -110,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-12-22T16:07:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "New Jersey Devils",
-      "ou": "O",
-      "line": 3.5,
-      "label": "New Jersey Devils O 3.5",
-      "path": "hockey/nhl",
-      "event": "401892985",
-      "date": "20261222",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-23T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Devils",
-         "short": "NJD",
-         "abbr": "NJD",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Rangers",
-         "short": "NYR",
-         "abbr": "NYR",
-         "score": 3,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020592
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1396,
-   "league": "NCAAF",
-   "type": "Teaser",
-   "matchup": "Arizona State Sun Devils @ Washington Huskies",
-   "pick": "6.5-Pt Teaser: Arizona State +17 + Under 55",
-   "odds": -120,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-22T17:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "6.5-Pt Teaser: Arizona State +17 +",
-      "ou": "U",
-      "line": 55.0,
-      "label": "6.5-Pt Teaser: Arizona State +17 + U 55.0",
-      "path": "football/college-football",
-      "event": "401874411",
-      "date": "20261222",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-23T01:40Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Arizona State Sun Devils",
-         "short": "Sun Devils",
-         "abbr": "ASU",
-         "score": 23,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Washington Huskies",
-         "short": "Huskies",
-         "abbr": "WASH",
-         "score": 41,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAF",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1397,
-   "league": "NCAAF",
-   "type": "Total",
-   "matchup": "Arizona State Sun Devils @ Washington Huskies",
-   "pick": "Over 65.5 LIVE",
-   "odds": -107,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-22T17:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "total",
-      "side": null,
-      "ou": "O",
-      "line": 65.5,
-      "label": "O 65.5",
-      "path": "football/college-football",
-      "event": "401874411",
-      "date": "20261222",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-23T01:40Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Arizona State Sun Devils",
-         "short": "Sun Devils",
-         "abbr": "ASU",
-         "score": 23,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Washington Huskies",
-         "short": "Huskies",
-         "abbr": "WASH",
-         "score": 41,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAF",
-    "ticket": "single"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -604,6 +408,10 @@
   "2026-12-21": {
    "u": -10.74,
    "n": 6
+  },
+  "2026-12-22": {
+   "u": -11.0,
+   "n": 3
   }
  }
 }
