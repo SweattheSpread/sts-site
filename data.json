@@ -1,5 +1,5 @@
 {
- "updated": "Dec 22, 2026, 5:29 PM PT",
+ "updated": "Dec 22, 2026, 5:32 PM PT",
  "record": {
   "w": 437,
   "l": 469,
@@ -126,66 +126,7 @@
    "ticket": "single"
   }
  ],
- "picks": [
-  {
-   "n": 1396,
-   "league": "NCAAF",
-   "type": "Teaser",
-   "matchup": "Arizona State Sun Devils @ Washington Huskies",
-   "pick": "6.5-Pt Teaser: Arizona State +17 + Under 55",
-   "odds": -120,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-22T17:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "6.5-Pt Teaser: Arizona State +17 +",
-      "ou": "U",
-      "line": 55.0,
-      "label": "6.5-Pt Teaser: Arizona State +17 + U 55.0",
-      "path": "football/college-football",
-      "event": "401874411",
-      "date": "20261222",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/22 - 8:30 PM EST",
-       "start": "2026-12-23T01:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Arizona State Sun Devils",
-         "short": "Sun Devils",
-         "abbr": "ASU",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Washington Huskies",
-         "short": "Huskies",
-         "abbr": "WASH",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAF",
-    "ticket": "single"
-   }
-  }
- ],
+ "picks": [],
  "awaiting": [
   {
    "n": 1395,
@@ -213,10 +154,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 08:01",
+       "detail": "P2 06:10",
        "start": "2026-12-23T00:00:00Z",
        "period": 2,
-       "clock": "08:01",
+       "clock": "06:10",
        "teams": [
         {
          "name": "Devils",
@@ -243,6 +184,64 @@
      }
     ],
     "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1396,
+   "league": "NCAAF",
+   "type": "Teaser",
+   "matchup": "Arizona State Sun Devils @ Washington Huskies",
+   "pick": "6.5-Pt Teaser: Arizona State +17 + Under 55",
+   "odds": -120,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-22T17:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "6.5-Pt Teaser: Arizona State +17 +",
+      "ou": "U",
+      "line": 55.0,
+      "label": "6.5-Pt Teaser: Arizona State +17 + U 55.0",
+      "path": "football/college-football",
+      "event": "401874411",
+      "date": "20261222",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/22 - 8:40 PM EST",
+       "start": "2026-12-23T01:40Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Arizona State Sun Devils",
+         "short": "Sun Devils",
+         "abbr": "ASU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Washington Huskies",
+         "short": "Huskies",
+         "abbr": "WASH",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAF",
     "ticket": "single"
    }
   }
