@@ -1,5 +1,5 @@
 {
- "updated": "Dec 23, 2026, 3:32 PM PT",
+ "updated": "Dec 23, 2026, 3:36 PM PT",
  "record": {
   "w": 437,
   "l": 472,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-22"
  },
- "pending": 1,
+ "pending": 2,
  "latest": [
   {
    "n": 1397,
@@ -170,6 +170,63 @@
          "name": "Philadelphia 76ers",
          "short": "76ers",
          "abbr": "PHI",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1399,
+   "league": "NBA",
+   "type": "Spread",
+   "matchup": "Denver Nuggets @ Los Angeles Lakers",
+   "pick": "Los Angeles Lakers 1st Quarter -1.5",
+   "odds": -105,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-23T19:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Los Angeles Lakers 1st Quarter",
+      "line": -1.5,
+      "label": "Los Angeles Lakers 1st Quarter -1.5",
+      "path": "basketball/nba",
+      "event": "401910184",
+      "date": "20261223",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/23 - 10:00 PM EST",
+       "start": "2026-12-24T03:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Denver Nuggets",
+         "short": "Nuggets",
+         "abbr": "DEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Los Angeles Lakers",
+         "short": "Lakers",
+         "abbr": "LAL",
          "score": 0,
          "ha": "home",
          "winner": null,
