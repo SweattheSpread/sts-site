@@ -1,5 +1,5 @@
 {
- "updated": "Dec 22, 2026, 6:29 PM PT",
+ "updated": "Dec 22, 2026, 6:31 PM PT",
  "record": {
   "w": 437,
   "l": 469,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-21"
  },
- "pending": 2,
+ "pending": 3,
  "latest": [
   {
    "n": 1394,
@@ -154,10 +154,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P3 04:58",
+       "detail": "P3 04:18",
        "start": "2026-12-23T00:00:00Z",
        "period": 3,
-       "clock": "04:58",
+       "clock": "04:18",
        "teams": [
         {
          "name": "Devils",
@@ -213,10 +213,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "15:00 - 2nd",
        "start": "2026-12-23T01:40Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "15:00",
        "teams": [
         {
          "name": "Arizona State Sun Devils",
@@ -226,6 +226,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -237,6 +238,71 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAF",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1397,
+   "league": "NCAAF",
+   "type": "Total",
+   "matchup": "Arizona State Sun Devils @ Washington Huskies",
+   "pick": "Over 65.5 LIVE",
+   "odds": -107,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-22T17:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "O",
+      "line": 65.5,
+      "label": "O 65.5",
+      "path": "football/college-football",
+      "event": "401874411",
+      "date": "20261222",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 2nd",
+       "start": "2026-12-23T01:40Z",
+       "period": 2,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Arizona State Sun Devils",
+         "short": "Sun Devils",
+         "abbr": "ASU",
+         "score": 14,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        },
+        {
+         "name": "Washington Huskies",
+         "short": "Huskies",
+         "abbr": "WASH",
+         "score": 14,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0,
           0
          ]
         }
