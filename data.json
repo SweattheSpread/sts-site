@@ -1,5 +1,5 @@
 {
- "updated": "Dec 22, 2026, 6:42 PM PT",
+ "updated": "Dec 22, 2026, 6:44 PM PT",
  "record": {
   "w": 437,
   "l": 469,
@@ -153,11 +153,11 @@
       "date": "20261222",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 00:02",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-23T00:00:00Z",
        "period": 3,
-       "clock": "00:02",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Devils",
@@ -165,7 +165,7 @@
          "abbr": "NJD",
          "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
@@ -174,7 +174,7 @@
          "abbr": "NYR",
          "score": 3,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
