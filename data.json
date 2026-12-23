@@ -1,5 +1,5 @@
 {
- "updated": "Dec 22, 2026, 5:34 PM PT",
+ "updated": "Dec 22, 2026, 5:44 PM PT",
  "record": {
   "w": 437,
   "l": 469,
@@ -154,10 +154,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 04:41",
+       "detail": "P2 00:00",
        "start": "2026-12-23T00:00:00Z",
        "period": 2,
-       "clock": "04:41",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Devils",
@@ -172,7 +172,7 @@
          "name": "Rangers",
          "short": "NYR",
          "abbr": "NYR",
-         "score": 2,
+         "score": 3,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -212,11 +212,11 @@
       "date": "20261222",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/22 - 8:40 PM EST",
+       "state": "in",
+       "detail": "14:56 - 1st",
        "start": "2026-12-23T01:40Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "14:56",
        "teams": [
         {
          "name": "Arizona State Sun Devils",
@@ -225,7 +225,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Washington Huskies",
@@ -234,7 +236,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
