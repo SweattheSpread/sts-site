@@ -1,5 +1,5 @@
 {
- "updated": "Dec 23, 2026, 7:43 PM PT",
+ "updated": "Dec 23, 2026, 7:45 PM PT",
  "record": {
   "w": 437,
   "l": 472,
@@ -220,10 +220,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "11:15 - 2nd",
        "start": "2026-12-24T03:00Z",
-       "period": 1,
-       "clock": "0.0",
+       "period": 2,
+       "clock": "11:15",
        "teams": [
         {
          "name": "Denver Nuggets",
@@ -233,6 +233,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -244,6 +245,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
