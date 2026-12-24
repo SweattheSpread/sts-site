@@ -1,5 +1,5 @@
 {
- "updated": "Dec 23, 2026, 7:47 PM PT",
+ "updated": "Dec 23, 2026, 7:49 PM PT",
  "record": {
   "w": 437,
   "l": 472,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-22"
  },
- "pending": 2,
+ "pending": 3,
  "latest": [
   {
    "n": 1397,
@@ -220,16 +220,80 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:04 - 2nd",
+       "detail": "8:31 - 2nd",
        "start": "2026-12-24T03:00Z",
        "period": 2,
-       "clock": "10:04",
+       "clock": "8:31",
        "teams": [
         {
          "name": "Denver Nuggets",
          "short": "Nuggets",
          "abbr": "DEN",
-         "score": 44,
+         "score": 48,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        },
+        {
+         "name": "Los Angeles Lakers",
+         "short": "Lakers",
+         "abbr": "LAL",
+         "score": 43,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1400,
+   "league": "NBA",
+   "type": "Team Total",
+   "matchup": "Denver Nuggets @ Los Angeles Lakers",
+   "pick": "Denver Nuggets Team Total Over 127.5 LIVE (7:47 PM PT, 2nd quarter: DEN 44, LAL 42)",
+   "odds": -110,
+   "units": 3.5,
+   "gap": null,
+   "start": "2026-12-23T19:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Denver Nuggets",
+      "ou": "O",
+      "line": 127.5,
+      "label": "Denver Nuggets O 127.5",
+      "path": "basketball/nba",
+      "event": "401910184",
+      "date": "20261223",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "8:31 - 2nd",
+       "start": "2026-12-24T03:00Z",
+       "period": 2,
+       "clock": "8:31",
+       "teams": [
+        {
+         "name": "Denver Nuggets",
+         "short": "Nuggets",
+         "abbr": "DEN",
+         "score": 48,
          "ha": "away",
          "winner": null,
          "linescores": [
