@@ -1,5 +1,5 @@
 {
- "updated": "Dec 23, 2026, 9:22 PM PT",
+ "updated": "Dec 23, 2026, 9:43 PM PT",
  "record": {
   "w": 437,
   "l": 472,
@@ -219,19 +219,19 @@
       "date": "20261223",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "4:41 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-24T03:00Z",
-       "period": 4,
-       "clock": "4:41",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Denver Nuggets",
          "short": "Nuggets",
          "abbr": "DEN",
-         "score": 125,
+         "score": 132,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -243,9 +243,9 @@
          "name": "Los Angeles Lakers",
          "short": "Lakers",
          "abbr": "LAL",
-         "score": 99,
+         "score": 110,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -287,19 +287,19 @@
       "date": "20261223",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "4:41 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-24T03:00Z",
-       "period": 4,
-       "clock": "4:41",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Denver Nuggets",
          "short": "Nuggets",
          "abbr": "DEN",
-         "score": 125,
+         "score": 132,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -311,9 +311,9 @@
          "name": "Los Angeles Lakers",
          "short": "Lakers",
          "abbr": "LAL",
-         "score": 99,
+         "score": 110,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
