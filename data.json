@@ -1,5 +1,5 @@
 {
- "updated": "Dec 23, 2026, 4:59 PM PT",
+ "updated": "Dec 23, 2026, 5:18 PM PT",
  "record": {
   "w": 437,
   "l": 472,
@@ -211,19 +211,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:09 - 1st",
+       "detail": "10:41 - 2nd",
        "start": "2026-12-24T00:30Z",
-       "period": 1,
-       "clock": "4:09",
+       "period": 2,
+       "clock": "10:41",
        "teams": [
         {
          "name": "Houston Rockets",
          "short": "Rockets",
          "abbr": "HOU",
-         "score": 17,
+         "score": 32,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -231,10 +232,11 @@
          "name": "Philadelphia 76ers",
          "short": "76ers",
          "abbr": "PHI",
-         "score": 10,
+         "score": 23,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
