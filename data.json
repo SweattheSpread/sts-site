@@ -1,5 +1,5 @@
 {
- "updated": "Dec 23, 2026, 4:16 PM PT",
+ "updated": "Dec 23, 2026, 4:44 PM PT",
  "record": {
   "w": 437,
   "l": 472,
@@ -128,63 +128,6 @@
  ],
  "picks": [
   {
-   "n": 1398,
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Houston Rockets @ Philadelphia 76ers",
-   "pick": "Alperen Sengun (HOU, Rockets) To Record a Double-Double - Yes (PLAY OF THE DAY)",
-   "odds": -130,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-12-23T16:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Alperen Sengun To Record a Double-Double - Yes",
-      "line": -130.0,
-      "label": "Alperen Sengun To Record a Double-Double - Yes -130",
-      "path": "basketball/nba",
-      "event": "401910179",
-      "date": "20261223",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/23 - 7:30 PM EST",
-       "start": "2026-12-24T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Houston Rockets",
-         "short": "Rockets",
-         "abbr": "HOU",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Philadelphia 76ers",
-         "short": "76ers",
-         "abbr": "PHI",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
    "n": 1399,
    "league": "NBA",
    "type": "Spread",
@@ -242,7 +185,69 @@
    }
   }
  ],
- "awaiting": [],
+ "awaiting": [
+  {
+   "n": 1398,
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "Houston Rockets @ Philadelphia 76ers",
+   "pick": "Alperen Sengun (HOU, Rockets) To Record a Double-Double - Yes (PLAY OF THE DAY)",
+   "odds": -130,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-12-23T16:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Alperen Sengun To Record a Double-Double - Yes",
+      "line": -130.0,
+      "label": "Alperen Sengun To Record a Double-Double - Yes -130",
+      "path": "basketball/nba",
+      "event": "401910179",
+      "date": "20261223",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "10:55 - 1st",
+       "start": "2026-12-24T00:30Z",
+       "period": 1,
+       "clock": "10:55",
+       "teams": [
+        {
+         "name": "Houston Rockets",
+         "short": "Rockets",
+         "abbr": "HOU",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Philadelphia 76ers",
+         "short": "76ers",
+         "abbr": "PHI",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  }
+ ],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
