@@ -1,18 +1,60 @@
 {
- "updated": "Dec 23, 2026, 9:43 PM PT",
+ "updated": "Dec 23, 2026, 11:32 PM PT",
  "record": {
-  "w": 437,
-  "l": 472,
+  "w": 439,
+  "l": 473,
   "p": 6,
-  "n": 915,
-  "units": 14.48,
-  "risked": 1456.7,
-  "roi": 0.99,
+  "n": 918,
+  "units": 19.51,
+  "risked": 1467.2,
+  "roi": 1.33,
   "first": "2026-10-12",
-  "last": "2026-12-22"
+  "last": "2026-12-23"
  },
- "pending": 3,
+ "pending": 0,
  "latest": [
+  {
+   "n": 1400,
+   "date": "2026-12-23",
+   "day": "2026-12-23",
+   "league": "NBA",
+   "type": "Team Total",
+   "matchup": "Denver Nuggets @ Los Angeles Lakers",
+   "pick": "Denver Nuggets Team Total Over 127.5 LIVE (7:47 PM PT, 2nd quarter: DEN 44, LAL 42)",
+   "odds": -110,
+   "units": 3.5,
+   "result": "W",
+   "pl": 3.18,
+   "ticket": "single"
+  },
+  {
+   "n": 1399,
+   "date": "2026-12-23",
+   "day": "2026-12-23",
+   "league": "NBA",
+   "type": "Spread",
+   "matchup": "Denver Nuggets @ Los Angeles Lakers",
+   "pick": "Los Angeles Lakers 1st Quarter -1.5",
+   "odds": -105,
+   "units": 2.0,
+   "result": "L",
+   "pl": -2.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1398,
+   "date": "2026-12-23",
+   "day": "2026-12-23",
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "Houston Rockets @ Philadelphia 76ers",
+   "pick": "Alperen Sengun (HOU, Rockets) To Record a Double-Double - Yes (PLAY OF THE DAY)",
+   "odds": -130,
+   "units": 5.0,
+   "result": "W",
+   "pl": 3.85,
+   "ticket": "single"
+  },
   {
    "n": 1397,
    "date": "2026-12-22",
@@ -82,255 +124,10 @@
    "result": "L",
    "pl": -2.0,
    "ticket": "sgp"
-  },
-  {
-   "n": 1392,
-   "date": "2026-12-21",
-   "day": "2026-12-21",
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "New England Patriots @ Kansas City Chiefs",
-   "pick": "3-Leg SGP \u2014 Kenneth Walker III (KC, Chiefs) Rushing + Receiving Yards Over 109.5 + Anytime Touchdown + Over 2.5 Receptions",
-   "odds": 270,
-   "units": 2.0,
-   "result": "L",
-   "pl": -2.0,
-   "ticket": "sgp"
-  },
-  {
-   "n": 1391,
-   "date": "2026-12-21",
-   "day": "2026-12-21",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "New England Patriots @ Kansas City Chiefs",
-   "pick": "Kenneth Walker III (KC, Chiefs) Receiving Yards Over 16.5 (PLAY OF THE DAY)",
-   "odds": -113,
-   "units": 5.0,
-   "result": "L",
-   "pl": -5.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1390,
-   "date": "2026-12-21",
-   "day": "2026-12-21",
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Washington Capitals @ Toronto Maple Leafs",
-   "pick": "Washington Capitals ML",
-   "odds": -142,
-   "units": 2.0,
-   "result": "W",
-   "pl": 1.41,
-   "ticket": "single"
   }
  ],
  "picks": [],
- "awaiting": [
-  {
-   "n": 1398,
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Houston Rockets @ Philadelphia 76ers",
-   "pick": "Alperen Sengun (HOU, Rockets) To Record a Double-Double - Yes (PLAY OF THE DAY)",
-   "odds": -130,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-12-23T16:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Alperen Sengun To Record a Double-Double - Yes",
-      "line": -130.0,
-      "label": "Alperen Sengun To Record a Double-Double - Yes -130",
-      "path": "basketball/nba",
-      "event": "401910179",
-      "date": "20261223",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-24T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Houston Rockets",
-         "short": "Rockets",
-         "abbr": "HOU",
-         "score": 124,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Philadelphia 76ers",
-         "short": "76ers",
-         "abbr": "PHI",
-         "score": 97,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1399,
-   "league": "NBA",
-   "type": "Spread",
-   "matchup": "Denver Nuggets @ Los Angeles Lakers",
-   "pick": "Los Angeles Lakers 1st Quarter -1.5",
-   "odds": -105,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-23T19:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Los Angeles Lakers 1st Quarter",
-      "line": -1.5,
-      "label": "Los Angeles Lakers 1st Quarter -1.5",
-      "path": "basketball/nba",
-      "event": "401910184",
-      "date": "20261223",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-24T03:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Denver Nuggets",
-         "short": "Nuggets",
-         "abbr": "DEN",
-         "score": 132,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Los Angeles Lakers",
-         "short": "Lakers",
-         "abbr": "LAL",
-         "score": 110,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1400,
-   "league": "NBA",
-   "type": "Team Total",
-   "matchup": "Denver Nuggets @ Los Angeles Lakers",
-   "pick": "Denver Nuggets Team Total Over 127.5 LIVE (7:47 PM PT, 2nd quarter: DEN 44, LAL 42)",
-   "odds": -110,
-   "units": 3.5,
-   "gap": null,
-   "start": "2026-12-23T19:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Denver Nuggets",
-      "ou": "O",
-      "line": 127.5,
-      "label": "Denver Nuggets O 127.5",
-      "path": "basketball/nba",
-      "event": "401910184",
-      "date": "20261223",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-24T03:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Denver Nuggets",
-         "short": "Nuggets",
-         "abbr": "DEN",
-         "score": 132,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Los Angeles Lakers",
-         "short": "Lakers",
-         "abbr": "LAL",
-         "score": 110,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -614,6 +411,10 @@
   },
   "2026-12-22": {
    "u": -11.0,
+   "n": 3
+  },
+  "2026-12-23": {
+   "u": 5.03,
    "n": 3
   }
  }
