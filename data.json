@@ -1,5 +1,5 @@
 {
- "updated": "Dec 25, 2026, 2:49 PM PT",
+ "updated": "Dec 25, 2026, 2:51 PM PT",
  "record": {
   "w": 439,
   "l": 473,
@@ -213,19 +213,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "10:38 - 2nd",
        "start": "2026-12-25T22:00Z",
-       "period": 1,
-       "clock": "0.0",
+       "period": 2,
+       "clock": "10:38",
        "teams": [
         {
          "name": "Philadelphia 76ers",
          "short": "76ers",
          "abbr": "PHI",
-         "score": 26,
+         "score": 29,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -233,10 +234,11 @@
          "name": "Los Angeles Lakers",
          "short": "Lakers",
          "abbr": "LAL",
-         "score": 39,
+         "score": 41,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
