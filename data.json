@@ -1,5 +1,5 @@
 {
- "updated": "Dec 25, 2026, 2:10 PM PT",
+ "updated": "Dec 25, 2026, 2:14 PM PT",
  "record": {
   "w": 439,
   "l": 473,
@@ -212,11 +212,11 @@
       "date": "20261225",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/25 - 5:00 PM EST",
+       "state": "in",
+       "detail": "10:28 - 1st",
        "start": "2026-12-25T22:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "10:28",
        "teams": [
         {
          "name": "Philadelphia 76ers",
@@ -225,18 +225,23 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Los Angeles Lakers",
          "short": "Lakers",
          "abbr": "LAL",
-         "score": 0,
+         "score": 5,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
-       ]
+       ],
+       "stat": null
       },
       "source": "espn"
      }
@@ -272,10 +277,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:00 - 2nd",
+       "detail": "14:45 - 2nd",
        "start": "2026-12-25T21:30Z",
        "period": 2,
-       "clock": "15:00",
+       "clock": "14:45",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -336,10 +341,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:00 - 2nd",
+       "detail": "14:45 - 2nd",
        "start": "2026-12-25T21:30Z",
        "period": 2,
-       "clock": "15:00",
+       "clock": "14:45",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -401,10 +406,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:00 - 2nd",
+       "detail": "14:45 - 2nd",
        "start": "2026-12-25T21:30Z",
        "period": 2,
-       "clock": "15:00",
+       "clock": "14:45",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -467,10 +472,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:00 - 2nd",
+       "detail": "14:45 - 2nd",
        "start": "2026-12-25T21:30Z",
        "period": 2,
-       "clock": "15:00",
+       "clock": "14:45",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -531,10 +536,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:00 - 2nd",
+       "detail": "14:45 - 2nd",
        "start": "2026-12-25T21:30Z",
        "period": 2,
-       "clock": "15:00",
+       "clock": "14:45",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -594,10 +599,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:00 - 2nd",
+       "detail": "14:45 - 2nd",
        "start": "2026-12-25T21:30Z",
        "period": 2,
-       "clock": "15:00",
+       "clock": "14:45",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -657,10 +662,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:00 - 2nd",
+       "detail": "14:45 - 2nd",
        "start": "2026-12-25T21:30Z",
        "period": 2,
-       "clock": "15:00",
+       "clock": "14:45",
        "teams": [
         {
          "name": "Buffalo Bills",
