@@ -1,5 +1,5 @@
 {
- "updated": "Dec 24, 2026, 12:23 AM PT",
+ "updated": "Dec 24, 2026, 4:37 PM PT",
  "record": {
   "w": 439,
   "l": 473,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-23"
  },
- "pending": 0,
+ "pending": 1,
  "plays": [
   {
    "n": 334,
@@ -14828,6 +14828,22 @@
    "result": "W",
    "pl": 3.18,
    "pending": false
+  },
+  {
+   "n": 1401,
+   "date": "2026-12-25",
+   "day": "2026-12-25",
+   "league": "NBA",
+   "market": "player_prop",
+   "market_label": "Player Prop",
+   "ticket": "single",
+   "matchup": "Philadelphia 76ers @ Los Angeles Lakers",
+   "pick": "Walker Kessler (LAL, Lakers) Rebounds Over 11.5 (PLAY OF THE DAY)",
+   "odds": -105,
+   "units": 3.0,
+   "result": null,
+   "pl": null,
+   "pending": true
   }
  ]
 }
