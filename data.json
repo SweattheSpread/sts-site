@@ -1,5 +1,5 @@
 {
- "updated": "Dec 25, 2026, 12:23 AM PT",
+ "updated": "Dec 25, 2026, 8:12 AM PT",
  "record": {
   "w": 439,
   "l": 473,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-23"
  },
- "pending": 1,
+ "pending": 2,
  "latest": [
   {
    "n": 1400,
@@ -183,6 +183,63 @@
      }
     ],
     "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1402,
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Cincinnati Bengals @ Indianapolis Colts",
+   "pick": "Cincinnati Bengals -7.5",
+   "odds": -114,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-26T13:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Cincinnati Bengals",
+      "line": -7.5,
+      "label": "Cincinnati Bengals -7.5",
+      "path": "football/nfl",
+      "event": "401873145",
+      "date": "20261226",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/26 - 4:30 PM EST",
+       "start": "2026-12-26T21:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Indianapolis Colts",
+         "short": "Colts",
+         "abbr": "IND",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
     "ticket": "single"
    }
   }
