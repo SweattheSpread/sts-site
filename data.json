@@ -1,5 +1,5 @@
 {
- "updated": "Dec 25, 2026, 1:29 PM PT",
+ "updated": "Dec 25, 2026, 1:51 PM PT",
  "record": {
   "w": 439,
   "l": 473,
@@ -128,411 +128,6 @@
  ],
  "picks": [
   {
-   "n": 1403,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Buffalo Bills @ Denver Broncos",
-   "pick": "Pat Bryant (DEN, Broncos) Longest Reception Over 22.5",
-   "odds": -124,
-   "units": 1.5,
-   "gap": null,
-   "start": "2026-12-25T13:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Pat Bryant Longest Reception",
-      "ou": "O",
-      "line": 22.5,
-      "stat": "-124",
-      "label": "Pat Bryant Longest Reception O 22.5 -124",
-      "path": "football/nfl",
-      "event": "401873142",
-      "date": "20261225",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/25 - 4:30 PM EST",
-       "start": "2026-12-25T21:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1404,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Buffalo Bills @ Denver Broncos",
-   "pick": "Pat Bryant (DEN, Broncos) Anytime Touchdown",
-   "odds": 180,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-25T13:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Pat Bryant Anytime Touchdown",
-      "line": 180.0,
-      "label": "Pat Bryant Anytime Touchdown +180",
-      "path": "football/nfl",
-      "event": "401873142",
-      "date": "20261225",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/25 - 4:30 PM EST",
-       "start": "2026-12-25T21:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1405,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Buffalo Bills @ Denver Broncos",
-   "pick": "Dalton Kincaid (BUF, Bills) Receiving Yards Over 39.5",
-   "odds": -115,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-25T13:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Dalton Kincaid Receiving Yards",
-      "ou": "O",
-      "line": 39.5,
-      "stat": "-115",
-      "label": "Dalton Kincaid Receiving Yards O 39.5 -115",
-      "path": "football/nfl",
-      "event": "401873142",
-      "date": "20261225",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/25 - 4:30 PM EST",
-       "start": "2026-12-25T21:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1406,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Buffalo Bills @ Denver Broncos",
-   "pick": "RJ Harvey (DEN, Broncos) Receiving Yards Over 32.5",
-   "odds": -115,
-   "units": 3.75,
-   "gap": null,
-   "start": "2026-12-25T13:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "RJ Harvey Receiving Yards",
-      "ou": "O",
-      "line": 32.5,
-      "stat": "-115",
-      "label": "RJ Harvey Receiving Yards O 32.5 -115",
-      "path": "football/nfl",
-      "event": "401873142",
-      "date": "20261225",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/25 - 4:30 PM EST",
-       "start": "2026-12-25T21:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1407,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Buffalo Bills @ Denver Broncos",
-   "pick": "RJ Harvey (DEN, Broncos) First Touchdown Scorer",
-   "odds": 1900,
-   "units": 0.25,
-   "gap": null,
-   "start": "2026-12-25T13:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "RJ Harvey First Touchdown Scorer",
-      "line": 1900.0,
-      "label": "RJ Harvey First Touchdown Scorer +1900",
-      "path": "football/nfl",
-      "event": "401873142",
-      "date": "20261225",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/25 - 4:30 PM EST",
-       "start": "2026-12-25T21:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1408,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Buffalo Bills @ Denver Broncos",
-   "pick": "Dalton Kincaid (BUF, Bills) First Touchdown Scorer",
-   "odds": 1700,
-   "units": 0.25,
-   "gap": null,
-   "start": "2026-12-25T13:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Dalton Kincaid First Touchdown Scorer",
-      "line": 1700.0,
-      "label": "Dalton Kincaid First Touchdown Scorer +1700",
-      "path": "football/nfl",
-      "event": "401873142",
-      "date": "20261225",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/25 - 4:30 PM EST",
-       "start": "2026-12-25T21:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1409,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Buffalo Bills @ Denver Broncos",
-   "pick": "Pat Bryant (DEN, Broncos) First Touchdown Scorer",
-   "odds": 1600,
-   "units": 0.25,
-   "gap": null,
-   "start": "2026-12-25T13:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Pat Bryant First Touchdown Scorer",
-      "line": 1600.0,
-      "label": "Pat Bryant First Touchdown Scorer +1600",
-      "path": "football/nfl",
-      "event": "401873142",
-      "date": "20261225",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/25 - 4:30 PM EST",
-       "start": "2026-12-25T21:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
    "n": 1401,
    "league": "NBA",
    "type": "Player Prop",
@@ -649,7 +244,444 @@
    }
   }
  ],
- "awaiting": [],
+ "awaiting": [
+  {
+   "n": 1403,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Buffalo Bills @ Denver Broncos",
+   "pick": "Pat Bryant (DEN, Broncos) Longest Reception Over 22.5",
+   "odds": -124,
+   "units": 1.5,
+   "gap": null,
+   "start": "2026-12-25T13:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Pat Bryant Longest Reception",
+      "ou": "O",
+      "line": 22.5,
+      "stat": "-124",
+      "label": "Pat Bryant Longest Reception O 22.5 -124",
+      "path": "football/nfl",
+      "event": "401873142",
+      "date": "20261225",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "8:50 - 1st",
+       "start": "2026-12-25T21:30Z",
+       "period": 1,
+       "clock": "8:50",
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Denver Broncos",
+         "short": "Broncos",
+         "abbr": "DEN",
+         "score": 3,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1404,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Buffalo Bills @ Denver Broncos",
+   "pick": "Pat Bryant (DEN, Broncos) Anytime Touchdown",
+   "odds": 180,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-25T13:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Pat Bryant Anytime Touchdown",
+      "line": 180.0,
+      "label": "Pat Bryant Anytime Touchdown +180",
+      "path": "football/nfl",
+      "event": "401873142",
+      "date": "20261225",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "8:50 - 1st",
+       "start": "2026-12-25T21:30Z",
+       "period": 1,
+       "clock": "8:50",
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Denver Broncos",
+         "short": "Broncos",
+         "abbr": "DEN",
+         "score": 3,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1405,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Buffalo Bills @ Denver Broncos",
+   "pick": "Dalton Kincaid (BUF, Bills) Receiving Yards Over 39.5",
+   "odds": -115,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-25T13:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Dalton Kincaid Receiving Yards",
+      "ou": "O",
+      "line": 39.5,
+      "stat": "-115",
+      "label": "Dalton Kincaid Receiving Yards O 39.5 -115",
+      "path": "football/nfl",
+      "event": "401873142",
+      "date": "20261225",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "8:50 - 1st",
+       "start": "2026-12-25T21:30Z",
+       "period": 1,
+       "clock": "8:50",
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Denver Broncos",
+         "short": "Broncos",
+         "abbr": "DEN",
+         "score": 3,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1406,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Buffalo Bills @ Denver Broncos",
+   "pick": "RJ Harvey (DEN, Broncos) Receiving Yards Over 32.5",
+   "odds": -115,
+   "units": 3.75,
+   "gap": null,
+   "start": "2026-12-25T13:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "RJ Harvey Receiving Yards",
+      "ou": "O",
+      "line": 32.5,
+      "stat": "-115",
+      "label": "RJ Harvey Receiving Yards O 32.5 -115",
+      "path": "football/nfl",
+      "event": "401873142",
+      "date": "20261225",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "8:50 - 1st",
+       "start": "2026-12-25T21:30Z",
+       "period": 1,
+       "clock": "8:50",
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Denver Broncos",
+         "short": "Broncos",
+         "abbr": "DEN",
+         "score": 3,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1407,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Buffalo Bills @ Denver Broncos",
+   "pick": "RJ Harvey (DEN, Broncos) First Touchdown Scorer",
+   "odds": 1900,
+   "units": 0.25,
+   "gap": null,
+   "start": "2026-12-25T13:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "RJ Harvey First Touchdown Scorer",
+      "line": 1900.0,
+      "label": "RJ Harvey First Touchdown Scorer +1900",
+      "path": "football/nfl",
+      "event": "401873142",
+      "date": "20261225",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "8:50 - 1st",
+       "start": "2026-12-25T21:30Z",
+       "period": 1,
+       "clock": "8:50",
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Denver Broncos",
+         "short": "Broncos",
+         "abbr": "DEN",
+         "score": 3,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1408,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Buffalo Bills @ Denver Broncos",
+   "pick": "Dalton Kincaid (BUF, Bills) First Touchdown Scorer",
+   "odds": 1700,
+   "units": 0.25,
+   "gap": null,
+   "start": "2026-12-25T13:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Dalton Kincaid First Touchdown Scorer",
+      "line": 1700.0,
+      "label": "Dalton Kincaid First Touchdown Scorer +1700",
+      "path": "football/nfl",
+      "event": "401873142",
+      "date": "20261225",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "8:50 - 1st",
+       "start": "2026-12-25T21:30Z",
+       "period": 1,
+       "clock": "8:50",
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Denver Broncos",
+         "short": "Broncos",
+         "abbr": "DEN",
+         "score": 3,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1409,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Buffalo Bills @ Denver Broncos",
+   "pick": "Pat Bryant (DEN, Broncos) First Touchdown Scorer",
+   "odds": 1600,
+   "units": 0.25,
+   "gap": null,
+   "start": "2026-12-25T13:30:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Pat Bryant First Touchdown Scorer",
+      "line": 1600.0,
+      "label": "Pat Bryant First Touchdown Scorer +1600",
+      "path": "football/nfl",
+      "event": "401873142",
+      "date": "20261225",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "8:50 - 1st",
+       "start": "2026-12-25T21:30Z",
+       "period": 1,
+       "clock": "8:50",
+       "teams": [
+        {
+         "name": "Buffalo Bills",
+         "short": "Bills",
+         "abbr": "BUF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Denver Broncos",
+         "short": "Broncos",
+         "abbr": "DEN",
+         "score": 3,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  }
+ ],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
