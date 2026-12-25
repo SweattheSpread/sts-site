@@ -1,5 +1,5 @@
 {
- "updated": "Dec 25, 2026, 3:26 PM PT",
+ "updated": "Dec 25, 2026, 3:29 PM PT",
  "record": {
   "w": 439,
   "l": 473,
@@ -148,7 +148,36 @@
       "label": "Cincinnati Bengals -7.5",
       "path": "football/nfl",
       "event": "401873145",
-      "date": "20261226"
+      "date": "20261226",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/26 - 4:30 PM EST",
+       "start": "2026-12-26T21:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Indianapolis Colts",
+         "short": "Colts",
+         "abbr": "IND",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
