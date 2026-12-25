@@ -1,5 +1,5 @@
 {
- "updated": "Dec 25, 2026, 2:51 PM PT",
+ "updated": "Dec 25, 2026, 2:53 PM PT",
  "record": {
   "w": 439,
   "l": 473,
@@ -146,38 +146,7 @@
       "side": "Cincinnati Bengals",
       "line": -7.5,
       "label": "Cincinnati Bengals -7.5",
-      "path": "football/nfl",
-      "event": "401873145",
-      "date": "20261226",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/26 - 4:30 PM EST",
-       "start": "2026-12-26T21:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Indianapolis Colts",
-         "short": "Colts",
-         "abbr": "IND",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
+      "unverified": true
      }
     ],
     "sport": "NFL",
@@ -213,16 +182,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:38 - 2nd",
+       "detail": "9:32 - 2nd",
        "start": "2026-12-25T22:00Z",
        "period": 2,
-       "clock": "10:38",
+       "clock": "9:32",
        "teams": [
         {
          "name": "Philadelphia 76ers",
          "short": "76ers",
          "abbr": "PHI",
-         "score": 29,
+         "score": 34,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -234,7 +203,7 @@
          "name": "Los Angeles Lakers",
          "short": "Lakers",
          "abbr": "LAL",
-         "score": 41,
+         "score": 44,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -279,10 +248,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "1:17 - 2nd",
        "start": "2026-12-25T21:30Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "1:17",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -343,10 +312,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "1:17 - 2nd",
        "start": "2026-12-25T21:30Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "1:17",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -408,10 +377,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "1:17 - 2nd",
        "start": "2026-12-25T21:30Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "1:17",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -474,10 +443,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "1:17 - 2nd",
        "start": "2026-12-25T21:30Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "1:17",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -538,10 +507,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "1:17 - 2nd",
        "start": "2026-12-25T21:30Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "1:17",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -601,10 +570,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "1:17 - 2nd",
        "start": "2026-12-25T21:30Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "1:17",
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -664,10 +633,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "1:17 - 2nd",
        "start": "2026-12-25T21:30Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "1:17",
        "teams": [
         {
          "name": "Buffalo Bills",
