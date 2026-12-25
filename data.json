@@ -1,5 +1,5 @@
 {
- "updated": "Dec 25, 2026, 2:53 PM PT",
+ "updated": "Dec 25, 2026, 2:56 PM PT",
  "record": {
   "w": 439,
   "l": 473,
@@ -146,7 +146,38 @@
       "side": "Cincinnati Bengals",
       "line": -7.5,
       "label": "Cincinnati Bengals -7.5",
-      "unverified": true
+      "path": "football/nfl",
+      "event": "401873145",
+      "date": "20261226",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/26 - 4:30 PM EST",
+       "start": "2026-12-26T21:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Indianapolis Colts",
+         "short": "Colts",
+         "abbr": "IND",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
@@ -182,16 +213,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:32 - 2nd",
+       "detail": "9:19 - 2nd",
        "start": "2026-12-25T22:00Z",
        "period": 2,
-       "clock": "9:32",
+       "clock": "9:19",
        "teams": [
         {
          "name": "Philadelphia 76ers",
          "short": "76ers",
          "abbr": "PHI",
-         "score": 34,
+         "score": 37,
          "ha": "away",
          "winner": null,
          "linescores": [
