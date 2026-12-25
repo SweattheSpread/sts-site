@@ -1,5 +1,5 @@
 {
- "updated": "Dec 25, 2026, 1:58 PM PT",
+ "updated": "Dec 25, 2026, 2:00 PM PT",
  "record": {
   "w": 439,
   "l": 473,
@@ -128,65 +128,6 @@
  ],
  "picks": [
   {
-   "n": 1401,
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Philadelphia 76ers @ Los Angeles Lakers",
-   "pick": "Walker Kessler (LAL, Lakers) Rebounds Over 11.5 (PLAY OF THE DAY)",
-   "odds": -105,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-25T14:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Walker Kessler Rebounds",
-      "ou": "O",
-      "line": 11.5,
-      "stat": "-105",
-      "label": "Walker Kessler Rebounds O 11.5 -105",
-      "path": "basketball/nba",
-      "event": "401909099",
-      "date": "20261225",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/25 - 5:00 PM EST",
-       "start": "2026-12-25T22:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Philadelphia 76ers",
-         "short": "76ers",
-         "abbr": "PHI",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Los Angeles Lakers",
-         "short": "Lakers",
-         "abbr": "LAL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
-  {
    "n": 1402,
    "league": "NFL",
    "type": "Spread",
@@ -246,6 +187,65 @@
  ],
  "awaiting": [
   {
+   "n": 1401,
+   "league": "NBA",
+   "type": "Player Prop",
+   "matchup": "Philadelphia 76ers @ Los Angeles Lakers",
+   "pick": "Walker Kessler (LAL, Lakers) Rebounds Over 11.5 (PLAY OF THE DAY)",
+   "odds": -105,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-25T14:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Walker Kessler Rebounds",
+      "ou": "O",
+      "line": 11.5,
+      "stat": "-105",
+      "label": "Walker Kessler Rebounds O 11.5 -105",
+      "path": "basketball/nba",
+      "event": "401909099",
+      "date": "20261225",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/25 - 5:00 PM EST",
+       "start": "2026-12-25T22:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Philadelphia 76ers",
+         "short": "76ers",
+         "abbr": "PHI",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Los Angeles Lakers",
+         "short": "Lakers",
+         "abbr": "LAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1403,
    "league": "NFL",
    "type": "Player Prop",
@@ -272,16 +272,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:15 - 1st",
+       "detail": "3:54 - 1st",
        "start": "2026-12-25T21:30Z",
        "period": 1,
-       "clock": "5:15",
+       "clock": "3:54",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -334,16 +334,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:15 - 1st",
+       "detail": "3:54 - 1st",
        "start": "2026-12-25T21:30Z",
        "period": 1,
-       "clock": "5:15",
+       "clock": "3:54",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -397,16 +397,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:15 - 1st",
+       "detail": "3:54 - 1st",
        "start": "2026-12-25T21:30Z",
        "period": 1,
-       "clock": "5:15",
+       "clock": "3:54",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -461,16 +461,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:15 - 1st",
+       "detail": "3:54 - 1st",
        "start": "2026-12-25T21:30Z",
        "period": 1,
-       "clock": "5:15",
+       "clock": "3:54",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -523,16 +523,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:15 - 1st",
+       "detail": "3:54 - 1st",
        "start": "2026-12-25T21:30Z",
        "period": 1,
-       "clock": "5:15",
+       "clock": "3:54",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -584,16 +584,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:15 - 1st",
+       "detail": "3:54 - 1st",
        "start": "2026-12-25T21:30Z",
        "period": 1,
-       "clock": "5:15",
+       "clock": "3:54",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -645,16 +645,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:15 - 1st",
+       "detail": "3:54 - 1st",
        "start": "2026-12-25T21:30Z",
        "period": 1,
-       "clock": "5:15",
+       "clock": "3:54",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 0,
+         "score": 3,
          "ha": "away",
          "winner": null,
          "linescores": [
