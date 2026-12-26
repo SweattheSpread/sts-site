@@ -1,5 +1,5 @@
 {
- "updated": "Dec 25, 2026, 4:43 PM PT",
+ "updated": "Dec 25, 2026, 4:47 PM PT",
  "record": {
   "w": 439,
   "l": 473,
@@ -207,49 +207,36 @@
       "line": 11.5,
       "stat": "-105",
       "label": "Walker Kessler Rebounds O 11.5 -105",
-      "path": "basketball/nba",
-      "event": "401909099",
       "date": "20261225",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "12.9 - 4th",
-       "start": "2026-12-25T22:00Z",
-       "period": 4,
-       "clock": "12.9",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-25T22:14:00Z",
        "teams": [
         {
          "name": "Philadelphia 76ers",
-         "short": "76ers",
-         "abbr": "PHI",
+         "short": "Philadelphia 76ers",
+         "abbr": "",
          "score": 126,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         },
         {
          "name": "Los Angeles Lakers",
-         "short": "Lakers",
-         "abbr": "LAL",
+         "short": "Los Angeles Lakers",
+         "abbr": "",
          "score": 104,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NBA",
@@ -283,16 +270,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:21 - 4th",
+       "detail": "0:35 - 4th",
        "start": "2026-12-25T21:30Z",
        "period": 4,
-       "clock": "1:21",
+       "clock": "0:35",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 17,
+         "score": 24,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -351,16 +338,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:21 - 4th",
+       "detail": "0:35 - 4th",
        "start": "2026-12-25T21:30Z",
        "period": 4,
-       "clock": "1:21",
+       "clock": "0:35",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 17,
+         "score": 24,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -420,16 +407,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:21 - 4th",
+       "detail": "0:35 - 4th",
        "start": "2026-12-25T21:30Z",
        "period": 4,
-       "clock": "1:21",
+       "clock": "0:35",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 17,
+         "score": 24,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -490,16 +477,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:21 - 4th",
+       "detail": "0:35 - 4th",
        "start": "2026-12-25T21:30Z",
        "period": 4,
-       "clock": "1:21",
+       "clock": "0:35",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 17,
+         "score": 24,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -558,16 +545,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:21 - 4th",
+       "detail": "0:35 - 4th",
        "start": "2026-12-25T21:30Z",
        "period": 4,
-       "clock": "1:21",
+       "clock": "0:35",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 17,
+         "score": 24,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -625,16 +612,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:21 - 4th",
+       "detail": "0:35 - 4th",
        "start": "2026-12-25T21:30Z",
        "period": 4,
-       "clock": "1:21",
+       "clock": "0:35",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 17,
+         "score": 24,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -692,16 +679,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:21 - 4th",
+       "detail": "0:35 - 4th",
        "start": "2026-12-25T21:30Z",
        "period": 4,
-       "clock": "1:21",
+       "clock": "0:35",
        "teams": [
         {
          "name": "Buffalo Bills",
          "short": "Bills",
          "abbr": "BUF",
-         "score": 17,
+         "score": 24,
          "ha": "away",
          "winner": null,
          "linescores": [
