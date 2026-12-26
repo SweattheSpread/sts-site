@@ -1,5 +1,5 @@
 {
- "updated": "Dec 25, 2026, 4:47 PM PT",
+ "updated": "Dec 25, 2026, 4:50 PM PT",
  "record": {
   "w": 439,
   "l": 473,
@@ -264,49 +264,36 @@
       "line": 22.5,
       "stat": "-124",
       "label": "Pat Bryant Longest Reception O 22.5 -124",
-      "path": "football/nfl",
-      "event": "401873142",
       "date": "20261225",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
+       "source": "odds-api",
        "state": "in",
-       "detail": "0:35 - 4th",
-       "start": "2026-12-25T21:30Z",
-       "period": 4,
-       "clock": "0:35",
+       "detail": "Live",
+       "start": "2026-12-25T21:40:27Z",
        "teams": [
         {
          "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
+         "short": "Buffalo Bills",
+         "abbr": "",
          "score": 24,
          "ha": "away",
          "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
          "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
+         "short": "Denver Broncos",
+         "abbr": "",
          "score": 20,
          "ha": "home",
          "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -337,11 +324,11 @@
       "date": "20261225",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:35 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-25T21:30Z",
-       "period": 4,
-       "clock": "0:35",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -349,7 +336,7 @@
          "abbr": "BUF",
          "score": 24,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -363,7 +350,7 @@
          "abbr": "DEN",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -401,49 +388,36 @@
       "line": 39.5,
       "stat": "-115",
       "label": "Dalton Kincaid Receiving Yards O 39.5 -115",
-      "path": "football/nfl",
-      "event": "401873142",
       "date": "20261225",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
+       "source": "odds-api",
        "state": "in",
-       "detail": "0:35 - 4th",
-       "start": "2026-12-25T21:30Z",
-       "period": 4,
-       "clock": "0:35",
+       "detail": "Live",
+       "start": "2026-12-25T21:40:27Z",
        "teams": [
         {
          "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
+         "short": "Buffalo Bills",
+         "abbr": "",
          "score": 24,
          "ha": "away",
          "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
          "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
+         "short": "Denver Broncos",
+         "abbr": "",
          "score": 20,
          "ha": "home",
          "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -471,49 +445,36 @@
       "line": 32.5,
       "stat": "-115",
       "label": "RJ Harvey Receiving Yards O 32.5 -115",
-      "path": "football/nfl",
-      "event": "401873142",
       "date": "20261225",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
+       "source": "odds-api",
        "state": "in",
-       "detail": "0:35 - 4th",
-       "start": "2026-12-25T21:30Z",
-       "period": 4,
-       "clock": "0:35",
+       "detail": "Live",
+       "start": "2026-12-25T21:40:27Z",
        "teams": [
         {
          "name": "Buffalo Bills",
-         "short": "Bills",
-         "abbr": "BUF",
+         "short": "Buffalo Bills",
+         "abbr": "",
          "score": 24,
          "ha": "away",
          "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
          "name": "Denver Broncos",
-         "short": "Broncos",
-         "abbr": "DEN",
+         "short": "Denver Broncos",
+         "abbr": "",
          "score": 20,
          "ha": "home",
          "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -544,11 +505,11 @@
       "date": "20261225",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:35 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-25T21:30Z",
-       "period": 4,
-       "clock": "0:35",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -556,7 +517,7 @@
          "abbr": "BUF",
          "score": 24,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -570,7 +531,7 @@
          "abbr": "DEN",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -611,11 +572,11 @@
       "date": "20261225",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:35 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-25T21:30Z",
-       "period": 4,
-       "clock": "0:35",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -623,7 +584,7 @@
          "abbr": "BUF",
          "score": 24,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -637,7 +598,7 @@
          "abbr": "DEN",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -678,11 +639,11 @@
       "date": "20261225",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:35 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-25T21:30Z",
-       "period": 4,
-       "clock": "0:35",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Buffalo Bills",
@@ -690,7 +651,7 @@
          "abbr": "BUF",
          "score": 24,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -704,7 +665,7 @@
          "abbr": "DEN",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
