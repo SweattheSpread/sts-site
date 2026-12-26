@@ -1,5 +1,5 @@
 {
- "updated": "Dec 26, 2026, 12:27 AM PT",
+ "updated": "Dec 26, 2026, 7:31 AM PT",
  "record": {
   "w": 445,
   "l": 475,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-25"
  },
- "pending": 1,
+ "pending": 3,
  "latest": [
   {
    "n": 1409,
@@ -181,6 +181,123 @@
      }
     ],
     "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1410,
+   "league": "NHL",
+   "type": "Team Total",
+   "matchup": "Pittsburgh Penguins @ Carolina Hurricanes",
+   "pick": "Carolina Hurricanes Team Total Over 4.0",
+   "odds": -125,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-26T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "Carolina Hurricanes",
+      "ou": "O",
+      "line": 4.0,
+      "label": "Carolina Hurricanes O 4.0",
+      "path": "hockey/nhl",
+      "event": "401892999",
+      "date": "20261226",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-27T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Penguins",
+         "short": "PIT",
+         "abbr": "PIT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020606
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1411,
+   "league": "NHL",
+   "type": "Spread",
+   "matchup": "Pittsburgh Penguins @ Carolina Hurricanes",
+   "pick": "Carolina Hurricanes -1.5 puck line",
+   "odds": -132,
+   "units": 1.75,
+   "gap": null,
+   "start": "2026-12-26T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Carolina Hurricanes",
+      "line": -1.5,
+      "label": "Carolina Hurricanes -1.5",
+      "path": "hockey/nhl",
+      "event": "401892999",
+      "date": "20261226",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-27T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Penguins",
+         "short": "PIT",
+         "abbr": "PIT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020606
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   }
