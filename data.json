@@ -1,5 +1,5 @@
 {
- "updated": "Dec 25, 2026, 4:50 PM PT",
+ "updated": "Dec 25, 2026, 4:52 PM PT",
  "record": {
   "w": 439,
   "l": 473,
@@ -269,8 +269,8 @@
       "reason": "Player not found in this game",
       "snapshot": {
        "source": "odds-api",
-       "state": "in",
-       "detail": "Live",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-25T21:40:27Z",
        "teams": [
         {
@@ -279,7 +279,7 @@
          "abbr": "",
          "score": 24,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -288,7 +288,7 @@
          "abbr": "",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ]
@@ -393,8 +393,8 @@
       "reason": "Player not found in this game",
       "snapshot": {
        "source": "odds-api",
-       "state": "in",
-       "detail": "Live",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-25T21:40:27Z",
        "teams": [
         {
@@ -403,7 +403,7 @@
          "abbr": "",
          "score": 24,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -412,7 +412,7 @@
          "abbr": "",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ]
@@ -450,8 +450,8 @@
       "reason": "Player not found in this game",
       "snapshot": {
        "source": "odds-api",
-       "state": "in",
-       "detail": "Live",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-25T21:40:27Z",
        "teams": [
         {
@@ -460,7 +460,7 @@
          "abbr": "",
          "score": 24,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -469,7 +469,7 @@
          "abbr": "",
          "score": 20,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ]
