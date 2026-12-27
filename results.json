@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 12:22 AM PT",
+ "updated": "Dec 27, 2026, 7:21 AM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-26"
  },
- "pending": 0,
+ "pending": 6,
  "plays": [
   {
    "n": 334,
@@ -15020,6 +15020,102 @@
    "result": "W",
    "pl": 2.5,
    "pending": false
+  },
+  {
+   "n": 1413,
+   "date": "2026-12-27",
+   "day": "2026-12-27",
+   "league": "NFL",
+   "market": "player_prop",
+   "market_label": "Player Prop",
+   "ticket": "single",
+   "matchup": "Tennessee Titans @ Las Vegas Raiders",
+   "pick": "Ashton Jeanty (LV, Raiders) Receiving Yards Over 36.5",
+   "odds": -112,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1414,
+   "date": "2026-12-27",
+   "day": "2026-12-27",
+   "league": "NFL",
+   "market": "player_prop",
+   "market_label": "Player Prop",
+   "ticket": "single",
+   "matchup": "New England Patriots @ New York Jets",
+   "pick": "Eli Raridon (NE, Patriots) Receiving Yards Over 21.5",
+   "odds": -114,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1415,
+   "date": "2026-12-27",
+   "day": "2026-12-27",
+   "league": "NFL",
+   "market": "player_prop",
+   "market_label": "Player Prop",
+   "ticket": "single",
+   "matchup": "Arizona Cardinals @ New Orleans Saints",
+   "pick": "Chris Olave (NO, Saints) Receiving Yards Over 67.5",
+   "odds": -110,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1416,
+   "date": "2026-12-27",
+   "day": "2026-12-27",
+   "league": "NFL",
+   "market": "player_prop",
+   "market_label": "Player Prop",
+   "ticket": "single",
+   "matchup": "Cleveland Browns @ Baltimore Ravens",
+   "pick": "KC Concepcion (CLE, Browns) Receiving Yards Over 44.5",
+   "odds": -120,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1417,
+   "date": "2026-12-27",
+   "day": "2026-12-27",
+   "league": "NFL",
+   "market": "parlay",
+   "market_label": "SGP",
+   "ticket": "sgp",
+   "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
+   "pick": "2-leg Same Game Parlay: Bhayshul Tuten (JAX, Jaguars) Rushing Yards Over 66.5 (-115) + Bhayshul Tuten Anytime TD (-175)",
+   "odds": 155,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1418,
+   "date": "2026-12-27",
+   "day": "2026-12-27",
+   "league": "NFL",
+   "market": "player_prop",
+   "market_label": "Player Prop",
+   "ticket": "single",
+   "matchup": "Tennessee Titans @ Las Vegas Raiders",
+   "pick": "Xavier Restrepo (TEN, Titans) Receiving Yards Over 49.5",
+   "odds": -120,
+   "units": 1.0,
+   "result": null,
+   "pl": null,
+   "pending": true
   }
  ]
 }

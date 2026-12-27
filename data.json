@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 12:22 AM PT",
+ "updated": "Dec 27, 2026, 7:21 AM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-26"
  },
- "pending": 0,
+ "pending": 6,
  "latest": [
   {
    "n": 1412,
@@ -126,7 +126,435 @@
    "ticket": "single"
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "n": 1414,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "New England Patriots @ New York Jets",
+   "pick": "Eli Raridon (NE, Patriots) Receiving Yards Over 21.5",
+   "odds": -114,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-27T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Eli Raridon Receiving Yards",
+      "ou": "O",
+      "line": 21.5,
+      "stat": "-114",
+      "label": "Eli Raridon Receiving Yards O 21.5 -114",
+      "path": "football/nfl",
+      "event": "401873151",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/27 - 1:00 PM EST",
+       "start": "2026-12-27T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New York Jets",
+         "short": "Jets",
+         "abbr": "NYJ",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1415,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Arizona Cardinals @ New Orleans Saints",
+   "pick": "Chris Olave (NO, Saints) Receiving Yards Over 67.5",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-27T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Chris Olave Receiving Yards",
+      "ou": "O",
+      "line": 67.5,
+      "stat": "-110",
+      "label": "Chris Olave Receiving Yards O 67.5 -110",
+      "path": "football/nfl",
+      "event": "401873148",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/27 - 1:00 PM EST",
+       "start": "2026-12-27T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Arizona Cardinals",
+         "short": "Cardinals",
+         "abbr": "ARI",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "New Orleans Saints",
+         "short": "Saints",
+         "abbr": "NO",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1416,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Cleveland Browns @ Baltimore Ravens",
+   "pick": "KC Concepcion (CLE, Browns) Receiving Yards Over 44.5",
+   "odds": -120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-27T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "KC Concepcion Receiving Yards",
+      "ou": "O",
+      "line": 44.5,
+      "stat": "-120",
+      "label": "KC Concepcion Receiving Yards O 44.5 -120",
+      "path": "football/nfl",
+      "event": "401873149",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/27 - 1:00 PM EST",
+       "start": "2026-12-27T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Cleveland Browns",
+         "short": "Browns",
+         "abbr": "CLE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Baltimore Ravens",
+         "short": "Ravens",
+         "abbr": "BAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1413,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Tennessee Titans @ Las Vegas Raiders",
+   "pick": "Ashton Jeanty (LV, Raiders) Receiving Yards Over 36.5",
+   "odds": -112,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-27T13:05:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Ashton Jeanty Receiving Yards",
+      "ou": "O",
+      "line": 36.5,
+      "stat": "-112",
+      "label": "Ashton Jeanty Receiving Yards O 36.5 -112",
+      "path": "football/nfl",
+      "event": "401873152",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/27 - 4:05 PM EST",
+       "start": "2026-12-27T21:05Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Las Vegas Raiders",
+         "short": "Raiders",
+         "abbr": "LV",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1418,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Tennessee Titans @ Las Vegas Raiders",
+   "pick": "Xavier Restrepo (TEN, Titans) Receiving Yards Over 49.5",
+   "odds": -120,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-27T13:05:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Xavier Restrepo Receiving Yards",
+      "ou": "O",
+      "line": 49.5,
+      "stat": "-120",
+      "label": "Xavier Restrepo Receiving Yards O 49.5 -120",
+      "path": "football/nfl",
+      "event": "401873152",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/27 - 4:05 PM EST",
+       "start": "2026-12-27T21:05Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Las Vegas Raiders",
+         "short": "Raiders",
+         "abbr": "LV",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1417,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
+   "pick": "2-leg Same Game Parlay: Bhayshul Tuten (JAX, Jaguars) Rushing Yards Over 66.5 (-115) + Bhayshul Tuten Anytime TD (-175)",
+   "odds": 155,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-27T17:20:00",
+   "timed": true,
+   "ticket": "sgp",
+   "espn": {
+    "legs": [
+     {
+      "kind": "unknown",
+      "label": "2-leg Same Game Parlay: Bhayshul Tuten (JAX",
+      "path": "football/nfl",
+      "event": "401873154",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/27 - 8:20 PM EST",
+       "start": "2026-12-28T01:20Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Dallas Cowboys",
+         "short": "Cowboys",
+         "abbr": "DAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "team_total",
+      "side": "Jaguars) Rushing Yards",
+      "ou": "O",
+      "line": 66.5,
+      "label": "Jaguars) Rushing Yards O 66.5",
+      "path": "football/nfl",
+      "event": "401873154",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/27 - 8:20 PM EST",
+       "start": "2026-12-28T01:20Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Dallas Cowboys",
+         "short": "Cowboys",
+         "abbr": "DAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "spread",
+      "side": "Bhayshul Tuten Anytime TD",
+      "line": 155.0,
+      "label": "Bhayshul Tuten Anytime TD +155",
+      "path": "football/nfl",
+      "event": "401873154",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/27 - 8:20 PM EST",
+       "start": "2026-12-28T01:20Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Dallas Cowboys",
+         "short": "Cowboys",
+         "abbr": "DAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "sgp"
+   }
+  }
+ ],
  "awaiting": [],
  "daily": {
   "2026-10-12": {
