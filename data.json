@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 12:53 PM PT",
+ "updated": "Dec 27, 2026, 12:58 PM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -457,49 +457,36 @@
       "line": 21.5,
       "stat": "-114",
       "label": "Eli Raridon Receiving Yards O 21.5 -114",
-      "path": "football/nfl",
-      "event": "401873151",
       "date": "20261227",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "2:00 - 4th",
-       "start": "2026-12-27T18:00Z",
-       "period": 4,
-       "clock": "2:00",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-27T18:02:32Z",
        "teams": [
         {
          "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
+         "short": "New England Patriots",
+         "abbr": "",
          "score": 0,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "New York Jets",
-         "short": "Jets",
-         "abbr": "NYJ",
+         "short": "New York Jets",
+         "abbr": "",
          "score": 34,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -533,10 +520,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "8:01 - 4th",
+       "detail": "5:51 - 4th",
        "start": "2026-12-27T18:00Z",
        "period": 4,
-       "clock": "8:01",
+       "clock": "5:51",
        "teams": [
         {
          "name": "Arizona Cardinals",
@@ -603,16 +590,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 4th",
+       "detail": "1:37 - 4th",
        "start": "2026-12-27T18:00Z",
        "period": 4,
-       "clock": "2:00",
+       "clock": "1:37",
        "teams": [
         {
          "name": "Cleveland Browns",
          "short": "Browns",
          "abbr": "CLE",
-         "score": 13,
+         "score": 20,
          "ha": "away",
          "winner": null,
          "linescores": [
