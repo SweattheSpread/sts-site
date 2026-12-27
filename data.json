@@ -1,5 +1,5 @@
 {
- "updated": "Dec 26, 2026, 4:05 PM PT",
+ "updated": "Dec 26, 2026, 4:08 PM PT",
  "record": {
   "w": 445,
   "l": 475,
@@ -211,10 +211,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "12:06 - 4th",
+       "detail": "11:07 - 4th",
        "start": "2026-12-26T21:30Z",
        "period": 4,
-       "clock": "12:06",
+       "clock": "11:07",
        "teams": [
         {
          "name": "Cincinnati Bengals",
@@ -278,11 +278,11 @@
       "date": "20261226",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-12-27T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Penguins",
@@ -336,11 +336,11 @@
       "date": "20261226",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-12-27T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Penguins",
