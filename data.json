@@ -1,18 +1,74 @@
 {
- "updated": "Dec 26, 2026, 9:51 PM PT",
+ "updated": "Dec 26, 2026, 11:30 PM PT",
  "record": {
-  "w": 445,
+  "w": 449,
   "l": 475,
   "p": 6,
-  "n": 926,
-  "units": 36.8,
-  "risked": 1481.2,
-  "roi": 2.48,
+  "n": 930,
+  "units": 44.78,
+  "risked": 1490.95,
+  "roi": 3.0,
   "first": "2026-10-12",
-  "last": "2026-12-25"
+  "last": "2026-12-26"
  },
- "pending": 4,
+ "pending": 0,
  "latest": [
+  {
+   "n": 1412,
+   "date": "2026-12-26",
+   "day": "2026-12-26",
+   "league": "NBA",
+   "type": "Spread",
+   "matchup": "Memphis Grizzlies @ Los Angeles Clippers",
+   "pick": "Memphis Grizzlies -8 (buy 0.5 pt) (PLAY OF THE DAY)",
+   "odds": -120,
+   "units": 3.0,
+   "result": "W",
+   "pl": 2.5,
+   "ticket": "single"
+  },
+  {
+   "n": 1411,
+   "date": "2026-12-26",
+   "day": "2026-12-26",
+   "league": "NHL",
+   "type": "Spread",
+   "matchup": "Pittsburgh Penguins @ Carolina Hurricanes",
+   "pick": "Carolina Hurricanes -1.5 puck line",
+   "odds": -132,
+   "units": 1.75,
+   "result": "W",
+   "pl": 1.33,
+   "ticket": "single"
+  },
+  {
+   "n": 1410,
+   "date": "2026-12-26",
+   "day": "2026-12-26",
+   "league": "NHL",
+   "type": "Team Total",
+   "matchup": "Pittsburgh Penguins @ Carolina Hurricanes",
+   "pick": "Carolina Hurricanes Team Total Over 4.0",
+   "odds": -125,
+   "units": 3.0,
+   "result": "W",
+   "pl": 2.4,
+   "ticket": "single"
+  },
+  {
+   "n": 1402,
+   "date": "2026-12-26",
+   "day": "2026-12-26",
+   "league": "NFL",
+   "type": "Spread",
+   "matchup": "Cincinnati Bengals @ Indianapolis Colts",
+   "pick": "Cincinnati Bengals -7.5",
+   "odds": -114,
+   "units": 2.0,
+   "result": "W",
+   "pl": 1.75,
+   "ticket": "single"
+  },
   {
    "n": 1409,
    "date": "2026-12-25",
@@ -68,308 +124,10 @@
    "result": "W",
    "pl": 3.26,
    "ticket": "single"
-  },
-  {
-   "n": 1405,
-   "date": "2026-12-25",
-   "day": "2026-12-25",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Buffalo Bills @ Denver Broncos",
-   "pick": "Dalton Kincaid (BUF, Bills) Receiving Yards Over 39.5",
-   "odds": -115,
-   "units": 3.0,
-   "result": "W",
-   "pl": 2.61,
-   "ticket": "single"
-  },
-  {
-   "n": 1404,
-   "date": "2026-12-25",
-   "day": "2026-12-25",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Buffalo Bills @ Denver Broncos",
-   "pick": "Pat Bryant (DEN, Broncos) Anytime Touchdown",
-   "odds": 180,
-   "units": 2.0,
-   "result": "W",
-   "pl": 3.6,
-   "ticket": "single"
-  },
-  {
-   "n": 1403,
-   "date": "2026-12-25",
-   "day": "2026-12-25",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Buffalo Bills @ Denver Broncos",
-   "pick": "Pat Bryant (DEN, Broncos) Longest Reception Over 22.5",
-   "odds": -124,
-   "units": 1.5,
-   "result": "W",
-   "pl": 1.21,
-   "ticket": "single"
-  },
-  {
-   "n": 1401,
-   "date": "2026-12-25",
-   "day": "2026-12-25",
-   "league": "NBA",
-   "type": "Player Prop",
-   "matchup": "Philadelphia 76ers @ Los Angeles Lakers",
-   "pick": "Walker Kessler (LAL, Lakers) Rebounds Over 11.5 (PLAY OF THE DAY)",
-   "odds": -105,
-   "units": 3.0,
-   "result": "W",
-   "pl": 2.86,
-   "ticket": "single"
   }
  ],
  "picks": [],
- "awaiting": [
-  {
-   "n": 1402,
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Cincinnati Bengals @ Indianapolis Colts",
-   "pick": "Cincinnati Bengals -7.5",
-   "odds": -114,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-26T13:30:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Cincinnati Bengals",
-      "line": -7.5,
-      "label": "Cincinnati Bengals -7.5",
-      "path": "football/nfl",
-      "event": "401873145",
-      "date": "20261226",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-26T21:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
-         "score": 41,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Indianapolis Colts",
-         "short": "Colts",
-         "abbr": "IND",
-         "score": 23,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1410,
-   "league": "NHL",
-   "type": "Team Total",
-   "matchup": "Pittsburgh Penguins @ Carolina Hurricanes",
-   "pick": "Carolina Hurricanes Team Total Over 4.0",
-   "odds": -125,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-26T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Carolina Hurricanes",
-      "ou": "O",
-      "line": 4.0,
-      "label": "Carolina Hurricanes O 4.0",
-      "path": "hockey/nhl",
-      "event": "401892999",
-      "date": "20261226",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-27T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Penguins",
-         "short": "PIT",
-         "abbr": "PIT",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 8,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020606
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1411,
-   "league": "NHL",
-   "type": "Spread",
-   "matchup": "Pittsburgh Penguins @ Carolina Hurricanes",
-   "pick": "Carolina Hurricanes -1.5 puck line",
-   "odds": -132,
-   "units": 1.75,
-   "gap": null,
-   "start": "2026-12-26T16:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Carolina Hurricanes",
-      "line": -1.5,
-      "label": "Carolina Hurricanes -1.5",
-      "path": "hockey/nhl",
-      "event": "401892999",
-      "date": "20261226",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-27T00:00:00Z",
-       "period": 3,
-       "clock": "00:00",
-       "teams": [
-        {
-         "name": "Penguins",
-         "short": "PIT",
-         "abbr": "PIT",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Hurricanes",
-         "short": "CAR",
-         "abbr": "CAR",
-         "score": 8,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020606
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1412,
-   "league": "NBA",
-   "type": "Spread",
-   "matchup": "Memphis Grizzlies @ Los Angeles Clippers",
-   "pick": "Memphis Grizzlies -8 (buy 0.5 pt) (PLAY OF THE DAY)",
-   "odds": -120,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-26T19:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Memphis Grizzlies",
-      "line": -8.0,
-      "label": "Memphis Grizzlies -8",
-      "path": "basketball/nba",
-      "event": "401910206",
-      "date": "20261226",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/27 - 9:00 PM EST",
-       "start": "2026-12-28T02:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Memphis Grizzlies",
-         "short": "Grizzlies",
-         "abbr": "MEM",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Los Angeles Lakers",
-         "short": "Lakers",
-         "abbr": "LAL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -662,6 +420,10 @@
   "2026-12-25": {
    "u": 17.29,
    "n": 8
+  },
+  "2026-12-26": {
+   "u": 7.98,
+   "n": 4
   }
  }
 }
