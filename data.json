@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 2:49 PM PT",
+ "updated": "Dec 27, 2026, 2:52 PM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -345,10 +345,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:49 - 3rd",
+       "detail": "10:00 - 3rd",
        "start": "2026-12-27T21:05Z",
        "period": 3,
-       "clock": "10:49",
+       "clock": "10:00",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -407,9 +407,9 @@
       "line": 21.5,
       "stat": "-114",
       "label": "Eli Raridon Receiving Yards O 21.5 -114",
+      "path": "football/nfl",
+      "event": "401873151",
       "date": "20261227",
-      "unverified": true,
-      "reason": "Player not found in this game",
       "snapshot": {
        "source": "odds-api",
        "state": "post",
@@ -584,10 +584,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:49 - 3rd",
+       "detail": "10:00 - 3rd",
        "start": "2026-12-27T21:05Z",
        "period": 3,
-       "clock": "10:49",
+       "clock": "10:00",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -652,10 +652,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "15:00 - 3rd",
        "start": "2026-12-27T21:25Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "15:00",
        "teams": [
         {
          "name": "San Francisco 49ers",
@@ -665,6 +665,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -677,6 +678,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
