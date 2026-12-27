@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 10:44 AM PT",
+ "updated": "Dec 27, 2026, 10:46 AM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -463,10 +463,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:33 - 2nd",
+       "detail": "9:05 - 2nd",
        "start": "2026-12-27T18:00Z",
        "period": 2,
-       "clock": "9:33",
+       "clock": "9:05",
        "teams": [
         {
          "name": "New England Patriots",
@@ -529,10 +529,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:14 - 1st",
+       "detail": "15:00 - 2nd",
        "start": "2026-12-27T18:00Z",
-       "period": 1,
-       "clock": "1:14",
+       "period": 2,
+       "clock": "15:00",
        "teams": [
         {
          "name": "Arizona Cardinals",
@@ -542,6 +542,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -553,6 +554,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
