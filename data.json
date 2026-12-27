@@ -1,5 +1,5 @@
 {
- "updated": "Dec 26, 2026, 5:24 PM PT",
+ "updated": "Dec 26, 2026, 5:31 PM PT",
  "record": {
   "w": 445,
   "l": 475,
@@ -205,48 +205,34 @@
       "side": "Cincinnati Bengals",
       "line": -7.5,
       "label": "Cincinnati Bengals -7.5",
-      "path": "football/nfl",
-      "event": "401873145",
-      "date": "20261226",
+      "unverified": true,
       "snapshot": {
-       "source": "espn",
+       "source": "odds-api",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-26T21:30Z",
-       "period": null,
-       "clock": null,
+       "start": "2026-12-26T21:32:44Z",
        "teams": [
         {
          "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
+         "short": "Cincinnati Bengals",
+         "abbr": "",
          "score": 41,
          "ha": "away",
          "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
          "name": "Indianapolis Colts",
-         "short": "Colts",
-         "abbr": "IND",
+         "short": "Indianapolis Colts",
+         "abbr": "",
          "score": 23,
          "ha": "home",
          "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         }
        ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -279,16 +265,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 08:13",
+       "detail": "P2 03:52",
        "start": "2026-12-27T00:00:00Z",
        "period": 2,
-       "clock": "08:13",
+       "clock": "03:52",
        "teams": [
         {
          "name": "Penguins",
          "short": "PIT",
          "abbr": "PIT",
-         "score": 1,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
@@ -337,16 +323,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 08:13",
+       "detail": "P2 03:52",
        "start": "2026-12-27T00:00:00Z",
        "period": 2,
-       "clock": "08:13",
+       "clock": "03:52",
        "teams": [
         {
          "name": "Penguins",
          "short": "PIT",
          "abbr": "PIT",
-         "score": 1,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
