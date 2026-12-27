@@ -1,5 +1,5 @@
 {
- "updated": "Dec 26, 2026, 7:25 PM PT",
+ "updated": "Dec 26, 2026, 9:49 PM PT",
  "record": {
   "w": 445,
   "l": 475,
@@ -126,65 +126,7 @@
    "ticket": "single"
   }
  ],
- "picks": [
-  {
-   "n": 1412,
-   "league": "NBA",
-   "type": "Spread",
-   "matchup": "Memphis Grizzlies @ Los Angeles Clippers",
-   "pick": "Memphis Grizzlies -8 (buy 0.5 pt) (PLAY OF THE DAY)",
-   "odds": -120,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-26T19:40:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "spread",
-      "side": "Memphis Grizzlies",
-      "line": -8.0,
-      "label": "Memphis Grizzlies -8",
-      "path": "basketball/nba",
-      "event": "401910206",
-      "date": "20261226",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/27 - 9:00 PM EST",
-       "start": "2026-12-28T02:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Memphis Grizzlies",
-         "short": "Grizzlies",
-         "abbr": "MEM",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Los Angeles Lakers",
-         "short": "Lakers",
-         "abbr": "LAL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  }
- ],
+ "picks": [],
  "awaiting": [
   {
    "n": 1402,
@@ -367,6 +309,63 @@
      }
     ],
     "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1412,
+   "league": "NBA",
+   "type": "Spread",
+   "matchup": "Memphis Grizzlies @ Los Angeles Clippers",
+   "pick": "Memphis Grizzlies -8 (buy 0.5 pt) (PLAY OF THE DAY)",
+   "odds": -120,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-26T19:40:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "spread",
+      "side": "Memphis Grizzlies",
+      "line": -8.0,
+      "label": "Memphis Grizzlies -8",
+      "path": "basketball/nba",
+      "event": "401910206",
+      "date": "20261226",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/27 - 9:00 PM EST",
+       "start": "2026-12-28T02:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Memphis Grizzlies",
+         "short": "Grizzlies",
+         "abbr": "MEM",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Los Angeles Lakers",
+         "short": "Lakers",
+         "abbr": "LAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
     "ticket": "single"
    }
   }
