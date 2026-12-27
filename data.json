@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 2:52 PM PT",
+ "updated": "Dec 27, 2026, 2:58 PM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -345,10 +345,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:00 - 3rd",
+       "detail": "8:10 - 3rd",
        "start": "2026-12-27T21:05Z",
        "period": 3,
-       "clock": "10:00",
+       "clock": "8:10",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -367,7 +367,7 @@
          "name": "Las Vegas Raiders",
          "short": "Raiders",
          "abbr": "LV",
-         "score": 13,
+         "score": 16,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -407,9 +407,9 @@
       "line": 21.5,
       "stat": "-114",
       "label": "Eli Raridon Receiving Yards O 21.5 -114",
-      "path": "football/nfl",
-      "event": "401873151",
       "date": "20261227",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
        "source": "odds-api",
        "state": "post",
@@ -584,10 +584,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:00 - 3rd",
+       "detail": "8:10 - 3rd",
        "start": "2026-12-27T21:05Z",
        "period": 3,
-       "clock": "10:00",
+       "clock": "8:10",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -606,7 +606,7 @@
          "name": "Las Vegas Raiders",
          "short": "Raiders",
          "abbr": "LV",
-         "score": 13,
+         "score": 16,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -652,10 +652,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "15:00 - 3rd",
+       "detail": "11:10 - 3rd",
        "start": "2026-12-27T21:25Z",
        "period": 3,
-       "clock": "15:00",
+       "clock": "11:10",
        "teams": [
         {
          "name": "San Francisco 49ers",
