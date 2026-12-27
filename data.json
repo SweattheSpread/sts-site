@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 1:26 PM PT",
+ "updated": "Dec 27, 2026, 1:28 PM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-26"
  },
- "pending": 7,
+ "pending": 8,
  "latest": [
   {
    "n": 1412,
@@ -345,10 +345,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:03 - 1st",
+       "detail": "4:13 - 1st",
        "start": "2026-12-27T21:05Z",
        "period": 1,
-       "clock": "5:03",
+       "clock": "4:13",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -523,10 +523,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - OT",
+       "detail": "1:04 - OT",
        "start": "2026-12-27T18:00Z",
        "period": 5,
-       "clock": "2:00",
+       "clock": "1:04",
        "teams": [
         {
          "name": "Cleveland Browns",
@@ -595,10 +595,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:03 - 1st",
+       "detail": "4:13 - 1st",
        "start": "2026-12-27T21:05Z",
        "period": 1,
-       "clock": "5:03",
+       "clock": "4:13",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -615,6 +615,70 @@
          "name": "Las Vegas Raiders",
          "short": "Raiders",
          "abbr": "LV",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1420,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "San Francisco 49ers @ Kansas City Chiefs",
+   "pick": "Kaelon Black (SF, 49ers) Rushing Attempts Over 6.5",
+   "odds": -129,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-12-27T13:28:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Kaelon Black Rushing Attempts",
+      "ou": "O",
+      "line": 6.5,
+      "stat": "-129",
+      "label": "Kaelon Black Rushing Attempts O 6.5 -129",
+      "path": "football/nfl",
+      "event": "401873153",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "13:07 - 1st",
+       "start": "2026-12-27T21:25Z",
+       "period": 1,
+       "clock": "13:07",
+       "teams": [
+        {
+         "name": "San Francisco 49ers",
+         "short": "49ers",
+         "abbr": "SF",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Kansas City Chiefs",
+         "short": "Chiefs",
+         "abbr": "KC",
          "score": 0,
          "ha": "home",
          "winner": null,
