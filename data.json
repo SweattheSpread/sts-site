@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 7:23 AM PT",
+ "updated": "Dec 27, 2026, 7:32 AM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-26"
  },
- "pending": 6,
+ "pending": 7,
  "latest": [
   {
    "n": 1412,
@@ -419,6 +419,63 @@
      }
     ],
     "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1419,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Dallas Stars @ Montreal Canadiens",
+   "pick": "Dallas Stars ML",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-27T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Dallas Stars",
+      "label": "Dallas Stars ML",
+      "path": "hockey/nhl",
+      "event": "401893008",
+      "date": "20261227",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-28T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Stars",
+         "short": "DAL",
+         "abbr": "DAL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Canadiens",
+         "short": "MTL",
+         "abbr": "MTL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020615
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   },
