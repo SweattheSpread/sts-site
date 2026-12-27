@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 1:03 PM PT",
+ "updated": "Dec 27, 2026, 1:06 PM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -127,124 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1413,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Tennessee Titans @ Las Vegas Raiders",
-   "pick": "Ashton Jeanty (LV, Raiders) Receiving Yards Over 36.5",
-   "odds": -112,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-27T13:05:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Ashton Jeanty Receiving Yards",
-      "ou": "O",
-      "line": 36.5,
-      "stat": "-112",
-      "label": "Ashton Jeanty Receiving Yards O 36.5 -112",
-      "path": "football/nfl",
-      "event": "401873152",
-      "date": "20261227",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/27 - 4:05 PM EST",
-       "start": "2026-12-27T21:05Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Tennessee Titans",
-         "short": "Titans",
-         "abbr": "TEN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Las Vegas Raiders",
-         "short": "Raiders",
-         "abbr": "LV",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1418,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Tennessee Titans @ Las Vegas Raiders",
-   "pick": "Xavier Restrepo (TEN, Titans) Receiving Yards Over 49.5",
-   "odds": -120,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-12-27T13:05:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Xavier Restrepo Receiving Yards",
-      "ou": "O",
-      "line": 49.5,
-      "stat": "-120",
-      "label": "Xavier Restrepo Receiving Yards O 49.5 -120",
-      "path": "football/nfl",
-      "event": "401873152",
-      "date": "20261227",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/27 - 4:05 PM EST",
-       "start": "2026-12-27T21:05Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Tennessee Titans",
-         "short": "Titans",
-         "abbr": "TEN",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Las Vegas Raiders",
-         "short": "Raiders",
-         "abbr": "LV",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1419,
    "league": "NHL",
@@ -437,6 +319,66 @@
  ],
  "awaiting": [
   {
+   "n": 1413,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Tennessee Titans @ Las Vegas Raiders",
+   "pick": "Ashton Jeanty (LV, Raiders) Receiving Yards Over 36.5",
+   "odds": -112,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-27T13:05:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Ashton Jeanty Receiving Yards",
+      "ou": "O",
+      "line": 36.5,
+      "stat": "-112",
+      "label": "Ashton Jeanty Receiving Yards O 36.5 -112",
+      "path": "football/nfl",
+      "event": "401873152",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-27T21:05Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Las Vegas Raiders",
+         "short": "Raiders",
+         "abbr": "LV",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1414,
    "league": "NFL",
    "type": "Player Prop",
@@ -520,10 +462,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:44 - 4th",
+       "detail": "2:00 - 4th",
        "start": "2026-12-27T18:00Z",
        "period": 4,
-       "clock": "2:44",
+       "clock": "2:00",
        "teams": [
         {
          "name": "Arizona Cardinals",
@@ -590,10 +532,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:00 - 4th",
+       "detail": "0:17 - 4th",
        "start": "2026-12-27T18:00Z",
        "period": 4,
-       "clock": "1:00",
+       "clock": "0:17",
        "teams": [
         {
          "name": "Cleveland Browns",
@@ -622,6 +564,66 @@
           0,
           0
          ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1418,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Tennessee Titans @ Las Vegas Raiders",
+   "pick": "Xavier Restrepo (TEN, Titans) Receiving Yards Over 49.5",
+   "odds": -120,
+   "units": 5.0,
+   "gap": null,
+   "start": "2026-12-27T13:05:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Xavier Restrepo Receiving Yards",
+      "ou": "O",
+      "line": 49.5,
+      "stat": "-120",
+      "label": "Xavier Restrepo Receiving Yards O 49.5 -120",
+      "path": "football/nfl",
+      "event": "401873152",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-27T21:05Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Las Vegas Raiders",
+         "short": "Raiders",
+         "abbr": "LV",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
         }
        ],
        "stat": null
