@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 1:30 PM PT",
+ "updated": "Dec 27, 2026, 1:33 PM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -345,10 +345,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:07 - 1st",
+       "detail": "2:01 - 1st",
        "start": "2026-12-27T21:05Z",
        "period": 1,
-       "clock": "2:07",
+       "clock": "2:01",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -365,7 +365,7 @@
          "name": "Las Vegas Raiders",
          "short": "Raiders",
          "abbr": "LV",
-         "score": 0,
+         "score": 3,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -517,51 +517,36 @@
       "line": 44.5,
       "stat": "-120",
       "label": "KC Concepcion Receiving Yards O 44.5 -120",
-      "path": "football/nfl",
-      "event": "401873149",
       "date": "20261227",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
+       "source": "odds-api",
        "state": "in",
-       "detail": "0:58 - OT",
-       "start": "2026-12-27T18:00Z",
-       "period": 5,
-       "clock": "0:58",
+       "detail": "Live",
+       "start": "2026-12-27T18:02:35Z",
        "teams": [
         {
          "name": "Cleveland Browns",
-         "short": "Browns",
-         "abbr": "CLE",
+         "short": "Cleveland Browns",
+         "abbr": "",
          "score": 20,
          "ha": "away",
          "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
          "name": "Baltimore Ravens",
-         "short": "Ravens",
-         "abbr": "BAL",
-         "score": 20,
+         "short": "Baltimore Ravens",
+         "abbr": "",
+         "score": 23,
          "ha": "home",
          "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -595,10 +580,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:07 - 1st",
+       "detail": "2:01 - 1st",
        "start": "2026-12-27T21:05Z",
        "period": 1,
-       "clock": "2:07",
+       "clock": "2:01",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -615,7 +600,7 @@
          "name": "Las Vegas Raiders",
          "short": "Raiders",
          "abbr": "LV",
-         "score": 0,
+         "score": 3,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -659,10 +644,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:42 - 1st",
+       "detail": "9:02 - 1st",
        "start": "2026-12-27T21:25Z",
        "period": 1,
-       "clock": "11:42",
+       "clock": "9:02",
        "teams": [
         {
          "name": "San Francisco 49ers",
