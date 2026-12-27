@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 10:34 AM PT",
+ "updated": "Dec 27, 2026, 10:44 AM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -463,10 +463,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "9:33 - 2nd",
        "start": "2026-12-27T18:00Z",
-       "period": 1,
-       "clock": "0:00",
+       "period": 2,
+       "clock": "9:33",
        "teams": [
         {
          "name": "New England Patriots",
@@ -476,6 +476,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -487,6 +488,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -527,10 +529,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:57 - 1st",
+       "detail": "1:14 - 1st",
        "start": "2026-12-27T18:00Z",
        "period": 1,
-       "clock": "4:57",
+       "clock": "1:14",
        "teams": [
         {
          "name": "Arizona Cardinals",
@@ -547,7 +549,7 @@
          "name": "New Orleans Saints",
          "short": "Saints",
          "abbr": "NO",
-         "score": 0,
+         "score": 7,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -591,19 +593,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:30 - 1st",
+       "detail": "14:10 - 2nd",
        "start": "2026-12-27T18:00Z",
-       "period": 1,
-       "clock": "3:30",
+       "period": 2,
+       "clock": "14:10",
        "teams": [
         {
          "name": "Cleveland Browns",
          "short": "Browns",
          "abbr": "CLE",
-         "score": 3,
+         "score": 6,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -615,6 +618,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
