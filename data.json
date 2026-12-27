@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 9:45 AM PT",
+ "updated": "Dec 27, 2026, 10:03 AM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -127,183 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1414,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "New England Patriots @ New York Jets",
-   "pick": "Eli Raridon (NE, Patriots) Receiving Yards Over 21.5",
-   "odds": -114,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-27T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Eli Raridon Receiving Yards",
-      "ou": "O",
-      "line": 21.5,
-      "stat": "-114",
-      "label": "Eli Raridon Receiving Yards O 21.5 -114",
-      "path": "football/nfl",
-      "event": "401873151",
-      "date": "20261227",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/27 - 1:00 PM EST",
-       "start": "2026-12-27T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "New England Patriots",
-         "short": "Patriots",
-         "abbr": "NE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New York Jets",
-         "short": "Jets",
-         "abbr": "NYJ",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1415,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Arizona Cardinals @ New Orleans Saints",
-   "pick": "Chris Olave (NO, Saints) Receiving Yards Over 67.5",
-   "odds": -110,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-27T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Chris Olave Receiving Yards",
-      "ou": "O",
-      "line": 67.5,
-      "stat": "-110",
-      "label": "Chris Olave Receiving Yards O 67.5 -110",
-      "path": "football/nfl",
-      "event": "401873148",
-      "date": "20261227",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/27 - 1:00 PM EST",
-       "start": "2026-12-27T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Arizona Cardinals",
-         "short": "Cardinals",
-         "abbr": "ARI",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "New Orleans Saints",
-         "short": "Saints",
-         "abbr": "NO",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1416,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Cleveland Browns @ Baltimore Ravens",
-   "pick": "KC Concepcion (CLE, Browns) Receiving Yards Over 44.5",
-   "odds": -120,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-27T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "KC Concepcion Receiving Yards",
-      "ou": "O",
-      "line": 44.5,
-      "stat": "-120",
-      "label": "KC Concepcion Receiving Yards O 44.5 -120",
-      "path": "football/nfl",
-      "event": "401873149",
-      "date": "20261227",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/27 - 1:00 PM EST",
-       "start": "2026-12-27T18:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Cleveland Browns",
-         "short": "Browns",
-         "abbr": "CLE",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Baltimore Ravens",
-         "short": "Ravens",
-         "abbr": "BAL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1413,
    "league": "NFL",
@@ -612,7 +435,200 @@
    }
   }
  ],
- "awaiting": [],
+ "awaiting": [
+  {
+   "n": 1414,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "New England Patriots @ New York Jets",
+   "pick": "Eli Raridon (NE, Patriots) Receiving Yards Over 21.5",
+   "odds": -114,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-27T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Eli Raridon Receiving Yards",
+      "ou": "O",
+      "line": 21.5,
+      "stat": "-114",
+      "label": "Eli Raridon Receiving Yards O 21.5 -114",
+      "path": "football/nfl",
+      "event": "401873151",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-27T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "New England Patriots",
+         "short": "Patriots",
+         "abbr": "NE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "New York Jets",
+         "short": "Jets",
+         "abbr": "NYJ",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1415,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Arizona Cardinals @ New Orleans Saints",
+   "pick": "Chris Olave (NO, Saints) Receiving Yards Over 67.5",
+   "odds": -110,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-27T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "Chris Olave Receiving Yards",
+      "ou": "O",
+      "line": 67.5,
+      "stat": "-110",
+      "label": "Chris Olave Receiving Yards O 67.5 -110",
+      "path": "football/nfl",
+      "event": "401873148",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-27T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Arizona Cardinals",
+         "short": "Cardinals",
+         "abbr": "ARI",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "New Orleans Saints",
+         "short": "Saints",
+         "abbr": "NO",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1416,
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Cleveland Browns @ Baltimore Ravens",
+   "pick": "KC Concepcion (CLE, Browns) Receiving Yards Over 44.5",
+   "odds": -120,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-27T10:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "prop",
+      "player": "KC Concepcion Receiving Yards",
+      "ou": "O",
+      "line": 44.5,
+      "stat": "-120",
+      "label": "KC Concepcion Receiving Yards O 44.5 -120",
+      "path": "football/nfl",
+      "event": "401873149",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2026-12-27T18:00Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Cleveland Browns",
+         "short": "Browns",
+         "abbr": "CLE",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Baltimore Ravens",
+         "short": "Ravens",
+         "abbr": "BAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "single"
+   }
+  }
+ ],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
