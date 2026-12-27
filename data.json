@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 1:08 PM PT",
+ "updated": "Dec 27, 2026, 1:18 PM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -345,10 +345,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:04 - 1st",
+       "detail": "9:11 - 1st",
        "start": "2026-12-27T21:05Z",
        "period": 1,
-       "clock": "14:04",
+       "clock": "9:11",
        "teams": [
         {
          "name": "Tennessee Titans",
@@ -460,49 +460,36 @@
       "line": 67.5,
       "stat": "-110",
       "label": "Chris Olave Receiving Yards O 67.5 -110",
-      "path": "football/nfl",
-      "event": "401873148",
       "date": "20261227",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "0:44 - 4th",
-       "start": "2026-12-27T18:00Z",
-       "period": 4,
-       "clock": "0:44",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-27T18:02:35Z",
        "teams": [
         {
          "name": "Arizona Cardinals",
-         "short": "Cardinals",
-         "abbr": "ARI",
+         "short": "Arizona Cardinals",
+         "abbr": "",
          "score": 16,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "New Orleans Saints",
-         "short": "Saints",
-         "abbr": "NO",
+         "short": "New Orleans Saints",
+         "abbr": "",
          "score": 41,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -536,10 +523,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 4th",
+       "detail": "6:15 - OT",
        "start": "2026-12-27T18:00Z",
-       "period": 4,
-       "clock": "0:00",
+       "period": 5,
+       "clock": "6:15",
        "teams": [
         {
          "name": "Cleveland Browns",
@@ -549,6 +536,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0,
@@ -563,6 +551,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0,
@@ -606,10 +595,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "14:04 - 1st",
+       "detail": "9:11 - 1st",
        "start": "2026-12-27T21:05Z",
        "period": 1,
-       "clock": "14:04",
+       "clock": "9:11",
        "teams": [
         {
          "name": "Tennessee Titans",
