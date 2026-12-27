@@ -1,5 +1,5 @@
 {
- "updated": "Dec 26, 2026, 6:24 PM PT",
+ "updated": "Dec 26, 2026, 6:40 PM PT",
  "record": {
   "w": 445,
   "l": 475,
@@ -278,11 +278,11 @@
       "date": "20261226",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 06:15",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-27T00:00:00Z",
        "period": 3,
-       "clock": "06:15",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Penguins",
@@ -290,16 +290,16 @@
          "abbr": "PIT",
          "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 6,
+         "score": 8,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
@@ -336,11 +336,11 @@
       "date": "20261226",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 06:15",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-27T00:00:00Z",
        "period": 3,
-       "clock": "06:15",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Penguins",
@@ -348,16 +348,16 @@
          "abbr": "PIT",
          "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 6,
+         "score": 8,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
