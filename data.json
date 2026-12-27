@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 12:05 PM PT",
+ "updated": "Dec 27, 2026, 12:15 PM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -463,10 +463,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "6:58 - 3rd",
+       "detail": "3:42 - 3rd",
        "start": "2026-12-27T18:00Z",
        "period": 3,
-       "clock": "6:58",
+       "clock": "3:42",
        "teams": [
         {
          "name": "New England Patriots",
@@ -485,7 +485,7 @@
          "name": "New York Jets",
          "short": "Jets",
          "abbr": "NYJ",
-         "score": 24,
+         "score": 31,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -531,10 +531,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:55 - 3rd",
+       "detail": "4:06 - 3rd",
        "start": "2026-12-27T18:00Z",
        "period": 3,
-       "clock": "7:55",
+       "clock": "4:06",
        "teams": [
         {
          "name": "Arizona Cardinals",
@@ -553,7 +553,7 @@
          "name": "New Orleans Saints",
          "short": "Saints",
          "abbr": "NO",
-         "score": 21,
+         "score": 28,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -599,10 +599,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "4:52 - 3rd",
+       "detail": "15:00 - 4th",
        "start": "2026-12-27T18:00Z",
-       "period": 3,
-       "clock": "4:52",
+       "period": 4,
+       "clock": "15:00",
        "teams": [
         {
          "name": "Cleveland Browns",
@@ -612,6 +612,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -625,6 +626,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
