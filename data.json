@@ -1,695 +1,133 @@
 {
- "updated": "Dec 27, 2026, 9:01 PM PT",
+ "updated": "Dec 27, 2026, 11:39 PM PT",
  "record": {
-  "w": 449,
-  "l": 475,
+  "w": 451,
+  "l": 481,
   "p": 6,
-  "n": 930,
-  "units": 44.78,
-  "risked": 1490.95,
-  "roi": 3.0,
+  "n": 938,
+  "units": 30.38,
+  "risked": 1512.95,
+  "roi": 2.01,
   "first": "2026-10-12",
-  "last": "2026-12-26"
+  "last": "2026-12-27"
  },
- "pending": 8,
+ "pending": 0,
  "latest": [
   {
-   "n": 1412,
-   "date": "2026-12-26",
-   "day": "2026-12-26",
-   "league": "NBA",
-   "type": "Spread",
-   "matchup": "Memphis Grizzlies @ Los Angeles Clippers",
-   "pick": "Memphis Grizzlies -8 (buy 0.5 pt) (PLAY OF THE DAY)",
-   "odds": -120,
-   "units": 3.0,
-   "result": "W",
-   "pl": 2.5,
-   "ticket": "single"
-  },
-  {
-   "n": 1411,
-   "date": "2026-12-26",
-   "day": "2026-12-26",
-   "league": "NHL",
-   "type": "Spread",
-   "matchup": "Pittsburgh Penguins @ Carolina Hurricanes",
-   "pick": "Carolina Hurricanes -1.5 puck line",
-   "odds": -132,
-   "units": 1.75,
-   "result": "W",
-   "pl": 1.33,
-   "ticket": "single"
-  },
-  {
-   "n": 1410,
-   "date": "2026-12-26",
-   "day": "2026-12-26",
-   "league": "NHL",
-   "type": "Team Total",
-   "matchup": "Pittsburgh Penguins @ Carolina Hurricanes",
-   "pick": "Carolina Hurricanes Team Total Over 4.0",
-   "odds": -125,
-   "units": 3.0,
-   "result": "W",
-   "pl": 2.4,
-   "ticket": "single"
-  },
-  {
-   "n": 1402,
-   "date": "2026-12-26",
-   "day": "2026-12-26",
-   "league": "NFL",
-   "type": "Spread",
-   "matchup": "Cincinnati Bengals @ Indianapolis Colts",
-   "pick": "Cincinnati Bengals -7.5",
-   "odds": -114,
-   "units": 2.0,
-   "result": "W",
-   "pl": 1.75,
-   "ticket": "single"
-  },
-  {
-   "n": 1409,
-   "date": "2026-12-25",
-   "day": "2026-12-25",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Buffalo Bills @ Denver Broncos",
-   "pick": "Pat Bryant (DEN, Broncos) First Touchdown Scorer",
-   "odds": 1600,
-   "units": 0.25,
-   "result": "L",
-   "pl": -0.25,
-   "ticket": "single"
-  },
-  {
-   "n": 1408,
-   "date": "2026-12-25",
-   "day": "2026-12-25",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Buffalo Bills @ Denver Broncos",
-   "pick": "Dalton Kincaid (BUF, Bills) First Touchdown Scorer",
-   "odds": 1700,
-   "units": 0.25,
-   "result": "W",
-   "pl": 4.25,
-   "ticket": "single"
-  },
-  {
-   "n": 1407,
-   "date": "2026-12-25",
-   "day": "2026-12-25",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Buffalo Bills @ Denver Broncos",
-   "pick": "RJ Harvey (DEN, Broncos) First Touchdown Scorer",
-   "odds": 1900,
-   "units": 0.25,
-   "result": "L",
-   "pl": -0.25,
-   "ticket": "single"
-  },
-  {
-   "n": 1406,
-   "date": "2026-12-25",
-   "day": "2026-12-25",
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Buffalo Bills @ Denver Broncos",
-   "pick": "RJ Harvey (DEN, Broncos) Receiving Yards Over 32.5",
-   "odds": -115,
-   "units": 3.75,
-   "result": "W",
-   "pl": 3.26,
-   "ticket": "single"
-  }
- ],
- "picks": [],
- "awaiting": [
-  {
-   "n": 1413,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Tennessee Titans @ Las Vegas Raiders",
-   "pick": "Ashton Jeanty (LV, Raiders) Receiving Yards Over 36.5",
-   "odds": -112,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-27T13:05:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Ashton Jeanty Receiving Yards",
-      "ou": "O",
-      "line": 36.5,
-      "stat": "-112",
-      "label": "Ashton Jeanty Receiving Yards O 36.5 -112",
-      "date": "20261227",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-27T21:05:39Z",
-       "teams": [
-        {
-         "name": "Tennessee Titans",
-         "short": "Tennessee Titans",
-         "abbr": "",
-         "score": 10,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Las Vegas Raiders",
-         "short": "Las Vegas Raiders",
-         "abbr": "",
-         "score": 16,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1414,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "New England Patriots @ New York Jets",
-   "pick": "Eli Raridon (NE, Patriots) Receiving Yards Over 21.5",
-   "odds": -114,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-27T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Eli Raridon Receiving Yards",
-      "ou": "O",
-      "line": 21.5,
-      "stat": "-114",
-      "label": "Eli Raridon Receiving Yards O 21.5 -114",
-      "date": "20261227",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-27T18:02:32Z",
-       "teams": [
-        {
-         "name": "New England Patriots",
-         "short": "New England Patriots",
-         "abbr": "",
-         "score": 0,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "New York Jets",
-         "short": "New York Jets",
-         "abbr": "",
-         "score": 34,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1415,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Arizona Cardinals @ New Orleans Saints",
-   "pick": "Chris Olave (NO, Saints) Receiving Yards Over 67.5",
-   "odds": -110,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-27T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Chris Olave Receiving Yards",
-      "ou": "O",
-      "line": 67.5,
-      "stat": "-110",
-      "label": "Chris Olave Receiving Yards O 67.5 -110",
-      "date": "20261227",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-27T18:02:35Z",
-       "teams": [
-        {
-         "name": "Arizona Cardinals",
-         "short": "Arizona Cardinals",
-         "abbr": "",
-         "score": 16,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "New Orleans Saints",
-         "short": "New Orleans Saints",
-         "abbr": "",
-         "score": 41,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1416,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Cleveland Browns @ Baltimore Ravens",
-   "pick": "KC Concepcion (CLE, Browns) Receiving Yards Over 44.5",
-   "odds": -120,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-27T10:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "KC Concepcion Receiving Yards",
-      "ou": "O",
-      "line": 44.5,
-      "stat": "-120",
-      "label": "KC Concepcion Receiving Yards O 44.5 -120",
-      "date": "20261227",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-27T18:02:35Z",
-       "teams": [
-        {
-         "name": "Cleveland Browns",
-         "short": "Cleveland Browns",
-         "abbr": "",
-         "score": 20,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Baltimore Ravens",
-         "short": "Baltimore Ravens",
-         "abbr": "",
-         "score": 23,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1417,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
-   "pick": "2-leg Same Game Parlay (PLAY OF THE DAY): Bhayshul Tuten (JAX, Jaguars) Rushing Yards Over 66.5 (-115) + Bhayshul Tuten Anytime TD (-175)",
-   "odds": 155,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-27T17:20:00",
-   "timed": true,
-   "ticket": "sgp",
-   "espn": {
-    "legs": [
-     {
-      "kind": "unknown",
-      "label": "2-leg Same Game Parlay : Bhayshul Tuten (JAX",
-      "path": "football/nfl",
-      "event": "401873154",
-      "date": "20261227",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-28T01:20Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Jacksonville Jaguars",
-         "short": "Jaguars",
-         "abbr": "JAX",
-         "score": 30,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Dallas Cowboys",
-         "short": "Cowboys",
-         "abbr": "DAL",
-         "score": 24,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "team_total",
-      "side": "Jaguars) Rushing Yards",
-      "ou": "O",
-      "line": 66.5,
-      "label": "Jaguars) Rushing Yards O 66.5",
-      "path": "football/nfl",
-      "event": "401873154",
-      "date": "20261227",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-28T01:20Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Jacksonville Jaguars",
-         "short": "Jaguars",
-         "abbr": "JAX",
-         "score": 30,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Dallas Cowboys",
-         "short": "Cowboys",
-         "abbr": "DAL",
-         "score": 24,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "spread",
-      "side": "Bhayshul Tuten Anytime TD",
-      "line": 155.0,
-      "label": "Bhayshul Tuten Anytime TD +155",
-      "path": "football/nfl",
-      "event": "401873154",
-      "date": "20261227",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-28T01:20Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Jacksonville Jaguars",
-         "short": "Jaguars",
-         "abbr": "JAX",
-         "score": 30,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Dallas Cowboys",
-         "short": "Cowboys",
-         "abbr": "DAL",
-         "score": 24,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "sgp"
-   }
-  },
-  {
-   "n": 1418,
-   "league": "NFL",
-   "type": "Player Prop",
-   "matchup": "Tennessee Titans @ Las Vegas Raiders",
-   "pick": "Xavier Restrepo (TEN, Titans) Receiving Yards Over 49.5",
-   "odds": -120,
-   "units": 5.0,
-   "gap": null,
-   "start": "2026-12-27T13:05:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Xavier Restrepo Receiving Yards",
-      "ou": "O",
-      "line": 49.5,
-      "stat": "-120",
-      "label": "Xavier Restrepo Receiving Yards O 49.5 -120",
-      "date": "20261227",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-27T21:05:39Z",
-       "teams": [
-        {
-         "name": "Tennessee Titans",
-         "short": "Tennessee Titans",
-         "abbr": "",
-         "score": 10,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Las Vegas Raiders",
-         "short": "Las Vegas Raiders",
-         "abbr": "",
-         "score": 16,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1419,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Dallas Stars @ Montreal Canadiens",
-   "pick": "Dallas Stars ML",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-27T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Dallas Stars",
-      "label": "Dallas Stars ML",
-      "path": "hockey/nhl",
-      "event": "401893008",
-      "date": "20261227",
-      "snapshot": {
-       "source": "nhl",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-28T00:00:00Z",
-       "period": 4,
-       "clock": "00:09",
-       "teams": [
-        {
-         "name": "Stars",
-         "short": "DAL",
-         "abbr": "DAL",
-         "score": 2,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Canadiens",
-         "short": "MTL",
-         "abbr": "MTL",
-         "score": 3,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020615
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
-  {
    "n": 1420,
+   "date": "2026-12-27",
+   "day": "2026-12-27",
    "league": "NFL",
    "type": "Player Prop",
    "matchup": "San Francisco 49ers @ Kansas City Chiefs",
    "pick": "Kaelon Black (SF, 49ers) Rushing Attempts Over 6.5",
    "odds": -129,
    "units": 5.0,
-   "gap": null,
-   "start": "2026-12-27T13:28:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "prop",
-      "player": "Kaelon Black Rushing Attempts",
-      "ou": "O",
-      "line": 6.5,
-      "stat": "-129",
-      "label": "Kaelon Black Rushing Attempts O 6.5 -129",
-      "date": "20261227",
-      "unverified": true,
-      "reason": "Player not found in this game",
-      "snapshot": {
-       "source": "odds-api",
-       "state": "post",
-       "detail": "Final",
-       "start": "2026-12-27T21:25:27Z",
-       "teams": [
-        {
-         "name": "San Francisco 49ers",
-         "short": "San Francisco 49ers",
-         "abbr": "",
-         "score": 9,
-         "ha": "away",
-         "winner": false,
-         "linescores": []
-        },
-        {
-         "name": "Kansas City Chiefs",
-         "short": "Kansas City Chiefs",
-         "abbr": "",
-         "score": 20,
-         "ha": "home",
-         "winner": true,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "odds-api"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "single"
-   }
+   "result": "L",
+   "pl": -5.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1419,
+   "date": "2026-12-27",
+   "day": "2026-12-27",
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Dallas Stars @ Montreal Canadiens",
+   "pick": "Dallas Stars ML",
+   "odds": -108,
+   "units": 1.0,
+   "result": "L",
+   "pl": -1.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1418,
+   "date": "2026-12-27",
+   "day": "2026-12-27",
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Tennessee Titans @ Las Vegas Raiders",
+   "pick": "Xavier Restrepo (TEN, Titans) Receiving Yards Over 49.5",
+   "odds": -120,
+   "units": 5.0,
+   "result": "L",
+   "pl": -5.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1417,
+   "date": "2026-12-27",
+   "day": "2026-12-27",
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
+   "pick": "2-leg Same Game Parlay (PLAY OF THE DAY): Bhayshul Tuten (JAX, Jaguars) Rushing Yards Over 66.5 (-115) + Bhayshul Tuten Anytime TD (-175)",
+   "odds": 155,
+   "units": 3.0,
+   "result": "L",
+   "pl": -3.0,
+   "ticket": "sgp"
+  },
+  {
+   "n": 1416,
+   "date": "2026-12-27",
+   "day": "2026-12-27",
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Cleveland Browns @ Baltimore Ravens",
+   "pick": "KC Concepcion (CLE, Browns) Receiving Yards Over 44.5",
+   "odds": -120,
+   "units": 2.0,
+   "result": "L",
+   "pl": -2.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1415,
+   "date": "2026-12-27",
+   "day": "2026-12-27",
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Arizona Cardinals @ New Orleans Saints",
+   "pick": "Chris Olave (NO, Saints) Receiving Yards Over 67.5",
+   "odds": -110,
+   "units": 2.0,
+   "result": "W",
+   "pl": 1.82,
+   "ticket": "single"
+  },
+  {
+   "n": 1414,
+   "date": "2026-12-27",
+   "day": "2026-12-27",
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "New England Patriots @ New York Jets",
+   "pick": "Eli Raridon (NE, Patriots) Receiving Yards Over 21.5",
+   "odds": -114,
+   "units": 2.0,
+   "result": "L",
+   "pl": -2.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1413,
+   "date": "2026-12-27",
+   "day": "2026-12-27",
+   "league": "NFL",
+   "type": "Player Prop",
+   "matchup": "Tennessee Titans @ Las Vegas Raiders",
+   "pick": "Ashton Jeanty (LV, Raiders) Receiving Yards Over 36.5",
+   "odds": -112,
+   "units": 2.0,
+   "result": "W",
+   "pl": 1.79,
+   "ticket": "single"
   }
  ],
+ "picks": [],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -986,6 +424,10 @@
   "2026-12-26": {
    "u": 7.98,
    "n": 4
+  },
+  "2026-12-27": {
+   "u": -14.4,
+   "n": 8
   }
  }
 }
