@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 4:05 PM PT",
+ "updated": "Dec 27, 2026, 4:07 PM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -150,11 +150,11 @@
       "date": "20261227",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 20:00",
        "start": "2026-12-28T00:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Stars",
@@ -630,10 +630,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:28 - 4th",
+       "detail": "3:22 - 4th",
        "start": "2026-12-27T21:25Z",
        "period": 4,
-       "clock": "3:28",
+       "clock": "3:22",
        "teams": [
         {
          "name": "San Francisco 49ers",
