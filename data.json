@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 3:59 PM PT",
+ "updated": "Dec 27, 2026, 4:03 PM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -339,49 +339,36 @@
       "line": 36.5,
       "stat": "-112",
       "label": "Ashton Jeanty Receiving Yards O 36.5 -112",
-      "path": "football/nfl",
-      "event": "401873152",
       "date": "20261227",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "1:20 - 4th",
-       "start": "2026-12-27T21:05Z",
-       "period": 4,
-       "clock": "1:20",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-27T21:05:39Z",
        "teams": [
         {
          "name": "Tennessee Titans",
-         "short": "Titans",
-         "abbr": "TEN",
+         "short": "Tennessee Titans",
+         "abbr": "",
          "score": 10,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "Las Vegas Raiders",
-         "short": "Raiders",
-         "abbr": "LV",
+         "short": "Las Vegas Raiders",
+         "abbr": "",
          "score": 16,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -580,49 +567,36 @@
       "line": 49.5,
       "stat": "-120",
       "label": "Xavier Restrepo Receiving Yards O 49.5 -120",
-      "path": "football/nfl",
-      "event": "401873152",
       "date": "20261227",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "1:20 - 4th",
-       "start": "2026-12-27T21:05Z",
-       "period": 4,
-       "clock": "1:20",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-27T21:05:39Z",
        "teams": [
         {
          "name": "Tennessee Titans",
-         "short": "Titans",
-         "abbr": "TEN",
+         "short": "Tennessee Titans",
+         "abbr": "",
          "score": 10,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "Las Vegas Raiders",
-         "short": "Raiders",
-         "abbr": "LV",
+         "short": "Las Vegas Raiders",
+         "abbr": "",
          "score": 16,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -656,10 +630,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:40 - 4th",
+       "detail": "3:32 - 4th",
        "start": "2026-12-27T21:25Z",
        "period": 4,
-       "clock": "3:40",
+       "clock": "3:32",
        "teams": [
         {
          "name": "San Francisco 49ers",
