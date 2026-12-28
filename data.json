@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 5:04 PM PT",
+ "updated": "Dec 27, 2026, 5:46 PM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -126,140 +126,7 @@
    "ticket": "single"
   }
  ],
- "picks": [
-  {
-   "n": 1417,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
-   "pick": "2-leg Same Game Parlay (PLAY OF THE DAY): Bhayshul Tuten (JAX, Jaguars) Rushing Yards Over 66.5 (-115) + Bhayshul Tuten Anytime TD (-175)",
-   "odds": 155,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-27T17:20:00",
-   "timed": true,
-   "ticket": "sgp",
-   "espn": {
-    "legs": [
-     {
-      "kind": "unknown",
-      "label": "2-leg Same Game Parlay : Bhayshul Tuten (JAX",
-      "path": "football/nfl",
-      "event": "401873154",
-      "date": "20261227",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/27 - 8:20 PM EST",
-       "start": "2026-12-28T01:20Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Jacksonville Jaguars",
-         "short": "Jaguars",
-         "abbr": "JAX",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Dallas Cowboys",
-         "short": "Cowboys",
-         "abbr": "DAL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "team_total",
-      "side": "Jaguars) Rushing Yards",
-      "ou": "O",
-      "line": 66.5,
-      "label": "Jaguars) Rushing Yards O 66.5",
-      "path": "football/nfl",
-      "event": "401873154",
-      "date": "20261227",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/27 - 8:20 PM EST",
-       "start": "2026-12-28T01:20Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Jacksonville Jaguars",
-         "short": "Jaguars",
-         "abbr": "JAX",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Dallas Cowboys",
-         "short": "Cowboys",
-         "abbr": "DAL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "spread",
-      "side": "Bhayshul Tuten Anytime TD",
-      "line": 155.0,
-      "label": "Bhayshul Tuten Anytime TD +155",
-      "path": "football/nfl",
-      "event": "401873154",
-      "date": "20261227",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/27 - 8:20 PM EST",
-       "start": "2026-12-28T01:20Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Jacksonville Jaguars",
-         "short": "Jaguars",
-         "abbr": "JAX",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Dallas Cowboys",
-         "short": "Cowboys",
-         "abbr": "DAL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "sgp"
-   }
-  }
- ],
+ "picks": [],
  "awaiting": [
   {
    "n": 1413,
@@ -490,6 +357,150 @@
    }
   },
   {
+   "n": 1417,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
+   "pick": "2-leg Same Game Parlay (PLAY OF THE DAY): Bhayshul Tuten (JAX, Jaguars) Rushing Yards Over 66.5 (-115) + Bhayshul Tuten Anytime TD (-175)",
+   "odds": 155,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-27T17:20:00",
+   "timed": true,
+   "ticket": "sgp",
+   "espn": {
+    "legs": [
+     {
+      "kind": "unknown",
+      "label": "2-leg Same Game Parlay : Bhayshul Tuten (JAX",
+      "path": "football/nfl",
+      "event": "401873154",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "9:15 - 1st",
+       "start": "2026-12-28T01:20Z",
+       "period": 1,
+       "clock": "9:15",
+       "teams": [
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
+         "score": 7,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Dallas Cowboys",
+         "short": "Cowboys",
+         "abbr": "DAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "team_total",
+      "side": "Jaguars) Rushing Yards",
+      "ou": "O",
+      "line": 66.5,
+      "label": "Jaguars) Rushing Yards O 66.5",
+      "path": "football/nfl",
+      "event": "401873154",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "9:15 - 1st",
+       "start": "2026-12-28T01:20Z",
+       "period": 1,
+       "clock": "9:15",
+       "teams": [
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
+         "score": 7,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Dallas Cowboys",
+         "short": "Cowboys",
+         "abbr": "DAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "spread",
+      "side": "Bhayshul Tuten Anytime TD",
+      "line": 155.0,
+      "label": "Bhayshul Tuten Anytime TD +155",
+      "path": "football/nfl",
+      "event": "401873154",
+      "date": "20261227",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "9:15 - 1st",
+       "start": "2026-12-28T01:20Z",
+       "period": 1,
+       "clock": "9:15",
+       "teams": [
+        {
+         "name": "Jacksonville Jaguars",
+         "short": "Jaguars",
+         "abbr": "JAX",
+         "score": 7,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Dallas Cowboys",
+         "short": "Cowboys",
+         "abbr": "DAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "sgp"
+   }
+  },
+  {
    "n": 1418,
    "league": "NFL",
    "type": "Player Prop",
@@ -570,16 +581,16 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 20:00",
+       "detail": "P2 10:40",
        "start": "2026-12-28T00:00:00Z",
        "period": 2,
-       "clock": "20:00",
+       "clock": "10:40",
        "teams": [
         {
          "name": "Stars",
          "short": "DAL",
          "abbr": "DAL",
-         "score": 1,
+         "score": 2,
          "ha": "away",
          "winner": null,
          "linescores": []
