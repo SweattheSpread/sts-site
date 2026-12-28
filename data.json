@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 6:40 PM PT",
+ "updated": "Dec 27, 2026, 6:44 PM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -379,10 +379,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "1:37 - 2nd",
        "start": "2026-12-28T01:20Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "1:37",
        "teams": [
         {
          "name": "Jacksonville Jaguars",
@@ -424,10 +424,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "1:37 - 2nd",
        "start": "2026-12-28T01:20Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "1:37",
        "teams": [
         {
          "name": "Jacksonville Jaguars",
@@ -468,10 +468,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "2:00 - 2nd",
+       "detail": "1:37 - 2nd",
        "start": "2026-12-28T01:20Z",
        "period": 2,
-       "clock": "2:00",
+       "clock": "1:37",
        "teams": [
         {
          "name": "Jacksonville Jaguars",
@@ -586,11 +586,11 @@
       "date": "20261227",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P4 00:33",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-28T00:00:00Z",
        "period": 4,
-       "clock": "00:33",
+       "clock": "00:09",
        "teams": [
         {
          "name": "Stars",
@@ -598,16 +598,16 @@
          "abbr": "DAL",
          "score": 2,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
          "name": "Canadiens",
          "short": "MTL",
          "abbr": "MTL",
-         "score": 2,
+         "score": 3,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
