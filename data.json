@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 4:19 PM PT",
+ "updated": "Dec 27, 2026, 4:21 PM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -570,10 +570,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 13:53",
+       "detail": "P1 12:53",
        "start": "2026-12-28T00:00:00Z",
        "period": 1,
-       "clock": "13:53",
+       "clock": "12:53",
        "teams": [
         {
          "name": "Stars",
@@ -624,49 +624,36 @@
       "line": 6.5,
       "stat": "-129",
       "label": "Kaelon Black Rushing Attempts O 6.5 -129",
-      "path": "football/nfl",
-      "event": "401873153",
       "date": "20261227",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "0:33 - 4th",
-       "start": "2026-12-27T21:25Z",
-       "period": 4,
-       "clock": "0:33",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-27T21:25:27Z",
        "teams": [
         {
          "name": "San Francisco 49ers",
-         "short": "49ers",
-         "abbr": "SF",
+         "short": "San Francisco 49ers",
+         "abbr": "",
          "score": 9,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "Kansas City Chiefs",
-         "short": "Chiefs",
-         "abbr": "KC",
+         "short": "Kansas City Chiefs",
+         "abbr": "",
          "score": 20,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
