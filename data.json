@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 4:07 PM PT",
+ "updated": "Dec 27, 2026, 4:10 PM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -127,63 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1419,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "Dallas Stars @ Montreal Canadiens",
-   "pick": "Dallas Stars ML",
-   "odds": -108,
-   "units": 1.0,
-   "gap": null,
-   "start": "2026-12-27T16:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Dallas Stars",
-      "label": "Dallas Stars ML",
-      "path": "hockey/nhl",
-      "event": "401893008",
-      "date": "20261227",
-      "snapshot": {
-       "source": "nhl",
-       "state": "in",
-       "detail": "P1 20:00",
-       "start": "2026-12-28T00:00:00Z",
-       "period": 1,
-       "clock": "20:00",
-       "teams": [
-        {
-         "name": "Stars",
-         "short": "DAL",
-         "abbr": "DAL",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Canadiens",
-         "short": "MTL",
-         "abbr": "MTL",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020615
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1417,
    "league": "NFL",
@@ -604,6 +547,63 @@
    }
   },
   {
+   "n": 1419,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Dallas Stars @ Montreal Canadiens",
+   "pick": "Dallas Stars ML",
+   "odds": -108,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-27T16:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Dallas Stars",
+      "label": "Dallas Stars ML",
+      "path": "hockey/nhl",
+      "event": "401893008",
+      "date": "20261227",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 18:08",
+       "start": "2026-12-28T00:00:00Z",
+       "period": 1,
+       "clock": "18:08",
+       "teams": [
+        {
+         "name": "Stars",
+         "short": "DAL",
+         "abbr": "DAL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Canadiens",
+         "short": "MTL",
+         "abbr": "MTL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020615
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1420,
    "league": "NFL",
    "type": "Player Prop",
@@ -630,10 +630,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:22 - 4th",
+       "detail": "2:56 - 4th",
        "start": "2026-12-27T21:25Z",
        "period": 4,
-       "clock": "3:22",
+       "clock": "2:56",
        "teams": [
         {
          "name": "San Francisco 49ers",
