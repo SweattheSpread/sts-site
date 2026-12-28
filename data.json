@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 2026, 8:01 PM PT",
+ "updated": "Dec 27, 2026, 9:01 PM PT",
  "record": {
   "w": 449,
   "l": 475,
@@ -378,19 +378,19 @@
       "date": "20261227",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "12:46 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-28T01:20Z",
-       "period": 4,
-       "clock": "12:46",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Jacksonville Jaguars",
          "short": "Jaguars",
          "abbr": "JAX",
-         "score": 20,
+         "score": 30,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -404,7 +404,7 @@
          "abbr": "DAL",
          "score": 24,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -427,19 +427,19 @@
       "date": "20261227",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "12:46 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-28T01:20Z",
-       "period": 4,
-       "clock": "12:46",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Jacksonville Jaguars",
          "short": "Jaguars",
          "abbr": "JAX",
-         "score": 20,
+         "score": 30,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -453,7 +453,7 @@
          "abbr": "DAL",
          "score": 24,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -475,19 +475,19 @@
       "date": "20261227",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "12:46 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-28T01:20Z",
-       "period": 4,
-       "clock": "12:46",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Jacksonville Jaguars",
          "short": "Jaguars",
          "abbr": "JAX",
-         "score": 20,
+         "score": 30,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -501,7 +501,7 @@
          "abbr": "DAL",
          "score": 24,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
