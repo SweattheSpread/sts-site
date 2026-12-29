@@ -1,5 +1,5 @@
 {
- "updated": "Dec 29, 2026, 12:28 AM PT",
+ "updated": "Dec 29, 2026, 9:34 AM PT",
  "record": {
   "w": 453,
   "l": 483,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-28"
  },
- "pending": 0,
+ "pending": 1,
  "plays": [
   {
    "n": 334,
@@ -15212,6 +15212,22 @@
    "result": "L",
    "pl": -0.75,
    "pending": false
+  },
+  {
+   "n": 1426,
+   "date": "2026-12-29",
+   "day": "2026-12-29",
+   "league": "EuroLeague",
+   "market": "ml",
+   "market_label": "Moneyline",
+   "ticket": "single",
+   "matchup": "EuroLeague \u2014 Panathinaikos @ Fenerbahce",
+   "pick": "Fenerbahce ML",
+   "odds": -185,
+   "units": 3.0,
+   "result": null,
+   "pl": null,
+   "pending": true
   }
  ]
 }

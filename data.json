@@ -1,5 +1,5 @@
 {
- "updated": "Dec 29, 2026, 12:28 AM PT",
+ "updated": "Dec 29, 2026, 9:34 AM PT",
  "record": {
   "w": 453,
   "l": 483,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-28"
  },
- "pending": 0,
+ "pending": 1,
  "latest": [
   {
    "n": 1425,
@@ -126,7 +126,33 @@
    "ticket": "sgp"
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "n": 1426,
+   "league": "EuroLeague",
+   "type": "Moneyline",
+   "matchup": "EuroLeague \u2014 Panathinaikos @ Fenerbahce",
+   "pick": "Fenerbahce ML",
+   "odds": -185,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-29T09:45:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Fenerbahce",
+      "label": "Fenerbahce ML",
+      "unverified": true
+     }
+    ],
+    "sport": "EuroLeague",
+    "ticket": "single"
+   }
+  }
+ ],
  "awaiting": [],
  "daily": {
   "2026-10-12": {
