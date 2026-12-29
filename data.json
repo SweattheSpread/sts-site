@@ -1,5 +1,5 @@
 {
- "updated": "Dec 29, 2026, 9:36 AM PT",
+ "updated": "Dec 29, 2026, 11:50 AM PT",
  "record": {
   "w": 453,
   "l": 483,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-28"
  },
- "pending": 1,
+ "pending": 2,
  "latest": [
   {
    "n": 1425,
@@ -126,7 +126,8 @@
    "ticket": "sgp"
   }
  ],
- "picks": [
+ "picks": [],
+ "awaiting": [
   {
    "n": 1426,
    "league": "EuroLeague",
@@ -151,9 +152,72 @@
     "sport": "EuroLeague",
     "ticket": "single"
    }
+  },
+  {
+   "n": 1427,
+   "league": "NCAAF",
+   "type": "Team Total",
+   "matchup": "East Carolina @ South Carolina",
+   "pick": "East Carolina Team Total Over 34.5 (LIVE, ECU led 21-7 at bet time)",
+   "odds": -120,
+   "units": 2.35,
+   "gap": null,
+   "start": "2026-12-29T11:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "East Carolina",
+      "ou": "O",
+      "line": 34.5,
+      "label": "East Carolina O 34.5",
+      "path": "football/college-football",
+      "event": "401874424",
+      "date": "20261229",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "14:15 - 2nd",
+       "start": "2026-12-29T19:00Z",
+       "period": 2,
+       "clock": "14:15",
+       "teams": [
+        {
+         "name": "East Carolina Pirates",
+         "short": "Pirates",
+         "abbr": "ECU",
+         "score": 21,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        },
+        {
+         "name": "South Carolina Gamecocks",
+         "short": "Gamecocks",
+         "abbr": "SC",
+         "score": 7,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAF",
+    "ticket": "single"
+   }
   }
  ],
- "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
