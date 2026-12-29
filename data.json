@@ -1,5 +1,5 @@
 {
- "updated": "Dec 28, 2026, 8:04 PM PT",
+ "updated": "Dec 28, 2026, 8:58 PM PT",
  "record": {
   "w": 451,
   "l": 481,
@@ -153,11 +153,11 @@
       "date": "20261228",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:31 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-29T01:15Z",
-       "period": 4,
-       "clock": "2:31",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "New York Giants",
@@ -165,7 +165,7 @@
          "abbr": "NYG",
          "score": 10,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -179,7 +179,7 @@
          "abbr": "DET",
          "score": 17,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -217,49 +217,36 @@
       "line": 53.5,
       "stat": "-110",
       "label": "Isaiah Likely Receiving Yards O 53.5 -110",
-      "path": "football/nfl",
-      "event": "401873155",
       "date": "20261228",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "2:31 - 4th",
-       "start": "2026-12-29T01:15Z",
-       "period": 4,
-       "clock": "2:31",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-29T01:15:55Z",
        "teams": [
         {
          "name": "New York Giants",
-         "short": "Giants",
-         "abbr": "NYG",
+         "short": "New York Giants",
+         "abbr": "",
          "score": 10,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "Detroit Lions",
-         "short": "Lions",
-         "abbr": "DET",
+         "short": "Detroit Lions",
+         "abbr": "",
          "score": 17,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -287,49 +274,36 @@
       "line": 62.5,
       "stat": "-125",
       "label": "Jameson Williams Receiving Yards O 62.5 -125",
-      "path": "football/nfl",
-      "event": "401873155",
       "date": "20261228",
+      "unverified": true,
+      "reason": "Player not found in this game",
       "snapshot": {
-       "source": "espn",
-       "state": "in",
-       "detail": "2:31 - 4th",
-       "start": "2026-12-29T01:15Z",
-       "period": 4,
-       "clock": "2:31",
+       "source": "odds-api",
+       "state": "post",
+       "detail": "Final",
+       "start": "2026-12-29T01:15:55Z",
        "teams": [
         {
          "name": "New York Giants",
-         "short": "Giants",
-         "abbr": "NYG",
+         "short": "New York Giants",
+         "abbr": "",
          "score": 10,
          "ha": "away",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": false,
+         "linescores": []
         },
         {
          "name": "Detroit Lions",
-         "short": "Lions",
-         "abbr": "DET",
+         "short": "Detroit Lions",
+         "abbr": "",
          "score": 17,
          "ha": "home",
-         "winner": null,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "winner": true,
+         "linescores": []
         }
-       ],
-       "stat": null
+       ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NFL",
@@ -360,11 +334,11 @@
       "date": "20261228",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:31 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-29T01:15Z",
-       "period": 4,
-       "clock": "2:31",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "New York Giants",
@@ -372,7 +346,7 @@
          "abbr": "NYG",
          "score": 10,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -386,7 +360,7 @@
          "abbr": "DET",
          "score": 17,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
