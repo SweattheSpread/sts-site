@@ -1,5 +1,5 @@
 {
- "updated": "Dec 28, 2026, 5:15 PM PT",
+ "updated": "Dec 28, 2026, 5:17 PM PT",
  "record": {
   "w": 451,
   "l": 481,
@@ -153,11 +153,11 @@
       "date": "20261228",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/28 - 8:15 PM EST",
+       "state": "in",
+       "detail": "14:54 - 1st",
        "start": "2026-12-29T01:15Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "14:54",
        "teams": [
         {
          "name": "New York Giants",
@@ -166,7 +166,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Detroit Lions",
@@ -175,7 +177,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -212,11 +216,11 @@
       "date": "20261228",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/28 - 8:15 PM EST",
+       "state": "in",
+       "detail": "14:54 - 1st",
        "start": "2026-12-29T01:15Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "14:54",
        "teams": [
         {
          "name": "New York Giants",
@@ -225,7 +229,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Detroit Lions",
@@ -234,9 +240,12 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
-       ]
+       ],
+       "stat": null
       },
       "source": "espn"
      }
@@ -271,11 +280,11 @@
       "date": "20261228",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/28 - 8:15 PM EST",
+       "state": "in",
+       "detail": "14:54 - 1st",
        "start": "2026-12-29T01:15Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "14:54",
        "teams": [
         {
          "name": "New York Giants",
@@ -284,7 +293,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Detroit Lions",
@@ -293,9 +304,12 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
-       ]
+       ],
+       "stat": null
       },
       "source": "espn"
      }
@@ -328,11 +342,11 @@
       "date": "20261228",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/28 - 8:15 PM EST",
+       "state": "in",
+       "detail": "14:54 - 1st",
        "start": "2026-12-29T01:15Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "14:54",
        "teams": [
         {
          "name": "New York Giants",
@@ -341,7 +355,9 @@
          "score": 0,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Detroit Lions",
@@ -350,7 +366,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
