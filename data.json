@@ -1,5 +1,5 @@
 {
- "updated": "Dec 29, 2026, 5:04 PM PT",
+ "updated": "Dec 29, 2026, 5:06 PM PT",
  "record": {
   "w": 453,
   "l": 483,
@@ -177,44 +177,32 @@
       "event": "401874424",
       "date": "20261229",
       "snapshot": {
-       "source": "espn",
+       "source": "odds-api",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-29T19:00Z",
-       "period": null,
-       "clock": null,
+       "start": "2026-12-29T19:02:53Z",
        "teams": [
         {
          "name": "East Carolina Pirates",
-         "short": "Pirates",
-         "abbr": "ECU",
+         "short": "East Carolina Pirates",
+         "abbr": "",
          "score": 27,
          "ha": "away",
          "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         },
         {
          "name": "South Carolina Gamecocks",
-         "short": "Gamecocks",
-         "abbr": "SC",
+         "short": "South Carolina Gamecocks",
+         "abbr": "",
          "score": 35,
          "ha": "home",
          "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
+         "linescores": []
         }
        ]
       },
-      "source": "espn"
+      "source": "odds-api"
      }
     ],
     "sport": "NCAAF",
@@ -301,10 +289,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 00:59",
+       "detail": "P2 20:00",
        "start": "2026-12-30T00:00:00Z",
-       "period": 1,
-       "clock": "00:59",
+       "period": 2,
+       "clock": "20:00",
        "teams": [
         {
          "name": "Hurricanes",
