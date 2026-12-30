@@ -1,5 +1,5 @@
 {
- "updated": "Dec 29, 2026, 4:24 PM PT",
+ "updated": "Dec 29, 2026, 4:40 PM PT",
  "record": {
   "w": 453,
   "l": 483,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-28"
  },
- "pending": 3,
+ "pending": 4,
  "plays": [
   {
    "n": 334,
@@ -15257,6 +15257,22 @@
    "pick": "Calgary Flames ML",
    "odds": -122,
    "units": 2.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1429,
+   "date": "2026-12-29",
+   "day": "2026-12-29",
+   "league": "NHL",
+   "market": "other",
+   "market_label": "Other",
+   "ticket": "single",
+   "matchup": "Carolina Hurricanes @ Pittsburgh Penguins",
+   "pick": "Carolina Hurricanes to score in each period (1st, 2nd and 3rd)",
+   "odds": -125,
+   "units": 3.0,
    "result": null,
    "pl": null,
    "pending": true

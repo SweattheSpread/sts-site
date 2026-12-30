@@ -1,5 +1,5 @@
 {
- "updated": "Dec 29, 2026, 4:24 PM PT",
+ "updated": "Dec 29, 2026, 4:40 PM PT",
  "record": {
   "w": 453,
   "l": 483,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-28"
  },
- "pending": 3,
+ "pending": 4,
  "latest": [
   {
    "n": 1425,
@@ -276,6 +276,62 @@
      }
     ],
     "sport": "NCAAF",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1429,
+   "league": "NHL",
+   "type": "Prop",
+   "matchup": "Carolina Hurricanes @ Pittsburgh Penguins",
+   "pick": "Carolina Hurricanes to score in each period (1st, 2nd and 3rd)",
+   "odds": -125,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-29T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "unknown",
+      "label": "Carolina Hurricanes to score in each period",
+      "path": "hockey/nhl",
+      "event": "401893023",
+      "date": "20261229",
+      "snapshot": {
+       "source": "nhl",
+       "state": "in",
+       "detail": "P1 04:37",
+       "start": "2026-12-30T00:00:00Z",
+       "period": 1,
+       "clock": "04:37",
+       "teams": [
+        {
+         "name": "Hurricanes",
+         "short": "CAR",
+         "abbr": "CAR",
+         "score": 3,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Penguins",
+         "short": "PIT",
+         "abbr": "PIT",
+         "score": 2,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020630
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
     "ticket": "single"
    }
   }
