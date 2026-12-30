@@ -1,5 +1,5 @@
 {
- "updated": "Dec 29, 2026, 7:49 PM PT",
+ "updated": "Dec 29, 2026, 7:52 PM PT",
  "record": {
   "w": 453,
   "l": 483,
@@ -244,8 +244,8 @@
       "date": "20261229",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "OVER",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-30T01:00:00Z",
        "period": 3,
        "clock": "00:00",
@@ -256,7 +256,7 @@
          "abbr": "SJS",
          "score": 1,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": []
         },
         {
@@ -265,7 +265,7 @@
          "abbr": "CGY",
          "score": 5,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": []
         }
        ],
