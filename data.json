@@ -1,5 +1,5 @@
 {
- "updated": "Dec 29, 2026, 4:59 PM PT",
+ "updated": "Dec 29, 2026, 5:01 PM PT",
  "record": {
   "w": 453,
   "l": 483,
@@ -126,65 +126,7 @@
    "ticket": "sgp"
   }
  ],
- "picks": [
-  {
-   "n": 1428,
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "San Jose Sharks @ Calgary Flames",
-   "pick": "Calgary Flames ML",
-   "odds": -122,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-29T17:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Calgary Flames",
-      "label": "Calgary Flames ML",
-      "path": "hockey/nhl",
-      "event": "401893025",
-      "date": "20261229",
-      "snapshot": {
-       "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
-       "start": "2026-12-30T01:00:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Sharks",
-         "short": "SJS",
-         "abbr": "SJS",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Flames",
-         "short": "CGY",
-         "abbr": "CGY",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ],
-       "nhl_id": 2026020632
-      },
-      "source": "nhl"
-     }
-    ],
-    "sport": "NHL",
-    "ticket": "single"
-   }
-  }
- ],
+ "picks": [],
  "awaiting": [
   {
    "n": 1426,
@@ -280,6 +222,63 @@
    }
   },
   {
+   "n": 1428,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "San Jose Sharks @ Calgary Flames",
+   "pick": "Calgary Flames ML",
+   "odds": -122,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-29T17:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Calgary Flames",
+      "label": "Calgary Flames ML",
+      "path": "hockey/nhl",
+      "event": "401893025",
+      "date": "20261229",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2026-12-30T01:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Sharks",
+         "short": "SJS",
+         "abbr": "SJS",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Flames",
+         "short": "CGY",
+         "abbr": "CGY",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020632
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
+  {
    "n": 1429,
    "league": "NHL",
    "type": "Prop",
@@ -302,10 +301,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P1 05:41",
+       "detail": "P1 03:43",
        "start": "2026-12-30T00:00:00Z",
        "period": 1,
-       "clock": "05:41",
+       "clock": "03:43",
        "teams": [
         {
          "name": "Hurricanes",
