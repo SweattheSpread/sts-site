@@ -1,5 +1,5 @@
 {
- "updated": "Dec 29, 2026, 5:06 PM PT",
+ "updated": "Dec 29, 2026, 5:13 PM PT",
  "record": {
   "w": 453,
   "l": 483,
@@ -177,32 +177,44 @@
       "event": "401874424",
       "date": "20261229",
       "snapshot": {
-       "source": "odds-api",
+       "source": "espn",
        "state": "post",
        "detail": "Final",
-       "start": "2026-12-29T19:02:53Z",
+       "start": "2026-12-29T19:00Z",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "East Carolina Pirates",
-         "short": "East Carolina Pirates",
-         "abbr": "",
+         "short": "Pirates",
+         "abbr": "ECU",
          "score": 27,
          "ha": "away",
          "winner": false,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         },
         {
          "name": "South Carolina Gamecocks",
-         "short": "South Carolina Gamecocks",
-         "abbr": "",
+         "short": "Gamecocks",
+         "abbr": "SC",
          "score": 35,
          "ha": "home",
          "winner": true,
-         "linescores": []
+         "linescores": [
+          0,
+          0,
+          0,
+          0
+         ]
         }
        ]
       },
-      "source": "odds-api"
+      "source": "espn"
      }
     ],
     "sport": "NCAAF",
@@ -232,11 +244,11 @@
       "date": "20261229",
       "snapshot": {
        "source": "nhl",
-       "state": "pre",
-       "detail": "Scheduled",
+       "state": "in",
+       "detail": "P1 18:42",
        "start": "2026-12-30T01:00:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "18:42",
        "teams": [
         {
          "name": "Sharks",
@@ -251,7 +263,7 @@
          "name": "Flames",
          "short": "CGY",
          "abbr": "CGY",
-         "score": 0,
+         "score": 1,
          "ha": "home",
          "winner": null,
          "linescores": []
@@ -289,10 +301,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 20:00",
+       "detail": "P2 16:14",
        "start": "2026-12-30T00:00:00Z",
        "period": 2,
-       "clock": "20:00",
+       "clock": "16:14",
        "teams": [
         {
          "name": "Hurricanes",
@@ -307,7 +319,7 @@
          "name": "Penguins",
          "short": "PIT",
          "abbr": "PIT",
-         "score": 2,
+         "score": 3,
          "ha": "home",
          "winner": null,
          "linescores": []
