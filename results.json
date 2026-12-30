@@ -1,17 +1,17 @@
 {
- "updated": "Dec 29, 2026, 7:52 PM PT",
+ "updated": "Dec 29, 2026, 11:40 PM PT",
  "record": {
-  "w": 453,
-  "l": 483,
+  "w": 455,
+  "l": 485,
   "p": 6,
-  "n": 942,
-  "units": 30.4,
-  "risked": 1521.2,
-  "roi": 2.0,
+  "n": 946,
+  "units": 28.31,
+  "risked": 1531.56,
+  "roi": 1.85,
   "first": "2026-10-12",
-  "last": "2026-12-28"
+  "last": "2026-12-29"
  },
- "pending": 4,
+ "pending": 0,
  "plays": [
   {
    "n": 334,
@@ -15225,9 +15225,9 @@
    "pick": "Fenerbahce ML",
    "odds": -185,
    "units": 3.0,
-   "result": null,
-   "pl": null,
-   "pending": true
+   "result": "W",
+   "pl": 1.62,
+   "pending": false
   },
   {
    "n": 1427,
@@ -15241,9 +15241,9 @@
    "pick": "East Carolina Team Total Over 34.5 (LIVE, ECU led 21-7 at bet time)",
    "odds": -120,
    "units": 2.35,
-   "result": null,
-   "pl": null,
-   "pending": true
+   "result": "L",
+   "pl": -2.35,
+   "pending": false
   },
   {
    "n": 1428,
@@ -15257,9 +15257,9 @@
    "pick": "Calgary Flames ML",
    "odds": -122,
    "units": 2.0,
-   "result": null,
-   "pl": null,
-   "pending": true
+   "result": "W",
+   "pl": 1.64,
+   "pending": false
   },
   {
    "n": 1429,
@@ -15273,9 +15273,9 @@
    "pick": "Carolina Hurricanes to score in each period (1st, 2nd and 3rd)",
    "odds": -125,
    "units": 3.0,
-   "result": null,
-   "pl": null,
-   "pending": true
+   "result": "L",
+   "pl": -3.0,
+   "pending": false
   }
  ]
 }
