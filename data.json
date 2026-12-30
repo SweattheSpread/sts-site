@@ -1,5 +1,5 @@
 {
- "updated": "Dec 29, 2026, 6:29 PM PT",
+ "updated": "Dec 29, 2026, 6:43 PM PT",
  "record": {
   "w": 453,
   "l": 483,
@@ -245,10 +245,10 @@
       "snapshot": {
        "source": "nhl",
        "state": "in",
-       "detail": "P2 09:44",
+       "detail": "P2 04:49",
        "start": "2026-12-30T01:00:00Z",
        "period": 2,
-       "clock": "09:44",
+       "clock": "04:49",
        "teams": [
         {
          "name": "Sharks",
@@ -300,19 +300,19 @@
       "date": "20261229",
       "snapshot": {
        "source": "nhl",
-       "state": "in",
-       "detail": "P3 05:32",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-30T00:00:00Z",
        "period": 3,
-       "clock": "05:32",
+       "clock": "00:00",
        "teams": [
         {
          "name": "Hurricanes",
          "short": "CAR",
          "abbr": "CAR",
-         "score": 5,
+         "score": 7,
          "ha": "away",
-         "winner": null,
+         "winner": true,
          "linescores": []
         },
         {
@@ -321,7 +321,7 @@
          "abbr": "PIT",
          "score": 4,
          "ha": "home",
-         "winner": null,
+         "winner": false,
          "linescores": []
         }
        ],
