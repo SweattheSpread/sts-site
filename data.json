@@ -1,5 +1,5 @@
 {
- "updated": "Dec 31, 2026, 11:03 AM PT",
+ "updated": "Dec 31, 2026, 11:05 AM PT",
  "record": {
   "w": 455,
   "l": 485,
@@ -211,28 +211,32 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "19:58 - 1st",
+       "detail": "18:05 - 1st",
        "start": "2026-12-31T19:00Z",
        "period": 1,
-       "clock": "19:58",
+       "clock": "18:05",
        "teams": [
         {
          "name": "Arkansas State Red Wolves",
          "short": "Red Wolves",
          "abbr": "ARST",
-         "score": 0,
+         "score": 2,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "James Madison Dukes",
          "short": "Dukes",
          "abbr": "JMU",
-         "score": 0,
+         "score": 2,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
