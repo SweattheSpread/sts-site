@@ -1,5 +1,5 @@
 {
- "updated": "Dec 31, 2026, 2:35 PM PT",
+ "updated": "Dec 31, 2026, 2:37 PM PT",
  "record": {
   "w": 455,
   "l": 485,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-29"
  },
- "pending": 4,
+ "pending": 5,
  "plays": [
   {
    "n": 334,
@@ -15337,6 +15337,22 @@
    "pick": "Oklahoma City Thunder ML",
    "odds": -130,
    "units": 1.75,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1434,
+   "date": "2026-12-31",
+   "day": "2026-12-31",
+   "league": "NFL",
+   "market": "parlay",
+   "market_label": "SGP",
+   "ticket": "sgp",
+   "matchup": "Baltimore Ravens @ Cincinnati Bengals",
+   "pick": "3-leg same-game parlay: Jacoby Brissett (BAL, Ravens) Passing Yards Over 233.5 (-135) + Zay Flowers (BAL, Ravens) Receiving Yards Over 74.5 (-125) + Tee Higgins (CIN, Bengals) Anytime TD (-111)",
+   "odds": 496,
+   "units": 2.0,
    "result": null,
    "pl": null,
    "pending": true
