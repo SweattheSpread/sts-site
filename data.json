@@ -1,5 +1,5 @@
 {
- "updated": "Dec 31, 2026, 12:10 PM PT",
+ "updated": "Dec 31, 2026, 12:12 PM PT",
  "record": {
   "w": 455,
   "l": 485,
@@ -152,16 +152,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "20:00 - 2nd",
+       "detail": "18:19 - 2nd",
        "start": "2026-12-31T19:00Z",
        "period": 2,
-       "clock": "20:00",
+       "clock": "18:19",
        "teams": [
         {
          "name": "Arkansas State Red Wolves",
          "short": "Red Wolves",
          "abbr": "ARST",
-         "score": 39,
+         "score": 44,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -215,20 +215,22 @@
       "date": "20261231",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "12/31 - 3:00 PM EST",
+       "state": "in",
+       "detail": "10:56 - 1st",
        "start": "2026-12-31T20:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "10:56",
        "teams": [
         {
          "name": "Orlando Magic",
          "short": "Magic",
          "abbr": "ORL",
-         "score": 0,
+         "score": 2,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Indiana Pacers",
@@ -237,7 +239,9 @@
          "score": 0,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
