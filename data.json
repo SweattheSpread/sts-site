@@ -1,5 +1,5 @@
 {
- "updated": "Dec 31, 2026, 10:45 AM PT",
+ "updated": "Dec 31, 2026, 11:03 AM PT",
  "record": {
   "w": 455,
   "l": 485,
@@ -128,62 +128,6 @@
  ],
  "picks": [
   {
-   "n": 1430,
-   "league": "NCAAB",
-   "type": "Moneyline",
-   "matchup": "Arkansas State Red Wolves @ James Madison Dukes",
-   "pick": "James Madison ML (PLAY OF THE DAY)",
-   "odds": -145,
-   "units": 3.0,
-   "gap": null,
-   "start": "2026-12-31T11:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "James Madison",
-      "label": "James Madison ML",
-      "path": "basketball/mens-college-basketball",
-      "event": "401911961",
-      "date": "20261231",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/31 - 2:00 PM EST",
-       "start": "2026-12-31T19:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Arkansas State Red Wolves",
-         "short": "Red Wolves",
-         "abbr": "ARST",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "James Madison Dukes",
-         "short": "Dukes",
-         "abbr": "JMU",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "single"
-   }
-  },
-  {
    "n": 1431,
    "league": "NBA",
    "type": "Total",
@@ -242,7 +186,64 @@
    }
   }
  ],
- "awaiting": [],
+ "awaiting": [
+  {
+   "n": 1430,
+   "league": "NCAAB",
+   "type": "Moneyline",
+   "matchup": "Arkansas State Red Wolves @ James Madison Dukes",
+   "pick": "James Madison ML (PLAY OF THE DAY)",
+   "odds": -145,
+   "units": 3.0,
+   "gap": null,
+   "start": "2026-12-31T11:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "James Madison",
+      "label": "James Madison ML",
+      "path": "basketball/mens-college-basketball",
+      "event": "401911961",
+      "date": "20261231",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "19:58 - 1st",
+       "start": "2026-12-31T19:00Z",
+       "period": 1,
+       "clock": "19:58",
+       "teams": [
+        {
+         "name": "Arkansas State Red Wolves",
+         "short": "Red Wolves",
+         "abbr": "ARST",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "James Madison Dukes",
+         "short": "Dukes",
+         "abbr": "JMU",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "single"
+   }
+  }
+ ],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
