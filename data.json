@@ -1,5 +1,5 @@
 {
- "updated": "Dec 31, 2026, 1:19 PM PT",
+ "updated": "Dec 31, 2026, 1:21 PM PT",
  "record": {
   "w": 455,
   "l": 485,
@@ -152,16 +152,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:04 - 2nd",
+       "detail": "0:03 - 2nd",
        "start": "2026-12-31T19:00Z",
        "period": 2,
-       "clock": "0:04",
+       "clock": "0:03",
        "teams": [
         {
          "name": "Arkansas State Red Wolves",
          "short": "Red Wolves",
          "abbr": "ARST",
-         "score": 92,
+         "score": 93,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -173,7 +173,7 @@
          "name": "James Madison Dukes",
          "short": "Dukes",
          "abbr": "JMU",
-         "score": 94,
+         "score": 95,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -216,19 +216,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "11:31 - 3rd",
        "start": "2026-12-31T20:00Z",
-       "period": 2,
-       "clock": "0.1",
+       "period": 3,
+       "clock": "11:31",
        "teams": [
         {
          "name": "Orlando Magic",
          "short": "Magic",
          "abbr": "ORL",
-         "score": 61,
+         "score": 64,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -241,6 +242,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
