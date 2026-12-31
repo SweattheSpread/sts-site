@@ -1,5 +1,5 @@
 {
- "updated": "Dec 31, 2026, 10:00 AM PT",
+ "updated": "Dec 31, 2026, 10:05 AM PT",
  "record": {
   "w": 455,
   "l": 485,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-29"
  },
- "pending": 1,
+ "pending": 2,
  "latest": [
   {
    "n": 1429,
@@ -180,6 +180,64 @@
      }
     ],
     "sport": "NCAAB",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1431,
+   "league": "NBA",
+   "type": "Total",
+   "matchup": "Orlando Magic @ Indiana Pacers",
+   "pick": "Under 217.5 Total Points",
+   "odds": -110,
+   "units": 1.0,
+   "gap": null,
+   "start": "2026-12-31T12:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "total",
+      "side": null,
+      "ou": "U",
+      "line": 217.5,
+      "label": "U 217.5",
+      "path": "basketball/nba",
+      "event": "401910229",
+      "date": "20261231",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "12/31 - 3:00 PM EST",
+       "start": "2026-12-31T20:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Orlando Magic",
+         "short": "Magic",
+         "abbr": "ORL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Indiana Pacers",
+         "short": "Pacers",
+         "abbr": "IND",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
     "ticket": "single"
    }
   }

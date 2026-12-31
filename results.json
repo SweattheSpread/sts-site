@@ -1,5 +1,5 @@
 {
- "updated": "Dec 31, 2026, 10:00 AM PT",
+ "updated": "Dec 31, 2026, 10:05 AM PT",
  "record": {
   "w": 455,
   "l": 485,
@@ -11,7 +11,7 @@
   "first": "2026-10-12",
   "last": "2026-12-29"
  },
- "pending": 1,
+ "pending": 2,
  "plays": [
   {
    "n": 334,
@@ -15289,6 +15289,22 @@
    "pick": "James Madison ML (PLAY OF THE DAY)",
    "odds": -145,
    "units": 3.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1431,
+   "date": "2026-12-31",
+   "day": "2026-12-31",
+   "league": "NBA",
+   "market": "total",
+   "market_label": "Total",
+   "ticket": "single",
+   "matchup": "Orlando Magic @ Indiana Pacers",
+   "pick": "Under 217.5 Total Points",
+   "odds": -110,
+   "units": 1.0,
    "result": null,
    "pl": null,
    "pending": true
