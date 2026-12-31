@@ -1,5 +1,5 @@
 {
- "updated": "Dec 31, 2026, 12:35 PM PT",
+ "updated": "Dec 31, 2026, 12:37 PM PT",
  "record": {
   "w": 455,
   "l": 485,
@@ -152,16 +152,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "10:29 - 2nd",
+       "detail": "9:56 - 2nd",
        "start": "2026-12-31T19:00Z",
        "period": 2,
-       "clock": "10:29",
+       "clock": "9:56",
        "teams": [
         {
          "name": "Arkansas State Red Wolves",
          "short": "Red Wolves",
          "abbr": "ARST",
-         "score": 64,
+         "score": 66,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -216,10 +216,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "12:00 - 2nd",
        "start": "2026-12-31T20:00Z",
-       "period": 1,
-       "clock": "0.0",
+       "period": 2,
+       "clock": "12:00",
        "teams": [
         {
          "name": "Orlando Magic",
@@ -229,6 +229,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -240,6 +241,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
