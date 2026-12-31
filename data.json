@@ -1,5 +1,5 @@
 {
- "updated": "Dec 31, 2026, 1:26 PM PT",
+ "updated": "Dec 31, 2026, 1:28 PM PT",
  "record": {
   "w": 455,
   "l": 485,
@@ -151,11 +151,11 @@
       "date": "20261231",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:01 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2026-12-31T19:00Z",
-       "period": 2,
-       "clock": "0:01",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Arkansas State Red Wolves",
@@ -163,7 +163,7 @@
          "abbr": "ARST",
          "score": 93,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -175,7 +175,7 @@
          "abbr": "JMU",
          "score": 96,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -216,16 +216,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:49 - 3rd",
+       "detail": "8:29 - 3rd",
        "start": "2026-12-31T20:00Z",
        "period": 3,
-       "clock": "9:49",
+       "clock": "8:29",
        "teams": [
         {
          "name": "Orlando Magic",
          "short": "Magic",
          "abbr": "ORL",
-         "score": 67,
+         "score": 71,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -238,7 +238,7 @@
          "name": "Indiana Pacers",
          "short": "Pacers",
          "abbr": "IND",
-         "score": 51,
+         "score": 55,
          "ha": "home",
          "winner": null,
          "linescores": [
