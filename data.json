@@ -1,5 +1,5 @@
 {
- "updated": "Dec 31, 2026, 5:01 PM PT",
+ "updated": "Dec 31, 2026, 5:14 PM PT",
  "record": {
   "w": 455,
   "l": 485,
@@ -127,62 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1433,
-   "league": "NBA",
-   "type": "Moneyline",
-   "matchup": "Miami Heat @ Oklahoma City Thunder",
-   "pick": "Oklahoma City Thunder ML",
-   "odds": -130,
-   "units": 1.75,
-   "gap": null,
-   "start": "2026-12-31T17:10:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Oklahoma City Thunder",
-      "label": "Oklahoma City Thunder ML",
-      "path": "basketball/nba",
-      "event": "401910233",
-      "date": "20261231",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/31 - 8:00 PM EST",
-       "start": "2027-01-01T01:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Miami Heat",
-         "short": "Heat",
-         "abbr": "MIA",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Oklahoma City Thunder",
-         "short": "Thunder",
-         "abbr": "OKC",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "single"
-   }
-  },
   {
    "n": 1434,
    "league": "NFL",
@@ -535,6 +479,66 @@
           0,
           0,
           0,
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "single"
+   }
+  },
+  {
+   "n": 1433,
+   "league": "NBA",
+   "type": "Moneyline",
+   "matchup": "Miami Heat @ Oklahoma City Thunder",
+   "pick": "Oklahoma City Thunder ML",
+   "odds": -130,
+   "units": 1.75,
+   "gap": null,
+   "start": "2026-12-31T17:10:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Oklahoma City Thunder",
+      "label": "Oklahoma City Thunder ML",
+      "path": "basketball/nba",
+      "event": "401910233",
+      "date": "20261231",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "9:17 - 1st",
+       "start": "2027-01-01T01:00Z",
+       "period": 1,
+       "clock": "9:17",
+       "teams": [
+        {
+         "name": "Miami Heat",
+         "short": "Heat",
+         "abbr": "MIA",
+         "score": 8,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Oklahoma City Thunder",
+         "short": "Thunder",
+         "abbr": "OKC",
+         "score": 5,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
           0
          ]
         }
