@@ -1,5 +1,5 @@
 {
- "updated": "Dec 31, 2026, 5:36 PM PT",
+ "updated": "Dec 31, 2026, 5:39 PM PT",
  "record": {
   "w": 455,
   "l": 485,
@@ -342,10 +342,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "11:57 - 2nd",
        "start": "2027-01-01T01:00Z",
-       "period": 1,
-       "clock": "0.0",
+       "period": 2,
+       "clock": "11:57",
        "teams": [
         {
          "name": "Miami Heat",
@@ -355,6 +355,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -366,6 +367,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
