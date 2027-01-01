@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 10:49 AM PT",
+ "updated": "Jan 1, 2027, 11:18 AM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -137,7 +137,8 @@
    "ticket": "single"
   }
  ],
- "picks": [
+ "picks": [],
+ "awaiting": [
   {
    "n": 1435,
    "league": "NCAAB",
@@ -162,29 +163,33 @@
       "date": "20270101",
       "snapshot": {
        "source": "espn",
-       "state": "pre",
-       "detail": "1/1 - 2:00 PM EST",
+       "state": "in",
+       "detail": "11:58 - 1st",
        "start": "2027-01-01T19:00Z",
-       "period": null,
-       "clock": null,
+       "period": 1,
+       "clock": "11:58",
        "teams": [
         {
          "name": "Gardner-Webb Runnin' Bulldogs",
          "short": "Runnin' Bulldogs",
          "abbr": "GWEB",
-         "score": 0,
+         "score": 12,
          "ha": "away",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         },
         {
          "name": "Winthrop Eagles",
          "short": "Eagles",
          "abbr": "WIN",
-         "score": 0,
+         "score": 16,
          "ha": "home",
          "winner": null,
-         "linescores": []
+         "linescores": [
+          0
+         ]
         }
        ]
       },
@@ -232,9 +237,7 @@
     "sport": "NCAAB",
     "ticket": "parlay"
    }
-  }
- ],
- "awaiting": [
+  },
   {
    "n": 1436,
    "league": "NCAAF",
@@ -261,19 +264,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "12:50 - 3rd",
        "start": "2027-01-01T17:00Z",
-       "period": 2,
-       "clock": "0:00",
+       "period": 3,
+       "clock": "12:50",
        "teams": [
         {
          "name": "Iowa Hawkeyes",
          "short": "Hawkeyes",
          "abbr": "IOWA",
-         "score": 14,
+         "score": 21,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -286,6 +290,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
