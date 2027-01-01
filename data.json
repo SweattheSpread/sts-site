@@ -1,5 +1,5 @@
 {
- "updated": "Dec 31, 2026, 7:22 PM PT",
+ "updated": "Dec 31, 2026, 7:51 PM PT",
  "record": {
   "w": 455,
   "l": 485,
@@ -285,19 +285,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "4:32 - 3rd",
        "start": "2027-01-01T02:00Z",
-       "period": 2,
-       "clock": "0.0",
+       "period": 3,
+       "clock": "4:32",
        "teams": [
         {
          "name": "New York Knicks",
          "short": "Knicks",
          "abbr": "NY",
-         "score": 52,
+         "score": 69,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -306,10 +307,11 @@
          "name": "Phoenix Suns",
          "short": "Suns",
          "abbr": "PHX",
-         "score": 71,
+         "score": 84,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0
          ]
@@ -347,19 +349,19 @@
       "date": "20261231",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "4:47 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2027-01-01T01:00Z",
-       "period": 4,
-       "clock": "4:47",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 98,
+         "score": 109,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -371,9 +373,9 @@
          "name": "Oklahoma City Thunder",
          "short": "Thunder",
          "abbr": "OKC",
-         "score": 104,
+         "score": 114,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
@@ -413,19 +415,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:44 - 3rd",
+       "detail": "9:13 - 4th",
        "start": "2027-01-01T01:15Z",
-       "period": 3,
-       "clock": "3:44",
+       "period": 4,
+       "clock": "9:13",
        "teams": [
         {
          "name": "Baltimore Ravens",
          "short": "Ravens",
          "abbr": "BAL",
-         "score": 24,
+         "score": 27,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -435,10 +438,11 @@
          "name": "Cincinnati Bengals",
          "short": "Bengals",
          "abbr": "CIN",
-         "score": 20,
+         "score": 23,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -460,19 +464,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:44 - 3rd",
+       "detail": "9:13 - 4th",
        "start": "2027-01-01T01:15Z",
-       "period": 3,
-       "clock": "3:44",
+       "period": 4,
+       "clock": "9:13",
        "teams": [
         {
          "name": "Baltimore Ravens",
          "short": "Ravens",
          "abbr": "BAL",
-         "score": 24,
+         "score": 27,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -482,10 +487,11 @@
          "name": "Cincinnati Bengals",
          "short": "Bengals",
          "abbr": "CIN",
-         "score": 20,
+         "score": 23,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -507,19 +513,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:44 - 3rd",
+       "detail": "9:13 - 4th",
        "start": "2027-01-01T01:15Z",
-       "period": 3,
-       "clock": "3:44",
+       "period": 4,
+       "clock": "9:13",
        "teams": [
         {
          "name": "Baltimore Ravens",
          "short": "Ravens",
          "abbr": "BAL",
-         "score": 24,
+         "score": 27,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -529,10 +536,11 @@
          "name": "Cincinnati Bengals",
          "short": "Bengals",
          "abbr": "CIN",
-         "score": 20,
+         "score": 23,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -555,19 +563,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:44 - 3rd",
+       "detail": "9:13 - 4th",
        "start": "2027-01-01T01:15Z",
-       "period": 3,
-       "clock": "3:44",
+       "period": 4,
+       "clock": "9:13",
        "teams": [
         {
          "name": "Baltimore Ravens",
          "short": "Ravens",
          "abbr": "BAL",
-         "score": 24,
+         "score": 27,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
@@ -577,10 +586,11 @@
          "name": "Cincinnati Bengals",
          "short": "Bengals",
          "abbr": "CIN",
-         "score": 20,
+         "score": 23,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0,
           0,
           0
