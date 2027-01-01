@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 1:47 PM PT",
+ "updated": "Jan 1, 2027, 1:49 PM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -207,19 +207,19 @@
       "date": "20270101",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:19 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2027-01-01T20:00Z",
-       "period": 2,
-       "clock": "0:19",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Iona Gaels",
          "short": "Gaels",
          "abbr": "IONA",
-         "score": 69,
+         "score": 71,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -229,9 +229,9 @@
          "name": "Siena Saints",
          "short": "Saints",
          "abbr": "SIE",
-         "score": 82,
+         "score": 84,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
