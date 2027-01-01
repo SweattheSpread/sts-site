@@ -103,6 +103,16 @@ async function loadData() {
     $('r-wl').textContent = `${r.w}–${r.l}–${r.p}`; $('r-n').textContent = `${r.n} graded official bets`;
     $('r-u').textContent = sg(r.units); $('r-risk').textContent = `${r.risked.toFixed(2)}u risked`;
     if (r.roi != null) $('r-roi').textContent = (r.roi > 0 ? '+' : '') + r.roi.toFixed(2) + '%';
+    const y = d.record_2027;
+    if (y && $('y-wl')) {
+      $('y-wl').textContent = y.n ? [y.w, y.l, y.p].join('–') : '0–0';
+      $('y-n').textContent = '2027 wins–losses–pushes · ' + y.n + ' graded official ' + (y.n === 1 ? 'play' : 'plays');
+      $('y-u').textContent = sg(y.units);
+      $('y-risk').textContent = '2027 units · ' + y.risked.toFixed(2) + 'u risked';
+      const yr = y.roi || 0;
+      $('y-roi').textContent = (yr > 0 ? '+' : yr < 0 ? '−' : '') + Math.abs(yr).toFixed(2) + '%';
+      $('y-fine').textContent = (y.n ? '' : 'The 2027 record will update when the first 2027 official play is graded. ') + 'Pending and void plays are not counted. Updated ' + d.updated + '.';
+    }
     const fmt = s => new Date(s + 'T12:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
     $('r-fine').textContent = `Official graded bets, ${fmt(r.first)} through ${fmt(r.last)}. ${d.pending} plays are pending and not in these totals. Past bets are a report, not a forecast. Updated ${d.updated}.`;
     calendar(d.daily || {});
