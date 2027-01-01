@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 1:01 PM PT",
+ "updated": "Jan 1, 2027, 1:03 PM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -164,16 +164,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:20 - 2nd",
+       "detail": "2:37 - 2nd",
        "start": "2027-01-01T19:00Z",
        "period": 2,
-       "clock": "3:20",
+       "clock": "2:37",
        "teams": [
         {
          "name": "Gardner-Webb Runnin' Bulldogs",
          "short": "Runnin' Bulldogs",
          "abbr": "GWEB",
-         "score": 65,
+         "score": 67,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -185,7 +185,7 @@
          "name": "Winthrop Eagles",
          "short": "Eagles",
          "abbr": "WIN",
-         "score": 76,
+         "score": 77,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -208,10 +208,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "19:55 - 2nd",
+       "detail": "18:19 - 2nd",
        "start": "2027-01-01T20:00Z",
        "period": 2,
-       "clock": "19:55",
+       "clock": "18:19",
        "teams": [
         {
          "name": "Iona Gaels",
@@ -221,6 +221,7 @@
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -232,6 +233,7 @@
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
