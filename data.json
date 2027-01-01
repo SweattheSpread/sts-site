@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 9:52 AM PT",
+ "updated": "Jan 1, 2027, 9:54 AM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -154,8 +154,9 @@
     "legs": [
      {
       "kind": "ml",
-      "side": "PLAY OF THE DAY: NCAAB 2-leg parlay: Winthrop",
-      "label": "PLAY OF THE DAY: NCAAB 2-leg parlay: Winthrop ML",
+      "side": "Winthrop",
+      "opp": "Gardner-Webb",
+      "label": "Winthrop ML",
       "path": "basketball/mens-college-basketball",
       "event": "401924032",
       "date": "20270101",
@@ -192,31 +193,32 @@
      {
       "kind": "ml",
       "side": "Siena",
+      "opp": "Iona",
       "label": "Siena ML",
       "path": "basketball/mens-college-basketball",
-      "event": "401924032",
+      "event": "401921197",
       "date": "20270101",
       "snapshot": {
        "source": "espn",
        "state": "pre",
-       "detail": "1/1 - 2:00 PM EST",
-       "start": "2027-01-01T19:00Z",
+       "detail": "1/1 - 3:00 PM EST",
+       "start": "2027-01-01T20:00Z",
        "period": null,
        "clock": null,
        "teams": [
         {
-         "name": "Gardner-Webb Runnin' Bulldogs",
-         "short": "Runnin' Bulldogs",
-         "abbr": "GWEB",
+         "name": "Iona Gaels",
+         "short": "Gaels",
+         "abbr": "IONA",
          "score": 0,
          "ha": "away",
          "winner": null,
          "linescores": []
         },
         {
-         "name": "Winthrop Eagles",
-         "short": "Eagles",
-         "abbr": "WIN",
+         "name": "Siena Saints",
+         "short": "Saints",
+         "abbr": "SIE",
          "score": 0,
          "ha": "home",
          "winner": null,
