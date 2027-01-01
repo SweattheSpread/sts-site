@@ -1,5 +1,5 @@
 {
- "updated": "Dec 31, 2026, 5:14 PM PT",
+ "updated": "Dec 31, 2026, 5:16 PM PT",
  "record": {
   "w": 455,
   "l": 485,
@@ -127,179 +127,6 @@
   }
  ],
  "picks": [
-  {
-   "n": 1434,
-   "league": "NFL",
-   "type": "Parlay",
-   "matchup": "Baltimore Ravens @ Cincinnati Bengals",
-   "pick": "3-leg same-game parlay: Jacoby Brissett (BAL, Ravens) Passing Yards Over 233.5 (-135) + Zay Flowers (BAL, Ravens) Receiving Yards Over 74.5 (-125) + Tee Higgins (CIN, Bengals) Anytime TD (-111)",
-   "odds": 439,
-   "units": 2.0,
-   "gap": null,
-   "start": "2026-12-31T17:15:00",
-   "timed": true,
-   "ticket": "sgp",
-   "espn": {
-    "legs": [
-     {
-      "kind": "unknown",
-      "label": "3-leg same-game parlay: Jacoby Brissett (BAL",
-      "path": "football/nfl",
-      "event": "401873156",
-      "date": "20261231",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/31 - 8:15 PM EST",
-       "start": "2027-01-01T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Baltimore Ravens",
-         "short": "Ravens",
-         "abbr": "BAL",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "team_total",
-      "side": "Ravens) Passing Yards",
-      "ou": "O",
-      "line": 233.5,
-      "label": "Ravens) Passing Yards O 233.5",
-      "path": "football/nfl",
-      "event": "401873156",
-      "date": "20261231",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/31 - 8:15 PM EST",
-       "start": "2027-01-01T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Baltimore Ravens",
-         "short": "Ravens",
-         "abbr": "BAL",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "team_total",
-      "side": "Zay Flowers Receiving Yards",
-      "ou": "O",
-      "line": 74.5,
-      "label": "Zay Flowers Receiving Yards O 74.5",
-      "path": "football/nfl",
-      "event": "401873156",
-      "date": "20261231",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/31 - 8:15 PM EST",
-       "start": "2027-01-01T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Baltimore Ravens",
-         "short": "Ravens",
-         "abbr": "BAL",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "prop",
-      "player": "Tee Higgins",
-      "ou": "O",
-      "line": 0.5,
-      "stat": "anytime td",
-      "label": "Tee Higgins O 0.5 anytime td",
-      "path": "football/nfl",
-      "event": "401873156",
-      "date": "20261231",
-      "snapshot": {
-       "source": "espn",
-       "state": "pre",
-       "detail": "12/31 - 8:15 PM EST",
-       "start": "2027-01-01T01:15Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Baltimore Ravens",
-         "short": "Ravens",
-         "abbr": "BAL",
-         "score": 0,
-         "ha": "away",
-         "winner": null,
-         "linescores": []
-        },
-        {
-         "name": "Cincinnati Bengals",
-         "short": "Bengals",
-         "abbr": "CIN",
-         "score": 0,
-         "ha": "home",
-         "winner": null,
-         "linescores": []
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NFL",
-    "ticket": "sgp"
-   }
-  },
   {
    "n": 1432,
    "league": "NBA",
@@ -515,16 +342,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:17 - 1st",
+       "detail": "7:07 - 1st",
        "start": "2027-01-01T01:00Z",
        "period": 1,
-       "clock": "9:17",
+       "clock": "7:07",
        "teams": [
         {
          "name": "Miami Heat",
          "short": "Heat",
          "abbr": "MIA",
-         "score": 8,
+         "score": 12,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -535,7 +362,7 @@
          "name": "Oklahoma City Thunder",
          "short": "Thunder",
          "abbr": "OKC",
-         "score": 5,
+         "score": 13,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -549,6 +376,196 @@
     ],
     "sport": "NBA",
     "ticket": "single"
+   }
+  },
+  {
+   "n": 1434,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "Baltimore Ravens @ Cincinnati Bengals",
+   "pick": "3-leg same-game parlay: Jacoby Brissett (BAL, Ravens) Passing Yards Over 233.5 (-135) + Zay Flowers (BAL, Ravens) Receiving Yards Over 74.5 (-125) + Tee Higgins (CIN, Bengals) Anytime TD (-111)",
+   "odds": 439,
+   "units": 2.0,
+   "gap": null,
+   "start": "2026-12-31T17:15:00",
+   "timed": true,
+   "ticket": "sgp",
+   "espn": {
+    "legs": [
+     {
+      "kind": "unknown",
+      "label": "3-leg same-game parlay: Jacoby Brissett (BAL",
+      "path": "football/nfl",
+      "event": "401873156",
+      "date": "20261231",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2027-01-01T01:15Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Baltimore Ravens",
+         "short": "Ravens",
+         "abbr": "BAL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "team_total",
+      "side": "Ravens) Passing Yards",
+      "ou": "O",
+      "line": 233.5,
+      "label": "Ravens) Passing Yards O 233.5",
+      "path": "football/nfl",
+      "event": "401873156",
+      "date": "20261231",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2027-01-01T01:15Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Baltimore Ravens",
+         "short": "Ravens",
+         "abbr": "BAL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "team_total",
+      "side": "Zay Flowers Receiving Yards",
+      "ou": "O",
+      "line": 74.5,
+      "label": "Zay Flowers Receiving Yards O 74.5",
+      "path": "football/nfl",
+      "event": "401873156",
+      "date": "20261231",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2027-01-01T01:15Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Baltimore Ravens",
+         "short": "Ravens",
+         "abbr": "BAL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "prop",
+      "player": "Tee Higgins",
+      "ou": "O",
+      "line": 0.5,
+      "stat": "anytime td",
+      "label": "Tee Higgins O 0.5 anytime td",
+      "path": "football/nfl",
+      "event": "401873156",
+      "date": "20261231",
+      "snapshot": {
+       "source": "espn",
+       "state": "in",
+       "detail": "15:00 - 1st",
+       "start": "2027-01-01T01:15Z",
+       "period": 1,
+       "clock": "15:00",
+       "teams": [
+        {
+         "name": "Baltimore Ravens",
+         "short": "Ravens",
+         "abbr": "BAL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        },
+        {
+         "name": "Cincinnati Bengals",
+         "short": "Bengals",
+         "abbr": "CIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": [
+          0
+         ]
+        }
+       ],
+       "stat": null
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "sgp"
    }
   }
  ],
