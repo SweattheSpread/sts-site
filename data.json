@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 1:03 PM PT",
+ "updated": "Jan 1, 2027, 1:17 PM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -163,19 +163,19 @@
       "date": "20270101",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "2:37 - 2nd",
+       "state": "post",
+       "detail": "Final",
        "start": "2027-01-01T19:00Z",
-       "period": 2,
-       "clock": "2:37",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Gardner-Webb Runnin' Bulldogs",
          "short": "Runnin' Bulldogs",
          "abbr": "GWEB",
-         "score": 67,
+         "score": 72,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0
@@ -185,9 +185,9 @@
          "name": "Winthrop Eagles",
          "short": "Eagles",
          "abbr": "WIN",
-         "score": 77,
+         "score": 90,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0
@@ -208,16 +208,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "18:19 - 2nd",
+       "detail": "13:44 - 2nd",
        "start": "2027-01-01T20:00Z",
        "period": 2,
-       "clock": "18:19",
+       "clock": "13:44",
        "teams": [
         {
          "name": "Iona Gaels",
          "short": "Gaels",
          "abbr": "IONA",
-         "score": 34,
+         "score": 47,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -229,7 +229,7 @@
          "name": "Siena Saints",
          "short": "Saints",
          "abbr": "SIE",
-         "score": 48,
+         "score": 62,
          "ha": "home",
          "winner": null,
          "linescores": [
