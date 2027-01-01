@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 1:49 PM PT",
+ "updated": "Jan 1, 2027, 3:00 PM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -22,7 +22,7 @@
   "risked": 0,
   "roi": 0.0
  },
- "pending": 2,
+ "pending": 3,
  "latest": [
   {
    "n": 1434,
@@ -137,7 +137,51 @@
    "ticket": "single"
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "n": 1437,
+   "league": "NFL",
+   "type": "Parlay",
+   "matchup": "Steelers @ Titans, Giants @ Cowboys, Saints @ Falcons",
+   "pick": "3-leg parlay: Drew Allar (PIT, Steelers) Over 199.5 Passing Yards + Malik Nabers (NYG, Giants) 100+ Receiving Yards + Chris Olave (NO, Saints) 100+ Receiving Yards;",
+   "odds": 3200,
+   "units": 0.25,
+   "gap": null,
+   "start": "2027-01-03T10:00:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "team_total",
+      "side": "3-leg parlay: Drew Allar",
+      "ou": "O",
+      "line": 199.5,
+      "label": "3-leg parlay: Drew Allar O 199.5",
+      "unverified": true
+     },
+     {
+      "kind": "prop",
+      "player": "Malik Nabers",
+      "ou": "O",
+      "line": 99.5,
+      "stat": "receiving yards",
+      "label": "Malik Nabers O 99.5 receiving yards",
+      "unverified": true
+     },
+     {
+      "kind": "spread",
+      "side": "Chris Olave 100+ Receiving Yards;",
+      "line": 3200.0,
+      "label": "Chris Olave 100+ Receiving Yards; +3200",
+      "unverified": true
+     }
+    ],
+    "sport": "NFL",
+    "ticket": "parlay"
+   }
+  }
+ ],
  "awaiting": [
   {
    "n": 1435,

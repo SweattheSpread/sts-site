@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 1:49 PM PT",
+ "updated": "Jan 1, 2027, 3:00 PM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -22,7 +22,7 @@
   "risked": 0,
   "roi": 0.0
  },
- "pending": 2,
+ "pending": 3,
  "plays": [
   {
    "n": 334,
@@ -15396,6 +15396,22 @@
    "pick": "Iowa Team Total Over 16.5 LIVE",
    "odds": 100,
    "units": 2.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1437,
+   "date": "2027-01-03",
+   "day": "2027-01-03",
+   "league": "NFL",
+   "market": "parlay",
+   "market_label": "Parlay",
+   "ticket": "parlay",
+   "matchup": "Steelers @ Titans, Giants @ Cowboys, Saints @ Falcons",
+   "pick": "3-leg parlay: Drew Allar (PIT, Steelers) Over 199.5 Passing Yards + Malik Nabers (NYG, Giants) 100+ Receiving Yards + Chris Olave (NO, Saints) 100+ Receiving Yards;",
+   "odds": 3200,
+   "units": 0.25,
    "result": null,
    "pl": null,
    "pending": true
