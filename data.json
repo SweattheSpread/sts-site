@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 7:22 AM PT",
+ "updated": "Jan 1, 2027, 9:52 AM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -22,7 +22,7 @@
   "risked": 0,
   "roi": 0.0
  },
- "pending": 0,
+ "pending": 1,
  "latest": [
   {
    "n": 1434,
@@ -137,7 +137,101 @@
    "ticket": "single"
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "n": 1435,
+   "league": "NCAAB",
+   "type": "Parlay",
+   "matchup": "Gardner-Webb @ Winthrop and Iona @ Siena",
+   "pick": "PLAY OF THE DAY: NCAAB 2-leg parlay: Winthrop ML (vs Gardner-Webb) + Siena ML (vs Iona)",
+   "odds": -115,
+   "units": 3.0,
+   "gap": null,
+   "start": "2027-01-01T11:00:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "PLAY OF THE DAY: NCAAB 2-leg parlay: Winthrop",
+      "label": "PLAY OF THE DAY: NCAAB 2-leg parlay: Winthrop ML",
+      "path": "basketball/mens-college-basketball",
+      "event": "401924032",
+      "date": "20270101",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "1/1 - 2:00 PM EST",
+       "start": "2027-01-01T19:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Gardner-Webb Runnin' Bulldogs",
+         "short": "Runnin' Bulldogs",
+         "abbr": "GWEB",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Winthrop Eagles",
+         "short": "Eagles",
+         "abbr": "WIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     },
+     {
+      "kind": "ml",
+      "side": "Siena",
+      "label": "Siena ML",
+      "path": "basketball/mens-college-basketball",
+      "event": "401924032",
+      "date": "20270101",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "1/1 - 2:00 PM EST",
+       "start": "2027-01-01T19:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Gardner-Webb Runnin' Bulldogs",
+         "short": "Runnin' Bulldogs",
+         "abbr": "GWEB",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Winthrop Eagles",
+         "short": "Eagles",
+         "abbr": "WIN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
+     }
+    ],
+    "sport": "NCAAB",
+    "ticket": "parlay"
+   }
+  }
+ ],
  "awaiting": [],
  "daily": {
   "2026-10-12": {
