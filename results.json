@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 9:54 AM PT",
+ "updated": "Jan 1, 2027, 10:26 AM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -22,7 +22,7 @@
   "risked": 0,
   "roi": 0.0
  },
- "pending": 1,
+ "pending": 2,
  "plays": [
   {
    "n": 334,
@@ -15380,6 +15380,22 @@
    "pick": "PLAY OF THE DAY: NCAAB 2-leg parlay: Winthrop ML (vs Gardner-Webb) + Siena ML (vs Iona)",
    "odds": -115,
    "units": 3.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1436,
+   "date": "2027-01-01",
+   "day": "2027-01-01",
+   "league": "NCAAF",
+   "market": "team_total",
+   "market_label": "Team Total",
+   "ticket": "single",
+   "matchup": "Iowa @ Notre Dame",
+   "pick": "Iowa Team Total Over 16.5 LIVE",
+   "odds": 100,
+   "units": 2.0,
    "result": null,
    "pl": null,
    "pending": true
