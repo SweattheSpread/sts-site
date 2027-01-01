@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 3:00 PM PT",
+ "updated": "Jan 1, 2027, 3:03 PM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -153,12 +153,44 @@
    "espn": {
     "legs": [
      {
-      "kind": "team_total",
-      "side": "3-leg parlay: Drew Allar",
+      "kind": "prop",
+      "player": "Drew Allar",
       "ou": "O",
       "line": 199.5,
-      "label": "3-leg parlay: Drew Allar O 199.5",
-      "unverified": true
+      "stat": "passing yards",
+      "label": "Drew Allar O 199.5 passing yards",
+      "path": "football/nfl",
+      "event": "401873166",
+      "date": "20270103",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "1/3 - 1:00 PM EST",
+       "start": "2027-01-03T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Pittsburgh Steelers",
+         "short": "Steelers",
+         "abbr": "PIT",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Tennessee Titans",
+         "short": "Titans",
+         "abbr": "TEN",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      },
      {
       "kind": "prop",
@@ -167,14 +199,78 @@
       "line": 99.5,
       "stat": "receiving yards",
       "label": "Malik Nabers O 99.5 receiving yards",
-      "unverified": true
+      "path": "football/nfl",
+      "event": "401873165",
+      "date": "20270103",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "1/3 - 1:00 PM EST",
+       "start": "2027-01-03T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New York Giants",
+         "short": "Giants",
+         "abbr": "NYG",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Dallas Cowboys",
+         "short": "Cowboys",
+         "abbr": "DAL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      },
      {
-      "kind": "spread",
-      "side": "Chris Olave 100+ Receiving Yards;",
-      "line": 3200.0,
-      "label": "Chris Olave 100+ Receiving Yards; +3200",
-      "unverified": true
+      "kind": "prop",
+      "player": "Chris Olave",
+      "ou": "O",
+      "line": 99.5,
+      "stat": "receiving yards",
+      "label": "Chris Olave O 99.5 receiving yards",
+      "path": "football/nfl",
+      "event": "401873164",
+      "date": "20270103",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "1/3 - 1:00 PM EST",
+       "start": "2027-01-03T18:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "New Orleans Saints",
+         "short": "Saints",
+         "abbr": "NO",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Atlanta Falcons",
+         "short": "Falcons",
+         "abbr": "ATL",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NFL",
