@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 12:38 PM PT",
+ "updated": "Jan 1, 2027, 12:40 PM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -164,16 +164,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "9:05 - 2nd",
+       "detail": "8:50 - 2nd",
        "start": "2027-01-01T19:00Z",
        "period": 2,
-       "clock": "9:05",
+       "clock": "8:50",
        "teams": [
         {
          "name": "Gardner-Webb Runnin' Bulldogs",
          "short": "Runnin' Bulldogs",
          "abbr": "GWEB",
-         "score": 53,
+         "score": 55,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -208,10 +208,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "3:15 - 1st",
+       "detail": "3:04 - 1st",
        "start": "2027-01-01T20:00Z",
        "period": 1,
-       "clock": "3:15",
+       "clock": "3:04",
        "teams": [
         {
          "name": "Iona Gaels",
@@ -228,7 +228,7 @@
          "name": "Siena Saints",
          "short": "Saints",
          "abbr": "SIE",
-         "score": 37,
+         "score": 40,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -269,11 +269,11 @@
       "date": "20270101",
       "snapshot": {
        "source": "espn",
-       "state": "in",
-       "detail": "0:56 - 4th",
+       "state": "post",
+       "detail": "Final",
        "start": "2027-01-01T17:00Z",
-       "period": 4,
-       "clock": "0:56",
+       "period": null,
+       "clock": null,
        "teams": [
         {
          "name": "Iowa Hawkeyes",
@@ -281,7 +281,7 @@
          "abbr": "IOWA",
          "score": 21,
          "ha": "away",
-         "winner": null,
+         "winner": false,
          "linescores": [
           0,
           0,
@@ -295,7 +295,7 @@
          "abbr": "ND",
          "score": 34,
          "ha": "home",
-         "winner": null,
+         "winner": true,
          "linescores": [
           0,
           0,
