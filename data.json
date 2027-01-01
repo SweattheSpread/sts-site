@@ -1,5 +1,5 @@
 {
- "updated": "Dec 31, 2026, 6:40 PM PT",
+ "updated": "Dec 31, 2026, 6:42 PM PT",
  "record": {
   "w": 455,
   "l": 485,
@@ -285,19 +285,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "10:16 - 2nd",
        "start": "2027-01-01T02:00Z",
-       "period": 1,
-       "clock": "0.0",
+       "period": 2,
+       "clock": "10:16",
        "teams": [
         {
          "name": "New York Knicks",
          "short": "Knicks",
          "abbr": "NY",
-         "score": 25,
+         "score": 30,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -305,10 +306,11 @@
          "name": "Phoenix Suns",
          "short": "Suns",
          "abbr": "PHX",
-         "score": 33,
+         "score": 36,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
@@ -346,10 +348,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "5:29 - 3rd",
+       "detail": "4:19 - 3rd",
        "start": "2027-01-01T01:00Z",
        "period": 3,
-       "clock": "5:29",
+       "clock": "4:19",
        "teams": [
         {
          "name": "Miami Heat",
@@ -368,7 +370,7 @@
          "name": "Oklahoma City Thunder",
          "short": "Thunder",
          "abbr": "OKC",
-         "score": 74,
+         "score": 78,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -409,10 +411,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:25 - 2nd",
+       "detail": "0:07 - 2nd",
        "start": "2027-01-01T01:15Z",
        "period": 2,
-       "clock": "0:25",
+       "clock": "0:07",
        "teams": [
         {
          "name": "Baltimore Ravens",
@@ -454,10 +456,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:25 - 2nd",
+       "detail": "0:07 - 2nd",
        "start": "2027-01-01T01:15Z",
        "period": 2,
-       "clock": "0:25",
+       "clock": "0:07",
        "teams": [
         {
          "name": "Baltimore Ravens",
@@ -499,10 +501,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:25 - 2nd",
+       "detail": "0:07 - 2nd",
        "start": "2027-01-01T01:15Z",
        "period": 2,
-       "clock": "0:25",
+       "clock": "0:07",
        "teams": [
         {
          "name": "Baltimore Ravens",
@@ -545,10 +547,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "0:25 - 2nd",
+       "detail": "0:07 - 2nd",
        "start": "2027-01-01T01:15Z",
        "period": 2,
-       "clock": "0:25",
+       "clock": "0:07",
        "teams": [
         {
          "name": "Baltimore Ravens",
