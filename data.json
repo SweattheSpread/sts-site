@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 6:42 PM PT",
+ "updated": "Jan 1, 2027, 6:44 PM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -479,10 +479,10 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "7:11 - 4th",
+       "detail": "7:02 - 4th",
        "start": "2027-01-02T00:30Z",
        "period": 4,
-       "clock": "7:11",
+       "clock": "7:02",
        "teams": [
         {
          "name": "Orlando Magic",
@@ -502,7 +502,7 @@
          "name": "Detroit Pistons",
          "short": "Pistons",
          "abbr": "DET",
-         "score": 104,
+         "score": 106,
          "ha": "home",
          "winner": null,
          "linescores": [
@@ -527,16 +527,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "11:04 - 1st",
+       "detail": "10:10 - 1st",
        "start": "2027-01-02T02:30Z",
        "period": 1,
-       "clock": "11:04",
+       "clock": "10:10",
        "teams": [
         {
          "name": "Boston Celtics",
          "short": "Celtics",
          "abbr": "BOS",
-         "score": 5,
+         "score": 10,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -547,7 +547,7 @@
          "name": "Utah Jazz",
          "short": "Jazz",
          "abbr": "UTAH",
-         "score": 3,
+         "score": 6,
          "ha": "home",
          "winner": null,
          "linescores": [
