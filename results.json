@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 10:33 PM PT",
+ "updated": "Jan 1, 2027, 10:37 PM PT",
  "record": {
   "w": 461,
   "l": 487,
@@ -22,7 +22,7 @@
   "risked": 7.0,
   "roi": 89.65
  },
- "pending": 1,
+ "pending": 2,
  "plays": [
   {
    "n": 334,
@@ -15415,6 +15415,22 @@
    "result": "W",
    "pl": 1.67,
    "pending": false
+  },
+  {
+   "n": 1439,
+   "date": "2027-01-02",
+   "day": "2027-01-02",
+   "league": "NHL",
+   "market": "ml",
+   "market_label": "Moneyline",
+   "ticket": "single",
+   "matchup": "Toronto Maple Leafs @ San Jose Sharks",
+   "pick": "San Jose Sharks ML",
+   "odds": 125,
+   "units": 2.0,
+   "result": null,
+   "pl": null,
+   "pending": true
   },
   {
    "n": 1437,

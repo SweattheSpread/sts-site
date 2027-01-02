@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 10:33 PM PT",
+ "updated": "Jan 1, 2027, 10:37 PM PT",
  "record": {
   "w": 461,
   "l": 487,
@@ -22,7 +22,7 @@
   "risked": 7.0,
   "roi": 89.65
  },
- "pending": 1,
+ "pending": 2,
  "latest": [
   {
    "n": 1438,
@@ -138,6 +138,63 @@
   }
  ],
  "picks": [
+  {
+   "n": 1439,
+   "league": "NHL",
+   "type": "Moneyline",
+   "matchup": "Toronto Maple Leafs @ San Jose Sharks",
+   "pick": "San Jose Sharks ML",
+   "odds": 125,
+   "units": 2.0,
+   "gap": null,
+   "start": "2027-01-02T16:00:00",
+   "timed": true,
+   "ticket": "single",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "San Jose Sharks",
+      "label": "San Jose Sharks ML",
+      "path": "hockey/nhl",
+      "event": "401893055",
+      "date": "20270102",
+      "snapshot": {
+       "source": "nhl",
+       "state": "pre",
+       "detail": "Scheduled",
+       "start": "2027-01-03T00:00:00Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Maple Leafs",
+         "short": "TOR",
+         "abbr": "TOR",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Sharks",
+         "short": "SJS",
+         "abbr": "SJS",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ],
+       "nhl_id": 2026020663
+      },
+      "source": "nhl"
+     }
+    ],
+    "sport": "NHL",
+    "ticket": "single"
+   }
+  },
   {
    "n": 1437,
    "league": "NFL",
