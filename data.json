@@ -1,29 +1,71 @@
 {
- "updated": "Jan 1, 2027, 8:56 PM PT",
+ "updated": "Jan 1, 2027, 10:33 PM PT",
  "record": {
-  "w": 458,
+  "w": 461,
   "l": 487,
   "p": 6,
-  "n": 951,
-  "units": 30.97,
-  "risked": 1541.56,
-  "roi": 2.01,
+  "n": 954,
+  "units": 37.25,
+  "risked": 1548.56,
+  "roi": 2.41,
   "first": "2026-10-12",
-  "last": "2026-12-31"
+  "last": "2027-01-01"
  },
  "record_2027": {
   "year": 2027,
   "start": "2027-01-01",
-  "w": 0,
+  "w": 3,
   "l": 0,
   "p": 0,
-  "n": 0,
-  "units": 0,
-  "risked": 0,
-  "roi": 0.0
+  "n": 3,
+  "units": 6.28,
+  "risked": 7.0,
+  "roi": 89.65
  },
- "pending": 4,
+ "pending": 1,
  "latest": [
+  {
+   "n": 1438,
+   "date": "2027-01-01",
+   "day": "2027-01-01",
+   "league": "NBA",
+   "type": "Parlay",
+   "matchup": "Magic @ Pistons and Celtics @ Jazz",
+   "pick": "Pistons ML + Celtics ML 2-leg parlay",
+   "odds": -120,
+   "units": 2.0,
+   "result": "W",
+   "pl": 1.67,
+   "ticket": "parlay"
+  },
+  {
+   "n": 1436,
+   "date": "2027-01-01",
+   "day": "2027-01-01",
+   "league": "NCAAF",
+   "type": "Team Total",
+   "matchup": "Iowa @ Notre Dame",
+   "pick": "Iowa Team Total Over 16.5 LIVE",
+   "odds": 100,
+   "units": 2.0,
+   "result": "W",
+   "pl": 2.0,
+   "ticket": "single"
+  },
+  {
+   "n": 1435,
+   "date": "2027-01-01",
+   "day": "2027-01-01",
+   "league": "NCAAB",
+   "type": "Parlay",
+   "matchup": "Gardner-Webb @ Winthrop and Iona @ Siena",
+   "pick": "PLAY OF THE DAY: NCAAB 2-leg parlay: Winthrop ML (vs Gardner-Webb) + Siena ML (vs Iona)",
+   "odds": -115,
+   "units": 3.0,
+   "result": "W",
+   "pl": 2.61,
+   "ticket": "parlay"
+  },
   {
    "n": 1434,
    "date": "2026-12-31",
@@ -92,48 +134,6 @@
    "units": 3.0,
    "result": "W",
    "pl": 2.07,
-   "ticket": "single"
-  },
-  {
-   "n": 1429,
-   "date": "2026-12-29",
-   "day": "2026-12-29",
-   "league": "NHL",
-   "type": "Prop",
-   "matchup": "Carolina Hurricanes @ Pittsburgh Penguins",
-   "pick": "Carolina Hurricanes to score in each period (1st, 2nd and 3rd)",
-   "odds": -125,
-   "units": 3.0,
-   "result": "L",
-   "pl": -3.0,
-   "ticket": "single"
-  },
-  {
-   "n": 1428,
-   "date": "2026-12-29",
-   "day": "2026-12-29",
-   "league": "NHL",
-   "type": "Moneyline",
-   "matchup": "San Jose Sharks @ Calgary Flames",
-   "pick": "Calgary Flames ML",
-   "odds": -122,
-   "units": 2.0,
-   "result": "W",
-   "pl": 1.64,
-   "ticket": "single"
-  },
-  {
-   "n": 1427,
-   "date": "2026-12-29",
-   "day": "2026-12-29",
-   "league": "NCAAF",
-   "type": "Team Total",
-   "matchup": "East Carolina @ South Carolina",
-   "pick": "East Carolina Team Total Over 34.5 (LIVE, ECU led 21-7 at bet time)",
-   "odds": -120,
-   "units": 2.35,
-   "result": "L",
-   "pl": -2.35,
    "ticket": "single"
   }
  ],
@@ -278,298 +278,7 @@
    }
   }
  ],
- "awaiting": [
-  {
-   "n": 1435,
-   "league": "NCAAB",
-   "type": "Parlay",
-   "matchup": "Gardner-Webb @ Winthrop and Iona @ Siena",
-   "pick": "PLAY OF THE DAY: NCAAB 2-leg parlay: Winthrop ML (vs Gardner-Webb) + Siena ML (vs Iona)",
-   "odds": -115,
-   "units": 3.0,
-   "gap": null,
-   "start": "2027-01-01T11:00:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Winthrop",
-      "opp": "Gardner-Webb",
-      "label": "Winthrop ML",
-      "path": "basketball/mens-college-basketball",
-      "event": "401924032",
-      "date": "20270101",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2027-01-01T19:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Gardner-Webb Runnin' Bulldogs",
-         "short": "Runnin' Bulldogs",
-         "abbr": "GWEB",
-         "score": 72,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Winthrop Eagles",
-         "short": "Eagles",
-         "abbr": "WIN",
-         "score": 90,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "ml",
-      "side": "Siena",
-      "opp": "Iona",
-      "label": "Siena ML",
-      "path": "basketball/mens-college-basketball",
-      "event": "401921197",
-      "date": "20270101",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2027-01-01T20:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Iona Gaels",
-         "short": "Gaels",
-         "abbr": "IONA",
-         "score": 71,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Siena Saints",
-         "short": "Saints",
-         "abbr": "SIE",
-         "score": 84,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAB",
-    "ticket": "parlay"
-   }
-  },
-  {
-   "n": 1436,
-   "league": "NCAAF",
-   "type": "Team Total",
-   "matchup": "Iowa @ Notre Dame",
-   "pick": "Iowa Team Total Over 16.5 LIVE",
-   "odds": 100,
-   "units": 2.0,
-   "gap": null,
-   "start": "2027-01-01T09:00:00",
-   "timed": true,
-   "ticket": "single",
-   "espn": {
-    "legs": [
-     {
-      "kind": "team_total",
-      "side": "Iowa",
-      "ou": "O",
-      "line": 16.5,
-      "label": "Iowa O 16.5",
-      "path": "football/college-football",
-      "event": "401874320",
-      "date": "20270101",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2027-01-01T17:00Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Iowa Hawkeyes",
-         "short": "Hawkeyes",
-         "abbr": "IOWA",
-         "score": 21,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Notre Dame Fighting Irish",
-         "short": "Fighting Irish",
-         "abbr": "ND",
-         "score": 34,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NCAAF",
-    "ticket": "single"
-   }
-  },
-  {
-   "n": 1438,
-   "league": "NBA",
-   "type": "Parlay",
-   "matchup": "Magic @ Pistons and Celtics @ Jazz",
-   "pick": "Pistons ML + Celtics ML 2-leg parlay",
-   "odds": -120,
-   "units": 2.0,
-   "gap": null,
-   "start": "2027-01-01T16:40:00",
-   "timed": true,
-   "ticket": "parlay",
-   "espn": {
-    "legs": [
-     {
-      "kind": "ml",
-      "side": "Pistons",
-      "opp": "Magic",
-      "label": "Pistons ML",
-      "path": "basketball/nba",
-      "event": "401910236",
-      "date": "20270101",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2027-01-02T00:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Orlando Magic",
-         "short": "Magic",
-         "abbr": "ORL",
-         "score": 104,
-         "ha": "away",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Detroit Pistons",
-         "short": "Pistons",
-         "abbr": "DET",
-         "score": 119,
-         "ha": "home",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     },
-     {
-      "kind": "ml",
-      "side": "Celtics",
-      "opp": "Jazz",
-      "label": "Celtics ML",
-      "path": "basketball/nba",
-      "event": "401910240",
-      "date": "20270101",
-      "snapshot": {
-       "source": "espn",
-       "state": "post",
-       "detail": "Final",
-       "start": "2027-01-02T02:30Z",
-       "period": null,
-       "clock": null,
-       "teams": [
-        {
-         "name": "Boston Celtics",
-         "short": "Celtics",
-         "abbr": "BOS",
-         "score": 121,
-         "ha": "away",
-         "winner": true,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        },
-        {
-         "name": "Utah Jazz",
-         "short": "Jazz",
-         "abbr": "UTAH",
-         "score": 107,
-         "ha": "home",
-         "winner": false,
-         "linescores": [
-          0,
-          0,
-          0,
-          0
-         ]
-        }
-       ]
-      },
-      "source": "espn"
-     }
-    ],
-    "sport": "NBA",
-    "ticket": "parlay"
-   }
-  }
- ],
+ "awaiting": [],
  "daily": {
   "2026-10-12": {
    "u": 5.67,
@@ -882,6 +591,10 @@
   "2026-12-31": {
    "u": 2.67,
    "n": 5
+  },
+  "2027-01-01": {
+   "u": 6.28,
+   "n": 3
   }
  }
 }
