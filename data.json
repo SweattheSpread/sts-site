@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 7:03 PM PT",
+ "updated": "Jan 1, 2027, 7:07 PM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -527,16 +527,16 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "1:03 - 1st",
+       "detail": "End of 1st",
        "start": "2027-01-02T02:30Z",
        "period": 1,
-       "clock": "1:03",
+       "clock": "0.0",
        "teams": [
         {
          "name": "Boston Celtics",
          "short": "Celtics",
          "abbr": "BOS",
-         "score": 29,
+         "score": 35,
          "ha": "away",
          "winner": null,
          "linescores": [
@@ -547,7 +547,7 @@
          "name": "Utah Jazz",
          "short": "Jazz",
          "abbr": "UTAH",
-         "score": 25,
+         "score": 28,
          "ha": "home",
          "winner": null,
          "linescores": [
