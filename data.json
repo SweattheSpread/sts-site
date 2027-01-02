@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 4:08 PM PT",
+ "updated": "Jan 1, 2027, 4:09 PM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -155,14 +155,78 @@
      {
       "kind": "ml",
       "side": "Pistons",
+      "opp": "Magic",
       "label": "Pistons ML",
-      "unverified": true
+      "path": "basketball/nba",
+      "event": "401910236",
+      "date": "20270101",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "1/1 - 7:30 PM EST",
+       "start": "2027-01-02T00:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Orlando Magic",
+         "short": "Magic",
+         "abbr": "ORL",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Detroit Pistons",
+         "short": "Pistons",
+         "abbr": "DET",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      },
      {
       "kind": "ml",
       "side": "Celtics",
+      "opp": "Jazz",
       "label": "Celtics ML",
-      "unverified": true
+      "path": "basketball/nba",
+      "event": "401910240",
+      "date": "20270101",
+      "snapshot": {
+       "source": "espn",
+       "state": "pre",
+       "detail": "1/1 - 9:30 PM EST",
+       "start": "2027-01-02T02:30Z",
+       "period": null,
+       "clock": null,
+       "teams": [
+        {
+         "name": "Boston Celtics",
+         "short": "Celtics",
+         "abbr": "BOS",
+         "score": 0,
+         "ha": "away",
+         "winner": null,
+         "linescores": []
+        },
+        {
+         "name": "Utah Jazz",
+         "short": "Jazz",
+         "abbr": "UTAH",
+         "score": 0,
+         "ha": "home",
+         "winner": null,
+         "linescores": []
+        }
+       ]
+      },
+      "source": "espn"
      }
     ],
     "sport": "NBA",
