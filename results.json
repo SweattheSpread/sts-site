@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 3:03 PM PT",
+ "updated": "Jan 1, 2027, 4:08 PM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -22,7 +22,7 @@
   "risked": 0,
   "roi": 0.0
  },
- "pending": 3,
+ "pending": 4,
  "plays": [
   {
    "n": 334,
@@ -15395,6 +15395,22 @@
    "matchup": "Iowa @ Notre Dame",
    "pick": "Iowa Team Total Over 16.5 LIVE",
    "odds": 100,
+   "units": 2.0,
+   "result": null,
+   "pl": null,
+   "pending": true
+  },
+  {
+   "n": 1438,
+   "date": "2027-01-01",
+   "day": "2027-01-01",
+   "league": "NBA",
+   "market": "parlay",
+   "market_label": "Parlay",
+   "ticket": "parlay",
+   "matchup": "Magic @ Pistons and Celtics @ Jazz",
+   "pick": "Pistons ML + Celtics ML 2-leg parlay",
+   "odds": -120,
    "units": 2.0,
    "result": null,
    "pl": null,

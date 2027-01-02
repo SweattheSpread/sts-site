@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 3:03 PM PT",
+ "updated": "Jan 1, 2027, 4:08 PM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -22,7 +22,7 @@
   "risked": 0,
   "roi": 0.0
  },
- "pending": 3,
+ "pending": 4,
  "latest": [
   {
    "n": 1434,
@@ -138,6 +138,37 @@
   }
  ],
  "picks": [
+  {
+   "n": 1438,
+   "league": "NBA",
+   "type": "Parlay",
+   "matchup": "Magic @ Pistons and Celtics @ Jazz",
+   "pick": "Pistons ML + Celtics ML 2-leg parlay",
+   "odds": -120,
+   "units": 2.0,
+   "gap": null,
+   "start": "2027-01-01T16:40:00",
+   "timed": true,
+   "ticket": "parlay",
+   "espn": {
+    "legs": [
+     {
+      "kind": "ml",
+      "side": "Pistons",
+      "label": "Pistons ML",
+      "unverified": true
+     },
+     {
+      "kind": "ml",
+      "side": "Celtics",
+      "label": "Celtics ML",
+      "unverified": true
+     }
+    ],
+    "sport": "NBA",
+    "ticket": "parlay"
+   }
+  },
   {
    "n": 1437,
    "league": "NFL",
