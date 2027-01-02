@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 2027, 5:07 PM PT",
+ "updated": "Jan 1, 2027, 5:09 PM PT",
  "record": {
   "w": 458,
   "l": 487,
@@ -479,19 +479,20 @@
       "snapshot": {
        "source": "espn",
        "state": "in",
-       "detail": "End of 1st",
+       "detail": "11:19 - 2nd",
        "start": "2027-01-02T00:30Z",
-       "period": 1,
-       "clock": "0.0",
+       "period": 2,
+       "clock": "11:19",
        "teams": [
         {
          "name": "Orlando Magic",
          "short": "Magic",
          "abbr": "ORL",
-         "score": 23,
+         "score": 25,
          "ha": "away",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         },
@@ -499,10 +500,11 @@
          "name": "Detroit Pistons",
          "short": "Pistons",
          "abbr": "DET",
-         "score": 34,
+         "score": 37,
          "ha": "home",
          "winner": null,
          "linescores": [
+          0,
           0
          ]
         }
